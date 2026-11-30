@@ -1,0 +1,1145 @@
+{
+  "slug": "2026-12-02",
+  "volume": 1,
+  "number": 25,
+  "episode": "Weekend Episode",
+  "date": "2026-12-02",
+  "dateLabel": "Thu–Sun, Dec 3–6, 2026",
+  "shortDate": "Dec 3–6",
+  "place": "South Knoxville, TN",
+  "newsletter": {
+    "subject": "Krampus stomps down Sevier Avenue to the Dark Market at Hi-Wire, Sofar's launch show and a holiday marketplace at Ijams Nature Center, Santa Paws, and Kern's Holiday Market"
+  },
+  "feature": {
+    "id": "dark-market-krampuslauf-hiwire",
+    "label": "Old Sevier",
+    "labelColor": "rust",
+    "days": [
+      "Fri"
+    ],
+    "layout": "imageTop",
+    "title": "Krampus stomps down Sevier Avenue on First Friday to the Dark Market at Hi-Wire, thirty vendors and free",
+    "deck": "The holiday market for the black sheep.",
+    "facts": [
+      {
+        "label": "When",
+        "value": "Fri Dec 4 · 5:30–9 PM · Krampus and his crew walk Sevier Ave and end at the market"
+      },
+      {
+        "label": "Where",
+        "value": "Hi-Wire Brewing · 2020 Barber St · the taproom is the whole second floor"
+      },
+      {
+        "label": "Cost",
+        "value": "Free to attend · the vendors take your money"
+      },
+      {
+        "label": "Who",
+        "value": "30-plus makers curated by Surpassing Fancy, the Dark Market's host · the second year at Hi-Wire"
+      },
+      {
+        "label": "Weather",
+        "value": "Showers and thunderstorms, 95 percent, and 67 · the parade is outdoors; the market is at the brewery"
+      }
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "The first Friday of December is the one night a year the Old Sevier District has a horned, hairy figure with a lolling tongue walking its main street, and the brewery on Barber Street has posted the time. The second annual Dark Market Krampuslauf runs from 5:30 to 9 at Hi-Wire, with more than thirty vendors and the Krampus Stomp: Krampus and his crew make their way down Sevier Avenue and finish at the market, where, in the brewery's words, everyone gets to witness their arrival, assuming you survive."
+      },
+      {
+        "type": "subhead",
+        "text": "What a Dark Market is"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is a holiday market built for the people a regular one leaves out. Hi-Wire pitches it as the place to find something for the weirdos, goths, oddballs and black sheep on your list: handmade oddities, gothic gifts, spooky treasures, things you will not see at a Christmas market with a brass band. The curator is Surpassing Fancy, the Knoxville vintage dealer who hosts the Dark Market, and the market's own description of a past run lists mystics, apothecary, herbology, tarot and curiosities among the stalls, with music, food and beer around them. The brewery says the vendor lineup is coming; it had not posted it by Monday."
+      },
+      {
+        "type": "subhead",
+        "text": "The practical part"
+      },
+      {
+        "type": "paragraph",
+        "text": "Admission is free. The forecast is the wet kind, showers and thunderstorms through the evening, so the stomp down the avenue will be a rain stomp and the market itself is where the brewery is, up the stairs and under a roof, with the covered deck for anyone who wants to watch the street. Hi-Wire is a pet-friendly, family-friendly taproom; food is ordered from Redbud Kitchen downstairs. If a Krampus walking past your dinner is not your idea of First Friday, the last post from the Old Sevier District on the subject was last year's. This year's game plan had not landed by Monday, so the Krampuslauf is the First Friday thing the district has said in its own words."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hi-Wire Brewing Knoxville on Instagram — Dark Market Krampuslauf, Dec 4",
+        "url": "https://www.instagram.com/hiwirebrewing_knx/p/Df92z0JjA2b/"
+      },
+      {
+        "label": "Surpassing Fancy on Instagram — the Dark Market's host",
+        "url": "https://www.instagram.com/surpassingfancy/"
+      },
+      {
+        "label": "Hi-Wire Brewing — Knoxville taproom",
+        "url": "https://hiwirebrewing.com/knoxville/"
+      }
+    ],
+    "event": {
+      "startDate": "2026-12-04T17:30:00-05:00",
+      "endDate": "2026-12-04T21:00:00-05:00",
+      "locationName": "Hi-Wire Brewing Knoxville",
+      "locationAddress": "2020 Barber St, Knoxville, TN 37920"
+    },
+    "social": {
+      "igTags": [
+        "hiwire",
+        "surpassing-fancy"
+      ],
+      "igAct": {
+        "key": "surpassing-fancy"
+      },
+      "igBanner": [
+        "Dark Market Krampuslauf at Hi-Wire",
+        "Friday, 5:30 to 9, free"
+      ],
+      "igQuip": "Krampus walks Sevier Avenue Friday night. Thirty vendors wait at Hi-Wire."
+    },
+    "image": "/assets/spots/no25_krampus_cowbell_stomp.jpg"
+  },
+  "scanner": [
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no25_krampus_cowbell_stomp.jpg",
+      "title": "Krampus stomps to the Dark Market at Hi-Wire",
+      "blurb": "First Friday, 5:30 to 9; thirty-plus vendors and a parade down Sevier Avenue, free.",
+      "href": "#dark-market-krampuslauf-hiwire"
+    },
+    {
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sun"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no25_mug_shopper.jpg",
+      "title": "Holiday Marketplace at Ijams Nature Center",
+      "blurb": "Sixty makers on the plaza and in the Visitor Center, 10 to 3, free, food trucks.",
+      "href": "#holiday-marketplace-ijams"
+    },
+    {
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Fri"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no25_singer_stool_guitar.jpg",
+      "title": "Sofar Sounds launches in Knoxville at Ijams Nature Center",
+      "blurb": "An intimate three-artist show in the Miller Building, doors 6:30, music at 7.",
+      "href": "#sofar-launch-ijams"
+    },
+    {
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no25_ornament_child.jpg",
+      "title": "Kern's Holiday Market, weekend one",
+      "blurb": "Local makers 11 to 6 both days, free ornament decorating Saturday, free Santa photos Sunday 2 to 5.",
+      "href": "#kerns-holiday-market"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sun"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no25_dog_santa_hat.jpg",
+      "title": "Santa Paws at Hi-Wire",
+      "blurb": "Pet photos with Santa, 2 to 5, with adoptable dogs from the Humane Society.",
+      "href": "#santa-paws-hiwire"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no25_dj_record_lift.jpg",
+      "title": "Chicago house at Fly by Night",
+      "blurb": "Knoxtronica's Deep Dished night, 9 to midnight, $5.",
+      "href": "#knoxtronica-chicago-house-fly-by-night"
+    },
+    {
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Wed"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no25_pasta_crank.jpg",
+      "title": "Firenze opens at Kern's",
+      "blurb": "Fresh pasta made daily; buy one, get one on grand-opening Wednesday, Elf at 6:30.",
+      "href": "#firenze-opens-kerns"
+    }
+  ],
+  "stories": [
+    {
+      "id": "knoxtronica-chicago-house-fly-by-night",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "layout": "imageRight",
+      "title": "Deep Dished: Knoxtronica brings Chicago house to Fly by Night on Thursday night, three DJs for five dollars",
+      "deck": "Played by two DJs who lived there.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Thu Dec 3 · 9 PM – midnight"
+        },
+        {
+          "label": "Where",
+          "value": "Fly by Night · 906 Sevier Ave, Suite 126 · the seventies cocktail lounge"
+        },
+        {
+          "label": "Cost",
+          "value": "$5"
+        },
+        {
+          "label": "Who",
+          "value": "Johnathan Thomas · Rick Styles · a closing back-to-back from Break Bandits and Rick Styles"
+        },
+        {
+          "label": "Weather",
+          "value": "Partly sunny and 63, down to 46 · indoors"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Knoxtronica Presents, the crew that has been throwing vinyl voyages and dance parties at Fly by Night all year, closes its season Thursday with a night about one city. Deep Dished Chicago House runs from 9 to midnight, five dollars at the door, and the premise is in the name: Chicago is where house music was born, and two of the three DJs on the bill, Johnathan Thomas and Rick Styles, spent years living and playing there. The promoter says they will bring the flavors that shaped them in the Windy City."
+        },
+        {
+          "type": "paragraph",
+          "text": "The running order is a set from Thomas, a set from Styles, and then a back-to-back closer with Break Bandits, the Knoxville producer-and-DJ duo of JT and Isaac, trading records with Styles. Fly by Night is the seventies cocktail lounge in the building at 906 Sevier Avenue, open until one on Thursdays, with a martini list that its sign says never goes out of style. Knoxtronica's own rule, posted with every show, is that its nights are a safe place for everyone to dance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knoxtronica Presents on Instagram — Deep Dished Chicago House, Dec 3",
+          "url": "https://www.instagram.com/knoxtronicapresents/p/Dfn4R0xjQEh/"
+        },
+        {
+          "label": "Fly by Night — hours",
+          "url": "https://www.flybynightknox.com/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-03T21:00:00-05:00",
+        "endDate": "2026-12-04T00:00:00-05:00",
+        "locationName": "Fly by Night",
+        "locationAddress": "906 Sevier Ave, Suite 126, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "fly-by-night",
+          "knoxtronica",
+          "johnathan-thomas",
+          "rick-styles",
+          "break-bandits"
+        ],
+        "igAct": {
+          "key": "knoxtronica"
+        },
+        "igBanner": [
+          "Chicago house at Fly by Night",
+          "Thursday, nine to midnight, $5"
+        ]
+      },
+      "image": "/assets/spots/no25_dj_record_lift.jpg"
+    },
+    {
+      "id": "sofar-launch-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Fri"
+      ],
+      "layout": "imageLeft",
+      "title": "Sofar Sounds launches its Knoxville chapter with an intimate show in the Miller Building at Ijams Nature Center on Friday night",
+      "deck": "Three artists, one small room, beer for sale.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Fri Dec 4 · doors 6:30 PM · music 7–8:30"
+        },
+        {
+          "label": "Where",
+          "value": "Miller Education Building · Ijams Nature Center · 2915 Island Home Ave"
+        },
+        {
+          "label": "Tickets",
+          "value": "Through Sofar Sounds Knoxville · the organizer says they are going quick"
+        },
+        {
+          "label": "Who",
+          "value": "Three artists, among them Sam Hatmaker and Shayla McDaniel · revealed on Sofar's Instagram the week of the show"
+        },
+        {
+          "label": "Weather",
+          "value": "Showers and thunderstorms and 67 · the show is indoors"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Sofar Sounds, the company that stages small concerts in living rooms, shops and other unlikely rooms in cities around the world, opens its Knoxville chapter on Friday, and the first room it picked is the Miller Education Building at Ijams Nature Center. Doors are at 6:30, the music starts at 7 and runs about ninety minutes, and beer is sold on site. The park's own page calls it a special event and tells you to come early, get settled and grab a drink."
+        },
+        {
+          "type": "subhead",
+          "text": "The Sofar idea"
+        },
+        {
+          "type": "paragraph",
+          "text": "A Sofar show is sold on the format rather than the headliner: the lineup is kept quiet until shortly before, the room is small, and the audience sits and listens. For the launch, the organizer broke its own rule a little and introduced the three artists on Instagram over the weekend. One is Sam Hatmaker, Knoxville-raised, the daughter of a stand-up comic and an actress, who sang at Dollywood at ten, signed a publishing deal with Warner Chappell at sixteen and recorded her debut EP with Nathan Chapman. Another is Shayla McDaniel, a singer-songwriter and multi-instrumentalist. Tickets are through Sofar's Knoxville page, and the organizer said Sunday they were going quick."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — Sofar Knoxville Official Launch Show",
+          "url": "https://www.ijams.org/event-details/special-event-sofar-knoxville-official-launch-show"
+        },
+        {
+          "label": "Sofar Sounds Knoxville on Instagram — meet the launch show artists",
+          "url": "https://www.instagram.com/sofarknox/p/DgVGhXzDgpD/"
+        },
+        {
+          "label": "Sofar Sounds — Knoxville",
+          "url": "https://www.sofarsounds.com/knoxville"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.sofarsounds.com/knoxville",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Get tickets through Sofar Sounds Knoxville"
+      },
+      "event": {
+        "startDate": "2026-12-04T19:00:00-05:00",
+        "endDate": "2026-12-04T20:30:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams",
+          "sofar-knox",
+          "sam-hatmaker"
+        ],
+        "igAct": {
+          "key": "sofar-knox"
+        },
+        "igBanner": [
+          "Sofar Sounds launches at Ijams Nature Center",
+          "Friday, doors 6:30, music at 7"
+        ]
+      },
+      "image": "/assets/spots/no25_singer_stool_guitar.jpg"
+    },
+    {
+      "id": "eurotrash-pink-cactus",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri"
+      ],
+      "layout": "imageRight",
+      "title": "Eurotrash: Aero Dream's night of Eurodance and early-2000s trance takes over The Pink Cactus on Friday, eighteen and up",
+      "deck": "Sunglasses at night are encouraged.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Fri Dec 4 · 9 PM – 1 AM"
+        },
+        {
+          "label": "Where",
+          "value": "The Pink Cactus · 1147 Sevier Ave · the bar and patio downstairs, karaoke rooms upstairs"
+        },
+        {
+          "label": "Cost",
+          "value": "$10 · 18 and up"
+        },
+        {
+          "label": "Who",
+          "value": "DJs DeathByKilt, Freake and Fallen"
+        },
+        {
+          "label": "Weather",
+          "value": "Showers and thunderstorms, 56 overnight · the dance floor is inside"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Aero Dream, the Y2K party that filled The Pink Cactus in the fall, is back with a theme: Eurotrash, a night of Eurodance, Eurotrance and the electronic sound of the early 2000s, the music of a European club you were too young to get into. Three DJs split the night, DeathByKilt, Freake and Fallen, from 9 until 1 in the morning. Ten dollars, eighteen and up, and the venue's sign-off is the usual: see you at the pink house."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Pink Cactus is the bar at 1147 Sevier Avenue with the private karaoke rooms upstairs and a cocktail bar, Latin-inspired kitchen and big front yard below. Friday is a 95 percent chance of rain, so the yard will be for smokers; the dancing is indoors. Rooms upstairs book online by the hour if the night needs an encore."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Pink Cactus on Instagram — Eurotrash, Dec 4",
+          "url": "https://www.instagram.com/thepinkcactusknox/reel/DgLjdevpIsc/"
+        },
+        {
+          "label": "The Pink Cactus — rooms, bar and patio",
+          "url": "https://www.thepinkcactusknox.com/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-04T21:00:00-05:00",
+        "endDate": "2026-12-05T01:00:00-05:00",
+        "locationName": "The Pink Cactus",
+        "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "pink-cactus",
+          "dj-freake"
+        ],
+        "igAct": {
+          "key": "dj-freake"
+        },
+        "igBanner": [
+          "Eurotrash at The Pink Cactus",
+          "Friday, nine to one, $10, 18+"
+        ]
+      },
+      "image": "/assets/spots/no25_y2k_dancer_sunglasses.jpg"
+    },
+    {
+      "id": "dust-and-ember-808",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri"
+      ],
+      "layout": "imageLeft",
+      "title": "Dust & Ember, a Burning Man night where the playa meets the dance floor, lands at The 808 on Friday for five dollars",
+      "deck": "Goggles optional. Dancing not.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Fri Dec 4 · doors and show at 9 PM"
+        },
+        {
+          "label": "Where",
+          "value": "The 808 · 808 Sevier Ave"
+        },
+        {
+          "label": "Tickets",
+          "value": "$5 in advance on the venue's page ($8.71 with fees) · standing room · 18 and up"
+        },
+        {
+          "label": "Who",
+          "value": "Psychonaut and Innsaei"
+        },
+        {
+          "label": "Weather",
+          "value": "Showers and thunderstorms, 56 overnight · the room is indoors"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The music venue at 808 Sevier Avenue has booked a night for the burners. Dust & Ember: Where the Playa Meets the Dance Floor is Friday at 9, with sets from Psychonaut and Innsaei, and the venue's own pitch is the price: only five dollars in advance. The playa is the dry lakebed in Nevada where Burning Man is held, and the name promises the dust, the fur coats and the goggles of that week without the drive."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tickets are five dollars before fees through the venue's page, $8.71 with them, and the show is eighteen and up with ID at the door. It is a standing room, so dress to move. Our parking map for The 808 is on the site, and the weather is the one thing the playa never has: a 95 percent chance of showers and thunderstorms into the night."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The 808 on Instagram — Dust & Ember, Dec 4",
+          "url": "https://www.instagram.com/808knox/p/DgGPYnZioVy/"
+        },
+        {
+          "label": "The 808 — schedule",
+          "url": "https://808knox.com/"
+        },
+        {
+          "label": "TicketWeb — Dust & Ember at The 808",
+          "url": "https://www.ticketweb.com/event/dust-ember-where-the-the-808-tickets/15068113"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ticketweb.com/event/dust-ember-where-the-the-808-tickets/15068113",
+        "image": "/assets/spots/the-808-tickets.svg",
+        "alt": "Get tickets at The 808"
+      },
+      "event": {
+        "startDate": "2026-12-04T21:00:00-05:00",
+        "locationName": "The 808",
+        "locationAddress": "808 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "the-808"
+        ],
+        "igAct": {
+          "none": "the venue's post names Psychonaut and Innsaei and tags nobody; searched psychonaut.music, innsaei.music and Instagram keyword search for both names, no DJ profile matches"
+        },
+        "igBanner": [
+          "Dust & Ember at The 808",
+          "Friday at nine, $5 advance, 18+"
+        ]
+      },
+      "image": "/assets/spots/no25_goggles_fan_dancer.jpg"
+    },
+    {
+      "id": "kerns-holiday-market",
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "layout": "imageRight",
+      "title": "Kern's Holiday Market opens its first weekend with local makers in the Hall, free ornament decorating Saturday and free Santa photos Sunday",
+      "deck": "Indoors, with hot cocoa.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Dec 5 and Sun Dec 6 · 11 AM – 6 PM · back the next two weekends"
+        },
+        {
+          "label": "Where",
+          "value": "Kern's · 2201 Kern's Rising Way · The Hall"
+        },
+        {
+          "label": "Free things",
+          "value": "Santa's ornament-decorating workshop by Muse, Saturday 11–6 while supplies last · photos with Santa, Sunday 2–5 · Letters to Santa"
+        },
+        {
+          "label": "Weather",
+          "value": "Saturday 65 and partly sunny after a slight chance of showers · Sunday 62 with a chance of showers · the market is inside"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The food hall's holiday market is back for the first three weekends of December, and this is the first. Local vendors set up in the Hall from 11 to 6 on Saturday and Sunday, with hot cocoa, the restaurants and bars open around them, and the three things Kern's has made free. Saturday it is Santa's Workshop, an ornament-decorating table run by Muse, free for all ages while the supplies hold out. Sunday from 2 to 5 Santa sits for free family photos. Letters to Santa have their own dates through the month."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kern's posted its first-weekend vendor list as a carousel the week before Thanksgiving, with a few makers adding themselves in the comments. The next two weekends bring a snow-globe workshop, gingerbread houses and more Santa hours, and the free movie nights run Wednesdays at 6:30 (the Grinch is next). Winter hours start Thursday: the hall closes at 9 Sunday through Thursday and at 10 Friday and Saturday."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kern's — Holidays at Kern's and winter hours",
+          "url": "https://kernsbakery.com/"
+        },
+        {
+          "label": "Kern's on Instagram — the holiday lineup",
+          "url": "https://www.instagram.com/kernsknox/p/DgA00oEiFbj/"
+        },
+        {
+          "label": "Kern's on Instagram — first weekend's Holiday Market vendors",
+          "url": "https://www.instagram.com/kernsknox/p/DgDgZXYCPED/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-05T11:00:00-05:00",
+        "endDate": "2026-12-06T18:00:00-05:00",
+        "locationName": "Kern's",
+        "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "kerns"
+        ],
+        "igAct": {
+          "none": "a vendor market run by the venue; Santa and Muse's workshop table have no Instagram handle in the venue's posts"
+        },
+        "igBanner": [
+          "Kern's Holiday Market, weekend one",
+          "Saturday and Sunday, 11 to 6"
+        ]
+      },
+      "image": "/assets/spots/no25_ornament_child.jpg"
+    },
+    {
+      "id": "firenze-opens-kerns",
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Wed"
+      ],
+      "layout": "imageLeft",
+      "title": "Firenze, a fresh-pasta counter, opens at Kern's on Wednesday with buy-one-get-one bowls all day and a Buddy the Elf pasta-eating contest at movie night",
+      "deck": "Maple syrup, Pop-Tarts and M&Ms on pasta. On purpose.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Wed Dec 2 · grand opening, open to close · Elf at 6:30 PM · the contest at 7:15 · then open through the weekend"
+        },
+        {
+          "label": "Where",
+          "value": "Firenze inside Kern's Food Hall · 2201 Kern's Rising Way"
+        },
+        {
+          "label": "The deal",
+          "value": "Buy one pasta, get one free on opening day (lasagna bowls excluded)"
+        },
+        {
+          "label": "The contest",
+          "value": "Four contestants, five to ten minutes, Elf music · the winner gets eight free pastas; every entrant gets two"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Kern's has a new tenant, and it arrives the way a food hall should: with free food. Firenze, pronounced feer-en-ZAY, makes fresh pasta daily, has run as a food truck, and calls the stall in Kern's its first location. Its grand opening is Wednesday, with buy-one-get-one pasta from open to close, lasagna bowls excepted. The same night is the hall's free holiday movie, Elf, at 6:30, and at 7:15 the movie pauses for the Buddy the Elf pasta-eating competition: four contestants, an Elf-inspired bowl of pasta dressed with maple syrup, Pop-Tarts, M&Ms and more, five to ten minutes on the clock with Elf songs to keep the pace. The winner gets eight free pastas and everyone who competes gets two."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the rest of the weekend Firenze is simply the new counter in the Hall, with the holiday market around it on Saturday and Sunday. The hall's winter hours start Thursday, closing at 9 Sunday through Thursday and 10 Friday and Saturday; the counter keeps the hall's hours unless it says otherwise."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kern's on Instagram — Firenze's grand opening, BOGO pasta",
+          "url": "https://www.instagram.com/kernsknox/p/DgGKA7QIy6f/"
+        },
+        {
+          "label": "Kern's on Instagram — Elf movie night and the pasta-eating competition",
+          "url": "https://www.instagram.com/kernsknox/p/DgLBGGgCFpH/"
+        },
+        {
+          "label": "Firenze on Instagram — the Buddy the Elf pasta challenge",
+          "url": "https://www.instagram.com/pasta_firenze/p/DgWLlibR0sh/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-02T18:30:00-05:00",
+        "locationName": "Kern's",
+        "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "kerns",
+          "pasta-firenze"
+        ],
+        "igAct": {
+          "key": "pasta-firenze"
+        },
+        "igBanner": [
+          "Firenze opens at Kern's",
+          "Wednesday, buy one get one pasta"
+        ]
+      },
+      "image": "/assets/spots/no25_pasta_crank.jpg"
+    },
+    {
+      "id": "holiday-marketplace-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sun"
+      ],
+      "layout": "imageRight",
+      "title": "Sixty makers fill the plaza and the Visitor Center for the 13th Holiday Marketplace at Ijams Nature Center on Sunday, free",
+      "deck": "Food trucks, bakers, and a hundred-maker gift shop.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sun Dec 6 · 10 AM – 3 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · inside the Visitor Center and out on the plaza"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to attend"
+        },
+        {
+          "label": "Food",
+          "value": "El Sapito food truck · Chef Mo's Cafe · Sleepy Dog Coffee · local bakers"
+        },
+        {
+          "label": "Weather",
+          "value": "62 with a chance of showers, 27 percent · bundle up for the plaza"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The park's biggest shopping day of the year is Sunday. The 13th annual Holiday Marketplace brings sixty local and regional artists, makers and small businesses to Ijams Nature Center from 10 to 3, set up inside the Visitor Center and outdoors on the plaza, with the gift shop open alongside and stocked with work from more than a hundred more local makers. The park's list of what to expect runs from jewelry, pottery, candles and natural body products to apparel, art, home goods and sweet treats."
+        },
+        {
+          "type": "paragraph",
+          "text": "Come hungry, the park says: El Sapito's truck, Chef Mo's Cafe, Sleepy Dog Coffee and local bakers are on site through the day. Admission is free. The plaza is outdoors, and Sunday is cool with a chance of showers, so the park's own advice is to bundle up. The owl walk that evening (below) starts at 6, for anyone making a day of it."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — 13th Annual Holiday Marketplace",
+          "url": "https://www.ijams.org/event-details/special-event-ijams-13th-annual-holiday-marketplace"
+        },
+        {
+          "label": "Ijams Nature Center on Instagram — Holiday Marketplace, 60 makers",
+          "url": "https://www.instagram.com/ijamsnaturecenter/reel/DgFmY5XR9RJ/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-06T10:00:00-05:00",
+        "endDate": "2026-12-06T15:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams"
+        ],
+        "igAct": {
+          "none": "a maker market run by the park; the vendors are named only on a slideshow with no handles in the caption"
+        },
+        "igBanner": [
+          "Holiday Marketplace at Ijams Nature Center",
+          "Sunday, ten to three, free"
+        ]
+      },
+      "image": "/assets/spots/no25_mug_shopper.jpg"
+    },
+    {
+      "id": "santa-paws-hiwire",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sun"
+      ],
+      "layout": "imageLeft",
+      "title": "Santa Paws: your dog sits for a holiday photo with Santa at Hi-Wire on Sunday afternoon, with adoptable dogs from the Humane Society in the room",
+      "deck": "Bring the sweater. Theirs, not yours.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sun Dec 6 · 2–5 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Hi-Wire Brewing · 2020 Barber St · second floor, pet-friendly"
+        },
+        {
+          "label": "Who",
+          "value": "Photos by Cassie Krause of Knoxville Pet Photography · adoptable dogs with the Humane Society of the Tennessee Valley"
+        },
+        {
+          "label": "Weather",
+          "value": "62 with a chance of showers · the taproom and covered deck are dry"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Santa has a date on his calendar, the brewery says, and it is with your dog. Santa Paws returns to Hi-Wire on Sunday from 2 to 5: bring your four-legged bestie, and your camera-ready holiday sweater, for a holiday photo with Santa taken by Cassie Krause, the Knoxville pet photographer whose work for rescues is half her feed. The Humane Society of the Tennessee Valley, the state's oldest shelter, brings adoptable dogs along, so the afternoon can end with one more dog than it started with."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hi-Wire's taproom is pet-friendly and family-friendly every day, with the whole second floor, two decks and food from Redbud Kitchen downstairs. Sunday is also mimosas-and-Bloodys day there. Two days after Krampus walks the avenue, this is the gentler end of the brewery's holiday week."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hi-Wire Brewing Knoxville on Instagram — Santa Paws, Dec 6",
+          "url": "https://www.instagram.com/hiwirebrewing_knx/p/DgTGy3AjU7V/"
+        },
+        {
+          "label": "Knoxville Pet Photography on Instagram",
+          "url": "https://www.instagram.com/knoxvillepetphotographer/"
+        },
+        {
+          "label": "Humane Society of the Tennessee Valley on Instagram",
+          "url": "https://www.instagram.com/hstv1885/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-06T14:00:00-05:00",
+        "endDate": "2026-12-06T17:00:00-05:00",
+        "locationName": "Hi-Wire Brewing Knoxville",
+        "locationAddress": "2020 Barber St, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "hiwire",
+          "knoxville-pet-photographer",
+          "humane-society-tn-valley"
+        ],
+        "igAct": {
+          "key": "knoxville-pet-photographer"
+        },
+        "igBanner": [
+          "Santa Paws at Hi-Wire",
+          "Sunday, two to five, bring the dog"
+        ]
+      },
+      "image": "/assets/spots/no25_dog_santa_hat.jpg"
+    },
+    {
+      "id": "great-outdoor-market-old-sevier",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sun"
+      ],
+      "layout": "imageRight",
+      "title": "The Great Outdoor Market sets up vintage racks, jewelry and produce at Old Sevier Market on Sunday, the grocery's first market day",
+      "deck": "Knoxville's smallest businesses, in the grocery's lot.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sun Dec 6 · 11 AM – 5 PM · the grocery itself is open 7 to 7"
+        },
+        {
+          "label": "Where",
+          "value": "Old Sevier Market · 906 Sevier Ave, Unit 130"
+        },
+        {
+          "label": "What",
+          "value": "Vintage clothing · jewelry · pottery · fresh produce · local makers"
+        },
+        {
+          "label": "Weather",
+          "value": "62 with a chance of showers, 27 percent · an outdoor market"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The Great Outdoor Market, the roving vintage-and-makers market that has set up at Baker Creek Preserve and 71 South, is back after a stretch away, and its December stop is the new grocery on Sevier Avenue. On Sunday from 11 to 5 the market brings vintage clothing, jewelry, pottery and trinkets, fresh produce and local makers to Old Sevier Market, which opened in October and has been looking for ways to be more than a store. The market's own line is that it houses some of Knoxville's best and smallest businesses; it is sponsored by Moodring Vintage, and the poster is an orange-crate label with the grocery's name on it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inside, the grocery keeps its seven-to-seven hours, with the Gold Star deal (three or more pink-tagged items for 10 percent off, 11 to 3) running daily. It is the first time the Old Sevier District has had a market of this kind on the avenue, and it makes a Sunday loop with Santa Paws at Hi-Wire, a block away, from 2."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Great Outdoor Market on Instagram — at Old Sevier Market, Dec 6",
+          "url": "https://www.instagram.com/thegreatoutdoormarket865/p/DgJAu55B9mw/"
+        },
+        {
+          "label": "Old Sevier Market on Instagram",
+          "url": "https://www.instagram.com/oldseviermarket/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-06T11:00:00-05:00",
+        "endDate": "2026-12-06T17:00:00-05:00",
+        "locationName": "Old Sevier Market",
+        "locationAddress": "906 Sevier Ave, Unit 130, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "old-sevier-market",
+          "great-outdoor-market"
+        ],
+        "igAct": {
+          "key": "great-outdoor-market"
+        },
+        "igBanner": [
+          "Great Outdoor Market at Old Sevier Market",
+          "Sunday, eleven to five"
+        ]
+      },
+      "image": "/assets/spots/no25_vintage_jacket_shopper.jpg"
+    },
+    {
+      "id": "family-owl-prowl-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sun"
+      ],
+      "layout": "imageLeft",
+      "title": "Family Owl Prowl: meet the resident owls, then walk the dark trails at Ijams Nature Center calling for barred, screech and great horned owls on Sunday night",
+      "deck": "Practice your hoot.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sun Dec 6 · 6–8 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · meet at the Visitor Center"
+        },
+        {
+          "label": "Cost",
+          "value": "$15 plus a 38-cent fee · ages 10 and up · parking free with the course · waiver at ijams.org/waiver"
+        },
+        {
+          "label": "The walk",
+          "value": "Up to two miles over roots, rocks and gravel, with stops"
+        },
+        {
+          "label": "Weather",
+          "value": "Showers likely overnight Sunday, 48 · dress for wet and dark"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The park's owl walks start inside, with the owls that live there. A naturalist introduces the resident owl ambassadors and the adaptations that let an owl rule the night, then the group goes out on the trails after dark to listen and call for the three species that nest at Ijams Nature Center: barred, eastern screech and great horned. Participants practice the calls themselves and, in the park's words, put their own senses to the ultimate nocturnal test. Sunday's walk is the family version, ages ten and up, fifteen dollars, up to two miles over uneven ground with plenty of stops."
+        },
+        {
+          "type": "paragraph",
+          "text": "Register on the park's page and sign the waiver once for the year. There is a children's version on Friday evening at the same hour, ten dollars a child with adults free, built around the Cadette scout night-owl badge, but Friday is a 95 percent chance of thunderstorms and Sunday's forecast is only showers likely after dark. Sunday also runs again on Dec 13 and 20."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — Family Owl Prowl, Dec 6",
+          "url": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-06-18-00"
+        },
+        {
+          "label": "Ijams Nature Center — Owl Prowl: Ecosystem Explorers, Dec 4",
+          "url": "https://www.ijams.org/event-details/owl-prowl-ecosystem-explorers-series"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-06-18-00",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Register at Ijams Nature Center"
+      },
+      "event": {
+        "startDate": "2026-12-06T18:00:00-05:00",
+        "endDate": "2026-12-06T20:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams"
+        ],
+        "igAct": {
+          "none": "a naturalist-led walk; the leader is unnamed on the park's page"
+        },
+        "igBanner": [
+          "Family Owl Prowl at Ijams Nature Center",
+          "Sunday, six to eight, $15"
+        ]
+      },
+      "image": "/assets/spots/no25_barred_owl_glove.jpg"
+    },
+    {
+      "id": "specials-board",
+      "label": "Suttree Landing",
+      "labelColor": "gold",
+      "days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "layout": "imageRight",
+      "title": "Earl's runs a rita a day on Waterfront Drive, Patrón mango Thursday through mimosas Sunday, and the rest of the week's specials across the beat",
+      "facts": [
+        {
+          "label": "Earl's",
+          "value": "Thu $10 Patrón mango ritas · Fri $9 spicy pineapple ritas · Sat $8 house margaritas · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM · 610 Waterfront Dr"
+        },
+        {
+          "label": "Printshop",
+          "value": "Thu 10% off cases, mixed too, 4–9 · Fri $12 flights noon–9 · bring a can for the taproom tree and get $1 off your first pint"
+        },
+        {
+          "label": "SouthSide Garage",
+          "value": "Fri open for lunch at 11 with the Dia de torta · Sat noon to midnight · Sun Dia de brunch with mimosa and Bloody Mary specials, 11–3"
+        },
+        {
+          "label": "Elsewhere",
+          "value": "Hi-Wire Sunday mimosas and Bloodys from noon · Old Sevier Market's Gold Star deal, 3 pink-tagged items for 10% off, 11–3 daily · trivia at The Pink Cactus Sunday 6:30"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "No Vols this weekend; the regular season ended in Nashville, and Saturday's conference championship is somebody else's. So the board this week is the standing one. Earl's on Waterfront Drive keeps its rita a day: ten-dollar Patrón mango margaritas Thursday, nine-dollar spicy pineapple Friday, eight-dollar house margaritas Saturday and seven-dollar mimosas and Bloody Marys Sunday, all day from 11 to 10, with the patio weatherized for the season. A fifty-dollar gift card there comes with a ten-dollar bonus voucher through the end of the month."
+        },
+        {
+          "type": "paragraph",
+          "text": "Up on the avenue, Printshop takes ten percent off cases on Thursday and pours twelve-dollar flights on Friday, and is decorating its taproom tree with cans: bring one in and the first pint is a dollar off. SouthSide Garage opens for Friday lunch at 11 with the Dia de Foods torta, runs noon to midnight Saturday, and does Dia de brunch Sunday from 11 to 3 with mimosa and Bloody Mary specials. Hi-Wire has its Sunday mimosas and Bloodys from noon, Old Sevier Market's Gold Star deal runs 11 to 3 every day, and the Knox Trivia Guys host at The Pink Cactus on Sunday at 6:30."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Earl's — weekly specials",
+          "url": "https://earlsknox.com/specials/"
+        },
+        {
+          "label": "Printshop Beer Co. — specials",
+          "url": "https://printshopbeer.com/specials/"
+        },
+        {
+          "label": "Printshop Beer Co. on Instagram — a can for the tree",
+          "url": "https://www.instagram.com/printshopbeer/p/DgVhS9oyYf-/"
+        },
+        {
+          "label": "SouthSide Garage — specials",
+          "url": "https://www.southsidegarageknox.com/specials/"
+        },
+        {
+          "label": "Old Sevier Market on Instagram — Gold Star items",
+          "url": "https://www.instagram.com/oldseviermarket/p/DgLJ8gZmvKg/"
+        },
+        {
+          "label": "The Pink Cactus on Instagram — Trivia Sunday",
+          "url": "https://www.instagram.com/thepinkcactusknox/p/DfvGVR1OWfo/"
+        }
+      ],
+      "venueKey": "earls",
+      "social": {
+        "igTags": [
+          "earls",
+          "printshop"
+        ],
+        "igAct": {
+          "none": "a specials roundup; no act"
+        },
+        "igBanner": [
+          "A rita a day at Earl's",
+          "Thursday through Sunday, eleven to ten"
+        ],
+        "igBannerSkipCheck": true,
+        "standing": true,
+        "standingKey": "specials-board"
+      },
+      "image": "/assets/spots/no25_bartender_shaker_mango.jpg"
+    }
+  ],
+  "sidebar": {
+    "audio": {
+      "title": "Weekend Audio Briefing",
+      "intro": "Andy reads the weekend.",
+      "description": "Vol. 1 No. 25 · Dec 3–6",
+      "duration": "4:35",
+      "src": "/audio/2026-12-02.mp3"
+    },
+    "calendar": [
+      {
+        "month": "DEC",
+        "day": "2",
+        "title": "Firenze opens at Kern's: BOGO pasta, Elf at 6:30",
+        "meta": "the pasta-eating contest at 7:15",
+        "starred": false,
+        "href": "#firenze-opens-kerns"
+      },
+      {
+        "month": "DEC",
+        "day": "3",
+        "title": "Knoxtronica's Chicago house night at Fly by Night",
+        "meta": "9 PM – midnight · $5",
+        "starred": false,
+        "href": "#knoxtronica-chicago-house-fly-by-night"
+      },
+      {
+        "month": "DEC",
+        "day": "3",
+        "title": "$10 Patrón mango ritas at Earl's",
+        "meta": "11 AM – 10 PM · a rita a day all weekend",
+        "starred": false,
+        "href": "#specials-board"
+      },
+      {
+        "month": "DEC",
+        "day": "4",
+        "title": "Dark Market Krampuslauf at Hi-Wire",
+        "meta": "5:30 – 9 PM · free · the Krampus Stomp down Sevier Ave",
+        "starred": true,
+        "href": "#dark-market-krampuslauf-hiwire"
+      },
+      {
+        "month": "DEC",
+        "day": "4",
+        "title": "Sofar Sounds launch show at Ijams Nature Center",
+        "meta": "doors 6:30 · music at 7 · tickets through Sofar",
+        "starred": true,
+        "href": "#sofar-launch-ijams"
+      },
+      {
+        "month": "DEC",
+        "day": "4",
+        "title": "Eurotrash at The Pink Cactus",
+        "meta": "9 PM – 1 AM · $10 · 18+",
+        "starred": false,
+        "href": "#eurotrash-pink-cactus"
+      },
+      {
+        "month": "DEC",
+        "day": "4",
+        "title": "Dust & Ember at The 808",
+        "meta": "9 PM · $5 advance · 18+",
+        "starred": false,
+        "href": "#dust-and-ember-808"
+      },
+      {
+        "month": "DEC",
+        "day": "5",
+        "title": "Kern's Holiday Market, day one",
+        "meta": "11 AM – 6 PM · free ornament decorating",
+        "starred": false,
+        "href": "#kerns-holiday-market"
+      },
+      {
+        "month": "DEC",
+        "day": "6",
+        "title": "Holiday Marketplace at Ijams Nature Center",
+        "meta": "10 AM – 3 PM · free · 60 makers",
+        "starred": true,
+        "href": "#holiday-marketplace-ijams"
+      },
+      {
+        "month": "DEC",
+        "day": "6",
+        "title": "The Great Outdoor Market at Old Sevier Market",
+        "meta": "11 AM – 5 PM · vintage, makers, produce",
+        "starred": false,
+        "href": "#great-outdoor-market-old-sevier"
+      },
+      {
+        "month": "DEC",
+        "day": "6",
+        "title": "Kern's Holiday Market with free Santa photos",
+        "meta": "market 11 – 6 · Santa 2 – 5",
+        "starred": false,
+        "href": "#kerns-holiday-market"
+      },
+      {
+        "month": "DEC",
+        "day": "6",
+        "title": "Santa Paws at Hi-Wire",
+        "meta": "2 – 5 PM · pet photos with Santa",
+        "starred": false,
+        "href": "#santa-paws-hiwire"
+      },
+      {
+        "month": "DEC",
+        "day": "6",
+        "title": "Family Owl Prowl at Ijams Nature Center",
+        "meta": "6 – 8 PM · $15 · ages 10+",
+        "starred": false,
+        "href": "#family-owl-prowl-ijams"
+      }
+    ]
+  }
+}

@@ -49,7 +49,7 @@ describe("DirtySouth page", () => {
   it("shows the booking ticket on the Friday 808 event, separate from its article link", () => {
     render(<DirtySouth days={nightlife.days} defaultDay="Fri" weekend={nightlife.weekend} fontClass="" />);
     const item = nightlife.days.Fri.find((i) => i.id === "fri-808")!;
-    expect(item.time).toBe("7:00 PM");
+    expect(item.time).toMatch(/ PM$/);
     const ticket = screen.getByRole("link", { name: "Get tickets at The 808 (opens in a new tab)" });
     expect(ticket).toHaveAttribute("href", item.ticket!.href);
     expect(ticket).toHaveAttribute("target", "_blank");
@@ -58,11 +58,11 @@ describe("DirtySouth page", () => {
     expect(ticket.parentElement?.closest("a")).toBeNull();
     expect(ticket.querySelector(".ear-ticket-caption")).toBeNull();
     const headlineWords = item.headline.split(/\s+/).slice(0, 3).join("\\s+");
-    expect(screen.getByRole("link", { name: new RegExp(`7:00 PM.*${headlineWords}`, "i") })).toHaveAttribute("href", item.href);
+    expect(screen.getByRole("link", { name: new RegExp(`${item.time}.*${headlineWords}`, "i") })).toHaveAttribute("href", item.href);
     expect(screen.getByAltText("Get tickets at The 808")).toHaveAttribute("src", "/assets/spots/the-808-tickets-dirty-south.svg");
     fireEvent.click(screen.getByRole("tab", { name: "Sat" }));
     // The ticket travels with its own listing: Friday's goes when the Friday tab does.
-    expect(screen.queryByRole("link", { name: new RegExp(`7:00 PM.*${headlineWords}`, "i") })).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: new RegExp(`${item.time}.*${headlineWords}`, "i") })).not.toBeInTheDocument();
   });
   it("intro explains the page; map button only renders when a map image exists", () => {
     const { rerender } = render(<DirtySouth days={nightlife.days} defaultDay="Thu" weekend={nightlife.weekend} fontClass="" />);

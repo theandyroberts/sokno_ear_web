@@ -1,60 +1,51 @@
 {
   "_flow": "Each day reads as the night's arc: happy hour → dinner → events/concerts/comedy/drink specials → the closing-time hang. Bars, restaurants, music venues only.",
-  "updated": "2026-11-23",
-  "weekend": "Nov 26–29",
+  "updated": "2026-11-30",
+  "weekend": "Dec 3–6",
   "days": {
     "Thu": [
       {
         "id": "thu-earls",
         "time": "11:00 AM",
         "venue": "Earl's · 610 Waterfront Dr",
-        "headline": "Ten-dollar Patrón mango ritas on Thanksgiving",
-        "sub": "All day till 10 · rain showers and 55 · the patio is weatherized · 610 Waterfront Dr",
+        "headline": "Ten-dollar Patrón mango ritas, all day",
+        "sub": "11 to 10 · partly sunny and 63 · the patio is weatherized · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-11-25/specials-board"
+        "href": "/2026-12-02/specials-board"
       },
       {
         "id": "thu-alliance",
         "time": "3:00 PM",
         "venue": "Alliance Brewing · 1130 Sevier Ave",
-        "headline": "Happy hour, two dollars off drafts",
-        "sub": "Weekdays 3–6 · open till 10 · 1130 Sevier Ave",
+        "headline": "Happy hour at the brewery, three to six",
+        "sub": "Open till 10 · 1130 Sevier Ave",
         "cat": "drink",
-        "href": "https://www.instagram.com/alliancebrewing/p/DfPf-v4tsvP/"
+        "href": "https://alliancebrewing.com/"
       },
       {
         "id": "thu-printshop",
         "time": "4:00 PM",
         "venue": "Printshop Beer Co. · 1532 Island Home Ave",
-        "headline": "Ten percent off cases to carry to dinner",
-        "sub": "4–9 · mixed cases too · 1532 Island Home Ave",
+        "headline": "Ten percent off cases, and a dollar off a pint for a can",
+        "sub": "4–9 · bring a can for the taproom tree · 1532 Island Home Ave",
         "cat": "drink",
         "href": "https://printshopbeer.com/specials/"
       },
       {
-        "id": "thu-flybynight",
+        "id": "thu-redbud",
         "time": "4:00 PM",
-        "venue": "Fly by Night · 906 Sevier Ave",
-        "headline": "The seventies cocktail lounge, open till one",
-        "sub": "New cocktail menu · 906 Sevier Ave, Suite 126",
-        "cat": "drink",
-        "href": "https://www.flybynightknox.com/"
-      },
-      {
-        "id": "thu-pinkcactus-karaoke",
-        "time": "5:00 PM",
-        "venue": "The Pink Cactus · 1147 Sevier Ave",
-        "headline": "Free first hour in a karaoke room, the last one of November",
-        "sub": "Opens at 5 · book a room online · 21+ after 9 · 1147 Sevier Ave",
-        "cat": "mic",
-        "href": "/2026-11-25/karaoke-hour-pink-cactus"
+        "venue": "Redbud Kitchen · 906 Sevier Ave",
+        "headline": "Happy hour, four to six, then dinner",
+        "sub": "Steakhouse salmon on the menu · 906 Sevier Ave, Ste 110",
+        "cat": "food",
+        "href": "https://www.instagram.com/redbudkitchenknox/"
       },
       {
         "id": "thu-dumplings",
-        "time": "6:00 PM",
-        "venue": "Angry Dumplings · 1119 Sevier Ave",
-        "headline": "Dumplings for the ones who skipped the turkey",
+        "headline": "Dumplings before the dance floor",
         "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
+        "venue": "Angry Dumplings · 1119 Sevier Ave",
+        "time": "6:00 PM",
         "cat": "food",
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
       },
@@ -66,6 +57,15 @@
         "sub": "$13 domestic pitchers all day · 3701 Sevierville Pike",
         "cat": "mic",
         "href": "https://soknotaco.com/"
+      },
+      {
+        "id": "thu-knoxtronica",
+        "time": "9:00 PM",
+        "venue": "Fly by Night · 906 Sevier Ave",
+        "headline": "Deep Dished: Chicago house with Knoxtronica, three DJs, five dollars",
+        "sub": "9 to midnight · Johnathan Thomas, Rick Styles, Break Bandits · open till 1 · 906 Sevier Ave, Suite 126",
+        "cat": "dance",
+        "href": "/2026-12-02/knoxtronica-chicago-house-fly-by-night"
       }
     ],
     "Fri": [
@@ -83,88 +83,79 @@
         "time": "11:00 AM",
         "venue": "Earl's · 610 Waterfront Dr",
         "headline": "Nine-dollar spicy pineapple ritas",
-        "sub": "All day till 10 · partly sunny and 51 · 610 Waterfront Dr",
+        "sub": "All day till 10 · showers and thunderstorms, 67 · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-11-25/specials-board"
-      },
-      {
-        "id": "fri-hiwire",
-        "time": "12:00 PM",
-        "venue": "Hi-Wire Brewing · 2020 Barber St",
-        "headline": "Black Friday: doors at noon, Mug Club half price",
-        "sub": "$32.50 for the year, one day only · 2020 Barber St",
-        "cat": "drink",
-        "href": "/2026-11-25/black-friday-mug-club-hiwire"
+        "href": "/2026-12-02/specials-board"
       },
       {
         "id": "fri-printshop",
         "time": "12:00 PM",
         "venue": "Printshop Beer Co. · 1532 Island Home Ave",
-        "headline": "Twelve-dollar flights all day",
-        "sub": "Noon–9 · 1532 Island Home Ave",
+        "headline": "Twelve-dollar flights, noon to nine",
+        "sub": "Find your favorites · 1532 Island Home Ave",
         "cat": "drink",
         "href": "https://printshopbeer.com/specials/"
       },
       {
-        "id": "fri-redbud",
-        "time": "4:00 PM",
-        "venue": "Redbud Kitchen · 906 Sevier Ave",
-        "headline": "Weekday happy hour, four to six",
-        "sub": "Order from the Hi-Wire taproom upstairs too · 906 Sevier Ave",
-        "cat": "drink",
-        "href": "https://www.redbudkitchen.com/"
-      },
-      {
-        "id": "fri-kerns",
-        "time": "5:00 PM",
-        "venue": "Kern's · 2201 Kern's Rising Way",
-        "headline": "The food hall is open till eleven on Black Friday",
-        "sub": "Three bars, twenty vendors · 2201 Kern's Rising Way",
-        "cat": "food",
-        "href": "https://kernsbakery.com/"
+        "id": "fri-darkmarket",
+        "time": "5:30 PM",
+        "venue": "Hi-Wire Brewing · 2020 Barber St",
+        "headline": "Dark Market Krampuslauf: thirty vendors and Krampus stomping down Sevier Ave",
+        "sub": "5:30–9 · free · First Friday · the market is upstairs, the stomp is in the rain · 2020 Barber St",
+        "cat": "star",
+        "href": "/2026-12-02/dark-market-krampuslauf-hiwire"
       },
       {
         "id": "fri-dumplings",
-        "time": "6:00 PM",
-        "venue": "Angry Dumplings · 1119 Sevier Ave",
-        "headline": "Dumplings before the show",
+        "headline": "Dumplings between the Krampus and the dance floors",
         "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
+        "venue": "Angry Dumplings · 1119 Sevier Ave",
+        "time": "6:00 PM",
         "cat": "food",
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
       },
       {
-        "id": "fri-808",
-        "time": "7:00 PM",
-        "venue": "The 808 · 808 Sevier Ave",
-        "headline": "Echo's album release, all ages",
-        "sub": "Doors 6, show 7 · $5 plus fees · under 18 with a parent · 808 Sevier Ave",
+        "id": "fri-sofar",
+        "time": "6:30 PM",
+        "venue": "Ijams Nature Center · 2915 Island Home Ave",
+        "headline": "Sofar Sounds' Knoxville launch show, three artists in the Miller Building",
+        "sub": "Doors 6:30 · music 7–8:30 · beer for sale · tickets through Sofar · 2915 Island Home Ave",
         "cat": "music",
-        "href": "/2026-11-25/echo-album-release-808",
+        "href": "/2026-12-02/sofar-launch-ijams"
+      },
+      {
+        "id": "fri-eurotrash",
+        "time": "9:00 PM",
+        "venue": "The Pink Cactus · 1147 Sevier Ave",
+        "headline": "Eurotrash: Eurodance and early-2000s trance with three DJs",
+        "sub": "9 PM–1 AM · $10 · 18+ · 1147 Sevier Ave",
+        "cat": "dance",
+        "href": "/2026-12-02/eurotrash-pink-cactus"
+      },
+      {
+        "id": "fri-808",
+        "time": "9:00 PM",
+        "venue": "The 808 · 808 Sevier Ave",
+        "headline": "Dust & Ember, the Burning Man night, with Psychonaut and Innsaei",
+        "sub": "9 PM · $5 advance · 18+ · 808 Sevier Ave",
+        "cat": "dance",
+        "href": "/2026-12-02/dust-and-ember-808",
         "ticket": {
-          "href": "https://808knox.com/",
+          "href": "https://www.ticketweb.com/event/dust-ember-where-the-the-808-tickets/15068113",
           "image": "/assets/spots/the-808-tickets-dirty-south.svg",
           "alt": "Get tickets at The 808"
         }
-      },
-      {
-        "id": "fri-flybynight",
-        "time": "9:00 PM",
-        "venue": "Fly by Night · 906 Sevier Ave",
-        "headline": "The late hang, cocktails till one",
-        "sub": "906 Sevier Ave, Suite 126",
-        "cat": "drink",
-        "href": "https://www.flybynightknox.com/"
       }
     ],
     "Sat": [
       {
-        "id": "sat-market",
-        "time": "7:00 AM",
-        "venue": "Old Sevier Market · 906 Sevier Ave",
-        "headline": "Small Business Saturday: the grocery, seven to seven",
-        "sub": "Joyce Farms turkeys, Whoa Doggie hot sauces and the school PTO tote · 906 Sevier Ave, Unit 130",
-        "cat": "food",
-        "href": "/2026-11-25/small-business-saturday-old-sevier"
+        "id": "sat-kerns-market",
+        "time": "11:00 AM",
+        "venue": "Kern's · 2201 Kern's Rising Way",
+        "headline": "Kern's Holiday Market, day one, with free ornament decorating",
+        "sub": "11–6 · local makers in the Hall · hot cocoa · 2201 Kern's Rising Way",
+        "cat": "star",
+        "href": "/2026-12-02/kerns-holiday-market"
       },
       {
         "id": "sat-burger-brunch",
@@ -179,63 +170,67 @@
         "id": "sat-earls",
         "time": "11:00 AM",
         "venue": "Earl's · 610 Waterfront Dr",
-        "headline": "Eight-dollar house margaritas, and the game-day board at seven",
-        "sub": "Vols at Vanderbilt, kickoff 7 PM · $2 off drafts, 6-for-5 buckets · 610 Waterfront Dr",
+        "headline": "Eight-dollar house margaritas, all day",
+        "sub": "11 to 10 · partly sunny and 65 · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-11-25/specials-board"
+        "href": "/2026-12-02/specials-board"
+      },
+      {
+        "id": "sat-southside",
+        "time": "12:00 PM",
+        "venue": "SouthSide Garage · 1014 Sevier Ave",
+        "headline": "Open noon to midnight, Dia de Foods in the kitchen",
+        "sub": "12 PM–12 AM · 1014 Sevier Ave",
+        "cat": "drink",
+        "href": "https://www.southsidegarageknox.com/specials/"
       },
       {
         "id": "sat-hiwire",
         "time": "12:00 PM",
         "venue": "Hi-Wire Brewing · 2020 Barber St",
-        "headline": "Vols at Vanderbilt on the big screen",
-        "sub": "Opens at noon · kickoff 7 PM · no yoga this weekend · 2020 Barber St",
+        "headline": "The taproom from noon: pinball, two decks, Redbud downstairs",
+        "sub": "Open till 11 · 2020 Barber St",
         "cat": "drink",
-        "href": "https://www.instagram.com/hiwirebrewing_knx/p/DgAbU7LjGu7/"
+        "href": "https://hiwirebrewing.com/knoxville/"
+      },
+      {
+        "id": "sat-pinkcactus",
+        "time": "5:00 PM",
+        "venue": "The Pink Cactus · 1147 Sevier Ave",
+        "headline": "Karaoke rooms upstairs, book one by the hour",
+        "sub": "Opens at 5 · 21+ after 9 · 1147 Sevier Ave",
+        "cat": "mic",
+        "href": "https://www.thepinkcactusknox.com/"
       },
       {
         "id": "sat-dumplings",
-        "time": "6:00 PM",
-        "venue": "Angry Dumplings · 1119 Sevier Ave",
-        "headline": "Dumplings before kickoff",
+        "headline": "Dumplings and sweet tea after the market",
         "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
+        "venue": "Angry Dumplings · 1119 Sevier Ave",
+        "time": "6:00 PM",
         "cat": "food",
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
       },
       {
-        "id": "sat-printshop",
-        "time": "6:30 PM",
-        "venue": "Printshop Beer Co. · 1532 Island Home Ave",
-        "headline": "A dollar off pints from half an hour before kickoff",
-        "sub": "Till the final whistle · 1532 Island Home Ave",
-        "cat": "drink",
-        "href": "https://printshopbeer.com/specials/"
-      },
-      {
-        "id": "sat-puckers",
-        "time": "7:00 PM",
-        "venue": "Puckers Sports Grill · 115 Mimosa Ave",
-        "headline": "The last regular-season game, every screen",
-        "sub": "Vols at Vanderbilt, 7 PM · 115 Mimosa Ave",
-        "cat": "drink",
-        "href": "https://www.instagram.com/puckersknoxville/reel/DgFeZJaiRdK/"
-      },
-      {
-        "id": "sat-808-emo",
+        "id": "sat-flybynight",
         "time": "9:00 PM",
-        "venue": "The 808 · 808 Sevier Ave",
-        "headline": "I'm Not Okay: the room's first emo night",
-        "sub": "9 PM–1 AM · 18+ · $5 plus fees · 808 Sevier Ave",
-        "cat": "dance",
-        "href": "/2026-11-25/emo-night-808",
-        "ticket": {
-          "href": "https://808knox.com/",
-          "image": "/assets/spots/the-808-tickets-dirty-south.svg",
-          "alt": "Get tickets at The 808"
-        }
+        "venue": "Fly by Night · 906 Sevier Ave",
+        "headline": "The seventies cocktail lounge, open till one",
+        "sub": "Martinis never go out of style · 906 Sevier Ave, Suite 126",
+        "cat": "drink",
+        "href": "https://www.flybynightknox.com/"
       }
     ],
     "Sun": [
+      {
+        "id": "sun-ijams-market",
+        "time": "10:00 AM",
+        "venue": "Ijams Nature Center · 2915 Island Home Ave",
+        "headline": "Holiday Marketplace: sixty makers, food trucks, free",
+        "sub": "10–3 · Visitor Center and plaza · bundle up · 2915 Island Home Ave",
+        "cat": "star",
+        "href": "/2026-12-02/holiday-marketplace-ijams"
+      },
       {
         "id": "sun-southside",
         "time": "11:00 AM",
@@ -250,34 +245,43 @@
         "time": "11:00 AM",
         "venue": "Earl's · 610 Waterfront Dr",
         "headline": "Seven-dollar mimosas and Bloody Marys",
-        "sub": "All day till 10 · mostly sunny and 61 · 610 Waterfront Dr",
+        "sub": "All day till 10 · a chance of showers, 62 · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-11-25/specials-board"
+        "href": "/2026-12-02/specials-board"
       },
       {
-        "id": "sun-hiwire",
-        "time": "12:00 PM",
+        "id": "sun-gom",
+        "time": "11:00 AM",
+        "venue": "Old Sevier Market · 906 Sevier Ave",
+        "headline": "The Great Outdoor Market: vintage racks, jewelry, pottery, produce",
+        "sub": "11–5 · the grocery open 7–7 · 906 Sevier Ave, Unit 130",
+        "cat": "star",
+        "href": "/2026-12-02/great-outdoor-market-old-sevier"
+      },
+      {
+        "id": "sun-santapaws",
+        "time": "2:00 PM",
         "venue": "Hi-Wire Brewing · 2020 Barber St",
-        "headline": "Sunday hangs, mimosas and Bloodys",
-        "sub": "Opens at noon · no yoga this weekend · 2020 Barber St",
-        "cat": "drink",
-        "href": "https://www.instagram.com/hiwirebrewing_knx/p/DgAbU7LjGu7/"
+        "headline": "Santa Paws: the dog's photo with Santa, and adoptable dogs",
+        "sub": "2–5 · mimosas and Bloodys from noon · 2020 Barber St",
+        "cat": "star",
+        "href": "/2026-12-02/santa-paws-hiwire"
       },
       {
-        "id": "sun-soknotaco",
-        "time": "12:00 PM",
-        "venue": "SoKno Taco Cantina · 3701 Sevierville Pike",
-        "headline": "All-day happy hour: $4 wells, $4 champagne, $4 domestics",
-        "sub": "Brunch 10–2 first · 3701 Sevierville Pike",
+        "id": "sun-flybynight",
+        "time": "2:00 PM",
+        "venue": "Fly by Night · 906 Sevier Ave",
+        "headline": "Sunday hours at the lounge, two to midnight",
+        "sub": "906 Sevier Ave, Suite 126",
         "cat": "drink",
-        "href": "https://soknotaco.com/"
+        "href": "https://www.flybynightknox.com/"
       },
       {
         "id": "sun-dumplings",
-        "time": "6:00 PM",
-        "venue": "Angry Dumplings · 1119 Sevier Ave",
-        "headline": "Dumplings to close the weekend",
+        "headline": "Dumplings before trivia",
         "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
+        "venue": "Angry Dumplings · 1119 Sevier Ave",
+        "time": "6:00 PM",
         "cat": "food",
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
       },
@@ -285,8 +289,8 @@
         "id": "sun-pinkcactus-trivia",
         "time": "6:30 PM",
         "venue": "The Pink Cactus · 1147 Sevier Ave",
-        "headline": "Trivia Sunday with Knox Trivia Guys",
-        "sub": "Every Sunday at 6:30 · gift-card prizes · 1147 Sevier Ave",
+        "headline": "Trivia Sunday with the Knox Trivia Guys, gift-card prizes",
+        "sub": "6:30 · open till 11 · 1147 Sevier Ave",
         "cat": "mic",
         "href": "https://www.instagram.com/thepinkcactusknox/p/DfvGVR1OWfo/"
       }

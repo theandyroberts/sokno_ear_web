@@ -611,6 +611,83 @@
    "kind": "act",
    "verified": "the band's own reel on Alliance Brewing's grid announcing Sunday Nov 22 at 4 (instagram.com/breadlosersbluegrass/reel/DgDE8SVxpub/); read 2026-11-23. NOT @thebreadlosers, which is a podcast.",
    "confidence": "high"
+  },
+  "knoxtronica": {
+   "handle": "@knoxtronicapresents",
+   "name": "Knoxtronica Presents (dance-party promoter; Deep Dished Chicago House at Fly by Night)",
+   "kind": "act",
+   "verified": "the promoter's own profile, instagram.com/knoxtronicapresents/, read 2026-11-30: 'We create dance parties in Knoxville, TN'; its Nov 11 post announces the Dec 3 show and tags @flybynightknox",
+   "confidence": "high"
+  },
+  "johnathan-thomas": {
+   "handle": "@johnathan_thomas_music",
+   "name": "Johnathan Thomas, JT (vinyl and digital DJ, producer, promoter; Knoxtronica)",
+   "kind": "act",
+   "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) says 'Vinyl + Digital DJ/Producer/Promoter (Knoxville, Tennessee)', followed by @808knox and @printshopbeer",
+   "confidence": "high"
+  },
+  "rick-styles": {
+   "handle": "@rickstylesthedj",
+   "name": "Rick Styles (DJ; Knoxtronica's Deep Dished Chicago House)",
+   "kind": "act",
+   "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) is 'Rick Styles' with a SoundCloud link, 189 followers",
+   "confidence": "medium"
+  },
+  "break-bandits": {
+   "handle": "@breakbandits",
+   "name": "Break Bandits (JT & Isaac, producer and DJ duo, Knoxville)",
+   "kind": "act",
+   "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) says 'Producer and DJ Duo, Knoxville, TN', followed by @808knox",
+   "confidence": "high"
+  },
+  "surpassing-fancy": {
+   "handle": "@surpassingfancy",
+   "name": "Surpassing Fancy (host and curator of the Dark Market and the Krampuslauf)",
+   "kind": "act",
+   "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 20 Krampuslauf post; the profile (read 2026-11-30) says 'Host of the Dark Market', followed by @printshopbeer",
+   "confidence": "high"
+  },
+  "knoxville-pet-photographer": {
+   "handle": "@knoxvillepetphotographer",
+   "name": "Cassie Krause, Knoxville Pet Photography (Santa Paws photos at Hi-Wire)",
+   "kind": "act",
+   "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 28 Santa Paws post; the profile (read 2026-11-30) is 'Cassie Krause | Knoxville Pet Photography', pet and family portraits, rescues",
+   "confidence": "high"
+  },
+  "humane-society-tn-valley": {
+   "handle": "@hstv1885",
+   "name": "Humane Society of the Tennessee Valley (adoptable dogs at Santa Paws)",
+   "kind": "act",
+   "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 28 Santa Paws post; the profile (read 2026-11-30) says founded 1885, the longest-standing shelter in Tennessee, 6717 Kingston Pike",
+   "confidence": "high"
+  },
+  "sofar-knox": {
+   "handle": "@sofarknox",
+   "name": "Sofar Sounds Knoxville (intimate concerts; the launch show at Ijams Nature Center)",
+   "kind": "act",
+   "verified": "the organizer's own profile, instagram.com/sofarknox/, read 2026-11-30: 'Intimate concerts in unexpected places', sofarsounds.com/knoxville; its Nov 29 post tags @ijamsnaturecenter and names the Dec 4 launch show",
+   "confidence": "high"
+  },
+  "sam-hatmaker": {
+   "handle": "@samhatmaker",
+   "name": "Sam Hatmaker (Knoxville-raised singer-songwriter; Sofar launch show)",
+   "kind": "act",
+   "verified": "tagged on the second slide of Sofar Sounds Knoxville's own Nov 29 artist-reveal carousel, whose caption tells her story",
+   "confidence": "medium"
+  },
+  "great-outdoor-market": {
+   "handle": "@thegreatoutdoormarket865",
+   "name": "The Great Outdoor Market (vintage and local-makers market; at Old Sevier Market Dec 6)",
+   "kind": "act",
+   "verified": "the market's own profile, instagram.com/thegreatoutdoormarket865/, read 2026-11-30: bio names '12/6 @oldseviermarket'; its Nov 24 post tags @oldseviermarket and the grocery's bio carries the date",
+   "confidence": "high"
+  },
+  "pasta-firenze": {
+   "handle": "@pasta_firenze",
+   "name": "Firenze (fresh pasta counter, Kern's Food Hall)",
+   "kind": "act",
+   "verified": "tagged in Kern's own grand-opening post (Nov 25); the profile (read 2026-11-30) says 'Fresh pasta. Made daily. 1st Location in Kerns Food Hall. Food truck'",
+   "confidence": "high"
   }
  }
 }
