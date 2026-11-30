@@ -1,0 +1,133 @@
+{
+ "run": 18,
+ "date": "2026-11-30",
+ "next": "2026-12-07",
+ "episode": 24,
+ "kicker": "Week of Nov 25 · episode No. 24 · read Nov 30",
+ "railKind": "471 followers · 74 reach a post",
+ "headline": "Eight posts, 593 reach; Ijams' hike read 343, second-best ever.",
+ "verdicts": [
+  { "label": "Growth", "tone": "ok", "text": "+23 followers with the follow thumb off" },
+  { "label": "Reach", "tone": "ok", "text": "593 on 8 posts, 74 a post" },
+  { "label": "Shares", "tone": "warn", "text": "One of six shared; Ijams carried it" },
+  { "label": "Invites", "tone": "warn", "text": "Six sent, none accepted, four still pending" }
+ ],
+ "tiles": [
+  {
+   "label": "Followers",
+   "value": "471",
+   "good": "up",
+   "series": [46, 49, 59, 66, 74, 86, 95, 100, 101, 111, 156, 195, 244, 333, 378, 423, 448, 471],
+   "vsLast": { "dir": "up", "tone": "ok", "text": "+23, was +25; 2, 4, 4, 4, 6, 4, 0 a day; follows flat at 443" },
+   "vsBase": "46 on Aug 11"
+  },
+  {
+   "label": "Reach per post",
+   "value": "74",
+   "good": "up",
+   "series": [16.1, 10.5, 10.5, 14.2, 10.4, 8.2, 8.1, 6.8, 7.8, 4.9, 5.9, 54.5, 37.5, 50.8, 60.1, 58.3, 97.9, 25.2, 74.1],
+   "vsLast": { "dir": "up", "tone": "ok", "text": "25 last week, same age; median 35, was 19; one post is 343 of it" },
+   "vsBase": "10.5 in early Aug"
+  },
+  {
+   "label": "Reach, whole week",
+   "value": "593",
+   "good": "up",
+   "series": [113, 84, 63, 128, 104, 106, 89, 41, 101, 69, 47, 926, 675, 966, 1081, 874, 1763, 505, 593],
+   "vsLast": { "dir": "up", "tone": "warn", "text": "505 last week on 20 posts; 8 this week, the fewest since September" },
+   "vsBase": "best before October was 128"
+  },
+  {
+   "label": "People reached this week",
+   "value": "476",
+   "good": "up",
+   "series": [19, 11, 21, 25, 20, 686, 517, 702, 709, 656, 1078, 288, 476],
+   "vsLast": { "dir": "up", "tone": "ok", "text": "288 last week; 414 of them don't follow us" },
+   "vsBase": "19 in September"
+  },
+  {
+   "label": "New people reached · 28 days",
+   "value": "1,837",
+   "good": "up",
+   "series": [10, 10, 6, 9, 12, 13, 675, 1059, 1595, 2147, 2118, 2328, 2052, 1837],
+   "vsLast": { "dir": "down", "tone": "warn", "text": "2,052 last Monday; the big No. 22 week is leaving the window" },
+   "vsBase": "10 in September"
+  }
+ ],
+ "tilesNote": "Lines run from July to now. Reach per post is read at the same age as last week's was (two to five days). Two older posts were taken down this week, so the account's totals moved by more than the week.",
+ "lifetime": { "posts": 247, "reach": 10139, "views": 15613, "likes": 247, "shares": 50, "comments": 10, "saves": 5 },
+ "week": [
+  { "id": "weekend-roundup", "day": "Wed", "time": "09:01", "reach": 28, "title": "Weekend roundup · 9 stories · every slide tagged · the lowest yet", "img": "/insta/img/soknoear/2026-11-25_episode-drop.jpg", "group": "lead" },
+  { "id": "black-friday-mug-club-hiwire", "day": "Wed", "time": "09:30", "reach": 19, "title": "Hi-Wire's Black Friday Mug Club · the feature · invite pending", "img": "/insta/img/soknoear/2026-11-25_black-friday-mug-club-hiwire.jpg" },
+  { "id": "reel", "day": "Wed", "time": "13:00", "reach": 32, "title": "The Reel · 27 seconds · on the hour at last", "img": "/insta/img/soknoear/2026-11-25_reel.jpg", "group": "lead" },
+  { "id": "karaoke-hour-pink-cactus", "day": "Wed", "time": "14:00", "reach": 24, "title": "Karaoke hour at The Pink Cactus · a day early · invite pending", "img": "/insta/img/soknoear/2026-11-25_karaoke-hour-pink-cactus.jpg" },
+  { "id": "opt-outside-ijams", "day": "Wed", "time": "19:00", "reach": 343, "title": "Opt Outside at Ijams · a day early · shared once · invite pending", "img": "/insta/img/soknoear/2026-11-25_opt-outside-ijams.jpg", "group": "hot" },
+  { "id": "echo-album-release-808", "day": "Thu", "time": "16:00", "reach": 37, "title": "Echo's album release at The 808 · a day early · no invite shows", "img": "/insta/img/soknoear/2026-11-25_echo-album-release-808.jpg" },
+  { "id": "small-business-saturday-old-sevier", "day": "Thu", "time": "19:00", "reach": 43, "title": "Small Business Saturday in Old Sevier · a day early · three shops tagged", "img": "/insta/img/soknoear/2026-11-25_small-business-saturday-old-sevier.jpg" },
+  { "id": "emo-night-808", "day": "Fri", "time": "18:00", "reach": 67, "title": "I'm Not Okay emo night at The 808 · a day early · five likes, a follow", "img": "/insta/img/soknoear/2026-11-25_emo-night-808.jpg" }
+ ],
+ "weekLegend": [
+  { "group": "hot", "label": "Over a hundred people" },
+  { "group": "lead", "label": "The roundup and the Reel" },
+  { "group": "plain", "label": "Single posts, the venue tagged and invited" }
+ ],
+ "worked": [
+  { "title": "Opt Outside at Ijams", "reach": 343, "img": "/insta/img/soknoear/2026-11-25_opt-outside-ijams.jpg", "why": "Shared once by Ijams and liked by them; 10 profile visits. The second-best post ever." },
+  { "title": "Emo night at The 808", "reach": 67, "img": "/insta/img/soknoear/2026-11-25_emo-night-808.jpg", "why": "The best unshared 808 post: five likes, a comment, eight profile visits, a follow." },
+  { "title": "Small Business Saturday in Old Sevier", "reach": 43, "img": "/insta/img/soknoear/2026-11-25_small-business-saturday-old-sevier.jpg", "why": "Three shops tagged, none shared; the district's invite is still pending." }
+ ],
+ "didnt": [
+  { "title": "Hi-Wire's Black Friday Mug Club", "reach": 19, "img": "/insta/img/soknoear/2026-11-25_black-friday-mug-club-hiwire.jpg", "why": "The feature. Hi-Wire's sixth tagged post and sixth unshared; the lowest of the week." },
+  { "title": "Karaoke hour at The Pink Cactus", "reach": 24, "img": "/insta/img/soknoear/2026-11-25_karaoke-hour-pink-cactus.jpg", "why": "The venue that shares most didn't, on Thanksgiving night. A standing deal, not an event." },
+  { "title": "The weekend roundup", "reach": 28, "img": "/insta/img/soknoear/2026-11-25_episode-drop.jpg", "why": "The roundup's worst ever: nine stories, every slide tagged, nobody shared it." }
+ ],
+ "learned": {
+  "title": "The repeat cap held a class on a new date",
+  "note": "The cap is for the same banner going out week after week. This week it caught two Ijams classes on new dates, two weeks after their first run, and kept a standing karaoke deal in the one slot instead. The Fall Fungi walk read 329 on its first run, the third-best post ever; its second run was never posted. From Wednesday a dated story that last ran more than ten days ago is a new post.",
+  "rows": [
+   { "label": "Opt Outside hike at Ijams, this week", "value": 343, "note": "the one Ijams post that ran · shared", "tone": "ink" },
+   { "label": "Fall Fungi walk at Ijams, first run, Nov 13", "value": 329, "note": "shared by Ijams · third-best ever", "tone": "ink" },
+   { "label": "Karaoke hour, the standing deal that kept the slot", "value": 24, "note": "not shared", "tone": "warn" },
+   { "label": "Fall Fungi walk, Nov 27, held as a repeat", "value": 0, "note": "never posted", "tone": "bad" }
+  ]
+ },
+ "dials": [
+  { "label": "Posts delivered", "value": 8, "max": 8, "display": "8/8", "note": "0 failed, 0 retries; the Reel at one o'clock at last", "tone": "ok" },
+  { "label": "Followers who saw a post", "value": 13, "max": 100, "display": "13%", "note": "61 of 471, this week; was 16%", "tone": "warn" },
+  { "label": "Reach that was new people", "value": 93, "max": 100, "display": "93%", "note": "1,837 of 1,977, in 28 days", "tone": "ok" },
+  { "label": "Invites accepted", "value": 0, "max": 6, "display": "0/6", "note": "four pending; two no longer show on The 808's posts", "tone": "warn" }
+ ],
+ "bestEver": [
+  { "title": "The Enchanted Forest at Ijams", "reach": 354, "img": "/insta/img/soknoear/2026-10-21_enchanted-forest.jpg", "why": "Puppets and animal ambassadors at the quarry. Oct 24." },
+  { "title": "Opt Outside at Ijams", "reach": 343, "img": "/insta/img/soknoear/2026-11-25_opt-outside-ijams.jpg", "why": "A naturalist's family hike on Black Friday morning. Nov 25, a day early." },
+  { "title": "Fall Fungi ID at Ijams", "reach": 329, "img": "/insta/img/soknoear/2026-11-11_fall-fungi-ijams.jpg", "why": "A mushroom and lichen walk for beginners. Nov 13, a day early." },
+  { "title": "Feral Kitty at Fly by Night", "reach": 295, "img": "/insta/img/soknoear/2026-10-07_feral-kitty-release.jpg", "why": "A release show at a cocktail lounge. Oct 9." },
+  { "title": "Kern's Fall Festival", "reach": 293, "img": "/insta/img/soknoear/2026-10-14_kerns-fall-fest.jpg", "why": "A free fair on the bakery lawn, shared five times. Oct 14." },
+  { "title": "Boos & Brews at Puckers", "reach": 292, "img": "/insta/img/soknoear/2026-10-28_puckers-boos-and-brews.jpg", "why": "A costume contest, beer pong and shot roulette. Oct 29." }
+ ],
+ "moves": [
+  {
+   "key": "new-date-rides",
+   "owner": "claude",
+   "title": "A class on a new date is a new post",
+   "why": "The repeat cap held the Fall Fungi walk, 329 last time, and a block-printing class, and kept a karaoke deal that read 24.",
+   "plan": "From Wed Dec 2 a dated story that last ran more than ten days ago rides the drip as a new post; week-after-week repeats and declared standing items are still held to one a week. Say don't and the cap stays as it was.",
+   "due": "2026-12-02"
+  },
+  {
+   "key": "collab-invites",
+   "owner": "claude",
+   "title": "The venue is invited onto its post",
+   "why": "Week one: six invites, none accepted, four pending on the post, two gone from The 808's. One more week before it's judged.",
+   "plan": "Runs a second week from Wed Dec 2: every story post invites its venue as a collaborator, beside the tag. Judged Mon Dec 7 on acceptances and the share rate. Say don't and the posts stay tagged only.",
+   "due": "2026-12-02"
+  }
+ ],
+ "done": [
+  { "title": "Eight of eight posted, every one on its slot.", "text": "The Reel went at one o'clock for the first time since the clocks went back." },
+  { "title": "Every dated post went the day before.", "text": "Five of five, nothing before publish day, five posts on publish Wednesday. The rule is closed; it is how the drip works now." },
+  { "title": "The act lookup is closed.", "text": "Its second draft named what it searched: three handles and a keyword search for Echo, three for the emo night." },
+  { "title": "Invites, week one.", "text": "Six sent. None accepted; four sit pending on the post; the two on The 808's posts no longer show. Second week runs." },
+  { "title": "Followers grew without the thumb.", "text": "Plus 23 with outbound follows flat at 443: the first organic week, 2 to 6 a day." }
+ ]
+}

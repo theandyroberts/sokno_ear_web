@@ -11,7 +11,7 @@ process.env.TZ = "America/New_York"; // all slot math is SoKno-local
 import fs from "node:fs";
 import path from "node:path";
 import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTimingArms, timingMode, SAME_DAY_GAP_H, MAX_VENUE_POSTS_PER_DAY , etIso, toIso } from "./ig-schedule.mjs";
-import { priorRunsById, pickRepeatsToDrop, standingKeyOf, MAX_REPEATS_PER_EPISODE } from "./ig-repeats.mjs";
+import { priorRunsById, pickRepeatsToDrop, standingKeyOf, isNewDate, newDateRidesOn, MAX_REPEATS_PER_EPISODE, FRESH_AFTER_DAYS } from "./ig-repeats.mjs";
 import { checkBanner } from "./ig-banner-check.mjs";
 import { buildRoundup, buildVenueRoundup, pickSingles, roundupIsOn, roundupSlideTagsOn, venueCarouselsOn, MAX_SINGLES_PER_VENUE } from "./ig-roundup.mjs";
 import { userTagsFor, imageTagsOn, artistTagsOn, adIsOn, abBucket, collaboratorsFor, collabInvitesOn } from "./ig-container.mjs";
@@ -231,7 +231,18 @@ const archive = fs
   });
 const history = priorRunsById(archive, episode.date);
 const declaredStanding = stories.filter((s) => s.social?.standing).map(standingKeyOf);
-const droppedKeys = pickRepeatsToDrop(posts.map((p) => p.standingKey), history, { standingKeys: declaredStanding });
+// Since 2026-11-30 a dated story on a new date is a new post, not a repeat (isNewDate):
+// the cap held two Ijams classes in No. 24 two weeks after their first run. Andy's
+// "Don't" on `new-date-rides` restores the old cap.
+const freshOpts = { datedKeys: new Set(posts.filter((p) => p.dated).map((p) => p.standingKey)), currentDate: episode.date, newDateRides: newDateRidesOn(moves) };
+for (const p of posts) {
+  if (isNewDate(p.standingKey, history, freshOpts) && !declaredStanding.includes(p.standingKey)) {
+    const h = history.get(p.standingKey);
+    warnings.push(`${p.standingKey}: ran ${h.runs}× (last ${h.lastRun}), a new date more than ${FRESH_AFTER_DAYS} days on — rides as a new post, not a repeat`);
+  }
+}
+if (!freshOpts.newDateRides) warnings.push("repeats: every dated repeat is capped — Andy answered “Don't” to “a class on a new date is a new post” on the dashboard");
+const droppedKeys = pickRepeatsToDrop(posts.map((p) => p.standingKey), history, { standingKeys: declaredStanding, ...freshOpts });
 if (droppedKeys.length) {
   for (const key of droppedKeys) {
     const h = history.get(key);

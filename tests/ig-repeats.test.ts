@@ -150,3 +150,62 @@ describe("declared standing items count from their first run", () => {
       .toEqual(["ran-before"]);
   });
 });
+
+// ── A class on a new date is a new post (2026-11-30). ──────────────────────────────
+import { isNewDate, newDateRidesOn, daysBetween, FRESH_AFTER_DAYS } from "../scripts/ig-repeats.mjs";
+
+describe("a dated story on a new date rides the drip", () => {
+  // The real No. 24 line-up: Fall Fungi and Block Printing last ran Nov 11 (two weeks on),
+  // the specials board Nov 18, karaoke declared standing with no history.
+  const ARCHIVE = [
+    { date: "2026-11-11", keys: ["fall-fungi-ijams", "block-printing-ijams", "specials-board"] },
+    { date: "2026-11-18", keys: ["specials-board"] },
+  ];
+  const history = priorRunsById(ARCHIVE, "2026-11-25");
+  const keys = ["black-friday-mug-club-hiwire", "karaoke-hour-pink-cactus", "echo-album-release-808", "opt-outside-ijams", "fall-fungi-ijams", "block-printing-ijams", "specials-board"];
+  const dated = new Set(["karaoke-hour-pink-cactus", "echo-album-release-808", "opt-outside-ijams", "fall-fungi-ijams", "block-printing-ijams"]);
+  const standing = ["karaoke-hour-pink-cactus", "specials-board"];
+
+  it("the old cap held both Ijams classes and the specials board, keeping the karaoke deal", () => {
+    expect(pickRepeatsToDrop(keys, history, { standingKeys: standing })).toEqual(["fall-fungi-ijams", "block-printing-ijams", "specials-board"]);
+  });
+
+  it("with the rule, both classes ride and only the specials board is held behind the karaoke deal", () => {
+    const dropped = pickRepeatsToDrop(keys, history, { standingKeys: standing, datedKeys: dated, currentDate: "2026-11-25" });
+    expect(dropped).toEqual(["specials-board"]);
+  });
+
+  it("a weekly dated item that ran seven days ago is still a repeat", () => {
+    const h = priorRunsById([{ date: "2026-11-18", keys: ["hiwire-thursday"] }], "2026-11-25");
+    expect(isNewDate("hiwire-thursday", h, { datedKeys: ["hiwire-thursday"], currentDate: "2026-11-25" })).toBe(false);
+    // Both count as repeats, so one of the two is held (the rotation picks which).
+    expect(pickRepeatsToDrop(["specials-board", "hiwire-thursday"], priorRunsById([...ARCHIVE, { date: "2026-11-18", keys: ["hiwire-thursday"] }], "2026-11-25"), { datedKeys: ["hiwire-thursday"], currentDate: "2026-11-25" })).toHaveLength(1);
+  });
+
+  it(`a dated item is new once its last run is more than ${FRESH_AFTER_DAYS} days back, and not before`, () => {
+    const h = priorRunsById([{ date: "2026-11-14", keys: ["a"] }, { date: "2026-11-15", keys: ["b"] }], "2026-11-25");
+    expect(daysBetween("2026-11-14", "2026-11-25")).toBe(11);
+    expect(isNewDate("a", h, { datedKeys: ["a"], currentDate: "2026-11-25" })).toBe(true);
+    expect(isNewDate("b", h, { datedKeys: ["b"], currentDate: "2026-11-25" })).toBe(false);
+  });
+
+  it("a declared standing item is capped even on a new date, and an undated repeat always is", () => {
+    const h = priorRunsById([{ date: "2026-11-04", keys: ["pint-night", "specials-board"] }], "2026-11-25");
+    expect(pickRepeatsToDrop(["pint-night", "specials-board"], h, { standingKeys: ["pint-night"], datedKeys: ["pint-night"], currentDate: "2026-11-25" })).toHaveLength(1);
+    expect(isNewDate("specials-board", h, { datedKeys: ["pint-night"], currentDate: "2026-11-25" })).toBe(false);
+  });
+
+  it("a story that has never run is not a repeat and not 'new' either", () => {
+    expect(isNewDate("brand-new", history, { datedKeys: ["brand-new"], currentDate: "2026-11-25" })).toBe(false);
+    expect(pickRepeatsToDrop(["brand-new"], history, { datedKeys: ["brand-new"], currentDate: "2026-11-25" })).toEqual([]);
+  });
+
+  it("Andy's Don't on the dashboard puts the old cap back", () => {
+    expect(newDateRidesOn([])).toBe(true);
+    expect(newDateRidesOn([{ key: "new-date-rides", answer: "yes" }])).toBe(true);
+    expect(newDateRidesOn([{ key: "new-date-rides", answer: "no" }])).toBe(false);
+    expect(newDateRidesOn([{ key: "collab-invites", answer: "no" }])).toBe(true);
+    const dropped = pickRepeatsToDrop(keys, history, { standingKeys: standing, datedKeys: dated, currentDate: "2026-11-25", newDateRides: false });
+    expect(dropped).toEqual(["fall-fungi-ijams", "block-printing-ijams", "specials-board"]);
+  });
+});

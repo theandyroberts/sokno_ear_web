@@ -36,63 +36,52 @@ tickets the Instagram reviews used until 2026-09-28 (A1–A16) meant nothing to 
 retired; where an old one appears below, its name is beside it. Things Andy can answer are
 **moves** on the dashboard (`node scripts/pub-status.mjs moves`).
 
-### 1. Every venue is invited as a collaborator on its post — first week Wed Nov 25
-**Opened:** 2026-11-23 · **Claude's** · **Move:** `collab-invites` · **Due: Wed 2026-11-25**
+### 1. Every venue is invited as a collaborator on its post — second week Wed Dec 2
+**Opened:** 2026-11-23 · **Age: 7 days** (as of 2026-11-30) · **Claude's** · **Move:** `collab-invites` · **Due: Wed 2026-12-02** (judged Mon Dec 7)
+
+**2026-11-30, week one:** six invites sent on six story banners, none dropped. On Instagram
+itself four posts (Hi-Wire, The Pink Cactus, Ijams, Old Sevier District) say "was invited to
+be a collaborator but hasn't accepted yet"; The 808's two posts show the tag and no invite
+line, with `droppedCollaborators` empty on both: declined, or never attached, and the API
+said nothing either way. Share rate 1 of 6; Ijams liked and shared Opt Outside (343) with its
+request still pending. Andy answered Go on Nov 25 (handled). *Measures, Mon Dec 7:* posts
+whose venue accepted (the post shows on the venue's profile), share rate against the eight-week
+25–33%, whether The 808's posts carry the line, any `droppedCollaborators`. *Close:* Dec 7,
+either way, with the numbers.
 
 No. 23 read 505 on 20 posts with one share after 1,763 and ten the week before; every post
 tagged both weeks, the tags confirmed on Instagram itself. A tag is seen and not acted on.
 From Wed Nov 25 every story banner's container carries `collaborators` (the venue, one
-username; `collaboratorsFor` in `scripts/ig-container.mjs`), beside its `user_tags`: a
-notification asking the venue to carry the post on its own grid. A container refused for a
-non-transient reason that is not a tag loses the invite and is retried at once
-(`dropCollaborators`, recorded as `droppedCollaborators`). Never on the roundup carousel.
-Andy's Don't leaves tags only. Tests in `tests/ig-collab.test.ts`.
+username; `collaboratorsFor` in `scripts/ig-container.mjs`), beside its `user_tags`. A
+container refused for a non-transient reason that is not a tag loses the invite and is retried
+at once (`dropCollaborators`, recorded as `droppedCollaborators`). Never on the roundup
+carousel. Andy's Don't leaves tags only. Tests in `tests/ig-collab.test.ts`.
 
-*Risk:* Meta's docs show `collaborators` with `user_tags` on an image container and name no
-login restriction, but do not say "Instagram Login" in so many words. *Measures, Mon Nov 30:*
-posts whose venue accepted (the post shows on the venue's profile), share rate against the
-seven-week 25–33%, any `droppedCollaborators`. *Close:* after two weeks either way.
+### 2. A class on a new date is a new post, not a repeat — first week Wed Dec 2
+**Opened:** 2026-11-30 · **Claude's** · **Move:** `new-date-rides` · **Due: Wed 2026-12-02**
 
-### 2. Every dated post goes out a day early (the timing test's result) — first week Wed Nov 25
-**Opened:** 2026-11-23 · **Claude's** · **Move:** `all-posts-early` · **Due: Wed 2026-11-25**
+The standing-item cap (`scripts/ig-repeats.mjs`, built for the specials board) counted the
+Fall Fungi walk and the Block Printing class as repeats in No. 24 because their keys had run
+on Nov 11, fourteen days earlier on different dates; it held both with the specials board and
+gave its one slot to the karaoke hour (declared standing, no history, so first in the
+rotation), which read 24 unshared. The first Fall Fungi post read 329, the third-best post
+ever. Now `isNewDate`: a dated story whose key last ran more than `FRESH_AFTER_DAYS` (10)
+before the episode date is a new post unless declared standing; a weekly item (seven days
+back) is still a repeat. `ig-queue.mjs` logs each story that rides under the rule;
+`newDateRidesOn(moves)` reads Andy's Don't. Seven tests in `tests/ig-repeats.test.ts`,
+one the real No. 24 line-up. *Measures, Mon Dec 7:* the warning line in the No. 25 build;
+any dated repeat that rides and what it reads; the specials board still held. *Close:* after
+the first live week reads as designed.
 
-The four-week test (below, closed) read a day early shared 9 of 27 against day-of 6 of 27.
-`assignTimingArms` defaults to `mode: "all-early"`; `timingMode(moves)` in
-`scripts/ig-schedule.mjs` reads Andy's Don't on `all-posts-early` (keep the split) and on
-`early-posts` (back to day-of). *Measures, Mon Nov 30:* every dated post's `timingArm` is
-`early`, nothing before publish day, publish Wednesday's load (a simulation of No. 23 put six
-posts there), share rate. *Close:* after the first live week reads clean.
-
-### 3. Touring acts get looked up by name — first run Tue Nov 17
-**Opened:** 2026-11-16 · **Age: 7 days** (as of 2026-11-23) · **Claude's** · **Move:** `act-lookup` · **Due: Tue 2026-11-17**
-
-**2026-11-23:** first draft under the rule (No. 23): 10 of 17 banners tagged an act (7 of 16
-the week before). None of the touring acts shared; the one share was Planet Doom, a local
-promoter, on yeEDM (129). Seven weeks: act-tagged posts shared 31%, venue-only 25%. One more
-draft, then it closes.
-
-Big Something played The 808 on Nov 13; the research wrote `igAct: { none: "the venue has
-not posted the show and its schedule names no handle for the band" }`, and the band is
-`@bigsomething`, 27,600 followers, followed by `@808knox`. The post reached 275 on the
-venue's share alone. SHOGUN and Ahee got the same reason. The act gate in the research task
-(`~/.claude/scheduled-tasks/tuesday-research-draft/SKILL.md`, step 1h) now says: when the
-venue's post names no handle, open `instagram.com/<the act's name>` and one or two variants
-before writing `none`; a live profile whose name and category match is a confirmed handle;
-"no handle in the venue's post" is not a reason, "searched `<names>`, no profile matches" is.
-`@bigsomething` is in `content/ig-handles.json`. Andy's Don't on the move leaves the gate as
-it was.
-
-*Measures:* No. 23's draft: stories with an act handle, and `none` reasons that name what
-was tried. *Close:* after two drafts run the rule.
-
-### 4. Text alerts are off
-**Opened:** 2026-11-14 · **Age: 9 days** (as of 2026-11-23) · **Needs Andy** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times)
+### 3. Text alerts are off
+**Opened:** 2026-11-14 · **Age: 16 days** (as of 2026-11-30) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire)
 
 `scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env`
 has `AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO`, so no alert has ever gone out as a
 text. Email works (test landed 2026-11-14), and `PushNotification` reaches the phone only
-while Remote Control is on. *To close:* an AgentPhone API key and Andy's mobile number in
-that `.env`; then send a test with `node --env-file=.env scripts/notify.mjs`.
+while Remote Control is on. Nothing in the pipeline is blocked by it; it means a permanent
+post failure reaches Andy by email and push only. *To close:* an AgentPhone API key and
+Andy's mobile number in that `.env`; then send a test with `node --env-file=.env scripts/notify.mjs`.
 
 ---
 
@@ -100,6 +89,8 @@ that `.env`; then send a test with `node --env-file=.env scripts/notify.mjs`.
 
 | Item | Opened | Closed | What fixed it |
 | --- | --- | --- | --- |
+| Every dated post goes out a day early (the timing test's result) | 2026-11-23 | 2026-11-30 | First live week clean: five of five dated posts 24 hours before their old slot, five posts on publish Wednesday (roundup, feature, Reel, karaoke, Opt Outside), nothing before publish day, nothing dropped, every post on its slot. `assignTimingArms` keeps `all-early` as the default; `all-posts-early` closed; `docs/ig-reviews/2026-11-30.md` |
+| Touring acts get looked up by name (the research task's act gate) | 2026-11-16 | 2026-11-30 | Two drafts ran the rule: No. 23 tagged an act on 10 of 17 banners (7 of 16 before); No. 24 had no act to tag and every `none` names what was searched (Echo: three handles and a keyword search; the emo night: three handles). Eight weeks: act-tagged posts shared 31%, venue-only 23%. The gate stays in the task; `act-lookup` closed |
 | Half the posts go out a day early (the timing test, No. 20–23) | 2026-10-26 | 2026-11-23 | Decided on the date set: 27 posts a side, a day early shared 9 (33%) against day-of 6 (22%), 14 shares to 11, ahead three weeks of four, medians equal at 32. Weak, but the better side on the named measure. Early is the rule (open item 2); `early-posts` closed; `docs/ig-reviews/2026-11-23.md` |
 | The roundup's slides carry the venue tag | 2026-11-09 | 2026-11-23 | A correction, not a test: two tagged roundups ran, 207 with one share (Nov 10) and 37 with none (Nov 16, a week nobody shared anything). The slides stay tagged |
 | The Reel went out at noon, not one, for No. 22 and No. 23: `buildReelPost` wrote its slot with a constant `-04:00`, missed by the Nov 9 fix | 2026-11-23 | 2026-11-23 | `etIso(episode.date, REEL_HOUR)` in `scripts/ig-reel.mjs`; test pins Nov 18 to `-05:00`. The Nov 16 review printed "12:01" in its own table and called the clock fix held. Lesson added below |
