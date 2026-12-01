@@ -2,7 +2,7 @@
 // and along the South Waterfront. It began as "Parking for The 808" (No. 18,
 // 2026-10-14) and became the neighbourhood's map on 2026-12-01 (Andy), when Council
 // Place closed to cars. A redraw gets a new filename, never a same-name swap.
-export const PARKING_MAP = "/assets/diagrams/dirty-south-parking-v2.svg";
+export const PARKING_MAP = "/assets/diagrams/dirty-south-parking-v3.svg";
 export const PARKING_PAGE = "/parking";
 export const PARKING_NAME = "Dirty South parking map";
 
