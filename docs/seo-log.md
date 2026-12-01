@@ -10,9 +10,11 @@ entry.
 
 ## 2026-12-01
 
-Eighth regular check. Deltas vs. 2026-11-15. **Search Console could not be read: Google asked
-to verify the sign-in again** (andy@note15.com in Chrome, andy@sparkpoint.studio in the pane),
-and Claude does not type passwords. Alert sent. The site itself is healthy; nothing needed fixing.
+Eighth regular check. Deltas vs. 2026-11-15. **The morning run could not read Search Console:
+Google asked to verify the sign-in again** (andy@note15.com in Chrome, andy@sparkpoint.studio in
+the pane), and Claude does not type passwords. Alert emailed. Andy signed in as andy@note15.com
+the same day and Search Console was read in full; the figures below are from that read. The
+site itself is healthy; nothing needed fixing.
 
 ### Site-side audit
 
@@ -28,11 +30,23 @@ and Claude does not type passwords. Alert sent. The site itself is healthy; noth
 | `www` / `http` → apex | 301 on all four probes | ✓ still fixed (since 2026-09-15) |
 | `/stats/script.js` | 200 | ✓ |
 
-### Search Console
+### Search Console (as andy@note15.com, read after Andy re-signed in)
 
-**Not read.** Both browsers landed on Google's "Verify it's you" page for the property URL with
-`authuser=andy%40note15.com`. Last good read 2026-11-15 (187 indexed / 106 not, 52 clicks in 28
-days). Open item 4.
+| Measure | Value | Delta |
+| --- | --- | --- |
+| Indexed / not indexed | **210 / 131** (page indexing last updated 2026-11-26) | +23 / +25 |
+| Not-indexed reasons | alternate canonical 53, discovered not crawled **60**, crawled not indexed 13, redirect 4, robots 1 (`/stats`) | +10, +14, +1, 0, 0; **no new reason** |
+| Crawled not indexed | font/favicon files plus two stories: `/2026-07-16/planning-denied` (as before) and `/2026-06-20/ronis` (new; 200, index, self-canonical) | +1 |
+| Performance, 28 days (Nov 2 – Nov 29) | **30 clicks**, 775 impressions, CTR 3.9%, avg position 9.1 | −22 clicks, −435 impressions, position +2.4 |
+| Top queries | marcel sletten 1/3, bow wow bingo 1/2, the ear knoxville tn 0/6, borderland playhouse knoxville 0/6, borderland playhouse 0/4 | Scruffy Roots / Spooky Streets gone |
+| Top pages | `/2026-10-14/the-808-parking-map` 8/100, `/` 6/136, `/2026-09-09/kerns-bars` 3/137, `/2026-11-04/bow-wow-bingo-printshop` 3/13 | homepage was 20 clicks |
+| Daily clicks Nov 15–29 | 0, 0, 3, 0, 1, 2, 2, 1, 2, 1, 1, 2, 2, 0, 0 = **17** | — |
+
+The click drop is the October festival and Halloween searches (Scruffy Roots 21 impressions,
+Spooky Streets 12) leaving the 28-day window, not a site fault: every page is live and
+indexable and indexed pages rose 23. The 60 discovered-not-crawled pages are new stories
+arriving faster than Google crawls a small site. `/day/sat` took a click; the `/day/*` pages
+are 200, `index, follow`, self-canonical, outside the sitemap (found through links), which is fine.
 
 ### AI and agents (the Ear's own log, Nov 15 14:11 – Dec 1 14:12 UTC, 16 days)
 
@@ -52,14 +66,15 @@ Probe requests (`.env`, `.git`, config, `../`, `.php`, `wp-`) removed; page requ
 `/_next`, `/assets`, `/stats` and file extensions. The baseline came from the shared nginx log
 picked out by Ear paths, so crawler counts are not exactly like for like; the ChatGPT
 `utm_source` count is. OpenAI is crawling more than before while sending fewer readers.
-Google comparison not drawn: no Search Console read. Page 3 of `docs/SEO-health-check.pdf`
-redrawn for Nov 15 – Dec 1; page 1 status updated to Dec 1 with the sign-in failure.
+Over Nov 15 – 29 Google sent 17 clicks against ChatGPT's 14 people, so Google is back in front
+(baseline: ChatGPT 35 visits to Google's 20 clicks). Page 3 of `docs/SEO-health-check.pdf`
+redrawn for Nov 15 – Dec 1 with the Google comparison; page 1 status updated to Dec 1.
 
 ### Alerting
 
 Alert for Search Console signed out (0 days) and text alerts off (17 days): **email sent**;
 **SMS skipped** (`AGENTPHONE_API_KEY` unset); **PushNotification not sent** (Remote Control
-inactive). Email is the only channel that landed.
+inactive). Email landed and Andy acted on it the same day; Search Console item closed.
 
 ---
 

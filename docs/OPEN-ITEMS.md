@@ -83,21 +83,13 @@ while Remote Control is on. Nothing in the pipeline is blocked by it; it means a
 post failure reaches Andy by email and push only. *To close:* an AgentPhone API key and
 Andy's mobile number in that `.env`; then send a test with `node --env-file=.env scripts/notify.mjs`.
 
-### 4. Search Console is signed out — the SEO check could not read it
-**Opened:** 2026-12-01 · **Age: 0 days** · **Andy's hands** (a password) · alerting — email sent 2026-12-01 (SMS skipped, push not delivered)
-
-On 2026-12-01 the property URL (`authuser=andy%40note15.com`) landed on Google's "Verify it's
-you" page in both browsers: Andy's Chrome (andy@note15.com) and the Claude browser pane
-(andy@sparkpoint.studio). Claude does not enter passwords, so page indexing and performance went
-unread; last good read 2026-11-15. The site-side half was clean (281/281). *To close:* sign in
-once as andy@note15.com in the Claude browser pane, then the next check reads it in full.
-
 ---
 
 ## Closed
 
 | Item | Opened | Closed | What fixed it |
 | --- | --- | --- | --- |
+| Search Console signed out: the Dec 1 SEO check could not read it (Google asked to verify the sign-in in Chrome and in the pane) | 2026-12-01 | 2026-12-01 | Andy got the alert email and signed in as andy@note15.com in the Claude browser pane the same day; the check then read it in full (210 indexed, 30 clicks in 28 days) |
 | Every dated post goes out a day early (the timing test's result) | 2026-11-23 | 2026-11-30 | First live week clean: five of five dated posts 24 hours before their old slot, five posts on publish Wednesday (roundup, feature, Reel, karaoke, Opt Outside), nothing before publish day, nothing dropped, every post on its slot. `assignTimingArms` keeps `all-early` as the default; `all-posts-early` closed; `docs/ig-reviews/2026-11-30.md` |
 | Touring acts get looked up by name (the research task's act gate) | 2026-11-16 | 2026-11-30 | Two drafts ran the rule: No. 23 tagged an act on 10 of 17 banners (7 of 16 before); No. 24 had no act to tag and every `none` names what was searched (Echo: three handles and a keyword search; the emo night: three handles). Eight weeks: act-tagged posts shared 31%, venue-only 23%. The gate stays in the task; `act-lookup` closed |
 | Half the posts go out a day early (the timing test, No. 20–23) | 2026-10-26 | 2026-11-23 | Decided on the date set: 27 posts a side, a day early shared 9 (33%) against day-of 6 (22%), 14 shares to 11, ahead three weeks of four, medians equal at 32. Weak, but the better side on the named measure. Early is the rule (open item 2); `early-posts` closed; `docs/ig-reviews/2026-11-23.md` |
