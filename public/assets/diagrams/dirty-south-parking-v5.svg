@@ -597,6 +597,7 @@ text {font-family:Arial,Helvetica,"DejaVu Sans",sans-serif; fill:#18352F;}
         <text x="962" y="179" font-size="9.5" font-weight="500" style="fill:#B2482D;stroke:none;" class="map-label">South-side apts.</text>
         <text x="889.5" y="98" text-anchor="start" font-size="9" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" class="map-label" aria-hidden="true">Trailhead Beer Market</text>
         <text x="889.5" y="98" text-anchor="start" font-size="9" font-weight="700" style="fill:#18352F;stroke:none;" class="map-label">Trailhead Beer Market</text>
+        <polygon points="1097.50,101.68 1098.85,105.22 1102.64,105.41 1099.69,107.79 1100.67,111.45 1097.50,109.38 1094.33,111.45 1095.31,107.79 1092.36,105.41 1096.15,105.22" fill="#18352F" stroke="#FFFDF8" stroke-width="1.1" stroke-linejoin="round"/><text x="1102" y="122.1" font-size="9" font-weight="700" text-anchor="end" class="map-label" style="fill:none;stroke:#F7F3E8;stroke-width:3;stroke-linejoin:round;" aria-hidden="true">Printshop Beer Co.</text><text x="1102" y="122.1" font-size="9" font-weight="700" text-anchor="end" class="map-label" style="fill:#18352F;stroke:none;">Printshop Beer Co.</text>
         <g transform="translate(76,418)">
           <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
           <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
