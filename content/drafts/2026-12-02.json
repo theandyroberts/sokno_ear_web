@@ -185,6 +185,21 @@
       "title": "Firenze opens at Kern's",
       "blurb": "Fresh pasta made daily; buy one, get one on grand-opening Wednesday, Elf at 6:30.",
       "href": "#firenze-opens-kerns"
+    },
+    {
+      "label": "Suttree Landing",
+      "labelColor": "gold",
+      "days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no25_bartender_shaker_mango.jpg",
+      "title": "Earl's patio, enclosed for the winter",
+      "blurb": "Heat, TVs and music on the river, year-round now, with a rita a day Thursday to Sunday.",
+      "href": "#specials-board"
     }
   ],
   "stories": [
@@ -952,11 +967,15 @@
         "Sun"
       ],
       "layout": "imageRight",
-      "title": "Earl's runs a rita a day on Waterfront Drive, Patrón mango Thursday through mimosas Sunday, and the rest of the week's specials across the beat",
+      "title": "Earl's has enclosed its patio on Waterfront Drive for year-round dining, with heat, TVs and music, and runs a rita a day this weekend",
       "facts": [
         {
-          "label": "Earl's",
-          "value": "Thu $10 Patrón mango ritas · Fri $9 spicy pineapple ritas · Sat $8 house margaritas · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM · 610 Waterfront Dr"
+          "label": "The patio",
+          "value": "Enclosed for year-round dining · heat, TVs, music, cocktails and the full kitchen · Earl's · 610 Waterfront Dr · no reservations"
+        },
+        {
+          "label": "A rita a day",
+          "value": "Thu $10 Patrón mango ritas · Fri $9 spicy pineapple ritas · Sat $8 house margaritas · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM"
         },
         {
           "label": "Printshop",
@@ -974,14 +993,29 @@
       "body": [
         {
           "type": "paragraph",
-          "text": "No Vols this weekend; the regular season ended in Nashville, and Saturday's conference championship is somebody else's. So the board this week is the standing one. Earl's on Waterfront Drive keeps its rita a day: ten-dollar Patrón mango margaritas Thursday, nine-dollar spicy pineapple Friday, eight-dollar house margaritas Saturday and seven-dollar mimosas and Bloody Marys Sunday, all day from 11 to 10, with the patio weatherized for the season. A fifty-dollar gift card there comes with a ten-dollar bonus voucher through the end of the month."
+          "text": "The best seat in South Knoxville in July, the patio at Earl's with the river in front of it, is now a seat for December too. Zach, the general manager, told the Ear that the restaurant spent Thanksgiving week enclosing the patio for year-round dining: warmth, TVs, music, cocktails and the full kitchen, out on Waterfront Drive by Suttree Landing Park. It is the first winter the patio has been a room rather than a season, and this is the first weekend to go sit in it. Earl's takes no reservations; come on in."
+        },
+        {
+          "type": "subhead",
+          "text": "A rita a day"
         },
         {
           "type": "paragraph",
-          "text": "Up on the avenue, Printshop takes ten percent off cases on Thursday and pours twelve-dollar flights on Friday, and is decorating its taproom tree with cans: bring one in and the first pint is a dollar off. SouthSide Garage opens for Friday lunch at 11 with the Dia de Foods torta, runs noon to midnight Saturday, and does Dia de brunch Sunday from 11 to 3 with mimosa and Bloody Mary specials. Hi-Wire has its Sunday mimosas and Bloodys from noon, Old Sevier Market's Gold Star deal runs 11 to 3 every day, and the Knox Trivia Guys host at The Pink Cactus on Sunday at 6:30."
+          "text": "The weekend's drink specials run as they do every week: ten-dollar Patrón mango margaritas Thursday, nine-dollar spicy pineapple Friday, eight-dollar house margaritas Saturday and seven-dollar mimosas and Bloody Marys Sunday, all day from 11 to 10. No Vols this weekend, so the specials are the standing ones, and a fifty-dollar gift card there comes with a ten-dollar bonus voucher through the end of the month."
+        },
+        {
+          "type": "subhead",
+          "text": "Up on the avenue"
+        },
+        {
+          "type": "paragraph",
+          "text": "Printshop takes ten percent off cases on Thursday and pours twelve-dollar flights on Friday, and is decorating its taproom tree with cans: bring one in and the first pint is a dollar off. SouthSide Garage opens for Friday lunch at 11 with the Dia de Foods torta, runs noon to midnight Saturday, and does Dia de brunch Sunday from 11 to 3 with mimosa and Bloody Mary specials. Hi-Wire has its Sunday mimosas and Bloodys from noon, Old Sevier Market's Gold Star deal runs 11 to 3 every day, and the Knox Trivia Guys host at The Pink Cactus on Sunday at 6:30."
         }
       ],
       "sources": [
+        {
+          "label": "Info from Zach, general manager at Earl's, through the Ear's submission form"
+        },
         {
           "label": "Earl's — weekly specials",
           "url": "https://earlsknox.com/specials/"
@@ -1017,14 +1051,16 @@
           "none": "a specials roundup; no act"
         },
         "igBanner": [
-          "A rita a day at Earl's",
-          "Thursday through Sunday, eleven to ten"
+          "Earl's patio, enclosed for winter",
+          "A rita a day, Thursday to Sunday"
         ],
         "igBannerSkipCheck": true,
         "standing": true,
-        "standingKey": "specials-board"
+        "standingKey": "specials-board",
+        "igQuip": "Earl's enclosed the patio. The river room stays open all winter."
       },
-      "image": "/assets/spots/no25_bartender_shaker_mango.jpg"
+      "image": "/assets/spots/no25_bartender_shaker_mango.jpg",
+      "deck": "The river room stays open all winter."
     }
   ],
   "sidebar": {
@@ -1032,8 +1068,8 @@
       "title": "Weekend Audio Briefing",
       "intro": "Andy reads the weekend.",
       "description": "Vol. 1 No. 25 · Dec 3–6",
-      "duration": "4:35",
-      "src": "/audio/2026-12-02.mp3"
+      "duration": "4:47",
+      "src": "/audio/2026-12-02-v2.mp3"
     },
     "calendar": [
       {
@@ -1055,8 +1091,8 @@
       {
         "month": "DEC",
         "day": "3",
-        "title": "$10 Patrón mango ritas at Earl's",
-        "meta": "11 AM – 10 PM · a rita a day all weekend",
+        "title": "Earl's enclosed patio: $10 Patrón mango ritas",
+        "meta": "11 AM – 10 PM · heat, TVs, music · a rita a day all weekend",
         "starred": false,
         "href": "#specials-board"
       },

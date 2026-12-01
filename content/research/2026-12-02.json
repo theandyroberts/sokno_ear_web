@@ -2,57 +2,286 @@
   "_comment": "Research log for No. 25 (Thu Dec 3 - Sun Dec 6, 2026: the first weekend of December, First Friday on Dec 4; the Vols' regular season ended Nov 28 at Vanderbilt and Tennessee is not in Saturday's SEC championship, so there is no game-day angle this week per ESPN). One entry per source in content/sources.json; every dated thing found for this Thu-Sun is a lead with a story id or a reason. Read Monday Nov 30 in the built-in browser (Instagram, Andy's session; Hi-Wire's captions read by opening each post; the Ijams Nature Center event pages and TicketWeb read in the pane because curl gets a shell) and with scripts/research-sweep.mjs (websites). Forecast (NWS point 35.95,-83.90): Thu partly sunny and 63 (46 overnight, a slight chance of showers), Fri showers and thunderstorms, 95 percent, 67 (56 overnight, still raining), Sat a slight chance of showers then partly sunny and 65 (46), Sun a chance of showers, 27 percent, and 62 (showers likely overnight, 48).",
   "slug": "2026-12-02",
   "checked": {
-    "old-sevier-district": { "how": "both", "found": 0, "note": "Nothing December-dated yet: the newest posts are the Nov 19 'thankful for YOU' turkey and LB Endurance Lab's Nov 17 moving notice (the lab left 1119 Sevier Ave for N Broadway). No 'December in Old Sevier' carousel and no First Friday game plan as of Monday Nov 30; the monthly table has landed between the 1st and the 6th before. Site unchanged; the ics is stale (last entry June)." },
-    "the-808": { "how": "both", "found": 3, "note": "Site schedule plus TicketWeb in the pane: Fri 12/4 Dust & Ember: Where the Playa Meets the Dance Floor, 9 PM, 18+, $5 plus $3.71 in fees ($8.71), featuring Psychonaut & Innsaei (the venue's Nov 23 post, which tags nobody); Sat 12/5 The Resistance - Rise of the Shadowcell Tour, doors 7, show 8-midnight, 18+, early bird $25 plus $7.16 in fees, with an access-code box and a Star Wars-styled poster and no word anywhere on who performs or what it is; Mon 12/7 Service Industry Night starts, 8 PM, 18+. Black Friday code BLACKFRIDAY5 takes $5 off any non-$5 show. The Crusty Market moved indoors to The 808 on Sunday Nov 29 (past). Later: The Crimson Armada 12/9 all ages 5:30, TVBOO 12/10, 2000's Rave 12/11, The Art of House 12/18 (Matt Silliman, Kevin Nowell, Jericho), Infekt 12/19, Govinda & Subsqwad 1/2, The Kawaii Rave 1/22, Wax Monkey 1/30." },
-    "alliance": { "how": "both", "found": 0, "note": "Rueda de Casino Tuesdays at 7 (the brewery's Nov 17 reel), Singer/Songwriter Night Wednesdays 7-10, happy hour weekdays 3-6. Closed Thanksgiving. The Breadlosers played Sunday Nov 22. Nothing dated Dec 3-6." },
-    "hi-wire": { "how": "both", "found": 2, "note": "Profile rendered (seen 12); captions read by opening each post in the signed-in pane. Nov 20 post: the 2nd annual Dark Market Krampuslauf Market & Krampus Parade, Friday Dec 4, 5:30-9 PM at Hi-Wire, free, 30+ vendors curated by @surpassingfancy, the Krampus Stomp down Sevier Ave ending at the market; vendor lineup 'coming soon'. Nov 28 post: Santa Paws returns Sunday Dec 6, 2-5 PM, pet photos with Santa by @knoxvillepetphotographer, adoptable dogs from @hstv1885. The Nov 21 week post covers only through Nov 29 (no yoga that weekend; Sunday mimosas and Bloodys), so Saturday yoga Dec 5 is unconfirmed and left out. simpletix lists only the Jan 11 rum-club ball; the site is hours (Fri 3-11, Sat noon-11, Sun noon-9)." },
-    "fly-by-night": { "how": "both", "found": 2, "note": "Knoxtronica Presents: Deep Dished Chicago House, Thursday Dec 3, 9 PM-midnight, $5, sets by Johnathan Thomas, Rick Styles and a Break Bandits b2b Rick Styles closer (the promoter's own Nov 11 post, tagging the venue and all three DJs; found through Instagram keyword search, the post has scrolled off the venue's grid). Wednesday Dec 2: the Survivor watch party at 8 then Peace Pursuers, Mal Nombre and True Summit, $5 (Peace Pursuers' post) - publish day, outside the window. Sunday karaoke: the host Cattie posted Nov 28 for Nov 29 only; nothing for Dec 6. Closed Thanksgiving. Later: Rolando Sedixon Dec 10 (older lead)." },
-    "printshop": { "how": "both", "found": 1, "note": "/specials/ for Dec 1-5: Tue $16 pitchers, Thu 12/3 10% off cases 4-9, Fri 12/4 $12 flights noon-9, Sat 12/5 '$1 off pints from 30 minutes before the Vols kickoff' 7-10 PM - a template line, there is no Vols game Dec 5, so it does not run. Nov 29 post: bring a can for the taproom Christmas tree and get $1 off your first pint (undated, ongoing). Dungeons n' Drafts one-shot games (undated, reserve). The cheese pairing with Euphoric Cheese needs reservations by Dec 9 (date of the tasting not in the caption). Later: Rooted Monday sauna and yoga Dec 7." },
-    "trailhead": { "how": "instagram", "found": 0, "note": "No December flyer as of Nov 30 (it lands on or about the 1st). Nov 25 post: weekly live trivia with the Knox Trivia Guys at 7 on Wednesdays this time, in place of Singo. Gato Peligroso's jerk wings. Sage Sauna's solstice night Dec 21 (later lead)." },
-    "pink-cactus": { "how": "both", "found": 1, "note": "The venue's Nov 25 reel (a collab with @dj.freake): Aero Dream's Eurotrash, Friday Dec 4, 9 PM-1 AM, $10, 18+, DJs DeathByKilt, Freake and Fallen. No December month post yet, so the November free-karaoke-hour Thursday deal ends with November and nothing is claimed for Dec 3. Trivia Sunday with the Knox Trivia Guys at 6:30 'every Sunday' (Nov 14 post). Later: BellTower's New Year's Eve Masquerade, 9-2, $15, 18+ (Nov 29 post)." },
-    "southside-garage": { "how": "both", "found": 1, "note": "/specials/: Fri 12/4 open for lunch at 11 with the Dia de torta, Sat 12/5 open noon to midnight, Sun 12/6 Dia de brunch with mimosa and Bloody Mary specials 11-3, Wed $5 frose. /events/: Tuesday trivia at 7. The feed's last dated post was Vanderbilt game day Nov 28." },
-    "sevier-ave-burger": { "how": "instagram", "found": 0, "note": "Poutine, the Harvest Burger, lunch; Singo Wed 7; brunch Sat-Sun 11-2. Nothing dated." },
-    "south-coast-pizza": { "how": "both", "found": 0, "note": "Nov 23 post: the November pizza (the Pac-Man) ends with the month; a new Golden Hour, Mon-Thu 2-5, with deals unnamed. The December pizza is not posted yet. Site events are NYE and February." },
-    "redbud": { "how": "instagram", "found": 0, "note": "Site returned 403 to the sweep again. The feed: brunch on weekends, happy hour weekdays 4-6, half-off bottles Wednesday, 20% off gift cards. Nothing dated." },
-    "mighty-mud": { "how": "both", "found": 0, "note": "No December First Friday show announced on the feed or the site as of Nov 30 (the site says a new show opens every First Friday, but nothing names Dec 4). Studio hours Tue-Fri 11-6, Sat 9-5. Later: the Saturday intermediate wheel intensive Dec 5/12/19 6-9 (a three-session course, not an event), Raku Dec 11, Wine & Wheel Dec 18." },
-    "borderland": { "how": "both", "found": 0, "note": "Shirts at Ijams Nature Center and Ye Olde Steak House; the Playhouse's next thing is the New Play Festival readings in January." },
-    "knoxville-theatre-club": { "how": "both", "found": 0, "note": "Producing the Ramsey House candlelight tours Dec 4-5 (off the beat); Alas, Ajax tickets 'on sale soon'." },
-    "old-sevier-market": { "how": "both", "found": 1, "note": "The Great Outdoor Market comes to Old Sevier Market on Sunday Dec 6, 11-5 (the market's own Nov 24 post tagging the grocery, and its flyer: vintage clothing, jewelry, pottery, trinkets, fresh produce, local makers; sponsored by Moodring Vintage; the grocery's bio names 12/6). The grocery's own posts: Gold Star items, 3 or more for 10% off, 11-3 daily; student Thursdays 10% off. Open 7-7 daily." },
-    "angry-dumplings": { "how": "instagram", "found": 0, "note": "Feed is the Farragut shop; the Sevier Ave shop is the 6 PM stop in the party plan (Andy)." },
-    "honeybee": { "how": "both", "found": 0, "note": "Winter specials 'coming soon'; a subscription sale through Nov 30. No event." },
-    "kerns": { "how": "both", "found": 3, "note": "Site (kernsbakery.com, winter version) and the Nov 21 holiday carousel: Kern's Holiday Market Dec 5-6, 12-13 and 19-20, 11 AM-6 PM each day in The Hall, hot cocoa; free photos with Santa Sun Dec 6, 2-5; Santa's Workshops by Muse, free while supplies last 11-6, Dec 5 ornament decorating; Letters to Santa; the Nov 22 'meet the makers' carousel lists the first weekend's vendors. Firenze (@pasta_firenze, fresh pasta made daily, first location in the food hall) grand opening Wednesday Dec 2 with buy-one-get-one pasta open to close (not lasagna bowls); the same night Elf at 6:30 with a Buddy the Elf pasta-eating contest at 7:15 (four contestants, winner gets 8 free pastas). Winter closing times from Dec 3: Sun-Thu 9, Fri-Sat 10. Later: Grinch Dec 9, Santa photos Dec 12 noon-3 and Dec 20 1-4, snow globes Dec 13, gingerbread Dec 19, Polar Express Dec 16, Alchemy x UpTop ugly-sweater tasting Dec 17, Santa Clause Dec 23." },
-    "puckers": { "how": "instagram", "found": 0, "note": "The 404 page returned nothing. Pucker Hour 5-6 weekdays, happy hour Fridays 11-5, Preds and Vols basketball on the screens. Nothing dated for Dec 3-6." },
-    "earls": { "how": "both", "found": 1, "note": "/specials/ and the venue's Nov 30 reel: a rita a day (Thu $10 Patron mango, Fri $9 spicy pineapple, Sat $8 house margaritas, Sun $7 mimosas and Bloody Marys), 11-10; the game-day board exists but there is no Tennessee game this weekend. Gift card bonus ($50 buys a $10 voucher) through Dec 31." },
-    "ijams": { "how": "both", "found": 9, "note": "Calendar links and /event-details/ pages read in the pane. Fri 12/4: Owl Prowl, Ecosystem Explorers series 6-8 ($10 a child, adults free, built for Cadette scouts, open to all) and the Sofar Sounds Knoxville official launch show, 7-8:30 in the Miller Education Building, doors 6:30, beer for sale, tickets through Sofar (@sofarknox's own Nov 29 post names Sam Hatmaker and Shayla McDaniel among three artists; 'tickets are going quick'). Sat 12/5: Visualize's hot glass and stained glass workshops 11-1 ($50 a 30-minute slot), cyanotype 11-12:30 ($18, 14+). Sun 12/6: the 13th annual Holiday Marketplace 10-3 (free, 60 makers in the Visitor Center and on the plaza, El Sapito, Chef Mo's, Sleepy Dog Coffee and bakers; the park's Nov 23 reel), Winter Fungi ID 10-12 ($15, 14+), Moss Meander at Meads Quarry 2-4 ($15, 16+), Family Owl Prowl 6-8 ($15, 10+, up to 2 miles). GivingTuesday Dec 1 (publish week, not an event). Later: Campfire Crafts ornaments Dec 9, Pickin' on Christmas Dec 12 1-3, holiday card printing Dec 12, sound bath and sauna-yoga Dec 13, paint with an opossum Dec 13." },
-    "ambc": { "how": "web", "found": 2, "note": "Sharp's Ridge mega work party Sat Dec 5 9-12 (North Knoxville, off the beat); the Dirty South Trail Race half marathon and 10K at Meads Quarry Sun Dec 6, 8:30-1, a Knoxville Track Club race (the club's own page was not reachable; runsignup's dirtysouth link 404s). Tour de Lights Dec 12." },
-    "legacy-parks": { "how": "both", "found": 0, "note": "Profile rendered (seen 12) with nothing posted since Nov 16; the site's latest is the Nov 11 murals post." },
-    "sokno-taco": { "how": "web", "found": 0, "note": "Weekly specials unchanged: Thu Singo 7-9 and $13 pitchers, Fri frozen coronaritas, weekend brunch 10-2, Sunday all-day happy hour." },
-    "blank-news": { "how": "web", "found": 0, "note": "Nothing new on South Knoxville." },
-    "inside-of-knoxville": { "how": "instagram", "found": 0, "note": "Site returned 403 to curl again. The Nov 29-Dec 8 planner's editor's picks are downtown (the WIVK Christmas parade Fri Dec 4, Germanfest Sat); the holiday planner is downtown-ish." }
+    "old-sevier-district": {
+      "how": "both",
+      "found": 0,
+      "note": "Nothing December-dated yet: the newest posts are the Nov 19 'thankful for YOU' turkey and LB Endurance Lab's Nov 17 moving notice (the lab left 1119 Sevier Ave for N Broadway). No 'December in Old Sevier' carousel and no First Friday game plan as of Monday Nov 30; the monthly table has landed between the 1st and the 6th before. Site unchanged; the ics is stale (last entry June)."
+    },
+    "the-808": {
+      "how": "both",
+      "found": 3,
+      "note": "Site schedule plus TicketWeb in the pane: Fri 12/4 Dust & Ember: Where the Playa Meets the Dance Floor, 9 PM, 18+, $5 plus $3.71 in fees ($8.71), featuring Psychonaut & Innsaei (the venue's Nov 23 post, which tags nobody); Sat 12/5 The Resistance - Rise of the Shadowcell Tour, doors 7, show 8-midnight, 18+, early bird $25 plus $7.16 in fees, with an access-code box and a Star Wars-styled poster and no word anywhere on who performs or what it is; Mon 12/7 Service Industry Night starts, 8 PM, 18+. Black Friday code BLACKFRIDAY5 takes $5 off any non-$5 show. The Crusty Market moved indoors to The 808 on Sunday Nov 29 (past). Later: The Crimson Armada 12/9 all ages 5:30, TVBOO 12/10, 2000's Rave 12/11, The Art of House 12/18 (Matt Silliman, Kevin Nowell, Jericho), Infekt 12/19, Govinda & Subsqwad 1/2, The Kawaii Rave 1/22, Wax Monkey 1/30."
+    },
+    "alliance": {
+      "how": "both",
+      "found": 0,
+      "note": "Rueda de Casino Tuesdays at 7 (the brewery's Nov 17 reel), Singer/Songwriter Night Wednesdays 7-10, happy hour weekdays 3-6. Closed Thanksgiving. The Breadlosers played Sunday Nov 22. Nothing dated Dec 3-6."
+    },
+    "hi-wire": {
+      "how": "both",
+      "found": 2,
+      "note": "Profile rendered (seen 12); captions read by opening each post in the signed-in pane. Nov 20 post: the 2nd annual Dark Market Krampuslauf Market & Krampus Parade, Friday Dec 4, 5:30-9 PM at Hi-Wire, free, 30+ vendors curated by @surpassingfancy, the Krampus Stomp down Sevier Ave ending at the market; vendor lineup 'coming soon'. Nov 28 post: Santa Paws returns Sunday Dec 6, 2-5 PM, pet photos with Santa by @knoxvillepetphotographer, adoptable dogs from @hstv1885. The Nov 21 week post covers only through Nov 29 (no yoga that weekend; Sunday mimosas and Bloodys), so Saturday yoga Dec 5 is unconfirmed and left out. simpletix lists only the Jan 11 rum-club ball; the site is hours (Fri 3-11, Sat noon-11, Sun noon-9)."
+    },
+    "fly-by-night": {
+      "how": "both",
+      "found": 2,
+      "note": "Knoxtronica Presents: Deep Dished Chicago House, Thursday Dec 3, 9 PM-midnight, $5, sets by Johnathan Thomas, Rick Styles and a Break Bandits b2b Rick Styles closer (the promoter's own Nov 11 post, tagging the venue and all three DJs; found through Instagram keyword search, the post has scrolled off the venue's grid). Wednesday Dec 2: the Survivor watch party at 8 then Peace Pursuers, Mal Nombre and True Summit, $5 (Peace Pursuers' post) - publish day, outside the window. Sunday karaoke: the host Cattie posted Nov 28 for Nov 29 only; nothing for Dec 6. Closed Thanksgiving. Later: Rolando Sedixon Dec 10 (older lead)."
+    },
+    "printshop": {
+      "how": "both",
+      "found": 1,
+      "note": "/specials/ for Dec 1-5: Tue $16 pitchers, Thu 12/3 10% off cases 4-9, Fri 12/4 $12 flights noon-9, Sat 12/5 '$1 off pints from 30 minutes before the Vols kickoff' 7-10 PM - a template line, there is no Vols game Dec 5, so it does not run. Nov 29 post: bring a can for the taproom Christmas tree and get $1 off your first pint (undated, ongoing). Dungeons n' Drafts one-shot games (undated, reserve). The cheese pairing with Euphoric Cheese needs reservations by Dec 9 (date of the tasting not in the caption). Later: Rooted Monday sauna and yoga Dec 7."
+    },
+    "trailhead": {
+      "how": "instagram",
+      "found": 0,
+      "note": "No December flyer as of Nov 30 (it lands on or about the 1st). Nov 25 post: weekly live trivia with the Knox Trivia Guys at 7 on Wednesdays this time, in place of Singo. Gato Peligroso's jerk wings. Sage Sauna's solstice night Dec 21 (later lead)."
+    },
+    "pink-cactus": {
+      "how": "both",
+      "found": 1,
+      "note": "The venue's Nov 25 reel (a collab with @dj.freake): Aero Dream's Eurotrash, Friday Dec 4, 9 PM-1 AM, $10, 18+, DJs DeathByKilt, Freake and Fallen. No December month post yet, so the November free-karaoke-hour Thursday deal ends with November and nothing is claimed for Dec 3. Trivia Sunday with the Knox Trivia Guys at 6:30 'every Sunday' (Nov 14 post). Later: BellTower's New Year's Eve Masquerade, 9-2, $15, 18+ (Nov 29 post)."
+    },
+    "southside-garage": {
+      "how": "both",
+      "found": 1,
+      "note": "/specials/: Fri 12/4 open for lunch at 11 with the Dia de torta, Sat 12/5 open noon to midnight, Sun 12/6 Dia de brunch with mimosa and Bloody Mary specials 11-3, Wed $5 frose. /events/: Tuesday trivia at 7. The feed's last dated post was Vanderbilt game day Nov 28."
+    },
+    "sevier-ave-burger": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Poutine, the Harvest Burger, lunch; Singo Wed 7; brunch Sat-Sun 11-2. Nothing dated."
+    },
+    "south-coast-pizza": {
+      "how": "both",
+      "found": 0,
+      "note": "Nov 23 post: the November pizza (the Pac-Man) ends with the month; a new Golden Hour, Mon-Thu 2-5, with deals unnamed. The December pizza is not posted yet. Site events are NYE and February."
+    },
+    "redbud": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Site returned 403 to the sweep again. The feed: brunch on weekends, happy hour weekdays 4-6, half-off bottles Wednesday, 20% off gift cards. Nothing dated."
+    },
+    "mighty-mud": {
+      "how": "both",
+      "found": 0,
+      "note": "No December First Friday show announced on the feed or the site as of Nov 30 (the site says a new show opens every First Friday, but nothing names Dec 4). Studio hours Tue-Fri 11-6, Sat 9-5. Later: the Saturday intermediate wheel intensive Dec 5/12/19 6-9 (a three-session course, not an event), Raku Dec 11, Wine & Wheel Dec 18."
+    },
+    "borderland": {
+      "how": "both",
+      "found": 0,
+      "note": "Shirts at Ijams Nature Center and Ye Olde Steak House; the Playhouse's next thing is the New Play Festival readings in January."
+    },
+    "knoxville-theatre-club": {
+      "how": "both",
+      "found": 0,
+      "note": "Producing the Ramsey House candlelight tours Dec 4-5 (off the beat); Alas, Ajax tickets 'on sale soon'."
+    },
+    "old-sevier-market": {
+      "how": "both",
+      "found": 1,
+      "note": "The Great Outdoor Market comes to Old Sevier Market on Sunday Dec 6, 11-5 (the market's own Nov 24 post tagging the grocery, and its flyer: vintage clothing, jewelry, pottery, trinkets, fresh produce, local makers; sponsored by Moodring Vintage; the grocery's bio names 12/6). The grocery's own posts: Gold Star items, 3 or more for 10% off, 11-3 daily; student Thursdays 10% off. Open 7-7 daily."
+    },
+    "angry-dumplings": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Feed is the Farragut shop; the Sevier Ave shop is the 6 PM stop in the party plan (Andy)."
+    },
+    "honeybee": {
+      "how": "both",
+      "found": 0,
+      "note": "Winter specials 'coming soon'; a subscription sale through Nov 30. No event."
+    },
+    "kerns": {
+      "how": "both",
+      "found": 3,
+      "note": "Site (kernsbakery.com, winter version) and the Nov 21 holiday carousel: Kern's Holiday Market Dec 5-6, 12-13 and 19-20, 11 AM-6 PM each day in The Hall, hot cocoa; free photos with Santa Sun Dec 6, 2-5; Santa's Workshops by Muse, free while supplies last 11-6, Dec 5 ornament decorating; Letters to Santa; the Nov 22 'meet the makers' carousel lists the first weekend's vendors. Firenze (@pasta_firenze, fresh pasta made daily, first location in the food hall) grand opening Wednesday Dec 2 with buy-one-get-one pasta open to close (not lasagna bowls); the same night Elf at 6:30 with a Buddy the Elf pasta-eating contest at 7:15 (four contestants, winner gets 8 free pastas). Winter closing times from Dec 3: Sun-Thu 9, Fri-Sat 10. Later: Grinch Dec 9, Santa photos Dec 12 noon-3 and Dec 20 1-4, snow globes Dec 13, gingerbread Dec 19, Polar Express Dec 16, Alchemy x UpTop ugly-sweater tasting Dec 17, Santa Clause Dec 23."
+    },
+    "puckers": {
+      "how": "instagram",
+      "found": 0,
+      "note": "The 404 page returned nothing. Pucker Hour 5-6 weekdays, happy hour Fridays 11-5, Preds and Vols basketball on the screens. Nothing dated for Dec 3-6."
+    },
+    "earls": {
+      "how": "both",
+      "found": 2,
+      "note": "/specials/ and the venue's Nov 30 reel: a rita a day (Thu $10 Patron mango, Fri $9 spicy pineapple, Sat $8 house margaritas, Sun $7 mimosas and Bloody Marys), 11-10; the game-day board exists but there is no Tennessee game this weekend. Gift card bonus ($50 buys a $10 voucher) through Dec 31. Through the site's submission form (Nov 27, forwarded by Andy): Zach, the general manager, says Earl's is enclosing the patio that week for year-round dining with warmth, TVs, music, cocktails and food; it leads the Earl's story. The Nov 19 post had called the patio weatherized for winter."
+    },
+    "ijams": {
+      "how": "both",
+      "found": 9,
+      "note": "Calendar links and /event-details/ pages read in the pane. Fri 12/4: Owl Prowl, Ecosystem Explorers series 6-8 ($10 a child, adults free, built for Cadette scouts, open to all) and the Sofar Sounds Knoxville official launch show, 7-8:30 in the Miller Education Building, doors 6:30, beer for sale, tickets through Sofar (@sofarknox's own Nov 29 post names Sam Hatmaker and Shayla McDaniel among three artists; 'tickets are going quick'). Sat 12/5: Visualize's hot glass and stained glass workshops 11-1 ($50 a 30-minute slot), cyanotype 11-12:30 ($18, 14+). Sun 12/6: the 13th annual Holiday Marketplace 10-3 (free, 60 makers in the Visitor Center and on the plaza, El Sapito, Chef Mo's, Sleepy Dog Coffee and bakers; the park's Nov 23 reel), Winter Fungi ID 10-12 ($15, 14+), Moss Meander at Meads Quarry 2-4 ($15, 16+), Family Owl Prowl 6-8 ($15, 10+, up to 2 miles). GivingTuesday Dec 1 (publish week, not an event). Later: Campfire Crafts ornaments Dec 9, Pickin' on Christmas Dec 12 1-3, holiday card printing Dec 12, sound bath and sauna-yoga Dec 13, paint with an opossum Dec 13."
+    },
+    "ambc": {
+      "how": "web",
+      "found": 2,
+      "note": "Sharp's Ridge mega work party Sat Dec 5 9-12 (North Knoxville, off the beat); the Dirty South Trail Race half marathon and 10K at Meads Quarry Sun Dec 6, 8:30-1, a Knoxville Track Club race (the club's own page was not reachable; runsignup's dirtysouth link 404s). Tour de Lights Dec 12."
+    },
+    "legacy-parks": {
+      "how": "both",
+      "found": 0,
+      "note": "Profile rendered (seen 12) with nothing posted since Nov 16; the site's latest is the Nov 11 murals post."
+    },
+    "sokno-taco": {
+      "how": "web",
+      "found": 0,
+      "note": "Weekly specials unchanged: Thu Singo 7-9 and $13 pitchers, Fri frozen coronaritas, weekend brunch 10-2, Sunday all-day happy hour."
+    },
+    "blank-news": {
+      "how": "web",
+      "found": 0,
+      "note": "Nothing new on South Knoxville."
+    },
+    "inside-of-knoxville": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Site returned 403 to curl again. The Nov 29-Dec 8 planner's editor's picks are downtown (the WIVK Christmas parade Fri Dec 4, Germanfest Sat); the holiday planner is downtown-ish."
+    }
   },
   "leads": [
-    { "date": "2026-12-02", "what": "Firenze's grand opening at Kern's: BOGO pasta all day, Elf at 6:30 with the pasta-eating contest at 7:15", "source": "kerns", "story": "firenze-opens-kerns" },
-    { "date": "2026-12-02", "what": "Survivor watch party at Fly by Night at 8, then Peace Pursuers, Mal Nombre and True Summit, $5", "source": "fly-by-night", "skipped": "Wednesday, publish day, outside the Thu-Sun window" },
-    { "date": "2026-12-03", "what": "Knoxtronica Presents: Deep Dished Chicago House at Fly by Night, 9-midnight, $5", "source": "fly-by-night", "story": "knoxtronica-chicago-house-fly-by-night" },
-    { "date": "2026-12-03", "what": "Earl's $10 Patron mango ritas; Printshop 10% off cases; SoKno Taco Singo 7-9", "source": "earls", "story": "specials-board" },
-    { "date": "2026-12-04", "what": "Dark Market Krampuslauf at Hi-Wire, 5:30-9, free, 30+ vendors, the Krampus Stomp down Sevier Ave", "source": "hi-wire", "story": "dark-market-krampuslauf-hiwire" },
-    { "date": "2026-12-04", "what": "Aero Dream's Eurotrash at The Pink Cactus, 9-1, $10, 18+", "source": "pink-cactus", "story": "eurotrash-pink-cactus" },
-    { "date": "2026-12-04", "what": "Dust & Ember at The 808 with Psychonaut & Innsaei, 9 PM, 18+, $5 advance", "source": "the-808", "story": "dust-and-ember-808" },
-    { "date": "2026-12-04", "what": "Sofar Sounds Knoxville launch show at Ijams Nature Center, 7 PM, doors 6:30", "source": "ijams", "story": "sofar-launch-ijams" },
-    { "date": "2026-12-04", "what": "Owl Prowl: Ecosystem Explorers at Ijams Nature Center, 6-8, $10 a child", "source": "ijams", "skipped": "the children's version of Sunday's owl walk; one owl story a week, and Friday is a 95 percent chance of thunderstorms (one sentence in the Sunday story)" },
-    { "date": "2026-12-04", "what": "Printshop $12 flights noon-9; SouthSide open for lunch at 11", "source": "printshop", "story": "specials-board" },
-    { "date": "2026-12-05", "what": "Kern's Holiday Market, day one, 11-6, with Muse's ornament decorating", "source": "kerns", "story": "kerns-holiday-market" },
-    { "date": "2026-12-05", "what": "The Resistance - Rise of the Shadowcell Tour at The 808, doors 7, 18+, $25 early bird", "source": "the-808", "skipped": "the venue's calendar and TicketWeb give a title, a price, an age limit and a poster, and nothing about who performs or what the show is; no post from the venue or an act" },
-    { "date": "2026-12-05", "what": "Hot glass, stained glass and cyanotype workshops at Ijams Nature Center, 11 AM", "source": "ijams", "skipped": "paid craft classes; the park's cap this week goes to the launch show, the marketplace and the owl prowl" },
-    { "date": "2026-12-05", "what": "Printshop $1 off pints around 'the Vols kickoff' 7-10", "source": "printshop", "skipped": "a template line; Tennessee has no game on Dec 5" },
-    { "date": "2026-12-05", "what": "AMBC mega work party at Sharp's Ridge 9-12", "source": "ambc", "skipped": "Sharp's Ridge is North Knoxville, off the beat" },
-    { "date": "2026-12-06", "what": "Ijams Nature Center's 13th annual Holiday Marketplace, 10-3, 60 makers", "source": "ijams", "story": "holiday-marketplace-ijams" },
-    { "date": "2026-12-06", "what": "Family Owl Prowl at Ijams Nature Center, 6-8, $15, 10+", "source": "ijams", "story": "family-owl-prowl-ijams" },
-    { "date": "2026-12-06", "what": "Winter Fungi ID at Ijams Nature Center 10-12, Moss Meander at Meads Quarry 2-4", "source": "ijams", "skipped": "standing naturalist classes; last week ran a fungi walk, and the park is at three stories" },
-    { "date": "2026-12-06", "what": "Santa Paws at Hi-Wire, 2-5, pet photos with Santa, Humane Society adoptables", "source": "hi-wire", "story": "santa-paws-hiwire" },
-    { "date": "2026-12-06", "what": "The Great Outdoor Market at Old Sevier Market, 11-5", "source": "old-sevier-market", "story": "great-outdoor-market-old-sevier" },
-    { "date": "2026-12-06", "what": "Kern's Holiday Market day two with free Santa photos 2-5", "source": "kerns", "story": "kerns-holiday-market" },
-    { "date": "2026-12-06", "what": "Dirty South Trail Race half marathon and 10K at Meads Quarry, 8:30-1 (Knoxville Track Club)", "source": "ambc", "skipped": "a registered race listed by a third party; the club's own page and the runsignup link could not be reached" },
-    { "date": "2026-12-06", "what": "SouthSide Dia de brunch 11-3; Earl's $7 mimosas and Bloody Marys; Hi-Wire Sunday mimosas; Pink Cactus trivia 6:30", "source": "southside-garage", "story": "specials-board" }
+    {
+      "date": "2026-12-03",
+      "what": "Earl's patio enclosed for year-round dining (Zach, GM, via the submission form Nov 27)",
+      "source": "earls",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-02",
+      "what": "Firenze's grand opening at Kern's: BOGO pasta all day, Elf at 6:30 with the pasta-eating contest at 7:15",
+      "source": "kerns",
+      "story": "firenze-opens-kerns"
+    },
+    {
+      "date": "2026-12-02",
+      "what": "Survivor watch party at Fly by Night at 8, then Peace Pursuers, Mal Nombre and True Summit, $5",
+      "source": "fly-by-night",
+      "skipped": "Wednesday, publish day, outside the Thu-Sun window"
+    },
+    {
+      "date": "2026-12-03",
+      "what": "Knoxtronica Presents: Deep Dished Chicago House at Fly by Night, 9-midnight, $5",
+      "source": "fly-by-night",
+      "story": "knoxtronica-chicago-house-fly-by-night"
+    },
+    {
+      "date": "2026-12-03",
+      "what": "Earl's $10 Patron mango ritas; Printshop 10% off cases; SoKno Taco Singo 7-9",
+      "source": "earls",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Dark Market Krampuslauf at Hi-Wire, 5:30-9, free, 30+ vendors, the Krampus Stomp down Sevier Ave",
+      "source": "hi-wire",
+      "story": "dark-market-krampuslauf-hiwire"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Aero Dream's Eurotrash at The Pink Cactus, 9-1, $10, 18+",
+      "source": "pink-cactus",
+      "story": "eurotrash-pink-cactus"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Dust & Ember at The 808 with Psychonaut & Innsaei, 9 PM, 18+, $5 advance",
+      "source": "the-808",
+      "story": "dust-and-ember-808"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Sofar Sounds Knoxville launch show at Ijams Nature Center, 7 PM, doors 6:30",
+      "source": "ijams",
+      "story": "sofar-launch-ijams"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Owl Prowl: Ecosystem Explorers at Ijams Nature Center, 6-8, $10 a child",
+      "source": "ijams",
+      "skipped": "the children's version of Sunday's owl walk; one owl story a week, and Friday is a 95 percent chance of thunderstorms (one sentence in the Sunday story)"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Printshop $12 flights noon-9; SouthSide open for lunch at 11",
+      "source": "printshop",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-05",
+      "what": "Kern's Holiday Market, day one, 11-6, with Muse's ornament decorating",
+      "source": "kerns",
+      "story": "kerns-holiday-market"
+    },
+    {
+      "date": "2026-12-05",
+      "what": "The Resistance - Rise of the Shadowcell Tour at The 808, doors 7, 18+, $25 early bird",
+      "source": "the-808",
+      "skipped": "the venue's calendar and TicketWeb give a title, a price, an age limit and a poster, and nothing about who performs or what the show is; no post from the venue or an act"
+    },
+    {
+      "date": "2026-12-05",
+      "what": "Hot glass, stained glass and cyanotype workshops at Ijams Nature Center, 11 AM",
+      "source": "ijams",
+      "skipped": "paid craft classes; the park's cap this week goes to the launch show, the marketplace and the owl prowl"
+    },
+    {
+      "date": "2026-12-05",
+      "what": "Printshop $1 off pints around 'the Vols kickoff' 7-10",
+      "source": "printshop",
+      "skipped": "a template line; Tennessee has no game on Dec 5"
+    },
+    {
+      "date": "2026-12-05",
+      "what": "AMBC mega work party at Sharp's Ridge 9-12",
+      "source": "ambc",
+      "skipped": "Sharp's Ridge is North Knoxville, off the beat"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "Ijams Nature Center's 13th annual Holiday Marketplace, 10-3, 60 makers",
+      "source": "ijams",
+      "story": "holiday-marketplace-ijams"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "Family Owl Prowl at Ijams Nature Center, 6-8, $15, 10+",
+      "source": "ijams",
+      "story": "family-owl-prowl-ijams"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "Winter Fungi ID at Ijams Nature Center 10-12, Moss Meander at Meads Quarry 2-4",
+      "source": "ijams",
+      "skipped": "standing naturalist classes; last week ran a fungi walk, and the park is at three stories"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "Santa Paws at Hi-Wire, 2-5, pet photos with Santa, Humane Society adoptables",
+      "source": "hi-wire",
+      "story": "santa-paws-hiwire"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "The Great Outdoor Market at Old Sevier Market, 11-5",
+      "source": "old-sevier-market",
+      "story": "great-outdoor-market-old-sevier"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "Kern's Holiday Market day two with free Santa photos 2-5",
+      "source": "kerns",
+      "story": "kerns-holiday-market"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "Dirty South Trail Race half marathon and 10K at Meads Quarry, 8:30-1 (Knoxville Track Club)",
+      "source": "ambc",
+      "skipped": "a registered race listed by a third party; the club's own page and the runsignup link could not be reached"
+    },
+    {
+      "date": "2026-12-06",
+      "what": "SouthSide Dia de brunch 11-3; Earl's $7 mimosas and Bloody Marys; Hi-Wire Sunday mimosas; Pink Cactus trivia 6:30",
+      "source": "southside-garage",
+      "story": "specials-board"
+    }
   ]
 }
