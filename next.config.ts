@@ -6,7 +6,8 @@ const nextConfig: NextConfig = {
   // The 808 parking map became the Dirty South parking map on 2026-12-01; old links follow it.
   async redirects() {
     return [
-      { source: "/assets/diagrams/the-808-parking.svg", destination: "/assets/diagrams/dirty-south-parking.svg", permanent: true },
+      { source: "/assets/diagrams/the-808-parking.svg", destination: "/assets/diagrams/dirty-south-parking-v2.svg", permanent: false },
+      { source: "/assets/diagrams/dirty-south-parking.svg", destination: "/assets/diagrams/dirty-south-parking-v2.svg", permanent: false },
     ];
   },
 };

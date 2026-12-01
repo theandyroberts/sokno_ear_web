@@ -36,7 +36,7 @@ export default function ParkingPage() {
         <ZoomableImage
           src={PARKING_MAP}
           title="Dirty South parking map"
-          alt="Dirty South parking map: lots and street parking around Sevier Avenue in Old Sevier and the South Waterfront, with the two places not to park"
+          alt="Dirty South parking map: lots and street parking around Sevier Avenue in Old Sevier and the South Waterfront, the two places not to park, and stars for Earl's, HoneyBee Coffee, The 808, Hi-Wire Brewing, Redbud Kitchen, Fly by Night, Old Sevier Market, Southside Garage, South Coast Pizza, Angry Dumplings, Sevier Ave Burger, Alliance Brewing, The Pink Cactus and Trailhead Beer Market"
         />
       </div>
 

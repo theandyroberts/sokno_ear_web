@@ -370,7 +370,7 @@
           "label": "Parking",
           "value": "See the parking map: the lots, the street spots and the two places not to park",
           "href": "#the-808-parking-map",
-          "zoom": "/assets/diagrams/dirty-south-parking.svg"
+          "zoom": "/assets/diagrams/dirty-south-parking-v2.svg"
         }
       ],
       "body": [
@@ -457,7 +457,7 @@
           "label": "Parking",
           "value": "See the parking map: the lots, the street spots and the two places not to park",
           "href": "#the-808-parking-map",
-          "zoom": "/assets/diagrams/dirty-south-parking.svg"
+          "zoom": "/assets/diagrams/dirty-south-parking-v2.svg"
         }
       ],
       "body": [
@@ -512,7 +512,7 @@
         "Sat"
       ],
       "layout": "imageTop",
-      "image": "/assets/diagrams/dirty-south-parking.svg",
+      "image": "/assets/diagrams/dirty-south-parking-v2.svg",
       "imageCaption": "Tap or click the map to open it full screen and zoom. Green curb marks are street parking; P is a lot; $ is a paid lot; X is no parking.",
       "title": "The 808 posts a parking map: lots and street parking around Sevier Avenue, and the two places not to park",
       "deck": "Two shows this weekend and a two-week-old venue with no lot of its own. The venue's own map, redrawn here, settles where the car goes, and names the two places it does not.",

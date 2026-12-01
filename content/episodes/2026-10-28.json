@@ -466,7 +466,7 @@
         {
           "label": "Parking",
           "value": "The venue's map of the lots and street spaces around the block",
-          "zoom": "/assets/diagrams/dirty-south-parking.svg"
+          "zoom": "/assets/diagrams/dirty-south-parking-v2.svg"
         }
       ],
       "body": [
