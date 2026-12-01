@@ -74,7 +74,7 @@ any dated repeat that rides and what it reads; the specials board still held. *C
 the first live week reads as designed.
 
 ### 3. Text alerts are off
-**Opened:** 2026-11-14 · **Age: 16 days** (as of 2026-11-30) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire)
+**Opened:** 2026-11-14 · **Age: 17 days** (as of 2026-12-01) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire); named again in the SEO alert email 2026-12-01
 
 `scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env`
 has `AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO`, so no alert has ever gone out as a
@@ -82,6 +82,15 @@ text. Email works (test landed 2026-11-14), and `PushNotification` reaches the p
 while Remote Control is on. Nothing in the pipeline is blocked by it; it means a permanent
 post failure reaches Andy by email and push only. *To close:* an AgentPhone API key and
 Andy's mobile number in that `.env`; then send a test with `node --env-file=.env scripts/notify.mjs`.
+
+### 4. Search Console is signed out — the SEO check could not read it
+**Opened:** 2026-12-01 · **Age: 0 days** · **Andy's hands** (a password) · alerting — email sent 2026-12-01 (SMS skipped, push not delivered)
+
+On 2026-12-01 the property URL (`authuser=andy%40note15.com`) landed on Google's "Verify it's
+you" page in both browsers: Andy's Chrome (andy@note15.com) and the Claude browser pane
+(andy@sparkpoint.studio). Claude does not enter passwords, so page indexing and performance went
+unread; last good read 2026-11-15. The site-side half was clean (281/281). *To close:* sign in
+once as andy@note15.com in the Claude browser pane, then the next check reads it in full.
 
 ---
 
