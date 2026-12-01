@@ -555,66 +555,32 @@ text {font-family:Arial,Helvetica,"DejaVu Sans",sans-serif; fill:#18352F;}
         <text x="458" y="190" font-size="8.4" font-weight="normal" style="fill:#5F6B63;stroke:none;" class="map-label" transform="rotate(-26 458 190)">Resident-permit restrictions</text>
       </g>
       <g id="parking-locations" inkscape:groupmode="layer" inkscape:label="05 Lot symbols and short labels">
-        <g transform="translate(76,418)">
-          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
-          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
-        </g>
-        <g transform="translate(139,397)">
-          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
-          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
-        </g>
         <polyline points="114,326 114,346 92,389 76,418" fill="none" stroke="#247247" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="76" cy="418" r="1.7" fill="#247247"/>
         <polyline points="121,346 139,368 139,397" fill="none" stroke="#247247" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="139" cy="397" r="1.7" fill="#247247"/>
         <text x="114" y="303" font-size="13" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" text-anchor="middle" class="map-label" aria-hidden="true">Sevier Ave west</text>
         <text x="114" y="303" font-size="13" font-weight="700" style="fill:#247247;stroke:none;" text-anchor="middle" class="map-label">Sevier Ave west</text>
         <text x="114" y="319" font-size="10.5" font-weight="500" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" text-anchor="middle" class="map-label" aria-hidden="true">2 lots</text>
         <text x="114" y="319" font-size="10.5" font-weight="500" style="fill:#247247;stroke:none;" text-anchor="middle" class="map-label">2 lots</text>
-        <g transform="translate(258,419)">
-          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
-          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
-        </g>
         <polyline points="213,459 237,449 258,419" fill="none" stroke="#247247" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="258" cy="419" r="1.7" fill="#247247"/>
         <text x="198" y="477" font-size="13" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" text-anchor="middle" class="map-label" aria-hidden="true">Honeybee</text>
         <text x="198" y="477" font-size="13" font-weight="700" style="fill:#247247;stroke:none;" text-anchor="middle" class="map-label">Honeybee</text>
         <text x="198" y="493" font-size="10.5" font-weight="500" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" text-anchor="middle" class="map-label" aria-hidden="true">FREE • rear lot</text>
         <text x="198" y="493" font-size="10.5" font-weight="500" style="fill:#247247;stroke:none;" text-anchor="middle" class="map-label">FREE • rear lot</text>
-        <g transform="translate(352,290)">
-          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
-          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
-        </g>
         <polyline points="286,251 319,251 352,290" fill="none" stroke="#247247" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="352" cy="290" r="1.7" fill="#247247"/>
         <text x="237" y="230" font-size="12.5" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" text-anchor="middle" class="map-label" aria-hidden="true">Sevier + Davenport</text>
         <text x="237" y="230" font-size="12.5" font-weight="700" style="fill:#247247;stroke:none;" text-anchor="middle" class="map-label">Sevier + Davenport</text>
         <text x="237" y="246" font-size="10.5" font-weight="500" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" text-anchor="middle" class="map-label" aria-hidden="true">Lot</text>
         <text x="237" y="246" font-size="10.5" font-weight="500" style="fill:#247247;stroke:none;" text-anchor="middle" class="map-label">Lot</text>
-        <g transform="translate(398,365)">
-          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
-          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">$</text>
-        </g>
         <polyline points="471,405 443,405 398,365" fill="none" stroke="#247247" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="398" cy="365" r="1.7" fill="#247247"/>
         <text x="481" y="401" font-size="12.3" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" class="map-label" aria-hidden="true">Johnson Architecture</text>
         <text x="481" y="401" font-size="12.3" font-weight="700" style="fill:#247247;stroke:none;" class="map-label">Johnson Architecture</text>
         <text x="481" y="418" font-size="10.5" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" class="map-label" aria-hidden="true">PAID</text>
         <text x="481" y="418" font-size="10.5" font-weight="700" style="fill:#247247;stroke:none;" class="map-label">PAID</text>
-        <g transform="translate(714,20)">
-          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
-          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
-        </g>
         <polyline points="771,25 744,25 714,20" fill="none" stroke="#247247" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="714" cy="20" r="1.7" fill="#247247"/>
         <text x="777" y="25" font-size="12.5" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" class="map-label" aria-hidden="true">Suttree Landing</text>
         <text x="777" y="25" font-size="12.5" font-weight="700" style="fill:#247247;stroke:none;" class="map-label">Suttree Landing</text>
         <text x="777" y="41" font-size="10.5" font-weight="500" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" class="map-label" aria-hidden="true">City lot</text>
         <text x="777" y="41" font-size="10.5" font-weight="500" style="fill:#247247;stroke:none;" class="map-label">City lot</text>
-        <g transform="translate(1003,50)">
-          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
-          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
-        </g>
         <polyline points="1003,61 1036,85" fill="none" stroke="#247247" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="1036" cy="85" r="1.7" fill="#247247"/>
         <text x="970" y="22" font-size="12" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" text-anchor="middle" class="map-label" aria-hidden="true">James White Pkwy</text>
@@ -631,6 +597,34 @@ text {font-family:Arial,Helvetica,"DejaVu Sans",sans-serif; fill:#18352F;}
         <text x="962" y="179" font-size="9.5" font-weight="500" style="fill:#B2482D;stroke:none;" class="map-label">South-side apts.</text>
         <text x="889.5" y="98" text-anchor="start" font-size="9" font-weight="700" style="fill:none;stroke:#F7F3E8;stroke-width:3.4;stroke-linejoin:round;" class="map-label" aria-hidden="true">Trailhead Beer Market</text>
         <text x="889.5" y="98" text-anchor="start" font-size="9" font-weight="700" style="fill:#18352F;stroke:none;" class="map-label">Trailhead Beer Market</text>
+        <g transform="translate(76,418)">
+          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
+          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
+        </g>
+        <g transform="translate(139,397)">
+          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
+          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
+        </g>
+        <g transform="translate(258,419)">
+          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
+          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
+        </g>
+        <g transform="translate(352,290)">
+          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
+          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
+        </g>
+        <g transform="translate(398,365)">
+          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
+          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">$</text>
+        </g>
+        <g transform="translate(714,20)">
+          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
+          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
+        </g>
+        <g transform="translate(1003,50)">
+          <circle cx="0" cy="0" r="11" fill="#247247" stroke="#FFFDF8" stroke-width="2"/>
+          <text x="0" y="4.29" text-anchor="middle" font-size="14.96" font-weight="700" style="fill:white;stroke:none;">P</text>
+        </g>
       </g>
       <g id="venue-stars" inkscape:groupmode="layer" inkscape:label="05b Venues">
         <polygon points="346.30,109.90 347.65,113.44 351.44,113.63 348.49,116.01 349.47,119.67 346.30,117.60 343.13,119.67 344.11,116.01 341.16,113.63 344.95,113.44" fill="#18352F" stroke="#FFFDF8" stroke-width="1.1" stroke-linejoin="round"/><text x="354" y="118.5" font-size="9" font-weight="700" text-anchor="start" class="map-label" style="fill:none;stroke:#F7F3E8;stroke-width:3;stroke-linejoin:round;" aria-hidden="true">Earl's</text><text x="354" y="118.5" font-size="9" font-weight="700" text-anchor="start" class="map-label" style="fill:#18352F;stroke:none;">Earl's</text>
