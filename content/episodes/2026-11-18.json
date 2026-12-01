@@ -221,7 +221,7 @@
         {
           "label": "Parking",
           "value": "The venue's map of the lots and street spaces around the block",
-          "zoom": "/assets/diagrams/the-808-parking.svg"
+          "zoom": "/assets/diagrams/dirty-south-parking.svg"
         }
       ],
       "body": [
@@ -440,7 +440,7 @@
         {
           "label": "Parking",
           "value": "The venue's map of the lots and street spaces around the block",
-          "zoom": "/assets/diagrams/the-808-parking.svg"
+          "zoom": "/assets/diagrams/dirty-south-parking.svg"
         }
       ],
       "body": [
@@ -690,7 +690,7 @@
         {
           "label": "Parking",
           "value": "The venue's map of the lots and street spaces around the block",
-          "zoom": "/assets/diagrams/the-808-parking.svg"
+          "zoom": "/assets/diagrams/dirty-south-parking.svg"
         }
       ],
       "body": [

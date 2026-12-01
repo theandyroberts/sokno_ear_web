@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { EventRow } from "@/components/EventRow";
 import { PastSection } from "@/components/PastSection";
 import { getSearchIndex } from "@/lib/search-index";
+import { placeOnParkingMap, PARKING_PAGE } from "@/lib/parking";
 import { groupVenueEvents, PLACE_NOTES, type SearchIndex, type ArticleEntry } from "@/lib/search";
 
 // One page per location pill (Old Sevier, Kern's, Ijams Nature Center …): the
@@ -71,6 +72,12 @@ export default async function PlacePage({ params }: { params: Promise<{ key: str
         )}
         <p style={{ ...kicker, letterSpacing: "var(--tracking-label-tight)", margin: "8px 0 0" }}>
           {articles.length} {articles.length === 1 ? "story" : "stories"} across {episodes} {episodes === 1 ? "episode" : "episodes"}
+          {placeOnParkingMap(key) && (
+            <>
+              {" · "}
+              <Link href={PARKING_PAGE} style={{ color: "var(--rust)" }}>Where to park</Link>
+            </>
+          )}
         </p>
       </header>
 

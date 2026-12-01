@@ -48,7 +48,8 @@ export function PartyMapCard() {
         <img src={MAP_SRC} alt={MAP_ALT} loading="lazy" style={{ display: "block", width: "100%", height: "auto", borderBottom: "var(--border-hair) solid var(--paper-edge)" }} />
       </button>
       <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", lineHeight: 1.5, color: "var(--ink-black)", margin: 0, padding: "10px 16px 12px" }}>
-        Click to see the original map of Knoxville&rsquo;s Dirty South that was recently unearthed for the public to see.
+        Click to see the original map of Knoxville&rsquo;s Dirty South that was recently unearthed for the public to see.{" "}
+        <a href="/parking" style={{ color: "var(--rust)" }}>Driving? See the Dirty South parking map.</a>
       </p>
 
       {/* Portaled to <body>: the sidebar holding this card is position:sticky, which

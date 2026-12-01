@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: BASE, lastModified: episodes[0]?.date, changeFrequency: "weekly", priority: 1 },
     { url: `${BASE}/dirtysouthparty`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${BASE}/parking`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE}/archive`, changeFrequency: "weekly", priority: 0.5 },
     { url: `${BASE}/about`, changeFrequency: "yearly", priority: 0.4 },
     ...loadAlerts().map((a) => ({ url: `${BASE}/alerts/${a.slug}`, lastModified: a.from, changeFrequency: "daily" as const, priority: 0.7 })),

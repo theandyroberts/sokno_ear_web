@@ -903,6 +903,16 @@ export function DirtySouth({
 
         <div style={{ borderTop: `3px solid ${INK}`, marginTop: 20, paddingTop: 22, textAlign: "center" }}>
           <Link
+            href="/parking"
+            className={fontClass}
+            style={{ color: INK, textDecoration: "none", fontSize: "1.15rem", textTransform: "uppercase" }}
+          >
+            Driving? ★ The Dirty South parking map →
+          </Link>
+        </div>
+
+        <div style={{ borderTop: `3px solid ${INK}`, marginTop: 20, paddingTop: 22, textAlign: "center" }}>
+          <Link
             href="/"
             className={fontClass}
             style={{ color: INK, textDecoration: "none", fontSize: "1.15rem", textTransform: "uppercase" }}

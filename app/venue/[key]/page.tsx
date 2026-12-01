@@ -5,6 +5,7 @@ import { EventRow } from "@/components/EventRow";
 import { PastSection } from "@/components/PastSection";
 import { getSearchIndex } from "@/lib/search-index";
 import { groupVenueEvents, type SearchIndex } from "@/lib/search";
+import { onParkingMap, PARKING_PAGE } from "@/lib/parking";
 
 // One page per venue: every event the Ear has covered there, the ones still to come
 // first and the ones that have been after the filigree, folded behind a fade.
@@ -64,6 +65,12 @@ export default async function VenuePage({ params }: { params: Promise<{ key: str
               <a href={venue.site} target="_blank" rel="noopener noreferrer" style={{ color: "var(--rust)" }}>
                 {venue.site.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
               </a>
+            </>
+          )}
+          {onParkingMap(key) && (
+            <>
+              {" · "}
+              <Link href={PARKING_PAGE} style={{ color: "var(--rust)" }}>Where to park</Link>
             </>
           )}
         </p>

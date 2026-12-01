@@ -9,11 +9,11 @@ describe("ZoomableImage", () => {
 
   it("shows the image with an expand hint and opens a dialog on click", () => {
     const trackFn = vi.fn(); (window as any).umami = { track: trackFn };
-    render(<ZoomableImage src="/assets/diagrams/the-808-parking.svg" title="Where to park" />);
+    render(<ZoomableImage src="/assets/diagrams/dirty-south-parking.svg" title="Where to park" />);
     expect(screen.queryByRole("dialog")).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: /expand/i }));
     expect(screen.getByRole("dialog", { name: "Where to park" })).toBeInTheDocument();
-    expect(trackFn).toHaveBeenCalledWith("image-expand", { src: "/assets/diagrams/the-808-parking.svg" });
+    expect(trackFn).toHaveBeenCalledWith("image-expand", { src: "/assets/diagrams/dirty-south-parking.svg" });
   });
 
   it("closes on Escape and on the close button", () => {
@@ -50,7 +50,7 @@ describe("ZoomableImage", () => {
 // A facts-row control: the same viewer behind a text link, no thumbnail (Andy, 2026-10-14).
 describe("ZoomableImage as a link", () => {
   it("renders the link words and opens the viewer on click", () => {
-    render(<ZoomableImage src="/assets/diagrams/the-808-parking.svg" link="open the map" title="Parking" />);
+    render(<ZoomableImage src="/assets/diagrams/dirty-south-parking.svg" link="open the map" title="Parking" />);
     expect(document.querySelector("img")).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: /expand parking/i }));
     expect(screen.getByRole("dialog", { name: "Parking" })).toBeInTheDocument();
