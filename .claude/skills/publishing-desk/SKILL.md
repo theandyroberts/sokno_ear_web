@@ -58,7 +58,7 @@ of every publish. Never mark these; if one is empty, the work isn't done or didn
 | Box | Ticks when |
 | --- | --- |
 | `draft` | `content/drafts/<slug>.json` or `content/episodes/<slug>.json` exists on the VPS |
-| `audio` | `public/audio/<slug>.mp3` is deployed |
+| `audio` | the file the episode's `audio.src` names is deployed (else `public/audio/<slug>.mp3`) |
 | `party-plan` | `content/nightlife.json` `weekend` equals the episode's `shortDate` |
 | `site-live` | the episode is in `content/episodes/` |
 | `party-live` | published, and the party plan matches |

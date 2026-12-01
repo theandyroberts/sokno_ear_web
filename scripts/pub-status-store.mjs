@@ -58,7 +58,8 @@ export function gatherFacts(root, week, now = Date.now()) {
   return {
     week, now, episode, draft,
     expectedNumber: lastEp?.number && weeksOn > 0 ? lastEp.number + weeksOn : null,
-    hasAudio: Boolean(slug && fs.existsSync(path.join(root, "public", "audio", `${slug}.mp3`))),
+    // The file the episode points at (a re-rendered briefing gets a new name, e.g. -v3), else <slug>.mp3.
+    hasAudio: Boolean(slug && fs.existsSync(path.join(root, "public", ((episode ?? draft)?.audio?.src ?? `/audio/${slug}.mp3`).replace(/^\//, "")))),
     igAssets: slug ? list(path.join(root, "public", "assets", "ig", slug), /\.jpe?g$/).length : 0,
     queue: slug ? readJson(path.join(root, "content", "ig-queue", `${slug}.json`)) : null,
     nightlife: readJson(path.join(root, "content", "nightlife.json")),
