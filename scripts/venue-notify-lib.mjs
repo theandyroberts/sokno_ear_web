@@ -41,6 +41,10 @@ export function resolveVenues(episode, contacts) {
   const stories = [episode.feature ? { ...episode.feature, __isFeature: true } : null, ...(episode.stories ?? [])].filter(Boolean);
   const venues = new Map();
   const unresolved = [];
+  // Instagram tags with no contact behind them (Andy, 2026-12-04: Firenze opened at
+  // Kern's, was tagged, and got no first-contact note because the story filed under
+  // Kern's alone). Listed so a new business can be added to contacts.json.
+  const taggedUnknown = [];
   const add = (key, story) => {
     if (!venues.has(key)) venues.set(key, { key, stories: [] });
     const v = venues.get(key);
@@ -55,6 +59,7 @@ export function resolveVenues(episode, contacts) {
       else {
         const byHandle = Object.entries(contacts).find(([, c]) => String(c.instagram ?? "").replace(/^@/, "").toLowerCase() === k);
         if (byHandle) keys.add(byHandle[0]);
+        else taggedUnknown.push({ id: s.id, tag: k });
       }
     }
     const where = (s.facts ?? []).filter((f) => /^(where|venue)$/i.test(f.label ?? "")).map((f) => f.value).join(" · ");
@@ -72,7 +77,7 @@ export function resolveVenues(episode, contacts) {
   const shared = new Map();
   for (const v of venues.values()) for (const s of v.stories) shared.set(s.id, (shared.get(s.id) ?? 0) + 1);
   for (const v of venues.values()) v.stories.sort((a, b) => shared.get(a.id) - shared.get(b.id));
-  return { venues, unresolved };
+  return { venues, unresolved, taggedUnknown };
 }
 
 const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];

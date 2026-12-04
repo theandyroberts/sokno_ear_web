@@ -43,7 +43,7 @@ fs.mkdirSync(path.join(outDir, episode.slug), { recursive: true });
 const logPath = path.join(outDir, `${episode.slug}.json`);
 const sentLog = fs.existsSync(logPath) ? JSON.parse(fs.readFileSync(logPath, "utf8")) : {};
 
-const { venues, unresolved } = resolveVenues(episode, contacts);
+const { venues, unresolved, taggedUnknown } = resolveVenues(episode, contacts);
 // A note only earns its keep before the event, so past stories drop out, and a
 // venue whose whole week is behind it gets nothing this time.
 const past = [];
@@ -57,6 +57,7 @@ console.log(`venue-notify · ${episode.slug} (No. ${episode.number}) · mode=${m
 console.log(`  ${venues.size} venue(s) referenced · ${plan.filter((p) => p.action === "send").length} to send · ${plan.filter((p) => p.action === "draft").length} first-contact draft(s) · ${plan.filter((p) => p.action === "no-email").length} with no email · ${plan.filter((p) => p.action === "done").length} already sent`);
 if (past.length) console.log(`  ⌛ skipped, every event already past: ${past.join(", ")}`);
 for (const u of unresolved) console.log(`  ? ${u.id}: "${u.where}" matched no contact — add a match string or a new entry in content/contacts.json`);
+for (const t of taggedUnknown) console.log(`  + ${t.id}: tagged ${t.tag}, not in content/contacts.json — if it is a business with its own counter or room, add it so it gets a first-contact note`);
 
 let resend = null;
 if (mode !== "plan") {

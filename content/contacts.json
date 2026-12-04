@@ -713,6 +713,23 @@
       "introduced": "2026-11-10",
       "source": "the No. 21 First Friday story (sokno-sourdough-first-friday), 2026-11-06",
       "notes": "Bakery on Sevier Ave. soknosourdough.com rendered empty on 2026-11-02, so no email is on file; the route is an Instagram DM. First Ear post Nov 6 (First Friday with Peter Riesing and Paradise Chocolate) read 170 with three shares and 13 profile visits before anyone had said hello. Added 2026-11-09 by the Instagram review; Andy sent the first DM on 2026-11-10 (move `sourdough-hello`, marked Done); it asked for their social person's email, so an answer goes in `email`/`to`. Until then the weekly note is a DM draft. Email from Andy 2026-11-16 (he typed 'stehpanie@'; the bakery's own site prints stephanie@soknosourdough.com, which is what is on file). Weekly notes go by email from No. 23 on."
+    },
+    "pasta-firenze": {
+      "name": "Firenze",
+      "match": [
+        "Firenze"
+      ],
+      "instagram": "@pasta_firenze",
+      "website": null,
+      "contactPage": "https://www.instagram.com/pasta_firenze/",
+      "email": null,
+      "to": null,
+      "phone": null,
+      "people": [],
+      "salutation": "Hiya Firenze team,",
+      "introduced": null,
+      "source": "https://www.instagram.com/pasta_firenze/",
+      "notes": "Fresh-pasta counter, Suite 127 inside Kern's Food Hall (2201 Kern's Rising Way); grand opening Wed Dec 2, 2026 (No. 25). It was only in ig-handles.json (as an act), so No. 25 filed the story under Kern's and no first-contact note was made. No email found on 2026-12-04 (Instagram bio, web search; only an ezCater catering listing). Route: Instagram DM until an address turns up. Added 2026-12-04."
     }
   }
 }
