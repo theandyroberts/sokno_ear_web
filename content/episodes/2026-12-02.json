@@ -703,7 +703,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Come hungry, the park says: El Sapito's truck, Chef Mo's Cafe, Sleepy Dog Coffee and local bakers are on site through the day. Admission is free. The plaza is outdoors, and Sunday is cool with a chance of showers, so the park's own advice is to bundle up. The owl walk that evening (below) starts at 6, for anyone making a day of it."
+          "text": "Come hungry, the park says: El Sapito's truck, Chef Mo's Cafe, Sleepy Dog Coffee and local bakers are on site through the day. Admission is free. The plaza is outdoors, and Sunday is cool with a chance of showers, so the park's own advice is to bundle up."
         }
       ],
       "sources": [
@@ -887,73 +887,31 @@
         "Sun"
       ],
       "layout": "imageLeft",
-      "title": "Family Owl Prowl: meet the resident owls, then walk the dark trails at Ijams Nature Center calling for barred, screech and great horned owls on Sunday night",
-      "deck": "Practice your hoot.",
+      "title": "Canceled: December 6 Family Owl Prowl at Ijams Nature Center",
+      "deck": "Ijams canceled the Sunday evening walk. Please don’t head to the park for it.",
       "facts": [
         {
-          "label": "When",
+          "label": "Originally scheduled",
           "value": "Sun Dec 6 · 6–8 PM"
         },
         {
-          "label": "Where",
-          "value": "Ijams Nature Center · 2915 Island Home Ave · meet at the Visitor Center"
-        },
-        {
-          "label": "Cost",
-          "value": "$15 plus a 38-cent fee · ages 10 and up · parking free with the course · waiver at ijams.org/waiver"
-        },
-        {
-          "label": "The walk",
-          "value": "Up to two miles over roots, rocks and gravel, with stops"
-        },
-        {
-          "label": "Weather",
-          "value": "Showers likely overnight Sunday, 48 · dress for wet and dark"
+          "label": "Status",
+          "value": "Canceled by Ijams Nature Center",
+          "href": "https://www.ijams.org/event-details/canceled-family-owl-prowl-2026-12-06-18-00"
         }
       ],
       "body": [
         {
           "type": "paragraph",
-          "text": "The park's owl walks start inside, with the owls that live there. A naturalist introduces the resident owl ambassadors and the adaptations that let an owl rule the night, then the group goes out on the trails after dark to listen and call for the three species that nest at Ijams Nature Center: barred, eastern screech and great horned. Participants practice the calls themselves and, in the park's words, put their own senses to the ultimate nocturnal test. Sunday's walk is the family version, ages ten and up, fifteen dollars, up to two miles over uneven ground with plenty of stops."
-        },
-        {
-          "type": "paragraph",
-          "text": "Register on the park's page and sign the waiver once for the year. There is a children's version on Friday evening at the same hour, ten dollars a child with adults free, built around the Cadette scout night-owl badge, but Friday is a 95 percent chance of thunderstorms and Sunday's forecast is only showers likely after dark. Sunday also runs again on Dec 13 and 20."
+          "text": "Correction: An earlier version of this story listed the December 6 Family Owl Prowl as scheduled. Ijams Nature Center has canceled that session."
         }
       ],
       "sources": [
         {
-          "label": "Ijams Nature Center — Family Owl Prowl, Dec 6",
-          "url": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-06-18-00"
-        },
-        {
-          "label": "Ijams Nature Center — Owl Prowl: Ecosystem Explorers, Dec 4",
-          "url": "https://www.ijams.org/event-details/owl-prowl-ecosystem-explorers-series"
+          "label": "Ijams Nature Center’s cancellation notice",
+          "url": "https://www.ijams.org/event-details/canceled-family-owl-prowl-2026-12-06-18-00"
         }
       ],
-      "ticket": {
-        "href": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-06-18-00",
-        "image": "/assets/spots/ijams-nature-center-tickets.svg",
-        "alt": "Register at Ijams Nature Center"
-      },
-      "event": {
-        "startDate": "2026-12-06T18:00:00-05:00",
-        "endDate": "2026-12-06T20:00:00-05:00",
-        "locationName": "Ijams Nature Center",
-        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
-      },
-      "social": {
-        "igTags": [
-          "ijams"
-        ],
-        "igAct": {
-          "none": "a naturalist-led walk; the leader is unnamed on the park's page"
-        },
-        "igBanner": [
-          "Family Owl Prowl at Ijams Nature Center",
-          "Sunday, six to eight, $15"
-        ]
-      },
       "image": "/assets/spots/no25_barred_owl_glove.jpg"
     },
     {
@@ -1171,8 +1129,8 @@
       {
         "month": "DEC",
         "day": "6",
-        "title": "Family Owl Prowl at Ijams Nature Center",
-        "meta": "6 – 8 PM · $15 · ages 10+",
+        "title": "Canceled: Family Owl Prowl at Ijams Nature Center",
+        "meta": "Dec 6 · 6 PM walk canceled",
         "starred": false,
         "href": "#family-owl-prowl-ijams"
       }
