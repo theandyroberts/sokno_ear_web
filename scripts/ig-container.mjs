@@ -81,6 +81,49 @@ export function collaboratorsFor(tags, { max = MAX_COLLABORATORS, untaggable = n
 }
 
 /**
+ * One invite a week per venue (decided 2026-12-07). Two weeks of inviting every post
+ * sent eighteen invites and none was accepted: fifteen sit "invited but hasn't accepted
+ * yet" on the post, and The 808's three show no invite at all (it likely takes requests
+ * only from accounts it follows). Ijams got three requests in one week and answered
+ * none while liking and sharing the old way. A pending invite costs nothing and the
+ * upside (the post on the venue's own grid) is real, so the ask stays, once: a venue's
+ * first story post of the week carries the invite, its later posts the tag alone.
+ * Andy's "Don't" on the dashboard move puts the invite back on every post.
+ */
+export const ONE_INVITE_MOVE = "one-invite-a-week";
+export const MAX_INVITES_PER_VENUE_PER_WEEK = 1;
+
+export function oneInviteAWeekOn(moves) {
+  return !(moves ?? []).some((m) => m.key === ONE_INVITE_MOVE && m.answer === "no");
+}
+
+/**
+ * Keep the invite on each venue's first `max` posts of the week (by `postAt`) and take it
+ * off the rest, recording who was held as `inviteHeld` for the Monday review. Posts are
+ * mutated in place; the array's order is untouched. Returns the posts that lost an invite.
+ * @param {Array<{postAt: string, collaborators?: string[]}>} posts
+ * @returns {Array<object>}
+ */
+export function capInvitesPerVenue(posts, { max = MAX_INVITES_PER_VENUE_PER_WEEK } = {}) {
+  const seen = new Map();
+  const held = [];
+  for (const post of [...(posts ?? [])].sort((a, b) => String(a.postAt).localeCompare(String(b.postAt)))) {
+    if (!post.collaborators?.length) continue;
+    const keep = [];
+    for (const handle of post.collaborators) {
+      const n = seen.get(handle) ?? 0;
+      if (n < max) { keep.push(handle); seen.set(handle, n + 1); }
+      else post.inviteHeld = [...new Set([...(post.inviteHeld ?? []), handle])];
+    }
+    if (keep.length !== post.collaborators.length) {
+      if (keep.length) post.collaborators = keep; else delete post.collaborators;
+      held.push(post);
+    }
+  }
+  return held;
+}
+
+/**
  * Take the collaborator invite off a post whose container Meta refused for a reason that
  * is not a tag and not transient, so the post still goes out. Remembers who was dropped
  * (`droppedCollaborators`) for the Monday review. Returns how many were removed.

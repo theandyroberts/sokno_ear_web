@@ -1,0 +1,519 @@
+{
+ "run": 19,
+ "date": "2026-12-07",
+ "next": "2026-12-14",
+ "episode": 25,
+ "kicker": "Week of Dec 1 · episode No. 25 · read Dec 7",
+ "railKind": "483 followers · 60 reach a post",
+ "headline": "Fifteen posts, 899 reach; four were shared and the roundup read 207.",
+ "verdicts": [
+  {
+   "label": "Growth",
+   "tone": "ok",
+   "text": "+12 followers; 13 unfollowed, the most yet"
+  },
+  {
+   "label": "Reach",
+   "tone": "ok",
+   "text": "899 on 15 posts, 60 a post"
+  },
+  {
+   "label": "Shares",
+   "tone": "ok",
+   "text": "Four of fifteen shared, six shares in all"
+  },
+  {
+   "label": "Invites",
+   "tone": "bad",
+   "text": "18 sent in two weeks, none accepted"
+  }
+ ],
+ "tiles": [
+  {
+   "label": "Followers",
+   "value": "483",
+   "good": "up",
+   "series": [
+    46,
+    49,
+    59,
+    66,
+    74,
+    86,
+    95,
+    100,
+    101,
+    111,
+    156,
+    195,
+    244,
+    333,
+    378,
+    423,
+    448,
+    471,
+    483
+   ],
+   "vsLast": {
+    "dir": "up",
+    "tone": "warn",
+    "text": "+12, was +23; 2, 5, 4, 5, 4, 5 a day, and 13 unfollowed; follows flat at 442"
+   },
+   "vsBase": "46 on Aug 11"
+  },
+  {
+   "label": "Reach per post",
+   "value": "60",
+   "good": "up",
+   "series": [
+    16.1,
+    10.5,
+    10.5,
+    14.2,
+    10.4,
+    8.2,
+    8.1,
+    6.8,
+    7.8,
+    4.9,
+    5.9,
+    54.5,
+    37.5,
+    50.8,
+    60.1,
+    58.3,
+    97.9,
+    25.2,
+    74.1,
+    59.9
+   ],
+   "vsLast": {
+    "dir": "down",
+    "tone": "ok",
+    "text": "74 last week on 8 posts; median 30, was 35; the four shared posts carry 597 of it"
+   },
+   "vsBase": "10.5 in early Aug"
+  },
+  {
+   "label": "Reach, whole week",
+   "value": "899",
+   "good": "up",
+   "series": [
+    113,
+    84,
+    63,
+    128,
+    104,
+    106,
+    89,
+    41,
+    101,
+    69,
+    47,
+    926,
+    675,
+    966,
+    1081,
+    874,
+    1763,
+    505,
+    593,
+    899
+   ],
+   "vsLast": {
+    "dir": "up",
+    "tone": "ok",
+    "text": "593 last week on 8 posts; 15 this week, six shares on four of them"
+   },
+   "vsBase": "best before October was 128"
+  },
+  {
+   "label": "People reached this week",
+   "value": "573",
+   "good": "up",
+   "series": [
+    19,
+    11,
+    21,
+    25,
+    20,
+    686,
+    517,
+    702,
+    709,
+    656,
+    1078,
+    288,
+    476,
+    573
+   ],
+   "vsLast": {
+    "dir": "up",
+    "tone": "ok",
+    "text": "476 last week; 504 of them don't follow us"
+   },
+   "vsBase": "19 in September"
+  },
+  {
+   "label": "New people reached · 28 days",
+   "value": "1,714",
+   "good": "up",
+   "series": [
+    10,
+    10,
+    6,
+    9,
+    12,
+    13,
+    675,
+    1059,
+    1595,
+    2147,
+    2118,
+    2328,
+    2052,
+    1837,
+    1714
+   ],
+   "vsLast": {
+    "dir": "down",
+    "tone": "warn",
+    "text": "1,837 last Monday; the big Nov 13 weekend is out of the window now"
+   },
+   "vsBase": "10 in September"
+  }
+ ],
+ "tilesNote": "Lines run from July to now. Reach per post is read at the same age as last week's was (two to six days). Nothing was taken down this week; the grid is 262 posts.",
+ "lifetime": {
+  "posts": 262,
+  "reach": 11239,
+  "views": 17343,
+  "likes": 265,
+  "shares": 56,
+  "comments": 14,
+  "saves": 6
+ },
+ "week": [
+  {
+   "id": "weekend-roundup",
+   "day": "Tue",
+   "time": "09:16",
+   "reach": 207,
+   "title": "Weekend roundup · 9 stories · shared once, saved once · second-best roundup",
+   "img": "/insta/img/soknoear/2026-12-02_episode-drop.jpg",
+   "group": "hot"
+  },
+  {
+   "id": "teaser",
+   "day": "Tue",
+   "time": "13:15",
+   "reach": 34,
+   "title": "Guess the week · the teaser",
+   "img": "/insta/img/soknoear/2026-12-02_teaser.jpg",
+   "group": "lead"
+  },
+  {
+   "id": "specials-board",
+   "day": "Tue",
+   "time": "21:00",
+   "reach": 25,
+   "title": "Earl's enclosed patio and a rita a day · the week's one repeat · invite pending",
+   "img": "/insta/img/soknoear/2026-12-02_specials-board.jpg"
+  },
+  {
+   "id": "dark-market-krampuslauf-hiwire",
+   "day": "Wed",
+   "time": "09:00",
+   "reach": 36,
+   "title": "Krampus and the Dark Market at Hi-Wire · the feature · invite pending",
+   "img": "/insta/img/soknoear/2026-12-02_dark-market-krampuslauf-hiwire.jpg"
+  },
+  {
+   "id": "reel",
+   "day": "Wed",
+   "time": "13:00",
+   "reach": 16,
+   "title": "The Reel · 27 seconds · the lowest of ten",
+   "img": "/insta/img/soknoear/2026-12-02_reel.jpg",
+   "group": "lead"
+  },
+  {
+   "id": "firenze-opens-kerns",
+   "day": "Wed",
+   "time": "15:00",
+   "reach": 142,
+   "title": "Firenze opens at Kern's · posted the day it opened · shared twice · invite pending",
+   "img": "/insta/img/soknoear/2026-12-02_firenze-opens-kerns.jpg",
+   "group": "hot"
+  },
+  {
+   "id": "knoxtronica-chicago-house-fly-by-night",
+   "day": "Wed",
+   "time": "18:00",
+   "reach": 74,
+   "title": "Knoxtronica at Fly by Night · five handles tagged · shared twice, three comments, two follows",
+   "img": "/insta/img/soknoear/2026-12-02_knoxtronica-chicago-house-fly-by-night.jpg"
+  },
+  {
+   "id": "sofar-launch-ijams",
+   "day": "Thu",
+   "time": "14:00",
+   "reach": 174,
+   "title": "Sofar Sounds launches at Ijams · a day early · shared once · invite pending",
+   "img": "/insta/img/soknoear/2026-12-02_sofar-launch-ijams.jpg",
+   "group": "hot"
+  },
+  {
+   "id": "eurotrash-pink-cactus",
+   "day": "Thu",
+   "time": "16:00",
+   "reach": 28,
+   "title": "Eurotrash at The Pink Cactus · a day early · invite pending",
+   "img": "/insta/img/soknoear/2026-12-02_eurotrash-pink-cactus.jpg"
+  },
+  {
+   "id": "dust-and-ember-808",
+   "day": "Thu",
+   "time": "18:00",
+   "reach": 28,
+   "title": "Dust & Ember at The 808 · a day early · no invite shows",
+   "img": "/insta/img/soknoear/2026-12-02_dust-and-ember-808.jpg"
+  },
+  {
+   "id": "kerns-holiday-market",
+   "day": "Fri",
+   "time": "08:00",
+   "reach": 24,
+   "title": "Kern's Holiday Market · a day early · Kern's second invite",
+   "img": "/insta/img/soknoear/2026-12-02_kerns-holiday-market.jpg"
+  },
+  {
+   "id": "holiday-marketplace-ijams",
+   "day": "Fri",
+   "time": "19:00",
+   "reach": 22,
+   "title": "Holiday Marketplace at Ijams · a day early · Ijams' second invite · the week's lowest banner",
+   "img": "/insta/img/soknoear/2026-12-02_holiday-marketplace-ijams.jpg"
+  },
+  {
+   "id": "great-outdoor-market-old-sevier",
+   "day": "Sat",
+   "time": "08:00",
+   "reach": 30,
+   "title": "The Great Outdoor Market at Old Sevier Market · a day early · invite pending",
+   "img": "/insta/img/soknoear/2026-12-02_great-outdoor-market-old-sevier.jpg"
+  },
+  {
+   "id": "santa-paws-hiwire",
+   "day": "Sat",
+   "time": "11:00",
+   "reach": 31,
+   "title": "Santa Paws at Hi-Wire · a day early · Hi-Wire's second invite",
+   "img": "/insta/img/soknoear/2026-12-02_santa-paws-hiwire.jpg"
+  },
+  {
+   "id": "family-owl-prowl-ijams",
+   "day": "Sat",
+   "time": "15:00",
+   "reach": 28,
+   "title": "Family Owl Prowl at Ijams · a day early · Ijams' third invite · the walk was cancelled Sunday",
+   "img": "/insta/img/soknoear/2026-12-02_family-owl-prowl-ijams.jpg"
+  }
+ ],
+ "weekLegend": [
+  {
+   "group": "hot",
+   "label": "Over a hundred people"
+  },
+  {
+   "group": "lead",
+   "label": "The teaser and the Reel"
+  },
+  {
+   "group": "plain",
+   "label": "Single posts, the venue tagged and invited"
+  }
+ ],
+ "worked": [
+  {
+   "title": "The weekend roundup",
+   "reach": 207,
+   "img": "/insta/img/soknoear/2026-12-02_episode-drop.jpg",
+   "why": "Shared once, saved once, four likes, a comment. The second-best roundup; it reads with the week."
+  },
+  {
+   "title": "Sofar Sounds launches at Ijams",
+   "reach": 174,
+   "img": "/insta/img/soknoear/2026-12-02_sofar-launch-ijams.jpg",
+   "why": "Three handles tagged. Ijams liked and shared it the old way, its invite still pending."
+  },
+  {
+   "title": "Firenze opens at Kern's",
+   "reach": 142,
+   "img": "/insta/img/soknoear/2026-12-02_firenze-opens-kerns.jpg",
+   "why": "Shared twice. A new counter's opening day, posted that afternoon; four likes and a follow."
+  }
+ ],
+ "didnt": [
+  {
+   "title": "The Reel",
+   "reach": 16,
+   "img": "/insta/img/soknoear/2026-12-02_reel.jpg",
+   "why": "The lowest Reel of ten: 22 plays, 7.9 seconds watched of 27."
+  },
+  {
+   "title": "Holiday Marketplace at Ijams",
+   "reach": 22,
+   "img": "/insta/img/soknoear/2026-12-02_holiday-marketplace-ijams.jpg",
+   "why": "Sixty makers on Ijams' biggest day, and Ijams' second invite of the week. Nobody shared it."
+  },
+  {
+   "title": "Kern's Holiday Market",
+   "reach": 24,
+   "img": "/insta/img/soknoear/2026-12-02_kerns-holiday-market.jpg",
+   "why": "Kern's second post of the week, Friday at eight. Kern's had shared Firenze two days before."
+  }
+ ],
+ "learned": {
+  "title": "The invite is seen and not acted on, like the tag",
+  "note": "Two weeks, eighteen invites, none accepted. Fifteen sit on the post as 'invited but hasn't accepted yet'; The 808's three show no invite at all, which is what happens when an account only takes requests from people it follows. Ijams got three in one week and shared a post the old way instead. The venue's share is still what moves a post: the four shared posts this week averaged 149, the other eleven 28. From Wednesday a venue is asked once a week, on its first post.",
+  "rows": [
+   {
+    "label": "Invites sent, Nov 25 – Dec 6",
+    "value": 18,
+    "note": "one a story post",
+    "tone": "ink"
+   },
+   {
+    "label": "Still pending on the post",
+    "value": 15,
+    "note": "the venue has seen it and not answered",
+    "tone": "warn"
+   },
+   {
+    "label": "No invite shows at all",
+    "value": 3,
+    "note": "all three on The 808's posts",
+    "tone": "warn"
+   },
+   {
+    "label": "Accepted",
+    "value": 0,
+    "note": "none, either week",
+    "tone": "bad"
+   }
+  ]
+ },
+ "dials": [
+  {
+   "label": "Posts delivered",
+   "value": 15,
+   "max": 15,
+   "display": "15/15",
+   "note": "0 failed, 0 retries; the roundup and teaser went on the first tick after a 9:01 publish",
+   "tone": "ok"
+  },
+  {
+   "label": "Followers who saw a post",
+   "value": 16,
+   "max": 100,
+   "display": "16%",
+   "note": "77 of 483, this week; was 13%",
+   "tone": "warn"
+  },
+  {
+   "label": "Reach that was new people",
+   "value": 92,
+   "max": 100,
+   "display": "92%",
+   "note": "1,714 of 1,860, in 28 days",
+   "tone": "ok"
+  },
+  {
+   "label": "Invites accepted",
+   "value": 0,
+   "max": 18,
+   "display": "0/18",
+   "note": "two weeks; fifteen pending, three never showed",
+   "tone": "bad"
+  }
+ ],
+ "bestEver": [
+  {
+   "title": "Opt Outside at Ijams",
+   "reach": 386,
+   "img": "/insta/img/soknoear/2026-11-25_opt-outside-ijams.jpg",
+   "why": "A naturalist's family hike on Black Friday morning. Nov 25, a day early. Now the best ever."
+  },
+  {
+   "title": "The Enchanted Forest at Ijams",
+   "reach": 354,
+   "img": "/insta/img/soknoear/2026-10-21_enchanted-forest.jpg",
+   "why": "Puppets and animal ambassadors at the quarry. Oct 24."
+  },
+  {
+   "title": "Fall Fungi ID at Ijams",
+   "reach": 329,
+   "img": "/insta/img/soknoear/2026-11-11_fall-fungi-ijams.jpg",
+   "why": "A mushroom and lichen walk for beginners. Nov 13, a day early."
+  },
+  {
+   "title": "Feral Kitty at Fly by Night",
+   "reach": 295,
+   "img": "/insta/img/soknoear/2026-10-07_feral-kitty-release.jpg",
+   "why": "A release show at a cocktail lounge. Oct 9."
+  },
+  {
+   "title": "Kern's Fall Festival",
+   "reach": 293,
+   "img": "/insta/img/soknoear/2026-10-14_kerns-fall-fest.jpg",
+   "why": "A free fair on the bakery lawn, shared five times. Oct 14."
+  },
+  {
+   "title": "Boos & Brews at Puckers",
+   "reach": 293,
+   "img": "/insta/img/soknoear/2026-10-28_puckers-boos-and-brews.jpg",
+   "why": "A costume contest, beer pong and shot roulette. Oct 29."
+  }
+ ],
+ "moves": [
+  {
+   "key": "one-invite-a-week",
+   "owner": "claude",
+   "title": "One invite a week per venue",
+   "why": "Eighteen invites in two weeks, none accepted. Ijams got three in one week and answered none. A standing ask once a week keeps the door open without nagging.",
+   "plan": "From Wed Dec 9 only a venue's first story post of the week asks it to be a collaborator; its other posts carry the tag alone. Say don't and every post keeps inviting.",
+   "due": "2026-12-09"
+  },
+  {
+   "key": "hiwire-hello",
+   "owner": "andy",
+   "title": "A word with Hi-Wire",
+   "why": "Eight tagged posts, two invites, a weekly note since October, never a share. It hosts First Friday and this week's feature. Nothing in the pipeline moves that.",
+   "plan": "Only a person at the bar can. Next time you're on Sevier Avenue, tell them the Ear is covering them and ask what they'd like us to know about. Mark Done when you've talked to them.",
+   "due": "2026-12-14"
+  }
+ ],
+ "done": [
+  {
+   "title": "Fifteen of fifteen posted, every one on its slot.",
+   "text": "The roundup and the teaser went at 9:16 and 1:15: the first fifteen-minute tick after a 9:01 publish."
+  },
+  {
+   "title": "The invites are judged.",
+   "text": "Two weeks, 18 invites, none accepted. From Wednesday a venue is asked once a week, on its first post; the rest are tagged."
+  },
+  {
+   "title": "No repeat came round.",
+   "text": "No. 25 was all first-run stories, so the new-date rule had nothing to decide. It stays on."
+  },
+  {
+   "title": "Opt Outside is the best post ever.",
+   "text": "386 now, past the Enchanted Forest's 354. Every post of the Thanksgiving week kept growing at age nine to twelve days."
+  },
+  {
+   "title": "The Owl Prowl was cancelled after its post went out.",
+   "text": "Ijams called off Sunday's walk; the site story was corrected Sunday afternoon. The Saturday post stays as it was."
+  }
+ ]
+}

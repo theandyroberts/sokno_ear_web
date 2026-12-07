@@ -14,7 +14,7 @@ import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTiming
 import { priorRunsById, pickRepeatsToDrop, standingKeyOf, isNewDate, newDateRidesOn, MAX_REPEATS_PER_EPISODE, FRESH_AFTER_DAYS } from "./ig-repeats.mjs";
 import { checkBanner } from "./ig-banner-check.mjs";
 import { buildRoundup, buildVenueRoundup, pickSingles, roundupIsOn, roundupSlideTagsOn, venueCarouselsOn, MAX_SINGLES_PER_VENUE } from "./ig-roundup.mjs";
-import { userTagsFor, imageTagsOn, artistTagsOn, adIsOn, abBucket, collaboratorsFor, collabInvitesOn } from "./ig-container.mjs";
+import { userTagsFor, imageTagsOn, artistTagsOn, adIsOn, abBucket, collaboratorsFor, collabInvitesOn, capInvitesPerVenue, oneInviteAWeekOn } from "./ig-container.mjs";
 import { reelIsOn, buildReelPost } from "./ig-reel.mjs";
 
 const SITE = "https://soknoear.com";
@@ -392,6 +392,21 @@ else {
       warnings.push(`${p.id}: ${where} ${why} ${moved}`);
     }
     p.postAt = next;
+  }
+}
+
+// ── One invite a week per venue (capInvitesPerVenue in scripts/ig-container.mjs). Two
+// weeks of inviting every post (Nov 25 – Dec 6) sent eighteen invites and none was
+// accepted; Ijams had three requests in one week and answered none. A venue's first
+// story post of the week keeps the invite, its later posts carry the tag alone. Runs
+// after the slots are final, because "first" is by postAt. Andy's "Don't" on
+// `one-invite-a-week` puts the invite back on every post.
+if (collabInvitesOn(moves)) {
+  if (oneInviteAWeekOn(moves)) {
+    const held = capInvitesPerVenue(posts);
+    for (const p of held) warnings.push(`${p.id}: @${p.inviteHeld.join(" @")} already invited on an earlier post this week — tagged, not invited`);
+  } else {
+    warnings.push("every post invites its venue — Andy answered “Don't” to one invite a week on the dashboard");
   }
 }
 

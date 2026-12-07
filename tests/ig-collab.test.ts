@@ -75,3 +75,68 @@ describe("publishPost with collaborators", () => {
     for (const c of calls) expect(c.body ?? {}).not.toHaveProperty("collaborators");
   });
 });
+
+import { capInvitesPerVenue, oneInviteAWeekOn, ONE_INVITE_MOVE, MAX_INVITES_PER_VENUE_PER_WEEK } from "../scripts/ig-container.mjs";
+
+describe("oneInviteAWeekOn", () => {
+  it("caps unless Andy answered Don't on the dashboard", () => {
+    expect(oneInviteAWeekOn([])).toBe(true);
+    expect(oneInviteAWeekOn(undefined)).toBe(true);
+    expect(oneInviteAWeekOn([{ key: ONE_INVITE_MOVE, answer: "go" }])).toBe(true);
+    expect(oneInviteAWeekOn([{ key: COLLAB_MOVE, answer: "no" }])).toBe(true);
+    expect(oneInviteAWeekOn([{ key: ONE_INVITE_MOVE, answer: "no" }])).toBe(false);
+  });
+});
+
+describe("capInvitesPerVenue", () => {
+  const post = (id: string, postAt: string, collaborators?: string[]) => ({ id, postAt, ...(collaborators ? { collaborators } : {}) });
+  it("keeps the invite on a venue's first post of the week, by slot, and tags the rest", () => {
+    expect(MAX_INVITES_PER_VENUE_PER_WEEK).toBe(1);
+    // The real No. 25 line-up: Ijams three times, Kern's and Hi-Wire twice, out of slot order on purpose.
+    const posts = [
+      post("holiday-marketplace-ijams", "2026-12-04T19:00:00-05:00", ["ijamsnaturecenter"]),
+      post("sofar-launch-ijams", "2026-12-03T14:00:00-05:00", ["ijamsnaturecenter"]),
+      post("family-owl-prowl-ijams", "2026-12-05T15:00:00-05:00", ["ijamsnaturecenter"]),
+      post("dark-market-krampuslauf-hiwire", "2026-12-02T09:00:00-05:00", ["hiwirebrewing_knx"]),
+      post("santa-paws-hiwire", "2026-12-05T11:00:00-05:00", ["hiwirebrewing_knx"]),
+      post("firenze-opens-kerns", "2026-12-02T15:00:00-05:00", ["kernsknox"]),
+      post("kerns-holiday-market", "2026-12-04T08:00:00-05:00", ["kernsknox"]),
+      post("dust-and-ember-808", "2026-12-03T18:00:00-05:00", ["808knox"]),
+      post("weekend-roundup", "2026-12-01T09:00:00-05:00"),
+    ];
+    const held = capInvitesPerVenue(posts);
+    expect(held.map((p) => p.id).sort()).toEqual(["family-owl-prowl-ijams", "holiday-marketplace-ijams", "kerns-holiday-market", "santa-paws-hiwire"]);
+    const by = Object.fromEntries(posts.map((p) => [p.id, p]));
+    expect(by["sofar-launch-ijams"].collaborators).toEqual(["ijamsnaturecenter"]);
+    expect(by["holiday-marketplace-ijams"].collaborators).toBeUndefined();
+    expect(by["holiday-marketplace-ijams"].inviteHeld).toEqual(["ijamsnaturecenter"]);
+    expect(by["dark-market-krampuslauf-hiwire"].collaborators).toEqual(["hiwirebrewing_knx"]);
+    expect(by["santa-paws-hiwire"].collaborators).toBeUndefined();
+    expect(by["firenze-opens-kerns"].collaborators).toEqual(["kernsknox"]);
+    expect(by["dust-and-ember-808"].collaborators).toEqual(["808knox"]);
+    expect(by["weekend-roundup"]).toEqual(post("weekend-roundup", "2026-12-01T09:00:00-05:00"));
+    // the array's own order is untouched
+    expect(posts[0].id).toBe("holiday-marketplace-ijams");
+  });
+  it("counts per handle, so a post with two seats keeps the one not yet asked", () => {
+    const posts = [
+      post("a", "2026-12-02T09:00:00-05:00", ["kernsknox"]),
+      post("b", "2026-12-02T12:00:00-05:00", ["kernsknox", "pasta_firenze"]),
+    ];
+    const held = capInvitesPerVenue(posts);
+    expect(held.map((p) => p.id)).toEqual(["b"]);
+    expect(posts[1].collaborators).toEqual(["pasta_firenze"]);
+    expect(posts[1].inviteHeld).toEqual(["kernsknox"]);
+  });
+  it("changes nothing when every venue has one post, and copes with no posts", () => {
+    const posts = [post("a", "2026-12-02T09:00:00-05:00", ["kernsknox"]), post("b", "2026-12-03T09:00:00-05:00", ["808knox"])];
+    expect(capInvitesPerVenue(posts)).toEqual([]);
+    expect(posts.every((p) => p.collaborators?.length === 1 && !("inviteHeld" in p))).toBe(true);
+    expect(capInvitesPerVenue([])).toEqual([]);
+    expect(capInvitesPerVenue(undefined)).toEqual([]);
+  });
+  it("a higher cap keeps that many", () => {
+    const posts = [1, 2, 3].map((i) => post(`p${i}`, `2026-12-0${i}T09:00:00-05:00`, ["ijamsnaturecenter"]));
+    expect(capInvitesPerVenue(posts, { max: 2 }).map((p) => p.id)).toEqual(["p3"]);
+  });
+});
