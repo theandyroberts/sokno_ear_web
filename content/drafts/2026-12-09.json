@@ -1,0 +1,1359 @@
+{
+  "slug": "2026-12-09",
+  "volume": 1,
+  "number": 26,
+  "episode": "Weekend Episode",
+  "date": "2026-12-09",
+  "dateLabel": "Thu–Sun, Dec 10–13, 2026",
+  "shortDate": "Dec 10–13",
+  "place": "South Knoxville, TN",
+  "newsletter": {
+    "subject": "TVBOO at The 808, Roland Dixon and Roger Alan Wade at Fly by Night, a try-not-to-dance night at The Pink Cactus, beer and cheese at Printshop, Pickin' on Christmas and the Geminids at Ijams Nature Center"
+  },
+  "feature": {
+    "id": "tvboo-808",
+    "label": "Old Sevier",
+    "labelColor": "rust",
+    "days": [
+      "Thu"
+    ],
+    "layout": "imageTop",
+    "title": "TVBOO brings his bass show back to Knoxville on Thursday night at The 808, eighteen and up, with the early-bird tickets already gone",
+    "deck": "A hundred thousand followers, one room on Sevier Avenue.",
+    "facts": [
+      {
+        "label": "When",
+        "value": "Thu Dec 10 · 8 PM · 18 and up"
+      },
+      {
+        "label": "Where",
+        "value": "The 808 · 808 Sevier Ave"
+      },
+      {
+        "label": "Cost",
+        "value": "$25 advance, then $30, plus fees · the $20 early-bird tier is sold out · six tickets an order"
+      },
+      {
+        "label": "Who",
+        "value": "TVBOO · Mitch Draper, the bass producer, DJ and podcaster from Jackson, Mississippi"
+      },
+      {
+        "label": "Parking",
+        "value": "Free street parking on Sevier Ave and the side streets; the Riverwalk Garage at Blount Ave and Kay St; the gravel lot under the James White Parkway bridge",
+        "zoom": "/assets/diagrams/dirty-south-parking-v5.svg"
+      },
+      {
+        "label": "Weather",
+        "value": "A chance of rain showers, 50 percent, and 53, down to 34 overnight · the show is indoors"
+      }
+    ],
+    "ticket": {
+      "href": "https://www.ticketweb.com/event/tvboo-the-808-tickets/14999193",
+      "image": "/assets/spots/the-808-tickets.svg",
+      "alt": "Get tickets at The 808"
+    },
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "The biggest name on Sevier Avenue this week is a man who calls himself Taboo with the letters rearranged. TVBOO, the Jackson, Mississippi bass producer Mitch Draper, plays The 808 on Thursday night at 8, and the venue's own reel says what the booking means to the room: \"one week away from TVBOO coming back to Knoxville.\" He has a hundred thousand followers on Instagram and a weekly podcast, TVLKS with TVBOO, on which he talks to other producers every Thursday; this Thursday he is on the floor at 808 Sevier Avenue instead."
+      },
+      {
+        "type": "subhead",
+        "text": "The tickets"
+      },
+      {
+        "type": "paragraph",
+        "text": "The twenty-dollar early-bird tier sold out before the week began. What is left on the venue's TicketWeb page is twenty-five dollars in advance, which becomes thirty when that level runs out, plus the fees TicketWeb adds, and orders are capped at six. It is eighteen and up, with ID at the door, and the show is general admission, standing. The 808 opened on this block in October and has filled the fall with bass nights, rock, comedy and a Star Wars-themed rave last weekend; this is the first touring headliner of the size the room was built for."
+      },
+      {
+        "type": "subhead",
+        "text": "Getting there"
+      },
+      {
+        "type": "paragraph",
+        "text": "Thursday carries a fifty-percent chance of showers and a high of 53 that falls into the thirties by the time the doors open, so bring a coat for the walk from the car. Street parking on Sevier Avenue is free, the Riverwalk Garage sits at the corner of Blount Avenue and Kay Street, and the gravel lot under the James White Parkway bridge is the east-end option; the Parking row above opens the map. Fly by Night and Alliance Brewing are a block either side for the hour before the doors."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The 808 — TVBOO, Dec 10",
+        "url": "https://808knox.com/tm-event/tvboo/"
+      },
+      {
+        "label": "TicketWeb — TVBOO at The 808 (price tiers, age limit)",
+        "url": "https://www.ticketweb.com/event/tvboo-the-808-tickets/14999193"
+      },
+      {
+        "label": "The 808 on Instagram — one week away from TVBOO",
+        "url": "https://www.instagram.com/808knox/reel/DgfUTMCi625/"
+      },
+      {
+        "label": "TVBOO on Instagram",
+        "url": "https://www.instagram.com/musicbytvboo/"
+      }
+    ],
+    "event": {
+      "startDate": "2026-12-10T20:00:00-05:00",
+      "locationName": "The 808",
+      "locationAddress": "808 Sevier Ave, Knoxville, TN 37920"
+    },
+    "social": {
+      "igTags": [
+        "the-808",
+        "tvboo"
+      ],
+      "igAct": {
+        "key": "tvboo"
+      },
+      "igBanner": [
+        "TVBOO at The 808",
+        "Thursday, eight o'clock, 18+"
+      ],
+      "igQuip": "TVBOO plays The 808 Thursday. The cheap tickets are already gone."
+    },
+    "image": "/assets/spots/no26_dj_headphones_drop.jpg"
+  },
+  "stories": [
+    {
+      "id": "roland-dixon-fly-by-night",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "layout": "imageRight",
+      "title": "Roland Dixon plays his first show with a band in years at Fly by Night on Thursday, with Roger Alan Wade, Saddle and 20cats on the bill for ten dollars",
+      "deck": "Four acts, a small room, ten bucks.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Thu Dec 10 · 9 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Fly by Night · 906 Sevier Ave, Suite 126 · the seventies cocktail lounge"
+        },
+        {
+          "label": "Cost",
+          "value": "$10 · limited capacity"
+        },
+        {
+          "label": "Who",
+          "value": "Roland Dixon · Roger Alan Wade · Saddle · 20cats"
+        },
+        {
+          "label": "Weather",
+          "value": "Showers possible into the evening, 34 overnight · indoors"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Roland Dixon posted the show bill a month ago with a question, \"who's coming? show of hands???\", and then, when the properly sized version came out, the reason it matters to him: it is his first show in years with a band behind him, and the room is small, so get in early. That room is Fly by Night, the seventies cocktail lounge in the building at 906 Sevier Avenue, Thursday at 9, ten dollars at the door."
+        },
+        {
+          "type": "paragraph",
+          "text": "The bill around him is a good one. Roger Alan Wade is the Chattanooga singer-songwriter who co-hosts The Big Ass Happy Family Jubilee with his cousin Johnny Knoxville; his songs are funnier and sadder than that sentence suggests. Saddle is a band with a record on Spotify and a sideline in horse beach. 20cats is Will Stevens's Knoxville project, \"with help from friends,\" and the friends usually show up. Fly by Night is open until one on Thursdays, and the martini list, as its sign says, never goes out of style."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Roland Dixon on Instagram — the Dec 10 show bill",
+          "url": "https://www.instagram.com/rolandosedixon/p/Dff40vhCYkx/"
+        },
+        {
+          "label": "Roland Dixon on Instagram — first show with a band in years",
+          "url": "https://www.instagram.com/rolandosedixon/p/Df4_e_qI22q/"
+        },
+        {
+          "label": "Roger Alan Wade on Instagram",
+          "url": "https://www.instagram.com/rogeralanwade/"
+        },
+        {
+          "label": "Fly by Night — hours",
+          "url": "https://www.flybynightknox.com/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-10T21:00:00-05:00",
+        "locationName": "Fly by Night",
+        "locationAddress": "906 Sevier Ave, Suite 126, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "fly-by-night",
+          "roland-dixon",
+          "roger-alan-wade",
+          "saddle",
+          "20cats"
+        ],
+        "igAct": {
+          "key": "roland-dixon"
+        },
+        "igBanner": [
+          "Roland Dixon at Fly by Night",
+          "Thursday at nine, $10"
+        ],
+        "igQuip": "Roland Dixon brings a band to Fly by Night Thursday. Roger Alan Wade opens."
+      },
+      "image": "/assets/spots/no26_songwriter_harmonica_guitar.jpg"
+    },
+    {
+      "id": "cole-graham-puckers",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "layout": "imageLeft",
+      "title": "Cole Graham plays country originals at Puckers on Thursday from five to eight, the sports grill's first live-music night of the season",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Thu Dec 10 · 5–8 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Puckers Sports Grill · 222 E Blount Ave, Suite 1030"
+        },
+        {
+          "label": "Cost",
+          "value": "No cover · reservations suggested · Pucker Hour 5–6: $1 Puckers Lager, $3 wells, prosecco and lemon drops, $5 Vol Bombs"
+        },
+        {
+          "label": "Who",
+          "value": "Cole Graham · country singer-songwriter, Knoxville and Nashville · sponsored by Flair Spirits"
+        },
+        {
+          "label": "Weather",
+          "value": "53 with a chance of showers · indoors"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Puckers, the sports grill that opened on Blount Avenue in time for football season, has decided Thursday nights in December need a guitar. Cole Graham, a country singer-songwriter who splits his time between Knoxville and Nashville and writes his own songs, plays from 5 to 8 on Thursday, and the venue says the night is sponsored by Flair Spirits and that a reservation is a good idea."
+        },
+        {
+          "type": "paragraph",
+          "text": "The timing lines up with the grill's weekday Pucker Hour, 5 to 6, when the house lager is a dollar, wells, prosecco and lemon drops are three, and a Vol Bomb is five. There is no football to watch; the Vols' season ended at Vanderbilt, and the screens will have whatever the week's basketball gives them. Graham's set ends at 8, which leaves time to walk the two blocks to Sevier Avenue for the rest of Thursday night."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Puckers on Instagram — Cole Graham, Dec 10",
+          "url": "https://www.instagram.com/puckersknoxville/p/DgaEPMtoS8H/"
+        },
+        {
+          "label": "Puckers on Instagram — Pucker Hour",
+          "url": "https://www.instagram.com/puckersknoxville/reel/DgPzOVIv5V1/"
+        },
+        {
+          "label": "Cole Graham on Instagram",
+          "url": "https://www.instagram.com/colegrahammusic/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-10T17:00:00-05:00",
+        "endDate": "2026-12-10T20:00:00-05:00",
+        "locationName": "Puckers Sports Grill",
+        "locationAddress": "222 E Blount Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "puckers",
+          "cole-graham"
+        ],
+        "igAct": {
+          "key": "cole-graham"
+        },
+        "igBanner": [
+          "Cole Graham live at Puckers",
+          "Thursday, five to eight, no cover"
+        ],
+        "igQuip": "Cole Graham sings at Puckers Thursday. Dollar lagers until six."
+      },
+      "image": "/assets/spots/no26_country_singer_boots_guitar.jpg"
+    },
+    {
+      "id": "2000s-rave-808",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri"
+      ],
+      "layout": "imageRight",
+      "title": "The 2000's Rave takes over The 808 on Friday night at nine, eighteen and up, twenty dollars, standing room only",
+      "deck": "Dress like your first flip phone.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Fri Dec 11 · 9 PM · 18 and up"
+        },
+        {
+          "label": "Where",
+          "value": "The 808 · 808 Sevier Ave"
+        },
+        {
+          "label": "Cost",
+          "value": "$20 plus fees · the $15 early bird is sold out · six an order · e-tickets arrive closer to the date"
+        },
+        {
+          "label": "Parking",
+          "value": "Free street parking on Sevier Ave and the side streets; the Riverwalk Garage at Blount Ave and Kay St; the gravel lot under the James White Parkway bridge",
+          "zoom": "/assets/diagrams/dirty-south-parking-v5.svg"
+        },
+        {
+          "label": "Weather",
+          "value": "Mostly sunny and 49, clear and 30 overnight · indoors"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ticketweb.com/event/2000s-rave-the-808-tickets/14434784",
+        "image": "/assets/spots/the-808-tickets.svg",
+        "alt": "Get tickets at The 808"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Friday at The 808 is a themed party rather than a headliner: the 2000's Rave, nine o'clock, eighteen and up, all tickets general admission and standing room only. The venue's listing names no DJ, which is the point of a theme night; the draw is the decade, and the room on Sevier Avenue has already proven it can fill for a costume (last Saturday's Resistance night was lightsabers and Baby Yoda onesies, by one attendee's account)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Twenty dollars plus TicketWeb's fees, with the fifteen-dollar early-bird tier gone, and the e-tickets are emailed closer to the night rather than at purchase, so do not panic when nothing arrives right away. Friday is the cold, clear night of the week, 30 by the time the doors are busy; the Parking row above opens the map of the free street spaces, the garage and the gravel lot."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The 808 — 2000's Rave, Dec 11",
+          "url": "https://808knox.com/tm-event/2000s-rave/"
+        },
+        {
+          "label": "TicketWeb — 2000's Rave at The 808",
+          "url": "https://www.ticketweb.com/event/2000s-rave-the-808-tickets/14434784"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-11T21:00:00-05:00",
+        "locationName": "The 808",
+        "locationAddress": "808 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "the-808"
+        ],
+        "igAct": {
+          "none": "a themed party; the venue's listing and TicketWeb name no DJ or promoter"
+        },
+        "igBanner": [
+          "2000's Rave at The 808",
+          "Friday at nine, $20, 18+"
+        ],
+        "igQuip": "The 808 throws a 2000's rave Friday. Bring the low-rise jeans."
+      },
+      "image": "/assets/spots/no26_rave_glowsticks_dancer.jpg"
+    },
+    {
+      "id": "goos3-try-not-to-dance-pink-cactus",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri"
+      ],
+      "layout": "imageLeft",
+      "title": "Goos:3 vs Dance: the DJ dares The Pink Cactus to stand still on Friday night, nine to one, ten dollars",
+      "deck": "He is doing the opposite of a DJ's job.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Fri Dec 11 · 9 PM – 1 AM"
+        },
+        {
+          "label": "Where",
+          "value": "The Pink Cactus · 1147 Sevier Ave · bar and patio downstairs, karaoke rooms upstairs"
+        },
+        {
+          "label": "Cost",
+          "value": "$10"
+        },
+        {
+          "label": "Who",
+          "value": "Goos:3 · the multi-genre, EDM-leaning Knoxville DJ who played the Eras of House night here in November"
+        },
+        {
+          "label": "Weather",
+          "value": "Clear and 30 overnight · the dance floor is inside"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "\"Normally people are encouraged to dance at DJ sets,\" Goos:3 wrote when he posted the flyer, \"but I am doing the opposite. Do NOT dance. I dare you.\" That is the whole premise of Goos:3 vs Dance, Friday at The Pink Cactus from 9 to 1, ten dollars: a set built to make standing still impossible, with the DJ scoring points every time somebody loses. He played the Eras of House night at the same bar three weeks ago, a walk through house music decade by decade, so he knows which records do it."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Pink Cactus is the pink house at 1147 Sevier Avenue, cocktail bar and Latin-inspired kitchen downstairs, private karaoke rooms upstairs that book by the hour, and a front yard that will be too cold on Friday to count. The venue's December calendar has the weekend stacked: this on Friday, the After Brunch Special comedy show on Saturday afternoon and trivia on Sunday."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Goos:3 on Instagram — Goos:3 vs Dance, Dec 11",
+          "url": "https://www.instagram.com/goos.3sgander/p/DgeGwaXKGot/"
+        },
+        {
+          "label": "The Pink Cactus on Instagram — December calendar",
+          "url": "https://www.instagram.com/thepinkcactusknox/p/DgYiTUZmSsu/"
+        },
+        {
+          "label": "The Pink Cactus — rooms, bar and patio",
+          "url": "https://www.thepinkcactusknox.com/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-11T21:00:00-05:00",
+        "endDate": "2026-12-12T01:00:00-05:00",
+        "locationName": "The Pink Cactus",
+        "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "pink-cactus",
+          "goos3"
+        ],
+        "igAct": {
+          "key": "goos3"
+        },
+        "igBanner": [
+          "Goos:3 vs Dance at The Pink Cactus",
+          "Friday, nine to one, $10"
+        ],
+        "igQuip": "Goos:3 dares The Pink Cactus not to dance Friday. Nobody will win."
+      },
+      "image": "/assets/spots/no26_dancer_frozen_still.jpg"
+    },
+    {
+      "id": "raku-night-mighty-mud",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri",
+        "Sun"
+      ],
+      "layout": "imageRight",
+      "title": "Raku night at Mighty Mud: glaze a pot, watch it pulled glowing from the kiln and take it home the same night, Friday for fifty-five dollars",
+      "deck": "Fire, smoke and a finished pot by nine.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Fri Dec 11 · 6:35–8:45 PM · also Cup, Bowl & Plate, 6–8 ($70) · Bagels & Bowls, Sun Dec 13, 10 AM–noon ($70)"
+        },
+        {
+          "label": "Where",
+          "value": "Mighty Mud · 1528 Island Home Ave"
+        },
+        {
+          "label": "Cost",
+          "value": "$55 · book on classes.mightymud.com · refunds up to a week out"
+        },
+        {
+          "label": "Also on",
+          "value": "The Island of Misfit Pots sale in the gallery all December"
+        },
+        {
+          "label": "Weather",
+          "value": "Clear and 30 by the end · the kiln is outdoors, you are warm"
+        }
+      ],
+      "ticket": {
+        "href": "https://classes.mightymud.com/collections/friday",
+        "image": "/assets/spots/mighty-mud-tickets.svg",
+        "alt": "Book a seat at Mighty Mud"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Most pottery takes three weeks. Raku takes an evening. Mighty Mud's one-night Raku class on Friday hands you a premade piece, lets you glaze it, then fires it the Japanese way: pulled from the kiln red-hot and set into something combustible, so the smoke and the sudden cooling crackle the glaze into colors nobody can plan. You carry it home that night. The studio's own warning is the useful one: Raku pieces are not food safe, so this is the vase or the thing on the shelf, not the coffee mug."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is the studio's biggest one-night event, with a bigger class than its usual ten, and it runs 6:35 to 8:45 at 1528 Island Home Avenue for fifty-five dollars. The same Friday night there is a Cup, Bowl & Plate wheel class from 6 to 8 for seventy, and Sunday morning is the second-Sunday Bagels & Bowls, 10 to noon, also seventy. The gallery's Island of Misfit Pots sale, the seconds and oddities at a discount, runs all month for anyone who would rather buy the pot than make it."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mighty Mud Classes — one-night events (Raku Dec 11, Cup, Bowl & Plate, Bagels & Bowls)",
+          "url": "https://classes.mightymud.com/collections/friday"
+        },
+        {
+          "label": "Mighty Mud on Instagram — the Raku class",
+          "url": "https://www.instagram.com/mightymudstudio/reel/Dfm7af5hXOU/"
+        },
+        {
+          "label": "Mighty Mud on Instagram — the Island of Misfit Pots sale",
+          "url": "https://www.instagram.com/mightymudstudio/p/DgdNEOFhRi0/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-11T18:35:00-05:00",
+        "endDate": "2026-12-11T20:45:00-05:00",
+        "locationName": "Mighty Mud",
+        "locationAddress": "1528 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "mighty-mud"
+        ],
+        "igAct": {
+          "none": "a studio class taught by the venue's own instructors; no act"
+        },
+        "igBanner": [
+          "Raku night at Mighty Mud",
+          "Friday, 6:35 to 8:45, $55"
+        ],
+        "igQuip": "Glaze a pot Friday at Mighty Mud. It comes out of the fire the same night."
+      },
+      "image": "/assets/spots/no26_raku_tongs_glowing_pot.jpg"
+    },
+    {
+      "id": "beer-and-cheese-printshop",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "layout": "imageLeft",
+      "title": "Printshop's last beer and cheese pairing of the year: four pours, a board from Euphoric Cheese and this year's Rogue River Blue, Saturday and Sunday at one",
+      "deck": "Tickets close Wednesday at 11 PM.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Dec 12 and Sun Dec 13 · 1–2 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Printshop Beer Co. · 1532 Island Home Ave"
+        },
+        {
+          "label": "Cost",
+          "value": "$50 with the four beer pairings · $35 for the charcuterie box alone · tickets in the taproom or online through 11 PM Wed Dec 9"
+        },
+        {
+          "label": "On the board",
+          "value": "Derby Sage · Bluegrass Cheddar · Four Alarm Cheddar · this year's Rogue River Blue · chocolates, nuts, pickles, fruit and crackers"
+        },
+        {
+          "label": "Weather",
+          "value": "Saturday sunny and 57 · Sunday 58 with a chance of morning showers · the tasting is inside"
+        }
+      ],
+      "ticket": {
+        "href": "https://order.toasttab.com/online/printshopbeerco",
+        "image": "/assets/spots/printshop-tickets.svg",
+        "alt": "Get tickets at Printshop"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Angelo is the person at Printshop who makes sure the beer tastes the way the brewery meant it to: yeast, quality and sensory are his department, and he mostly works out of sight. A few times a year the taproom brings him out front, and the last of those for 2026 is Saturday and Sunday at 1, a guided beer and cheese pairing with Euphoric Cheese Shop, the Farragut cheesemonger run by two best friends. Four 6.5-ounce pours of Printshop beer, a board of cheese, chocolate, nuts, pickles, fruit and crackers, and Angelo talking you through it."
+        },
+        {
+          "type": "subhead",
+          "text": "What he will tell you"
+        },
+        {
+          "type": "paragraph",
+          "text": "His pitch, from the brewery's events page, is to forget the rules and think in pairs of ideas instead: complement or contrast, cut or cleanse, impact against intensity. The cheeses this time are Derby Sage, Bluegrass Cheddar, Four Alarm Cheddar and the 2026 vintage of Rogue River Blue, the Oregon blue that once won the World Cheese Awards outright. Fifty dollars with the pairings, thirty-five for the box on its own, and if neither hour works the taproom will sell you the tasting to do at your own table another day, or a package for four to take home. Tickets stop at 11 PM Wednesday, in the taproom or online. On Sunday afternoon, from 2 to 4, Cassie Krause of Knoxville Pet Photography sets up Christmas pet portraits in the same taproom, with details still to come on the brewery's page."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Printshop Beer Co. on Instagram — the pairing, Dec 12 and 13",
+          "url": "https://www.instagram.com/printshopbeer/p/DglCREEkkDQ/"
+        },
+        {
+          "label": "Printshop Beer Co. — taproom events (the pairing, Friday flights, Saturday yoga, Sunday pet portraits)",
+          "url": "https://printshopbeer.com/knoxville-south-knoxville-printshop-beer-co-taproom-events"
+        },
+        {
+          "label": "Euphoric Cheese Shop on Instagram",
+          "url": "https://www.instagram.com/euphoriccheeseshop/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-12T13:00:00-05:00",
+        "endDate": "2026-12-13T14:00:00-05:00",
+        "locationName": "Printshop Beer Co.",
+        "locationAddress": "1532 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "printshop",
+          "euphoric-cheese"
+        ],
+        "igAct": {
+          "key": "euphoric-cheese"
+        },
+        "igBanner": [
+          "Beer and cheese pairing at Printshop",
+          "Saturday and Sunday at one, $50"
+        ],
+        "igQuip": "Angelo pairs four beers with four cheeses at Printshop. Tickets close Wednesday."
+      },
+      "image": "/assets/spots/no26_cheese_board_beer_glass.jpg"
+    },
+    {
+      "id": "after-brunch-special-pink-cactus",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sat"
+      ],
+      "layout": "imageRight",
+      "title": "The After Brunch Special: seven comics and host Justin Chavez at The Pink Cactus on Saturday afternoon, ten dollars in advance",
+      "deck": "Stand-up at two-thirty, mimosa in hand.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Dec 12 · doors 2 PM · show 2:30"
+        },
+        {
+          "label": "Where",
+          "value": "The Pink Cactus · 1147 Sevier Ave"
+        },
+        {
+          "label": "Cost",
+          "value": "$10 presale through The Comedy Sphere · $15 at the door"
+        },
+        {
+          "label": "Who",
+          "value": "Katelyn Hillen · Chris Tester · Becca Steinhoff · Alex Parsons · Lucas Evans · Brandon Morgan · Christian Siaviola · host Justin Chavez"
+        },
+        {
+          "label": "Weather",
+          "value": "Sunny and 57 · indoors, with the yard open"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.instagram.com/comedysphereknox/",
+        "image": "/assets/spots/pink-cactus-tickets.svg",
+        "alt": "Get tickets through The Comedy Sphere"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The Comedy Sphere, the pop-up comedy club that runs shows around the city, brings its Saturday-afternoon format back to The Pink Cactus: the After Brunch Special, doors at 2, show at 2:30, built for the hour when brunch is over and nobody wants to go home yet. Seven comics are on the bill, Katelyn Hillen, Chris Tester, Becca Steinhoff, Alex Parsons, Lucas Evans, Brandon Morgan and Christian Siaviola, with Justin Chavez, who owns the Sphere, hosting."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ten dollars in advance through the link on The Comedy Sphere's Instagram, fifteen at the door. The Pink Cactus's kitchen is Latin-inspired and the bar does a proper brunch cocktail, and Saturday is the one fully sunny day of the weekend, 57, so the front yard will be in use before and after. The Sphere also runs the bar's Last Tuesdays variety show, so this is a room it knows."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Comedy Sphere on Instagram — the After Brunch Special, Dec 12",
+          "url": "https://www.instagram.com/comedysphereknox/p/DgnyCOBuUJK/"
+        },
+        {
+          "label": "The Pink Cactus on Instagram — December calendar",
+          "url": "https://www.instagram.com/thepinkcactusknox/p/DgYiTUZmSsu/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-12T14:30:00-05:00",
+        "locationName": "The Pink Cactus",
+        "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "pink-cactus",
+          "comedy-sphere-knox",
+          "justin-chavez"
+        ],
+        "igAct": {
+          "key": "comedy-sphere-knox"
+        },
+        "igBanner": [
+          "After Brunch comedy at The Pink Cactus",
+          "Saturday at 2:30, $10 presale"
+        ],
+        "igQuip": "Seven comics after brunch at The Pink Cactus Saturday. Justin Chavez hosts."
+      },
+      "image": "/assets/spots/no26_comic_mic_mimosa.jpg"
+    },
+    {
+      "id": "kerns-holiday-market-weekend-two",
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "layout": "imageLeft",
+      "title": "Kern's Holiday Market, weekend two: free Santa photos Saturday from noon to three and a free snow-globe workshop on Sunday",
+      "deck": "Shake it and watch the Hall disappear.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Dec 12 and Sun Dec 13 · 11 AM – 6 PM · one more weekend after this"
+        },
+        {
+          "label": "Where",
+          "value": "Kern's · 2201 Kern's Rising Way · The Hall"
+        },
+        {
+          "label": "Free things",
+          "value": "Photos with Santa, Saturday noon–3 · Santa's snow-globe workshop by Muse, Sunday 11–6 while supplies last · Pajamas and Cartoons, Sunday at 8 AM"
+        },
+        {
+          "label": "Weather",
+          "value": "Saturday sunny and 57 · Sunday 58 with morning showers possible · the market is inside"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The food hall's holiday market is back for its middle weekend, local makers in the Hall from 11 to 6 both days with hot cocoa and the restaurants and bars around them, and the free parts move around the calendar this time. Santa sits for free family photos on Saturday from noon to 3, not Sunday. Sunday is Santa's Workshop day, and the project is snow globes: Muse runs the table from 11 to 6, free for all ages until the supplies run out, so the small children and the glitter should arrive early."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sunday also opens with Pajamas and Cartoons at 8 in the morning, and the Wednesday free movies keep running at 6:30, the Grinch on the ninth with a lineup of local nonprofits tabling, The Polar Express next week. The market's third weekend, December 19 and 20, brings gingerbread houses and the last Santa hours, and the Hall closes at 9 Sunday through Thursday and 10 on Friday and Saturday through the winter."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kern's — Holidays at Kern's and winter hours",
+          "url": "https://kernsbakery.com/"
+        },
+        {
+          "label": "Kern's on Instagram — Kern's in December",
+          "url": "https://www.instagram.com/kernsknox/p/DgXmvIGiAr2/"
+        },
+        {
+          "label": "Kern's on Instagram — the Holiday Market weekends",
+          "url": "https://www.instagram.com/kernsknox/p/DgYNtNMCHlL/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-12T11:00:00-05:00",
+        "endDate": "2026-12-13T18:00:00-05:00",
+        "locationName": "Kern's",
+        "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "kerns"
+        ],
+        "igAct": {
+          "none": "a vendor market run by the venue; Santa and Muse's workshop table have no Instagram handle in the venue's posts"
+        },
+        "igBanner": [
+          "Kern's Holiday Market, weekend two",
+          "Saturday Santa photos, Sunday snow globes"
+        ],
+        "igQuip": "Santa sits at Kern's Saturday. Sunday the kids make snow globes."
+      },
+      "image": "/assets/spots/no26_snow_globe_shake.jpg"
+    },
+    {
+      "id": "pickin-on-christmas-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sat"
+      ],
+      "layout": "imageRight",
+      "title": "Pickin' on Christmas: Evie and the Elves play bluegrass carols in the Visitor Center at Ijams Nature Center on Saturday, with a prize for the tackiest sweater",
+      "deck": "Sing along. Chairs provided, cider for sale.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Dec 12 · 1–3 PM · doors 12:30"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · the Visitor Center"
+        },
+        {
+          "label": "Cost",
+          "value": "$10 ages 13 and up · $6 ages 6–12 · free under 5 · $2 off for Ijams and ETNBA members"
+        },
+        {
+          "label": "Who",
+          "value": "Evie and the Elves, with fiddler Evie Andrus · presented with the East Tennessee Bluegrass Association"
+        },
+        {
+          "label": "Weather",
+          "value": "Sunny and 57 · indoors"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ijams.org/event-details/special-event-pickin-on-christmas-with-evie-and-the-elves-3",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Get tickets at Ijams Nature Center"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The East Tennessee Bluegrass Association and Ijams Nature Center have made a December habit of this: an afternoon of Christmas carols and holiday tunes played bluegrass, in the Visitor Center, with the audience expected to sing. This year's band is Evie and the Elves, led by fiddler Evie Andrus, Saturday from 1 to 3, doors at 12:30. Chairs are set out, so leave the camp chair in the car; the beer garden and the indoor concessions sell hot chocolate, spiced cider and tea, and a food truck is on the property."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dress up. The association's post promises prizes for the tackiest sweater and the most festive outfit, so this is the weekend's excuse to wear the one with the lights in it. Tickets are ten dollars for anyone 13 and up, six for kids 6 to 12 and free for five and under, with two dollars off for members of either organization, membership checked at the door. The Pickin' on Nature series is sponsored by Boyd's Jig and Reel and Sierra Nevada."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — Pickin' on Christmas with Evie and the Elves, Dec 12",
+          "url": "https://www.ijams.org/event-details/special-event-pickin-on-christmas-with-evie-and-the-elves-3"
+        },
+        {
+          "label": "East Tennessee Bluegrass Association on Instagram — the concert, the sweater prizes",
+          "url": "https://www.instagram.com/easttnbluegrassassociation/p/DgcbMvKEXD0/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-12T13:00:00-05:00",
+        "endDate": "2026-12-12T15:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams",
+          "east-tn-bluegrass",
+          "evie-andrus"
+        ],
+        "igAct": {
+          "key": "evie-andrus"
+        },
+        "igBanner": [
+          "Pickin' on Christmas at Ijams Nature Center",
+          "Saturday, one to three, $10"
+        ],
+        "igQuip": "Bluegrass carols at Ijams Nature Center Saturday. Wear the ugly sweater."
+      },
+      "image": "/assets/spots/no26_fiddler_santa_hat.jpg"
+    },
+    {
+      "id": "geminid-meteor-party-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sun"
+      ],
+      "layout": "imageLeft",
+      "title": "The Geminid meteor shower peaks Sunday night, and Ijams Nature Center walks the dark trails for it from ten-thirty to midnight",
+      "deck": "Up to 120 meteors an hour, sky permitting.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sun Dec 13 · 10:30 PM – midnight"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · up to 1.5 miles of trail, uneven, with stops"
+        },
+        {
+          "label": "Cost",
+          "value": "$15 · ages 16 and up, under 18 with an adult · no walk-ins · full refund if the park cancels for weather"
+        },
+        {
+          "label": "Bring",
+          "value": "Gloves, a hat, a warm drink · the whole program is outdoors"
+        },
+        {
+          "label": "Weather",
+          "value": "Rain showers likely Sunday night, 70 percent, and 42 · watch the park's page Sunday"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ijams.org/event-details/geminid-meteor-shower-viewing-party",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Get tickets at Ijams Nature Center"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The Geminids are the year's most generous meteor shower, debris from the asteroid 3200 Phaethon hitting the atmosphere at 79,000 miles an hour, and their peak lands on the night of December 13 into the 14th. Ijams Nature Center is holding a viewing party for it: naturalists lead a walk of up to a mile and a half through the dark woods from 10:30 to midnight, stopping to talk stars, constellations and the night sky, with the park's own estimate of 120 or more meteors an hour at the top."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fifteen dollars, sixteen and up, and every walker needs a ticket in advance; the park takes no walk-ins. The forecast is the catch. Sunday night carries a 70 percent chance of rain showers, and a meteor shower behind cloud is a walk in the rain, so the park's refund policy matters: a full refund if Ijams cancels for weather. Check the event page Sunday afternoon before driving out. If it holds, dress for the thirties, bring gloves and a thermos, and expect rocks and roots underfoot."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — Geminid Meteor Shower Viewing Party, Dec 13",
+          "url": "https://www.ijams.org/event-details/geminid-meteor-shower-viewing-party"
+        },
+        {
+          "label": "Ijams Nature Center on Instagram — the Geminids have begun",
+          "url": "https://www.instagram.com/ijamsnaturecenter/reel/DgisX6uRWIt/"
+        },
+        {
+          "label": "National Weather Service — point forecast for South Knoxville",
+          "url": "https://forecast.weather.gov/MapClick.php?lat=35.95&lon=-83.9"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-13T22:30:00-05:00",
+        "endDate": "2026-12-14T00:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams"
+        ],
+        "igAct": {
+          "none": "a naturalist-led night walk run by the park; no act"
+        },
+        "igBanner": [
+          "Geminid meteor walk at Ijams Nature Center",
+          "Sunday, 10:30 to midnight, $15"
+        ],
+        "igQuip": "The Geminids peak Sunday night. Ijams Nature Center walks the dark trails for it."
+      },
+      "image": "/assets/spots/no26_meteor_watcher_blanket.jpg"
+    },
+    {
+      "id": "family-owl-prowl-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sun"
+      ],
+      "layout": "imageRight",
+      "title": "The Family Owl Prowl is back on at Ijams Nature Center this Sunday at six after last week's cancellation: meet the resident owls, then call for wild ones on two miles of dark trail",
+      "deck": "Barred, screech and great horned, if they answer.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sun Dec 13 · 6–8 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · up to 2 miles of trail, uneven, with stops"
+        },
+        {
+          "label": "Cost",
+          "value": "$15 · ages 10 and up · no walk-ins · full refund if the park cancels for weather"
+        },
+        {
+          "label": "Weather",
+          "value": "58 by day, showers likely after dark, 42 · rain gear or watch the page"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-13-18-00",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Get tickets at Ijams Nature Center"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Last Sunday's owl walk was canceled, and the park has the next one on the calendar for this Sunday at 6. The format is the one families like: first the resident owl ambassadors indoors, close enough to see how the feathers work and why an owl flies without a sound, then out onto the trails after dark, up to two miles of them, practicing the calls of barred, eastern screech and great horned owls and listening for the real thing to answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fifteen dollars, ten and up, tickets in advance only. Sunday's rain is forecast to arrive after dark, 70 percent overnight, so the same advice as the meteor walk four hours later applies: check the event page Sunday afternoon, and know that a park cancellation refunds in full. There are two more prowls before Christmas, on the 18th and the 20th, if this one washes out."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — Family Owl Prowl, Dec 13",
+          "url": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-13-18-00"
+        },
+        {
+          "label": "Ijams Nature Center — the canceled Dec 6 walk",
+          "url": "https://www.ijams.org/event-details/canceled-family-owl-prowl-2026-12-06-18-00"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-13T18:00:00-05:00",
+        "endDate": "2026-12-13T20:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams"
+        ],
+        "igAct": {
+          "none": "a naturalist-led family walk run by the park; no act"
+        },
+        "igBanner": [
+          "Family Owl Prowl at Ijams Nature Center",
+          "Sunday, six to eight, $15"
+        ],
+        "igQuip": "The owl walk is back on Sunday at Ijams Nature Center. Practice your hoot."
+      },
+      "image": "/assets/spots/no26_screech_owl_flashlight.jpg"
+    },
+    {
+      "id": "specials-board",
+      "label": "Suttree Landing",
+      "labelColor": "gold",
+      "days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "layout": "imageLeft",
+      "title": "The week's board: a rita a day in Earl's winter patio, a dollar a Dunkel to the Epilepsy Foundation at Alliance, and the Naughty List burger at Sevier Ave Burger",
+      "deck": "Bacon jam and hot honey, December only.",
+      "facts": [
+        {
+          "label": "Earl's",
+          "value": "Thu $10 Patrón mango ritas · Fri $9 spicy pineapple ritas · Sat $8 house margaritas · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM · 610 Waterfront Dr, the enclosed patio · no reservations"
+        },
+        {
+          "label": "Alliance Brewing",
+          "value": "$1 from every Dunkel sold in December to the Epilepsy Foundation of East Tennessee, in memory of Erin Chapin · happy hour weekdays 3–6 · 1130 Sevier Ave"
+        },
+        {
+          "label": "Sevier Ave Burger",
+          "value": "The Naughty List, December's burger: two smash patties, cheddar, bacon jam, hot honey, house pickles and ranch · $6 Ole Smoky moonshine drinks · brunch Sat–Sun 11–2"
+        },
+        {
+          "label": "Printshop",
+          "value": "Thu 10% off cases, mixed too, 4–9 · Fri $12 flights · Sat yoga with Rigazzi Wellness, 10:30 · a can for the taproom tree gets $1 off your first pint"
+        },
+        {
+          "label": "Elsewhere",
+          "value": "SouthSide Garage opens for Friday lunch at 11 with the Dia de torta and runs noon to midnight Saturday · Old Sevier Market's Gold Star deal, 3 pink-tagged items for 10% off, 11–3 daily · trivia with the Knox Trivia Guys at The Pink Cactus, Sunday 6:30"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Earl's enclosed its river patio two weeks ago, and the first cold weekend is the test: heat, TVs and the full kitchen out on Waterfront Drive, with the standing rita a day on top. Ten-dollar Patrón mango margaritas Thursday, nine-dollar spicy pineapple Friday, eight-dollar house margaritas Saturday and seven-dollar mimosas and Bloody Marys Sunday, 11 to 10, no reservations. A fifty-dollar gift card still comes with a ten-dollar bonus voucher through the end of the month."
+        },
+        {
+          "type": "subhead",
+          "text": "A beer with a reason"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alliance Brewing lost Erin Chapin in April, a co-worker the brewery's post calls big sister, mom and best friend, and with her family it is giving a dollar from every Dunkel sold this month to the Epilepsy Foundation of East Tennessee in her honor. The Dunkel is the dark, malty lager on the board at 1130 Sevier Avenue; order it, and leave something extra in the jar if you like. The brewery also just put single tall boys in the fridge, Kölsch, CMS and West Coast IPA among them, for the walk home."
+        },
+        {
+          "type": "subhead",
+          "text": "Up and down the avenue"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sevier Ave Burger's burger of the month is The Naughty List, two smash patties under cheddar, bacon jam and a drizzle of hot honey on a bed of house pickles and ranch, December only, with two new six-dollar Ole Smoky moonshine drinks beside it. Printshop takes ten percent off cases Thursday, pours twelve-dollar flights Friday, hosts an all-levels yoga class with Rigazzi Wellness Saturday at 10:30, and still trades a dollar off your first pint for a can on the taproom tree. SouthSide Garage opens for lunch at 11 on Friday with the Dia de Foods torta and runs noon to midnight Saturday. Old Sevier Market's Gold Star deal is on every day from 11 to 3, and the Knox Trivia Guys host at The Pink Cactus on Sunday at 6:30, gift cards for the winners."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Earl's — weekly specials",
+          "url": "https://earlsknox.com/specials/"
+        },
+        {
+          "label": "Earl's on Instagram — the $50 gift card bonus",
+          "url": "https://www.instagram.com/earlsknoxville/reel/DgPtFKyMKnI/"
+        },
+        {
+          "label": "Alliance Brewing on Instagram — a dollar a Dunkel for the Epilepsy Foundation",
+          "url": "https://www.instagram.com/alliancebrewing/p/Dgnc_u6o4GA/"
+        },
+        {
+          "label": "Sevier Ave Burger Co. on Instagram — The Naughty List",
+          "url": "https://www.instagram.com/sevieraveburgerco/reel/DgfuADETrFv/"
+        },
+        {
+          "label": "Printshop Beer Co. — specials",
+          "url": "https://printshopbeer.com/specials/"
+        },
+        {
+          "label": "Printshop Beer Co. — taproom events",
+          "url": "https://printshopbeer.com/knoxville-south-knoxville-printshop-beer-co-taproom-events"
+        },
+        {
+          "label": "SouthSide Garage — specials",
+          "url": "https://www.southsidegarageknox.com/specials/"
+        },
+        {
+          "label": "Old Sevier Market on Instagram — Gold Star items",
+          "url": "https://www.instagram.com/oldseviermarket/p/DgLJ8gZmvKg/"
+        },
+        {
+          "label": "The Pink Cactus on Instagram — December calendar",
+          "url": "https://www.instagram.com/thepinkcactusknox/p/DgYiTUZmSsu/"
+        }
+      ],
+      "venueKey": "earls",
+      "social": {
+        "igTags": [
+          "earls",
+          "alliance",
+          "sevier-ave-burger",
+          "printshop"
+        ],
+        "igAct": {
+          "none": "a specials roundup; no act"
+        },
+        "igBanner": [
+          "The Naughty List burger at Sevier Ave Burger",
+          "And a rita a day at Earl's, Thursday to Sunday"
+        ],
+        "igBannerSkipCheck": true,
+        "standing": true,
+        "standingKey": "specials-board",
+        "igQuip": "Earl's pours a rita a day. Alliance pours a Dunkel for a cause."
+      },
+      "image": "/assets/spots/no26_naughty_list_burger.jpg"
+    }
+  ],
+  "scanner": [
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no26_dj_headphones_drop.jpg",
+      "title": "TVBOO at The 808",
+      "blurb": "Thursday at 8, 18+, $25 advance; the early birds are gone.",
+      "href": "#tvboo-808"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no26_songwriter_harmonica_guitar.jpg",
+      "title": "Roland Dixon and Roger Alan Wade at Fly by Night",
+      "blurb": "Four acts Thursday at 9, $10, a small room.",
+      "href": "#roland-dixon-fly-by-night"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no26_dancer_frozen_still.jpg",
+      "title": "Goos:3 vs Dance at The Pink Cactus",
+      "blurb": "Friday 9 to 1, $10. The DJ dares you not to.",
+      "href": "#goos3-try-not-to-dance-pink-cactus"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Fri"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no26_raku_tongs_glowing_pot.jpg",
+      "title": "Raku night at Mighty Mud",
+      "blurb": "Glaze it, fire it, take it home: Friday 6:35, $55.",
+      "href": "#raku-night-mighty-mud"
+    },
+    {
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sat"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no26_fiddler_santa_hat.jpg",
+      "title": "Pickin' on Christmas at Ijams Nature Center",
+      "blurb": "Bluegrass carols Saturday 1 to 3, $10, kids $6, tacky sweater prizes.",
+      "href": "#pickin-on-christmas-ijams"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no26_cheese_board_beer_glass.jpg",
+      "title": "Beer and cheese pairing at Printshop",
+      "blurb": "Four pours, a Euphoric Cheese board, Rogue River Blue; 1 PM both days, $50.",
+      "href": "#beer-and-cheese-printshop"
+    },
+    {
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no26_snow_globe_shake.jpg",
+      "title": "Kern's Holiday Market, weekend two",
+      "blurb": "Free Santa photos Saturday noon to 3, free snow globes Sunday.",
+      "href": "#kerns-holiday-market-weekend-two"
+    },
+    {
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sun"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no26_meteor_watcher_blanket.jpg",
+      "title": "Geminid meteor walk at Ijams Nature Center",
+      "blurb": "Sunday 10:30 to midnight, $15, 16+. Weather permitting.",
+      "href": "#geminid-meteor-party-ijams"
+    }
+  ],
+  "sidebar": {
+    "audio": {
+      "title": "Weekend Audio Briefing",
+      "intro": "Andy reads the weekend.",
+      "description": "Vol. 1 No. 26 · Dec 10–13",
+      "duration": "4:55",
+      "src": "/audio/2026-12-09.mp3"
+    },
+    "calendar": [
+      {
+        "month": "DEC",
+        "day": "10",
+        "title": "Cole Graham live at Puckers",
+        "meta": "5 – 8 PM · no cover · Pucker Hour 5–6",
+        "starred": false,
+        "href": "#cole-graham-puckers"
+      },
+      {
+        "month": "DEC",
+        "day": "10",
+        "title": "TVBOO at The 808",
+        "meta": "8 PM · 18+ · $25 advance",
+        "starred": true,
+        "href": "#tvboo-808"
+      },
+      {
+        "month": "DEC",
+        "day": "10",
+        "title": "Roland Dixon, Roger Alan Wade, Saddle and 20cats at Fly by Night",
+        "meta": "9 PM · $10",
+        "starred": false,
+        "href": "#roland-dixon-fly-by-night"
+      },
+      {
+        "month": "DEC",
+        "day": "10",
+        "title": "Earl's $10 Patrón mango ritas; Printshop 10% off cases",
+        "meta": "11 AM – 10 PM · a rita a day all weekend",
+        "starred": false,
+        "href": "#specials-board"
+      },
+      {
+        "month": "DEC",
+        "day": "11",
+        "title": "Raku night at Mighty Mud",
+        "meta": "6:35 – 8:45 PM · $55 · Cup, Bowl & Plate 6–8",
+        "starred": false,
+        "href": "#raku-night-mighty-mud"
+      },
+      {
+        "month": "DEC",
+        "day": "11",
+        "title": "2000's Rave at The 808",
+        "meta": "9 PM · 18+ · $20",
+        "starred": false,
+        "href": "#2000s-rave-808"
+      },
+      {
+        "month": "DEC",
+        "day": "11",
+        "title": "Goos:3 vs Dance at The Pink Cactus",
+        "meta": "9 PM – 1 AM · $10",
+        "starred": true,
+        "href": "#goos3-try-not-to-dance-pink-cactus"
+      },
+      {
+        "month": "DEC",
+        "day": "12",
+        "title": "Kern's Holiday Market with free Santa photos",
+        "meta": "market 11 – 6 · Santa noon – 3",
+        "starred": false,
+        "href": "#kerns-holiday-market-weekend-two"
+      },
+      {
+        "month": "DEC",
+        "day": "12",
+        "title": "Pickin' on Christmas at Ijams Nature Center",
+        "meta": "1 – 3 PM · $10 · kids $6",
+        "starred": true,
+        "href": "#pickin-on-christmas-ijams"
+      },
+      {
+        "month": "DEC",
+        "day": "12",
+        "title": "Beer and cheese pairing at Printshop, day one",
+        "meta": "1 PM · $50 · tickets close Wed 11 PM",
+        "starred": false,
+        "href": "#beer-and-cheese-printshop"
+      },
+      {
+        "month": "DEC",
+        "day": "12",
+        "title": "The After Brunch Special at The Pink Cactus",
+        "meta": "doors 2 · show 2:30 · $10 presale",
+        "starred": false,
+        "href": "#after-brunch-special-pink-cactus"
+      },
+      {
+        "month": "DEC",
+        "day": "13",
+        "title": "Bagels & Bowls at Mighty Mud",
+        "meta": "10 AM – noon · $70",
+        "starred": false,
+        "href": "#raku-night-mighty-mud"
+      },
+      {
+        "month": "DEC",
+        "day": "13",
+        "title": "Kern's Holiday Market with the snow-globe workshop",
+        "meta": "11 – 6 · free while supplies last",
+        "starred": false,
+        "href": "#kerns-holiday-market-weekend-two"
+      },
+      {
+        "month": "DEC",
+        "day": "13",
+        "title": "Beer and cheese pairing at Printshop, day two",
+        "meta": "1 PM · pet portraits 2 – 4",
+        "starred": false,
+        "href": "#beer-and-cheese-printshop"
+      },
+      {
+        "month": "DEC",
+        "day": "13",
+        "title": "Family Owl Prowl at Ijams Nature Center",
+        "meta": "6 – 8 PM · $15 · ages 10+",
+        "starred": false,
+        "href": "#family-owl-prowl-ijams"
+      },
+      {
+        "month": "DEC",
+        "day": "13",
+        "title": "Trivia at The Pink Cactus; Earl's $7 mimosas and Bloody Marys",
+        "meta": "6:30 PM · gift-card prizes",
+        "starred": false,
+        "href": "#specials-board"
+      },
+      {
+        "month": "DEC",
+        "day": "13",
+        "title": "Geminid Meteor Shower Viewing Party at Ijams Nature Center",
+        "meta": "10:30 PM – midnight · $15 · 16+",
+        "starred": true,
+        "href": "#geminid-meteor-party-ijams"
+      }
+    ]
+  }
+}

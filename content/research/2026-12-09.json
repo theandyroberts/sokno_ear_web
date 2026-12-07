@@ -1,0 +1,287 @@
+{
+  "_comment": "Research log for No. 26 (Thu Dec 10 - Sun Dec 13, 2026: the second weekend of December; no First Friday; the Vols' football season is over per ESPN, so no game-day angle). One entry per source in content/sources.json; every dated thing found for this Thu-Sun is a lead with a story id or a reason. Read Monday Dec 7 in the built-in browser (Instagram, Andy's session, every profile rendered; Hi-Wire's captions read by opening each post; the Pink Cactus December calendar, Kern's December slide and Roland Dixon's flyer read as images) and with scripts/research-sweep.mjs (websites; Ijams Nature Center event pages read from their JSON-LD). Forecast (NWS point 35.95,-83.90): Thu a chance of rain showers, 50 percent, partly sunny and 53 (34 overnight, showers still possible), Fri a slight chance of showers before 7 AM then mostly sunny and 49 (30 overnight, clear), Sat sunny and 57 (35), Sun a chance of showers after 7 AM, 50 percent, mostly sunny and 58, with rain showers likely overnight, 70 percent, and 42.",
+  "slug": "2026-12-09",
+  "checked": {
+    "old-sevier-district": {
+      "how": "both",
+      "found": 0,
+      "note": "The hub's newest post is the Dec 4 First Friday game plan (Mighty Mud's holiday sale 5-9, the Dark Market at Hi-Wire 5:30-9, the bakery's First Friday, Eurotrash at The Pink Cactus); nothing for Dec 10-13 and no 'December in Old Sevier' table as of Monday Dec 7. Site unchanged; the ics is stale (last entry June)."
+    },
+    "the-808": {
+      "how": "both",
+      "found": 2,
+      "note": "Site schedule plus TicketWeb in the pane: Thu 12/10 TVBOO, 8 PM, 18+, early bird $20 sold out, advance $25 (+$7.16) then $30 (+$7.78), order limit six (the venue's Dec 3 reel: 'one week away from TVBOO coming back to Knoxville'); Fri 12/11 2000's Rave, 9 PM, 18+, GA $20 (+$6.55), early bird $15 sold out, standing room, e-tickets closer to the date, no DJ named anywhere. Nothing Sat 12/12 or Sun 12/13. Mon 12/7 and 12/14 Service Industry Night 8 PM 18+ (song requests). The Resistance ran Dec 5 with Bvckets, Vyllan and Warzone (past). Later: The Art of House 12/18, Infekt 12/19 (8 PM), New Year's Eve by Planet Doom (Doomsayer, Spnce, Andrew Fetch b2b Lunch Money, Cybergrapez, Kul@ural Damage b2b Caniion, $10 advance), Gray West comedy 2/5/27 two shows (Comedy Sphere), The Band Solstice with Elliott Bragg 2/25/27, Graham Barham 4/30/27."
+    },
+    "alliance": {
+      "how": "both",
+      "found": 1,
+      "note": "Dec 6 post: $1 from every Dunkel sold in December goes to the Epilepsy Foundation of East Tennessee in memory of Erin Chapin, a co-worker who died in April. Single tall boys now in the fridge (Kolsch, CMS, West Coast IPA). Rueda de Casino Tuesdays at 7, Singer/Songwriter Night Wednesdays 7-10, happy hour weekdays 3-6. The Breadlosers' 4th Sunday is Dec 27. Nothing else dated Dec 10-13."
+    },
+    "hi-wire": {
+      "how": "both",
+      "found": 0,
+      "note": "Profile rendered (seen 12); captions read by opening each post in the signed-in pane. Dec 5 edit: Santa Paws (Dec 6) canceled for weather, a reschedule to be announced. Dec 1 'December is here' post is hours and cheer, no weekly lineup, so Saturday yoga and the Sunday mimosas are unconfirmed this month and left out. Dec 3 post: the Knoxville Holi-Slay drag show Sat Dec 19, 9-11:30 PM, free, 18+ (Morphine Drip, Twinkie Lotza Minailmi, Mercedes Alexander, Ida Carolina, Sweet T); simpletix lists Brenda's Holly Jolly Drag Show 12/19 8-10 and the Jan 11 release ball. Nothing dated Dec 10-13."
+    },
+    "fly-by-night": {
+      "how": "both",
+      "found": 1,
+      "note": "Roland Dixon's own Nov 8 post on the venue's grid (tags @flybynightknox, @rogeralanwade, @saddle_official, @20catss, @will_stevens865): Thursday Dec 10, 9 PM, $10, Roland Dixon with Roger Alan Wade, Saddle and 20cats; his Nov 18 post calls it his first show in years with a band, limited capacity, tickets at the link in his bio. Benicio's Dec 2 December post names Dec 3 (past), DJ Soularia's cozy house night Thu Dec 17 and New Year's Eve with Gray J, Minitiger and Benicio. Knoxtronica's Dec 5 post says its Chicago House night closed its year. Sunday karaoke: Cattie posts one Sunday at a time; nothing for Dec 13 as of Dec 7. Hours Thu-Sat 4 PM-1 AM, Sun 2 PM-midnight."
+    },
+    "printshop": {
+      "how": "both",
+      "found": 2,
+      "note": "Dec 5 post: the final beer and cheese pairings of 2026, Saturday Dec 12 and Sunday Dec 13 at 1:00, led by Angelo, the brewery's yeast, quality and sensory lead; cheeses from Euphoric Cheese Shop including Derby Sage, Bluegrass Cheddar, Four Alarm Cheddar and this year's Rogue River Blue; $50 with the beer pairings or $35 for the charcuterie box only; tickets in the taproom and through the website until 11 PM Wednesday Dec 9. /specials/: Thu 12/10 10% off cases including mixed 4-9; '$12 flights every Friday' noon-9 (listed under Dec 4); Tue $16 pitchers. Nov 29 post: bring a can for the taproom tree, $1 off the first pint (ongoing). Rooted Monday sauna and yoga Dec 7 (past)."
+    },
+    "trailhead": {
+      "how": "instagram",
+      "found": 0,
+      "note": "No December flyer as of Dec 7 (the newest post is the Nov 25 Wednesday trivia note). Gato Peligroso's jerk wings. Later: Sage Sauna's Kindling the Light solstice night Dec 21, 5-8, $50."
+    },
+    "pink-cactus": {
+      "how": "both",
+      "found": 3,
+      "note": "The venue's Nov 30 December calendar (image read in the pane): Thu 10 open, Fri 11 Goos:3 (the DJ's own Dec 3 post, a collab on the venue's grid: 'Goos:3 vs Dance, try not to dance', Friday Dec 11, 9 PM-1 AM, $10), Sat 12 After Brunch Special (The Comedy Sphere's Dec 6 post: doors 2, show 2:30, $10 presale / $15 door, Katelyn Hillen, Chris Tester, Becca Steinhoff, Alex Parsons, Lucas Evans, Brandon Morgan, Christian Siaviola, host Justin Chavez), Sun 13 Knox Trivia Guys (every Sunday in December, gift cards). Later: First Bass x Planet Doom Dec 18 ($20, 18+, 11 DJs, flash tattoos, vendors), Fuego Night Dec 19 (Planet Doom and DJ Mara, 9 PM, 18+, Mara, Jenny G, Chris Loor, Kasa), closed Dec 24-25, BellTower's NYE Masquerade Dec 31. No free karaoke hour this month. Hours Thu/Sun 5-11, Fri/Sat 5-1."
+    },
+    "southside-garage": {
+      "how": "both",
+      "found": 2,
+      "note": "/specials/: Fri 12/11 open for lunch at 11 with the Dia de torta special, Sat 12/12 open noon to midnight, Wed $5 frose, Mon burger and service industry night, Tue tacos; Sunday Dia de brunch 11-3 is listed for Dec 6 only, so it is not claimed for Dec 13. /events/: free trivia Tuesdays at 7. Feed: new winter hours post (Mon-Thu 4-11, Fri 11-12, Sat 12-12, Sun 11-10), Vols hoops Dec 6, holiday party bookings."
+    },
+    "sevier-ave-burger": {
+      "how": "instagram",
+      "found": 1,
+      "note": "Burger of the Month for December, The Naughty List: two smash patties, cheddar, bacon jam, hot honey, house pickles and ranch. New $6 moonshine drinks (Vol Dream, Power Tea). Platter catering. Singo Wednesdays 7, brunch Sat-Sun 11-2."
+    },
+    "south-coast-pizza": {
+      "how": "both",
+      "found": 0,
+      "note": "Nothing December-dated yet; the newest post (Nov 23) is November's Pac-man pizza and a new Golden Hour, Mon-Thu 2-5. Site events: New Year's Eve."
+    },
+    "redbud": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Site returned 403 to the sweep. Feed: gift cards 20% off until Christmas, weekend brunch, soup and sandwiches; happy hour weekdays 4-6. Nothing dated."
+    },
+    "mighty-mud": {
+      "how": "both",
+      "found": 3,
+      "note": "classes.mightymud.com (read in the pane): Raku, Friday Dec 11, 6:35-8:45 PM, $55 (the studio's own reel: pick a premade piece, glaze it, watch it fired that night; not food safe); Cup, Bowl & Plate, Fri Dec 11, 6-8, $70; Bagels & Bowls, Sun Dec 13, 10-noon, $70 (second Sunday). The Island of Misfit Pots sale runs all December (Dec 4 post). Later: Wine & Wheel and Creature Creation Dec 18, Jordan Butzine's Big Fun throwing-large Tuesdays Dec 15/22/29, holiday hours (closing early Dec 24, closed Dec 25-26)."
+    },
+    "borderland": {
+      "how": "both",
+      "found": 0,
+      "note": "Nothing in the window; the playhouse's next dates are the New Play Festival staged readings Jan 8-17, 2027. Feed is shirts (Ijams gift shop restocks)."
+    },
+    "knoxville-theatre-club": {
+      "how": "both",
+      "found": 0,
+      "note": "The Ramsey House candlelight tours wrapped Dec 6; next is the New Play Festival in January (Imaginary Species readings Jan 8 and 16). Tickets page: Alas, Ajax on sale soon."
+    },
+    "old-sevier-market": {
+      "how": "both",
+      "found": 0,
+      "note": "Gold Star deal (3 pink-tagged items, 10% off, 11-3 daily, Nov 25 post). The Great Outdoor Market ran Dec 6 (past). Nothing dated Dec 10-13."
+    },
+    "angry-dumplings": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Reels, no dated events; a second location opened in Farragut this fall. Hours unchanged. In the party plan at 6 as always."
+    },
+    "honeybee": {
+      "how": "both",
+      "found": 0,
+      "note": "Thanksgiving thanks and a subscription sale that ended Nov 30. Nothing dated."
+    },
+    "kerns": {
+      "how": "both",
+      "found": 2,
+      "note": "Site (kernsbakery.com, winter version) and the Nov 30 'Kern's in December' slide: Holiday Market Sat Dec 12 and Sun Dec 13, 11-6, in The Hall (weekend two of three), free photos with Santa Sat Dec 12 noon-3, Santa's Workshop by Muse Sun Dec 13 snow globe making, free for all ages while supplies last, 11-6. Every Sunday Pajamas and Cartoons 8 AM; every Wednesday a free movie at 6:30 (Grinch Dec 9 with community partners, Polar Express Dec 16, The Santa Clause Dec 23). Bunny & Clyde's dirty sodas opened Dec 5; Crepe n Cream is new. Later: Knox Bingo Dec 15 6:30, Alchemy x UpTop ugly-sweater whiskey tasting Dec 17 7 PM, gingerbread workshop and Santa Dec 19-20, Cars & Coffee Dec 20 7-10 AM, Dec 24 close at 4, Dec 25 closed."
+    },
+    "puckers": {
+      "how": "instagram",
+      "found": 1,
+      "note": "The venue's Dec 1 post: Cole Graham live, Thursday Dec 10, 5-8 PM, sponsored by Flair Spirits, reservations suggested (tags @colegrahammusic and @kennedyconcepts). Pucker Hour weekdays 5-6 ($1 Puckers Lager, $3 wells, prosecco and lemon drops, $5 Vol Bombs); Friday happy hour 11-5. The site's 404 page is the feed."
+    },
+    "earls": {
+      "how": "both",
+      "found": 1,
+      "note": "/specials/ and the venue's reel: a rita a day, Thu $10 Patron mango, Fri $9 spicy pineapple, Sat $8 house margaritas, Sun $7 mimosas and Bloody Marys, 11-10; the game-day special sits on the page but there is no game. $50 gift card with a $10 bonus voucher through Dec 31. The patio was enclosed for winter two weeks ago (No. 25)."
+    },
+    "ijams": {
+      "how": "both",
+      "found": 9,
+      "note": "Calendar slugs and event pages: Sat 12/12 Pickin' on Christmas with Evie and the Elves, 1-3, Visitor Center, $10 (13+), $6 (6-12), free under 5, $2 off for ETNBA and Ijams members, doors 12:30, beer garden and hot drinks, prizes for tackiest sweater and most festive outfit (ETNBA's own Dec 2 post); Sat 12/12 Holiday Card Making: block and gelli printing, 1-3, $20; Sun 12/13 Sound Bath Meditation 10-11, $25 (KB Sound Healing); Sun 12/13 Reset, Renew, Rejuvenate yoga and sauna 11:30-2, $41 full / $10 yoga only (Hope Irwin, Sauna House at Mead's Quarry); Sun 12/13 Paint with a Virginia Opossum 1-3, $46, SOLD OUT; Sun 12/13 Resin Flower Jewelry 4-7, $56; Sun 12/13 Family Owl Prowl 6-8, $15, ages 10+, the Dec 6 walk having been canceled; Sun 12/13 Geminid Meteor Shower Viewing Party, 10:30 PM-midnight, $15, ages 16+ (under 18 with an adult), up to 1.5 miles of trail, no walk-ins, full refund if the park cancels for weather (the park's Dec 4 reel: peak Dec 13-14, up to 150 an hour). Wed 12/9 Campfire Crafts ornaments 5:30-7 (publish day). Sauna House's winter season at Mead's Quarry (Dec 5 post). Later: Improv in the Wild Dec 16, Family Owl Prowl Dec 18 and 20, winter fungi ID Dec 20, ETBA jam Dec 20, carve and create Dec 20, mosaic coasters Dec 20, winter solstice candlelight yoga Dec 21, Winter Break Camp Dec 21-22."
+    },
+    "ambc": {
+      "how": "web",
+      "found": 0,
+      "note": "Tour de Lights Sat Dec 12, 3:30-7:30 at Covenant Health Park, ride at 6 through Fourth and Gill, the Old City and Gay Street (Visit Knoxville's page): downtown, not the beat. The Holiday Soiree Dec 13 is at Suttree's on Gay Street: downtown. Next meeting at SouthSide Garage Jan 25."
+    },
+    "legacy-parks": {
+      "how": "both",
+      "found": 0,
+      "note": "No posts since mid-November on the feed; the site's news is the two new rail-trail murals (Nov 11). Nothing dated."
+    },
+    "sokno-taco": {
+      "how": "web",
+      "found": 0,
+      "note": "Weekly specials unchanged: Thu Singo 7-9 and $13 domestic pitchers, Fri frozen coronaritas, Sat-Sun brunch 10-2, Sunday all-day happy hour."
+    },
+    "blank-news": {
+      "how": "web",
+      "found": 0,
+      "note": "The search page carries nothing new about South Knoxville."
+    },
+    "inside-of-knoxville": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Site returned 403 to the sweep. The Dec 6 10-Day Planner is downtown (Tour de Lights at Covenant Health Park, Christkindlmarkt at Schulz Brau); nothing South Knoxville."
+    }
+  },
+  "leads": [
+    {
+      "date": "2026-12-04",
+      "what": "The hub's First Friday game plan (Mighty Mud holiday sale, the Dark Market at Hi-Wire, Eurotrash at The Pink Cactus); nothing posted yet for Dec 10-13",
+      "source": "old-sevier-district",
+      "skipped": "past; First Friday was Dec 4, and the hub has posted nothing dated for this weekend as of Dec 7"
+    },
+    {
+      "date": "2026-12-10",
+      "what": "TVBOO at The 808, 8 PM, 18+, $25-30 advance",
+      "source": "the-808",
+      "story": "tvboo-808"
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Roland Dixon with Roger Alan Wade, Saddle and 20cats at Fly by Night, 9 PM, $10",
+      "source": "fly-by-night",
+      "story": "roland-dixon-fly-by-night"
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Cole Graham live at Puckers, 5-8 PM",
+      "source": "puckers",
+      "story": "cole-graham-puckers"
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Printshop 10% off cases 4-9; Earl's $10 Patron mango ritas",
+      "source": "printshop",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-11",
+      "what": "2000's Rave at The 808, 9 PM, 18+, $20",
+      "source": "the-808",
+      "story": "2000s-rave-808"
+    },
+    {
+      "date": "2026-12-11",
+      "what": "Goos:3 vs Dance at The Pink Cactus, 9 PM-1 AM, $10",
+      "source": "pink-cactus",
+      "story": "goos3-try-not-to-dance-pink-cactus"
+    },
+    {
+      "date": "2026-12-11",
+      "what": "Raku night at Mighty Mud 6:35-8:45, $55; Cup, Bowl & Plate 6-8, $70",
+      "source": "mighty-mud",
+      "story": "raku-night-mighty-mud"
+    },
+    {
+      "date": "2026-12-11",
+      "what": "SouthSide Garage open for lunch at 11 with the Dia de torta; Printshop $12 flights; Earl's $9 spicy pineapple ritas",
+      "source": "southside-garage",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-12",
+      "what": "Printshop beer and cheese pairing with Euphoric Cheese, 1 PM Sat and Sun, $50 / $35, tickets until 11 PM Wed",
+      "source": "printshop",
+      "story": "beer-and-cheese-printshop"
+    },
+    {
+      "date": "2026-12-12",
+      "what": "The After Brunch Special comedy at The Pink Cactus, doors 2, show 2:30, $10 presale / $15 door",
+      "source": "pink-cactus",
+      "story": "after-brunch-special-pink-cactus"
+    },
+    {
+      "date": "2026-12-12",
+      "what": "Kern's Holiday Market Sat-Sun 11-6; Santa photos Sat noon-3; snow globe workshop Sun 11-6",
+      "source": "kerns",
+      "story": "kerns-holiday-market-weekend-two"
+    },
+    {
+      "date": "2026-12-12",
+      "what": "Pickin' on Christmas with Evie and the Elves at Ijams Nature Center, 1-3, $10/$6",
+      "source": "ijams",
+      "story": "pickin-on-christmas-ijams"
+    },
+    {
+      "date": "2026-12-12",
+      "what": "Holiday card making (block and gelli printing) at Ijams Nature Center, 1-3, $20",
+      "source": "ijams",
+      "skipped": "a weekly-style class at the same hour as the concert; the park's cap is its biggest things"
+    },
+    {
+      "date": "2026-12-12",
+      "what": "SouthSide Garage open noon to midnight; Earl's $8 house margaritas",
+      "source": "southside-garage",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-12",
+      "what": "Tour de Lights, Covenant Health Park, ride at 6 through Fourth and Gill, the Old City and Gay Street",
+      "source": "ambc",
+      "skipped": "downtown, not the beat; the route does not touch South Knoxville"
+    },
+    {
+      "date": "2026-12-13",
+      "what": "Geminid Meteor Shower Viewing Party at Ijams Nature Center, 10:30 PM-midnight, $15, 16+",
+      "source": "ijams",
+      "story": "geminid-meteor-party-ijams"
+    },
+    {
+      "date": "2026-12-13",
+      "what": "Family Owl Prowl at Ijams Nature Center, 6-8, $15, 10+, after the Dec 6 cancellation",
+      "source": "ijams",
+      "story": "family-owl-prowl-ijams"
+    },
+    {
+      "date": "2026-12-13",
+      "what": "Sound bath 10-11 ($25), yoga and sauna 11:30-2 ($41), resin jewelry 4-7 ($56) at Ijams Nature Center; paint with the opossum sold out",
+      "source": "ijams",
+      "skipped": "the park's smaller classes; four is the cap and three bigger things already run"
+    },
+    {
+      "date": "2026-12-13",
+      "what": "Bagels & Bowls at Mighty Mud, 10-noon, $70",
+      "source": "mighty-mud",
+      "story": "raku-night-mighty-mud"
+    },
+    {
+      "date": "2026-12-13",
+      "what": "Trivia Sunday with the Knox Trivia Guys at The Pink Cactus, 6:30; Earl's $7 mimosas and Bloody Marys",
+      "source": "pink-cactus",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-13",
+      "what": "AMBC Holiday Soiree at Suttree's High Gravity Tavern, 6-9",
+      "source": "ambc",
+      "skipped": "Gay Street, downtown"
+    },
+    {
+      "date": "2026-12-09",
+      "what": "Free movie at Kern's: How the Grinch Stole Christmas, 6:30, with community partners; Campfire Crafts ornaments at Ijams Nature Center 5:30-7",
+      "source": "kerns",
+      "skipped": "Wednesday, publish day, outside the Thu-Sun window (the Grinch gets a sentence in the Kern's story)"
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Alliance: $1 from every Dunkel in December to the Epilepsy Foundation of East Tennessee; Sevier Ave Burger's Naughty List burger of the month",
+      "source": "alliance",
+      "story": "specials-board"
+    }
+  ]
+}

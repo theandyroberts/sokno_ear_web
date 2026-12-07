@@ -1,693 +1,787 @@
 {
- "_comment": "Verified Instagram handles the Ear tags in posts. A wrong handle @s a stranger, so ONLY add one confirmed from the venue's own website or official socials — never inferred from a naming pattern. Stories reference these by key (or by handle) via social.igTags; scripts/ig-queue.mjs drops anything not listed here and warns. Each entry records HOW it was verified so nobody has to redo the work.",
- "_traps": [
-  "One Knoxville SC is @oneknoxville on Instagram — it is OneKnoxSC on X, YouTube, TikTok and Facebook. The consistent-looking guess is the WRONG one. Do not 'fix' this.",
-  "@tnshakespeare is Tennessee Shakespeare Company of MEMPHIS — a different organization. Knoxville Shakespeare is run by Tennessee Stage Company: @tennesseestage.",
-  "@knoxcountyparks is Knox COUNTY. Suttree Landing and the South Waterfront are CITY parks: @knoxvillerecreation.",
-  "Kern's is @kernsknox on Instagram but /kernsfoodhall on Facebook and @kernsbakery on TikTok. Do not normalize them.",
-  "Hi-Wire: tag the Knoxville taproom @hiwirebrewing_knx, not Asheville corporate @hiwirebrewing."
- ],
- "handles": {
-  "ijams": {
-   "handle": "@ijamsnaturecenter",
-   "name": "Ijams Nature Center",
-   "copyName": "Ijams Nature Center",
-   "verified": "linked from the ijams.org footer; live profile 'Ijams Nature Center'",
-   "confidence": "high",
-   "note": "Call it Ijams Nature Center, never 'Ijams Park' — the organization asked (note to Andy, 2026-10-06)"
-  },
-  "kerns": {
-   "handle": "@kernsknox",
-   "name": "Kern's",
-   "verified": "linked directly from kernsbakery.com; live profile \"Kern's - Knoxville, TN\"",
-   "confidence": "high"
-  },
-  "hiwire": {
-   "handle": "@hiwirebrewing_knx",
-   "name": "Hi-Wire Brewing Knoxville",
-   "verified": "linked from the official location page hiwirebrewing.com/knoxville/",
-   "confidence": "high"
-  },
-  "hiwire-corporate": {
-   "handle": "@hiwirebrewing",
-   "name": "Hi-Wire Brewing (Asheville corporate)",
-   "verified": "hiwirebrewing.com footer — NOT the Knoxville taproom; prefer the 'hiwire' key",
-   "confidence": "high"
-  },
-  "earls": {
-   "handle": "@earlsknoxville",
-   "name": "Earl's Knoxville",
-   "verified": "linked from earlsknox.com; live profile 'Earl's Knoxville', 610 Waterfront Drive",
-   "confidence": "high"
-  },
-  "disco-chicken": {
-   "handle": "@discochickenanddonuts",
-   "name": "Disco Chicken & Donuts",
-   "verified": "linked from Kern's own vendor page kernsbakery.com/savor/disco-chicken-donuts/",
-   "confidence": "high"
-  },
-  "tennessee-stage": {
-   "handle": "@tennesseestage",
-   "name": "Tennessee Stage Company (Knoxville Shakespeare)",
-   "verified": "linked from tennesseestage.com; bio reads 'Knoxville Shakespeare'. No separate Shakespeare account exists.",
-   "confidence": "high"
-  },
-  "one-knoxville": {
-   "handle": "@oneknoxville",
-   "name": "One Knoxville Sporting Club",
-   "verified": "linked from oneknoxsc.com; live profile 'One Knoxville Sporting Club'. See _traps.",
-   "confidence": "high"
-  },
-  "trailhead": {
-   "handle": "@trailheadbeer",
-   "name": "Trailhead Beer Market",
-   "verified": "confirmed by Andy against the live profile (Trailhead Beer Market, 1317 Island Home Ave; followed by @oldsevierdistrict)",
-   "confidence": "high"
-  },
-  "alliance": {
-   "handle": "@alliancebrewing",
-   "name": "Alliance Brewing",
-   "verified": "linked from alliancebrewing.com (1130 Sevier Ave)",
-   "confidence": "high"
-  },
-  "legacy-parks": {
-   "handle": "@legacyparks",
-   "name": "Legacy Parks Foundation",
-   "verified": "linked from legacyparks.org",
-   "confidence": "high"
-  },
-  "wdvx": {
-   "handle": "@wdvx",
-   "name": "WDVX",
-   "verified": "linked from the wdvx.com footer",
-   "confidence": "high"
-  },
-  "knox-parks": {
-   "handle": "@knoxvillerecreation",
-   "name": "City of Knoxville Parks & Recreation",
-   "verified": "listed on the City of Knoxville's own official social-media registry (knoxvilletn.gov). See _traps re: county vs city.",
-   "confidence": "high"
-  },
-  "knoxville-city": {
-   "handle": "@knoxvillecity",
-   "name": "City of Knoxville",
-   "verified": "City of Knoxville official social-media registry",
-   "confidence": "high"
-  },
-  "pink-cactus": {
-   "handle": "@thepinkcactusknox",
-   "name": "The Pink Cactus",
-   "verified": "linked directly from the thepinkcactusknox.com header social icons (1147 Sevier Ave)",
-   "confidence": "high"
-  },
-  "mimosas": {
-   "handle": "@mimosasknoxville",
-   "name": "Mimosas (Kennedy Concepts)",
-   "verified": "confirmed by Andy (local) as the new South Knoxville Mimosas at Blount & Chapman; matches official domain mimosasknoxville.com",
-   "confidence": "high"
-  },
-  "puckers": {
-   "handle": "@puckersknoxville",
-   "name": "Puckers Sports Grill Knoxville",
-   "verified": "live profile 'Puckers Sports Grill | Knoxville' — bio reads 'NOW OPEN in South Knoxville, TN / Your Game Day Headquarters' and links the official Kennedy Concepts domain mimosasknoxville.com/coming-soon-puckers; checked 2026-09-01",
-   "confidence": "high"
-  },
-  "old-sevier": {
-   "handle": "@oldsevierdistrict",
-   "name": "Old Sevier District",
-   "verified": "linked from the merchants association's site oldsevierdistrict.org; live profile 'Old Sevier District', bio 'things happening in the Old Sevier District in South Knoxville'",
-   "confidence": "high"
-  },
-  "the-808": {
-   "handle": "@808knox",
-   "name": "The 808",
-   "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: 'The 808 Knox — A South Knoxville music venue', links 808knox.com",
-   "confidence": "high"
-  },
-  "printshop": {
-   "handle": "@printshopbeer",
-   "name": "Printshop Beer Co.",
-   "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: 'Printshop Beer Co. — Craft Malt Certified Brewery in South Knox'",
-   "confidence": "high"
-  },
-  "fly-by-night": {
-   "handle": "@flybynightknox",
-   "name": "Fly by Night",
-   "verified": "printed on flybynightknox.com; live profile 'Fly by Night — Knoxville's 70's Cocktail Lounge'",
-   "confidence": "high"
-  },
-  "knoxville-theatre-club": {
-   "handle": "@knoxvilletheatreclub.lovesyou",
-   "name": "Knoxville Theatre Club",
-   "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: 'Knoxville Theatre Club', links knoxvilletheatreclub.org/tickets",
-   "confidence": "high"
-  },
-  "borderland-tees": {
-   "handle": "@borderlandtees",
-   "name": "Borderland Tees",
-   "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: posts as 'Borderland Tees' about its own playhouse at 802 Sevier Ave",
-   "confidence": "high"
-  },
-  "old-sevier-market": {
-   "handle": "@oldseviermarket",
-   "name": "Old Sevier Market",
-   "verified": "tagged by the Old Sevier District's own October can't-miss post (2026-10-01); live profile read 2026-10-05: 'Old Sevier Market — Grocery Store Coming Soon To Sevier Ave', linktr.ee/oldseviermarket; the store's site links its socials",
-   "confidence": "high"
-  },
-  "ahun": {
-   "handle": "@ahungryhungarian",
-   "name": "Ahun (DJ, the Disco Demon night at Fly by Night)",
-   "kind": "act",
-   "verified": "his own post announcing Disco Demon at Fly by Night, Oct 15 (the source of No. 18's story): instagram.com/ahungryhungarian/p/DeR4zTbOELX/",
-   "confidence": "high"
-  },
-  "lonetones": {
-   "handle": "@thelonetones",
-   "name": "The Lonetones",
-   "kind": "act",
-   "verified": "live profile read 2026-10-19: 'The Lonetones — Mountain Indie Folk-Pop from Knoxville, TN', links thelonetones.com; named on Trailhead's own October flyer (instagram.com/p/Dd92UvFBnV5/)",
-   "confidence": "high"
-  },
-  "tjo": {
-   "handle": "@tjo.bpm",
-   "name": "TJO (DJ; The Big Pink House Party at The Pink Cactus)",
-   "kind": "act",
-   "verified": "tagged in The Pink Cactus's own October list (instagram.com/thepinkcactusknox/p/Dd6tuR1lts4/); his own post announcing Vol. 5 on Oct 23 (instagram.com/tjo.bpm/p/Dd6mZ5rR6qp/); live profile 'its pronounced tee-joe — Musician, Friendly Neighbourhood DJ, Knoxville TN', followed by @thepinkcactusknox",
-   "confidence": "high"
-  },
-  "captain-ed": {
-   "handle": "@captain___ed",
-   "name": "Captain Ed (DJ, Fly by Night's industrial night)",
-   "kind": "act",
-   "verified": "tagged in Fly by Night's October lineup post (instagram.com/dj._.ba/p/DeHkyqDxwij/, a collab post on the venue's grid); live profile read 2026-10-19: 'Ed McDaniel — Starts riots on the dance floor', followed by @oldsevierdistrict and @alliancebrewing",
-   "confidence": "high"
-  },
-  "freqk": {
-   "handle": "@freqk.music",
-   "name": "FreQ-K (DJ, Fly by Night's industrial night)",
-   "kind": "act",
-   "verified": "tagged in Fly by Night's October lineup post (instagram.com/dj._.ba/p/DeHkyqDxwij/); live profile read 2026-10-19: 'FreQ-K — frequency designer'",
-   "confidence": "high"
-  },
-  "vampire-host": {
-   "handle": "@stephaniefranklinmarr",
-   "name": "Stephanie (host of the sapphic vampire night at Fly by Night)",
-   "kind": "act",
-   "verified": "her own collab post on Fly by Night's grid announcing Oct 24 (instagram.com/stephaniefranklinmarr/p/DeYJhdLxf64/); live profile 'stephanie — hostess with the most-ish'",
-   "confidence": "high"
-  },
-  "monsters-made-with-love": {
-   "handle": "@monstersmadewithlove",
-   "name": "Monsters Made with Love (sewing workshops)",
-   "kind": "act",
-   "verified": "her own reel tagging @kernsknox for Oct 22 (instagram.com/monstersmadewithlove/reel/DepSi17t6aG/); Kern's own post names the workshop; live profile links monstersmadewithlove.com, followed by @kernsknox",
-   "confidence": "high"
-  },
-  "trees-knoxville": {
-   "handle": "@treesknoxville",
-   "name": "Trees Knoxville",
-   "kind": "act",
-   "verified": "tagged by Inside of Knoxville's Old Sevier update (instagram.com/insideofknoxville/p/DeckCwKEXww/) for the Oct 22 Rail Trail planting; live profile 'Trees Knoxville — Nonprofit organization', links linktr.ee/treesknoxville; the planting is on treesknoxville.org/event/tree-planting-sokno-rail-trail-and-art-walk/",
-   "confidence": "high"
-  },
-  "alex-falk": {
-   "handle": "@alex__falk",
-   "name": "Alex Falk (DJ, Fly by Night's Freaks Come Out at Night ball)",
-   "verified": "tagged in the Oct 5 October-lineup post on Fly by Night's own grid and in Benicio's Oct 22 collab post with the venue",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "minitiger": {
-   "handle": "@minitigertime",
-   "name": "Minitiger (DJ)",
-   "verified": "tagged in Fly by Night's Oct 5 October-lineup post and the Oct 22 Freaks Come Out at Night post on the venue's grid",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "benicio": {
-   "handle": "@dj._.ba",
-   "name": "Benicio (DJ)",
-   "verified": "author of the Oct 22 Freaks Come Out at Night collab post on Fly by Night's own grid; tagged in the venue's Oct 5 lineup",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "xerox-the-kidd": {
-   "handle": "@xeroxthekidd",
-   "name": "Xerox the Kidd (Wax Museum, vinyl night at Fly by Night)",
-   "verified": "tagged in the Oct 5 October-lineup post on Fly by Night's own grid (Wax Museum, Oct 29)",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "real-country-dark": {
-   "handle": "@realcountrydark",
-   "name": "Country Dark (Wax Museum, vinyl night at Fly by Night)",
-   "verified": "tagged in the Oct 5 October-lineup post on Fly by Night's own grid (Wax Museum, Oct 29)",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "bear-grillz": {
-   "handle": "@itsbeargrillz",
-   "name": "Bear Grillz",
-   "verified": "tagged in The 808's own Oct 19 post for the Oct 31 show",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "shosstah": {
-   "handle": "@shosstah",
-   "name": "Shosstah (DJ)",
-   "verified": "tagged in The 808's own Oct 19 and Oct 23 posts",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "planet-doom": {
-   "handle": "@planetdoomshows",
-   "name": "Planet Doom (Doomsayer's EDM night)",
-   "verified": "author of the Oct 13 HalloweEMO collab post on The Pink Cactus's own grid; @doomsayer named in the venue's Sep 30 October list",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "knox-social-club": {
-   "handle": "@knoxsocialclub",
-   "name": "Knox Social Club (Love at First Laugh)",
-   "verified": "tagged in The Pink Cactus's own Sep 30 October list; author of the Oct 13 collab post on the venue's grid",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "comedy-sphere": {
-   "handle": "@thecomedysphereknox",
-   "name": "The Comedy Sphere",
-   "verified": "tagged in The Pink Cactus's own Sep 30 October list",
-   "confidence": "high",
-   "added": "2026-10-26",
-   "noImageTag": "2026-10-29: Meta refused it in user_tags (error 2207018, \"cannot be accessed\") — private account. Caption @ only."
-  },
-  "belltower": {
-   "handle": "@belltowerknox",
-   "name": "Belltower (Temple's goth night at The Pink Cactus)",
-   "verified": "author of the Sep 28 Halloween house party collab post on The Pink Cactus's own grid",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "temple-knox": {
-   "handle": "@templeknox",
-   "name": "Temple (presents Belltower)",
-   "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid; the venue's Sep 30 list says Temple hosts the Halloween Belltower",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "cemetery-sex": {
-   "handle": "@cemeterysex",
-   "name": "Cemetery Sex (DJ, host of Belltower)",
-   "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "verena-noctem": {
-   "handle": "@verenanoctem",
-   "name": "Verena Noctem (DJ, Belltower)",
-   "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "sara-alured": {
-   "handle": "@saraalured",
-   "name": "Sara Alured (DJ, Belltower)",
-   "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "honeybee": {
-   "handle": "@honeybeecoffeeco",
-   "name": "Honeybee Coffee Company",
-   "verified": "tagged in the Old Sevier District's Oct 24 pub-crawl post; live profile 'Honeybee Coffee Company' with a 'south knox' highlight (2026-10-26)",
-   "confidence": "high",
-   "added": "2026-10-26"
-  },
-  "ambc": {
-   "handle": "@ambcknox",
-   "name": "Appalachian Mountain Bike Club",
-   "verified": "the Instagram link in the ambcknox.org footer and on fallfest.ambcknox.org; live profile read 2026-11-02: 'AMBC — We develop, build, and maintain trails', linktr.ee/ambcknox",
-   "confidence": "high"
-  },
-  "cut-corners": {
-   "handle": "@cutcornersatl",
-   "name": "Cut Corners (Atlanta DJ collective; Fly by Night takeover Nov 7)",
-   "kind": "act",
-   "verified": "its own collab post on Fly by Night's grid announcing Nov 7 (instagram.com/cutcornersatl/p/DevHkq3jS4J/); live profile read 2026-11-02: 'Cut Corners — Engineering random acts of creativity through music, dancing, and interactive art, Atlanta'",
-   "confidence": "high"
-  },
-  "latin-knox": {
-   "handle": "@latin.knox",
-   "name": "Latin Knox (Latin house party promoter; Printshop Nov 6)",
-   "kind": "act",
-   "verified": "tagged in Printshop's own Oct 30 week-ahead post (instagram.com/printshopbeer/p/DfIKKpKpz1E/); live profile read 2026-11-02: 'Latin Knox — The best latin house events in Knoxville, See you all November 6', its Oct 6 post gives 1532 Island Home Ave, 9 PM, 21+, $20",
-   "confidence": "high"
-  },
-  "dj-ev": {
-   "handle": "@djev01",
-   "name": "DJ EV (Estiven Vargas; Latin.Knox)",
-   "kind": "act",
-   "verified": "tagged in Latin Knox's own DJ-reveal post (instagram.com/latin.knox/p/DesPqOUGjTk/); live profile read 2026-11-02: 'ESTIVEN VARGAS — TN 423'",
-   "confidence": "high"
-  },
-  "jason-davila": {
-   "handle": "@jasondavila.wav",
-   "name": "Jason Davila (DJ, Atlanta; Latin.Knox)",
-   "kind": "act",
-   "verified": "tagged in Latin Knox's own post (instagram.com/latin.knox/p/Deu3a3hmjRf/); live profile read 2026-11-02: 'Jason Davila', @themorninggroove",
-   "confidence": "high"
-  },
-  "knox-vintage-pet-project": {
-   "handle": "@knoxvintagepetproject",
-   "name": "Knox Vintage Pet Project (senior and special-needs pet rescue; Bow Wow Bingo)",
-   "kind": "act",
-   "verified": "tagged in Printshop's own Oct 30 post; its own Nov 1 post names Printshop, Sun Nov 8, 2-4 (instagram.com/knoxvintagepetproject/p/DfNZP_Ymk4E/); live profile 'Knox Vintage Pet Project — Finding forever homes for senior and special needs pets in the Knoxville, TN area'",
-   "confidence": "high"
-  },
-  "uptop": {
-   "handle": "@uptoprooftopbar",
-   "name": "Up Top Rooftop Bar (Kern's)",
-   "verified": "its own collab post on Kern's grid for the Nov 5 karaoke night (instagram.com/uptoprooftopbar/p/DfDSpKnJsgR/); live profile read 2026-11-02 links kernsbakery.com/sip",
-   "confidence": "high"
-  },
-  "paradise-chocolate": {
-   "handle": "@paradisechocolateco",
-   "name": "Paradise Chocolate Co (bean-to-bar chocolate; SoKno Sourdough First Friday)",
-   "kind": "act",
-   "verified": "its own collab post on SoKno Sourdough's grid (instagram.com/paradisechocolateco/p/Dexz7z2jC8z/); live profile read 2026-11-02: 'Paradise Chocolate Co — Small-batch, from-the-bean chocolate, Knoxville, TN', links paradisechocolate.co",
-   "confidence": "high"
-  },
-  "peter-riesing": {
-   "handle": "@peter.riesing",
-   "name": "Peter Riesing (artist; SoKno Sourdough First Friday)",
-   "kind": "act",
-   "verified": "tagged in Paradise Chocolate's collab post on SoKno Sourdough's grid; live profile read 2026-11-02: 'Peter MagikStix Riesing', portfolio peterriesing.github.io",
-   "confidence": "medium"
-  },
-  "sokno-sourdough": {
-   "handle": "@soknosourdough",
-   "name": "SoKno Sourdough",
-   "verified": "the handle in content/sources.json; live profile read 2026-11-02: 'SoKno Sourdough — Woman-owned, 100% sourdough bakery, Knoxville TN', links soknosourdough.com",
-   "confidence": "high"
-  },
-  "knoxaapi": {
-   "handle": "@knoxaapi",
-   "name": "Knox AAPI Business Association (the Asian Night Market)",
-   "kind": "act",
-   "verified": "tagged in Hi-Wire's own Nov 6 market post (instagram.com/hiwirebrewing_knx/p/DfamsXJDNwj/); its own vendor-spotlight posts name Fri Nov 13, 6-9, Hi-Wire; live profile read 2026-11-09: 'Knox AAPI Business Association', knoxaapi.com, followed by @oldsevierdistrict",
-   "confidence": "high",
-   "added": "2026-11-09"
-  },
-  "the-thread-tn": {
-   "handle": "@thethreadtn.magazine",
-   "name": "The Thread TN (AAPI magazine; presents the night market)",
-   "kind": "act",
-   "verified": "tagged in Hi-Wire's own Nov 6 market post and in Knox AAPI's posts as the presenting sponsor",
-   "confidence": "high",
-   "added": "2026-11-09"
-  },
-  "feyleux": {
-   "handle": "@feyleux",
-   "name": "Feyleux (NC darkwave duo; BellTower Presents at Fly by Night Nov 12)",
-   "kind": "act",
-   "verified": "tagged in BellTower's collab post on Fly by Night's own grid (instagram.com/belltowerknox/p/DfS1jYMTnXt/) and in the venue's November lineup post; live profile read 2026-11-09: 'Feyleux, they/them, Shadeweaver out NOW'",
-   "confidence": "high",
-   "added": "2026-11-09"
-  },
-  "darkness-dj": {
-   "handle": "@bradd27",
-   "name": "Darkness (DJ; BellTower Presents at Fly by Night)",
-   "kind": "act",
-   "verified": "tagged as 'Darkness/ @bradd27' in BellTower's collab post on Fly by Night's own grid (instagram.com/belltowerknox/p/DfS1jYMTnXt/)",
-   "confidence": "medium",
-   "added": "2026-11-09"
-  },
-  "purrahna": {
-   "handle": "@purrahna",
-   "name": "Purrahna Rivers (host of the MX Knoxville Goth Pageant at The Pink Cactus)",
-   "kind": "act",
-   "verified": "tagged as the pageant host in The Pink Cactus's own Alt Mart post (instagram.com/thepinkcactusknox/p/DeIO3DFlikG/); live profile read 2026-11-09: 'Purrahna Rivers' (no posts)",
-   "confidence": "medium",
-   "added": "2026-11-09"
-  },
-  "dj-freake": {
-   "handle": "@dj.freake",
-   "name": "DJ Chloe Freake (Aero Dream Y2K night at The Pink Cactus)",
-   "kind": "act",
-   "verified": "named as host in The Pink Cactus's own Nov 3 month post; her own grid carries the Aero Dream post (Fri Nov 13, 9-1, $10, 18+); live profile read 2026-11-09: 'DJ Chloe Freake, Knoxville, TN'",
-   "confidence": "high",
-   "added": "2026-11-09"
-  },
-  "comedy-sphere-knox": {
-   "handle": "@comedysphereknox",
-   "name": "The Comedy Sphere (public account; the After Brunch Special)",
-   "kind": "act",
-   "verified": "author of the Nov 9 'This week at The Comedy Sphere' post that names Saturday's After Brunch Special at The Pink Cactus; its posts sit on the venue's grid as collabs; live profile read 2026-11-09: 'The Comedy Sphere, pop-up comedy club in Knoxville, TN', thecomedysphere.com",
-   "confidence": "high",
-   "added": "2026-11-09",
-   "note": "@thecomedysphereknox (key comedy-sphere) is the private one Meta refuses in image tags; use this key in igTags."
-  },
-  "justin-chavez": {
-   "handle": "@justinchavezcomedy",
-   "name": "Justin Chavez (comic, owner of The Comedy Sphere; headlines the Nov 14 After Brunch Special)",
-   "kind": "act",
-   "verified": "tagged in The Comedy Sphere's own Nov 9 week-ahead post (instagram.com/comedysphereknox/p/DffZyWGuHYR/)",
-   "confidence": "high",
-   "added": "2026-11-09"
-  },
-  "alchemy": {
-   "handle": "@alchemylounge.cigar",
-   "name": "Alchemy Cigar Lounge (Sweaters, Flannels and Bourbon Barrels at UpTop)",
-   "kind": "act",
-   "verified": "the Instagram link on alchemyloungeandcigar.com, whose event page gives Nov 12, 7-9 PM, $40 at Kern's UpTop; Kern's own Nov 4 post links that page",
-   "confidence": "high",
-   "added": "2026-11-09"
-  },
-  "bigsomething": {
-   "handle": "@bigsomething",
-   "name": "Big Something (band)",
-   "kind": "act",
-   "verified": "the band's own profile, instagram.com/bigsomething/, read 2026-11-16: 'Big Something · Musician/band', 27.6K followers, followed by @808knox. Played The 808 on Nov 13 (No. 22) and the post tagged only the venue",
-   "confidence": "high"
-  },
-  "lespecial": {
-   "handle": "@lespecialmusic",
-   "name": "lespecial (progtronic power trio; The 808 Nov 19)",
-   "kind": "act",
-   "verified": "live profile read 2026-11-16: 'lespecial — Progtronic Power Trio', linktr.ee/lespecial; the show is on 808knox.com's schedule. @lespecial is someone else.",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "deadtronica": {
-   "handle": "@deadtronica",
-   "name": "Deadtronica (Aron Magner and Cloudchord; The 808 Nov 20)",
-   "kind": "act",
-   "verified": "live profile read 2026-11-16: 'Deadtronica reimagines the Grateful Dead thru a vibrant electronic lens. We are @aronmagner and @cloudchord'; Aron Magner's own bio links it; the show is on 808knox.com's schedule",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "aron-magner": {
-   "handle": "@aronmagner",
-   "name": "Aron Magner (The Disco Biscuits; Deadtronica)",
-   "kind": "act",
-   "verified": "live profile read 2026-11-16: 'Keys and lots of them: @thediscobiscuits @deadtronica'",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "summoners-circle": {
-   "handle": "@summonerscircle",
-   "name": "Summoner's Circle (extreme symphonic metal; The 808 Nov 21)",
-   "kind": "act",
-   "verified": "tagged in NinjaWitch's and Truckstop Dickpill's own reels on The 808's grid (instagram.com/ninjawitch_official/reel/Dfe5MyZRz1u/, instagram.com/truckstopdickpilltn/reel/DfaPglttgAa/); live profile read 2026-11-16, followed by @808knox",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "ninja-witch": {
-   "handle": "@ninjawitch_official",
-   "name": "NinjaWitch (cosmic space doom metal, Knoxville)",
-   "kind": "act",
-   "verified": "author of the Nov 8 reel on The 808's grid naming the Nov 21 bill; live profile read 2026-11-16",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "war-clown": {
-   "handle": "@warclownband",
-   "name": "War Clown",
-   "kind": "act",
-   "verified": "tagged in NinjaWitch's and Truckstop Dickpill's reels on The 808's grid; live profile read 2026-11-16 links reverbnation.com/warclown",
-   "confidence": "medium",
-   "added": "2026-11-16"
-  },
-  "truckstop-dickpill": {
-   "handle": "@truckstopdickpilltn",
-   "name": "Truckstop Dickpill (Knoxville death metal)",
-   "kind": "act",
-   "verified": "author of the Nov 6 reel on The 808's grid naming the Nov 21 show; live profile read 2026-11-16",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "jocelyn-fbn": {
-   "handle": "@_jocelot_",
-   "name": "Jocelyn Morin (owner, Fly by Night and Tern Club)",
-   "verified": "tagged in Benicio's Super Birthday collab post on Fly by Night's own grid (instagram.com/dj._.ba/p/DfpnSJRBAz4/) and the venue's November lineup; live profile read 2026-11-16: 'Follow our cocktail bars @ternclub @flybynightknox'",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "tiny-shaver": {
-   "handle": "@tiny.shaver",
-   "name": "Tiny (DJ; Fly by Night)",
-   "kind": "act",
-   "verified": "tagged in Benicio's Super Birthday collab post on Fly by Night's own grid and the venue's November lineup; live profile read 2026-11-16",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "marcel-sletten": {
-   "handle": "@marcelsletten",
-   "name": "Marcel Sletten (Athens, GA electronic musician; Primordial Void)",
-   "kind": "act",
-   "verified": "tagged in Fly by Night's own November lineup post (instagram.com/dj._.ba/p/DfYANaZvX2M/); live profile read 2026-11-16: 'Artist, @primordial.void'; his Nov 12 post says he and Oliver head to NC and TN next week",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "organically-programmed": {
-   "handle": "@organicallyprogrammed",
-   "name": "Organically Programmed (Athens, GA)",
-   "kind": "act",
-   "verified": "tagged in Fly by Night's own November lineup post; live profile read 2026-11-16, bio reads '11/21 KNOXVILLE TN @flybynightknox'",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "doomsayer": {
-   "handle": "@iamdoomsayer",
-   "name": "Doomsayer (bass producer; founder of Planet Doom)",
-   "kind": "act",
-   "verified": "named in Planet Doom's own First Bass post on The Pink Cactus's grid; live profile read 2026-11-16: 'shows @planetdoomshows', iamdoomsayer.com, followed by @808knox and @printshopbeer",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "nofvcks-bivens": {
-   "handle": "@nofvcksbivens",
-   "name": "Nofvcks Bivens (Las Vegas DJ; First Bass x Planet Doom Nov 21)",
-   "kind": "act",
-   "verified": "tagged in Planet Doom's own First Bass post on The Pink Cactus's grid (instagram.com/planetdoomshows/p/DffsVnLvwls/); live profile read 2026-11-16: 'Vegas DJ and producer'",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "goos3": {
-   "handle": "@goos.3sgander",
-   "name": "Goos:3 (DJ; Eras of House at The Pink Cactus Nov 22)",
-   "kind": "act",
-   "verified": "tagged in The Pink Cactus's own Nov 15 post (instagram.com/thepinkcactusknox/p/Dfxn4eKuHHk/) and its Nov 3 month post; live profile read 2026-11-16: 'Goos:3 — DJ, multi genre (EDM focused), Knoxville, TN'",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "piethagorean": {
-   "handle": "@piethagoreantn",
-   "name": "Piethagorean (stone-fired pizza truck; the Ujima dinner at Printshop Nov 20)",
-   "kind": "act",
-   "verified": "its own collab posts on Printshop's grid (instagram.com/piethagoreantn/p/DfaBx9CCsU8/); Printshop's Nov 14 post names it; live profile read 2026-11-16, followed by @printshopbeer; tickets at buytickets.at/piethagorean/2496218",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "ujima-soccer": {
-   "handle": "@ujimasoccer",
-   "name": "Ujima Soccer Academy (East Knoxville youth program)",
-   "kind": "act",
-   "verified": "tagged in Printshop's and Piethagorean's own posts; its own reel on Piethagorean's grid (instagram.com/ujimasoccer/reel/DfqjYF7xd2b/) gives $23; live profile read 2026-11-16 links ujimasoccer.org",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "visualize-art": {
-   "handle": "@visualizeart_studio",
-   "name": "Visualize Art Studio (glass workshops; Hi-Wire Nov 22, Ijams Nov 21)",
-   "kind": "act",
-   "verified": "tagged in Printshop's own Nov 14 post and the Old Sevier District's October First Friday post; live profile read 2026-11-16: 'Knoxville's premiere glass art teaching studio', 201 Center Park Dr; its Nov 15 post names Sunday's workshop at @hiwirebrewing_knx and visualizeartstudio.com/events books it",
-   "confidence": "high",
-   "added": "2026-11-16"
-  },
-  "breadlosers": {
-   "handle": "@breadlosersbluegrass",
-   "name": "The Breadlosers (bluegrass; Alliance Brewing's fourth-Sunday band)",
-   "kind": "act",
-   "verified": "the band's own reel on Alliance Brewing's grid announcing Sunday Nov 22 at 4 (instagram.com/breadlosersbluegrass/reel/DgDE8SVxpub/); read 2026-11-23. NOT @thebreadlosers, which is a podcast.",
-   "confidence": "high"
-  },
-  "knoxtronica": {
-   "handle": "@knoxtronicapresents",
-   "name": "Knoxtronica Presents (dance-party promoter; Deep Dished Chicago House at Fly by Night)",
-   "kind": "act",
-   "verified": "the promoter's own profile, instagram.com/knoxtronicapresents/, read 2026-11-30: 'We create dance parties in Knoxville, TN'; its Nov 11 post announces the Dec 3 show and tags @flybynightknox",
-   "confidence": "high"
-  },
-  "johnathan-thomas": {
-   "handle": "@johnathan_thomas_music",
-   "name": "Johnathan Thomas, JT (vinyl and digital DJ, producer, promoter; Knoxtronica)",
-   "kind": "act",
-   "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) says 'Vinyl + Digital DJ/Producer/Promoter (Knoxville, Tennessee)', followed by @808knox and @printshopbeer",
-   "confidence": "high"
-  },
-  "rick-styles": {
-   "handle": "@rickstylesthedj",
-   "name": "Rick Styles (DJ; Knoxtronica's Deep Dished Chicago House)",
-   "kind": "act",
-   "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) is 'Rick Styles' with a SoundCloud link, 189 followers",
-   "confidence": "medium"
-  },
-  "break-bandits": {
-   "handle": "@breakbandits",
-   "name": "Break Bandits (JT & Isaac, producer and DJ duo, Knoxville)",
-   "kind": "act",
-   "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) says 'Producer and DJ Duo, Knoxville, TN', followed by @808knox",
-   "confidence": "high"
-  },
-  "surpassing-fancy": {
-   "handle": "@surpassingfancy",
-   "name": "Surpassing Fancy (host and curator of the Dark Market and the Krampuslauf)",
-   "kind": "act",
-   "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 20 Krampuslauf post; the profile (read 2026-11-30) says 'Host of the Dark Market', followed by @printshopbeer",
-   "confidence": "high"
-  },
-  "knoxville-pet-photographer": {
-   "handle": "@knoxvillepetphotographer",
-   "name": "Cassie Krause, Knoxville Pet Photography (Santa Paws photos at Hi-Wire)",
-   "kind": "act",
-   "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 28 Santa Paws post; the profile (read 2026-11-30) is 'Cassie Krause | Knoxville Pet Photography', pet and family portraits, rescues",
-   "confidence": "high"
-  },
-  "humane-society-tn-valley": {
-   "handle": "@hstv1885",
-   "name": "Humane Society of the Tennessee Valley (adoptable dogs at Santa Paws)",
-   "kind": "act",
-   "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 28 Santa Paws post; the profile (read 2026-11-30) says founded 1885, the longest-standing shelter in Tennessee, 6717 Kingston Pike",
-   "confidence": "high"
-  },
-  "sofar-knox": {
-   "handle": "@sofarknox",
-   "name": "Sofar Sounds Knoxville (intimate concerts; the launch show at Ijams Nature Center)",
-   "kind": "act",
-   "verified": "the organizer's own profile, instagram.com/sofarknox/, read 2026-11-30: 'Intimate concerts in unexpected places', sofarsounds.com/knoxville; its Nov 29 post tags @ijamsnaturecenter and names the Dec 4 launch show",
-   "confidence": "high"
-  },
-  "sam-hatmaker": {
-   "handle": "@samhatmaker",
-   "name": "Sam Hatmaker (Knoxville-raised singer-songwriter; Sofar launch show)",
-   "kind": "act",
-   "verified": "tagged on the second slide of Sofar Sounds Knoxville's own Nov 29 artist-reveal carousel, whose caption tells her story",
-   "confidence": "medium"
-  },
-  "great-outdoor-market": {
-   "handle": "@thegreatoutdoormarket865",
-   "name": "The Great Outdoor Market (vintage and local-makers market; at Old Sevier Market Dec 6)",
-   "kind": "act",
-   "verified": "the market's own profile, instagram.com/thegreatoutdoormarket865/, read 2026-11-30: bio names '12/6 @oldseviermarket'; its Nov 24 post tags @oldseviermarket and the grocery's bio carries the date",
-   "confidence": "high"
-  },
-  "pasta-firenze": {
-   "handle": "@pasta_firenze",
-   "name": "Firenze (fresh pasta counter, Kern's Food Hall)",
-   "kind": "act",
-   "verified": "tagged in Kern's own grand-opening post (Nov 25); the profile (read 2026-11-30) says 'Fresh pasta. Made daily. 1st Location in Kerns Food Hall. Food truck'",
-   "confidence": "high"
+  "_comment": "Verified Instagram handles the Ear tags in posts. A wrong handle @s a stranger, so ONLY add one confirmed from the venue's own website or official socials — never inferred from a naming pattern. Stories reference these by key (or by handle) via social.igTags; scripts/ig-queue.mjs drops anything not listed here and warns. Each entry records HOW it was verified so nobody has to redo the work.",
+  "_traps": [
+    "One Knoxville SC is @oneknoxville on Instagram — it is OneKnoxSC on X, YouTube, TikTok and Facebook. The consistent-looking guess is the WRONG one. Do not 'fix' this.",
+    "@tnshakespeare is Tennessee Shakespeare Company of MEMPHIS — a different organization. Knoxville Shakespeare is run by Tennessee Stage Company: @tennesseestage.",
+    "@knoxcountyparks is Knox COUNTY. Suttree Landing and the South Waterfront are CITY parks: @knoxvillerecreation.",
+    "Kern's is @kernsknox on Instagram but /kernsfoodhall on Facebook and @kernsbakery on TikTok. Do not normalize them.",
+    "Hi-Wire: tag the Knoxville taproom @hiwirebrewing_knx, not Asheville corporate @hiwirebrewing."
+  ],
+  "handles": {
+    "ijams": {
+      "handle": "@ijamsnaturecenter",
+      "name": "Ijams Nature Center",
+      "copyName": "Ijams Nature Center",
+      "verified": "linked from the ijams.org footer; live profile 'Ijams Nature Center'",
+      "confidence": "high",
+      "note": "Call it Ijams Nature Center, never 'Ijams Park' — the organization asked (note to Andy, 2026-10-06)"
+    },
+    "kerns": {
+      "handle": "@kernsknox",
+      "name": "Kern's",
+      "verified": "linked directly from kernsbakery.com; live profile \"Kern's - Knoxville, TN\"",
+      "confidence": "high"
+    },
+    "hiwire": {
+      "handle": "@hiwirebrewing_knx",
+      "name": "Hi-Wire Brewing Knoxville",
+      "verified": "linked from the official location page hiwirebrewing.com/knoxville/",
+      "confidence": "high"
+    },
+    "hiwire-corporate": {
+      "handle": "@hiwirebrewing",
+      "name": "Hi-Wire Brewing (Asheville corporate)",
+      "verified": "hiwirebrewing.com footer — NOT the Knoxville taproom; prefer the 'hiwire' key",
+      "confidence": "high"
+    },
+    "earls": {
+      "handle": "@earlsknoxville",
+      "name": "Earl's Knoxville",
+      "verified": "linked from earlsknox.com; live profile 'Earl's Knoxville', 610 Waterfront Drive",
+      "confidence": "high"
+    },
+    "disco-chicken": {
+      "handle": "@discochickenanddonuts",
+      "name": "Disco Chicken & Donuts",
+      "verified": "linked from Kern's own vendor page kernsbakery.com/savor/disco-chicken-donuts/",
+      "confidence": "high"
+    },
+    "tennessee-stage": {
+      "handle": "@tennesseestage",
+      "name": "Tennessee Stage Company (Knoxville Shakespeare)",
+      "verified": "linked from tennesseestage.com; bio reads 'Knoxville Shakespeare'. No separate Shakespeare account exists.",
+      "confidence": "high"
+    },
+    "one-knoxville": {
+      "handle": "@oneknoxville",
+      "name": "One Knoxville Sporting Club",
+      "verified": "linked from oneknoxsc.com; live profile 'One Knoxville Sporting Club'. See _traps.",
+      "confidence": "high"
+    },
+    "trailhead": {
+      "handle": "@trailheadbeer",
+      "name": "Trailhead Beer Market",
+      "verified": "confirmed by Andy against the live profile (Trailhead Beer Market, 1317 Island Home Ave; followed by @oldsevierdistrict)",
+      "confidence": "high"
+    },
+    "alliance": {
+      "handle": "@alliancebrewing",
+      "name": "Alliance Brewing",
+      "verified": "linked from alliancebrewing.com (1130 Sevier Ave)",
+      "confidence": "high"
+    },
+    "legacy-parks": {
+      "handle": "@legacyparks",
+      "name": "Legacy Parks Foundation",
+      "verified": "linked from legacyparks.org",
+      "confidence": "high"
+    },
+    "wdvx": {
+      "handle": "@wdvx",
+      "name": "WDVX",
+      "verified": "linked from the wdvx.com footer",
+      "confidence": "high"
+    },
+    "knox-parks": {
+      "handle": "@knoxvillerecreation",
+      "name": "City of Knoxville Parks & Recreation",
+      "verified": "listed on the City of Knoxville's own official social-media registry (knoxvilletn.gov). See _traps re: county vs city.",
+      "confidence": "high"
+    },
+    "knoxville-city": {
+      "handle": "@knoxvillecity",
+      "name": "City of Knoxville",
+      "verified": "City of Knoxville official social-media registry",
+      "confidence": "high"
+    },
+    "pink-cactus": {
+      "handle": "@thepinkcactusknox",
+      "name": "The Pink Cactus",
+      "verified": "linked directly from the thepinkcactusknox.com header social icons (1147 Sevier Ave)",
+      "confidence": "high"
+    },
+    "mimosas": {
+      "handle": "@mimosasknoxville",
+      "name": "Mimosas (Kennedy Concepts)",
+      "verified": "confirmed by Andy (local) as the new South Knoxville Mimosas at Blount & Chapman; matches official domain mimosasknoxville.com",
+      "confidence": "high"
+    },
+    "puckers": {
+      "handle": "@puckersknoxville",
+      "name": "Puckers Sports Grill Knoxville",
+      "verified": "live profile 'Puckers Sports Grill | Knoxville' — bio reads 'NOW OPEN in South Knoxville, TN / Your Game Day Headquarters' and links the official Kennedy Concepts domain mimosasknoxville.com/coming-soon-puckers; checked 2026-09-01",
+      "confidence": "high"
+    },
+    "old-sevier": {
+      "handle": "@oldsevierdistrict",
+      "name": "Old Sevier District",
+      "verified": "linked from the merchants association's site oldsevierdistrict.org; live profile 'Old Sevier District', bio 'things happening in the Old Sevier District in South Knoxville'",
+      "confidence": "high"
+    },
+    "the-808": {
+      "handle": "@808knox",
+      "name": "The 808",
+      "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: 'The 808 Knox — A South Knoxville music venue', links 808knox.com",
+      "confidence": "high"
+    },
+    "printshop": {
+      "handle": "@printshopbeer",
+      "name": "Printshop Beer Co.",
+      "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: 'Printshop Beer Co. — Craft Malt Certified Brewery in South Knox'",
+      "confidence": "high"
+    },
+    "fly-by-night": {
+      "handle": "@flybynightknox",
+      "name": "Fly by Night",
+      "verified": "printed on flybynightknox.com; live profile 'Fly by Night — Knoxville's 70's Cocktail Lounge'",
+      "confidence": "high"
+    },
+    "knoxville-theatre-club": {
+      "handle": "@knoxvilletheatreclub.lovesyou",
+      "name": "Knoxville Theatre Club",
+      "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: 'Knoxville Theatre Club', links knoxvilletheatreclub.org/tickets",
+      "confidence": "high"
+    },
+    "borderland-tees": {
+      "handle": "@borderlandtees",
+      "name": "Borderland Tees",
+      "verified": "tagged by the Old Sevier District's own First Friday post (2026-10-02); live profile read 2026-10-02: posts as 'Borderland Tees' about its own playhouse at 802 Sevier Ave",
+      "confidence": "high"
+    },
+    "old-sevier-market": {
+      "handle": "@oldseviermarket",
+      "name": "Old Sevier Market",
+      "verified": "tagged by the Old Sevier District's own October can't-miss post (2026-10-01); live profile read 2026-10-05: 'Old Sevier Market — Grocery Store Coming Soon To Sevier Ave', linktr.ee/oldseviermarket; the store's site links its socials",
+      "confidence": "high"
+    },
+    "ahun": {
+      "handle": "@ahungryhungarian",
+      "name": "Ahun (DJ, the Disco Demon night at Fly by Night)",
+      "kind": "act",
+      "verified": "his own post announcing Disco Demon at Fly by Night, Oct 15 (the source of No. 18's story): instagram.com/ahungryhungarian/p/DeR4zTbOELX/",
+      "confidence": "high"
+    },
+    "lonetones": {
+      "handle": "@thelonetones",
+      "name": "The Lonetones",
+      "kind": "act",
+      "verified": "live profile read 2026-10-19: 'The Lonetones — Mountain Indie Folk-Pop from Knoxville, TN', links thelonetones.com; named on Trailhead's own October flyer (instagram.com/p/Dd92UvFBnV5/)",
+      "confidence": "high"
+    },
+    "tjo": {
+      "handle": "@tjo.bpm",
+      "name": "TJO (DJ; The Big Pink House Party at The Pink Cactus)",
+      "kind": "act",
+      "verified": "tagged in The Pink Cactus's own October list (instagram.com/thepinkcactusknox/p/Dd6tuR1lts4/); his own post announcing Vol. 5 on Oct 23 (instagram.com/tjo.bpm/p/Dd6mZ5rR6qp/); live profile 'its pronounced tee-joe — Musician, Friendly Neighbourhood DJ, Knoxville TN', followed by @thepinkcactusknox",
+      "confidence": "high"
+    },
+    "captain-ed": {
+      "handle": "@captain___ed",
+      "name": "Captain Ed (DJ, Fly by Night's industrial night)",
+      "kind": "act",
+      "verified": "tagged in Fly by Night's October lineup post (instagram.com/dj._.ba/p/DeHkyqDxwij/, a collab post on the venue's grid); live profile read 2026-10-19: 'Ed McDaniel — Starts riots on the dance floor', followed by @oldsevierdistrict and @alliancebrewing",
+      "confidence": "high"
+    },
+    "freqk": {
+      "handle": "@freqk.music",
+      "name": "FreQ-K (DJ, Fly by Night's industrial night)",
+      "kind": "act",
+      "verified": "tagged in Fly by Night's October lineup post (instagram.com/dj._.ba/p/DeHkyqDxwij/); live profile read 2026-10-19: 'FreQ-K — frequency designer'",
+      "confidence": "high"
+    },
+    "vampire-host": {
+      "handle": "@stephaniefranklinmarr",
+      "name": "Stephanie (host of the sapphic vampire night at Fly by Night)",
+      "kind": "act",
+      "verified": "her own collab post on Fly by Night's grid announcing Oct 24 (instagram.com/stephaniefranklinmarr/p/DeYJhdLxf64/); live profile 'stephanie — hostess with the most-ish'",
+      "confidence": "high"
+    },
+    "monsters-made-with-love": {
+      "handle": "@monstersmadewithlove",
+      "name": "Monsters Made with Love (sewing workshops)",
+      "kind": "act",
+      "verified": "her own reel tagging @kernsknox for Oct 22 (instagram.com/monstersmadewithlove/reel/DepSi17t6aG/); Kern's own post names the workshop; live profile links monstersmadewithlove.com, followed by @kernsknox",
+      "confidence": "high"
+    },
+    "trees-knoxville": {
+      "handle": "@treesknoxville",
+      "name": "Trees Knoxville",
+      "kind": "act",
+      "verified": "tagged by Inside of Knoxville's Old Sevier update (instagram.com/insideofknoxville/p/DeckCwKEXww/) for the Oct 22 Rail Trail planting; live profile 'Trees Knoxville — Nonprofit organization', links linktr.ee/treesknoxville; the planting is on treesknoxville.org/event/tree-planting-sokno-rail-trail-and-art-walk/",
+      "confidence": "high"
+    },
+    "alex-falk": {
+      "handle": "@alex__falk",
+      "name": "Alex Falk (DJ, Fly by Night's Freaks Come Out at Night ball)",
+      "verified": "tagged in the Oct 5 October-lineup post on Fly by Night's own grid and in Benicio's Oct 22 collab post with the venue",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "minitiger": {
+      "handle": "@minitigertime",
+      "name": "Minitiger (DJ)",
+      "verified": "tagged in Fly by Night's Oct 5 October-lineup post and the Oct 22 Freaks Come Out at Night post on the venue's grid",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "benicio": {
+      "handle": "@dj._.ba",
+      "name": "Benicio (DJ)",
+      "verified": "author of the Oct 22 Freaks Come Out at Night collab post on Fly by Night's own grid; tagged in the venue's Oct 5 lineup",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "xerox-the-kidd": {
+      "handle": "@xeroxthekidd",
+      "name": "Xerox the Kidd (Wax Museum, vinyl night at Fly by Night)",
+      "verified": "tagged in the Oct 5 October-lineup post on Fly by Night's own grid (Wax Museum, Oct 29)",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "real-country-dark": {
+      "handle": "@realcountrydark",
+      "name": "Country Dark (Wax Museum, vinyl night at Fly by Night)",
+      "verified": "tagged in the Oct 5 October-lineup post on Fly by Night's own grid (Wax Museum, Oct 29)",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "bear-grillz": {
+      "handle": "@itsbeargrillz",
+      "name": "Bear Grillz",
+      "verified": "tagged in The 808's own Oct 19 post for the Oct 31 show",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "shosstah": {
+      "handle": "@shosstah",
+      "name": "Shosstah (DJ)",
+      "verified": "tagged in The 808's own Oct 19 and Oct 23 posts",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "planet-doom": {
+      "handle": "@planetdoomshows",
+      "name": "Planet Doom (Doomsayer's EDM night)",
+      "verified": "author of the Oct 13 HalloweEMO collab post on The Pink Cactus's own grid; @doomsayer named in the venue's Sep 30 October list",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "knox-social-club": {
+      "handle": "@knoxsocialclub",
+      "name": "Knox Social Club (Love at First Laugh)",
+      "verified": "tagged in The Pink Cactus's own Sep 30 October list; author of the Oct 13 collab post on the venue's grid",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "comedy-sphere": {
+      "handle": "@thecomedysphereknox",
+      "name": "The Comedy Sphere",
+      "verified": "tagged in The Pink Cactus's own Sep 30 October list",
+      "confidence": "high",
+      "added": "2026-10-26",
+      "noImageTag": "2026-10-29: Meta refused it in user_tags (error 2207018, \"cannot be accessed\") — private account. Caption @ only."
+    },
+    "belltower": {
+      "handle": "@belltowerknox",
+      "name": "Belltower (Temple's goth night at The Pink Cactus)",
+      "verified": "author of the Sep 28 Halloween house party collab post on The Pink Cactus's own grid",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "temple-knox": {
+      "handle": "@templeknox",
+      "name": "Temple (presents Belltower)",
+      "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid; the venue's Sep 30 list says Temple hosts the Halloween Belltower",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "cemetery-sex": {
+      "handle": "@cemeterysex",
+      "name": "Cemetery Sex (DJ, host of Belltower)",
+      "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "verena-noctem": {
+      "handle": "@verenanoctem",
+      "name": "Verena Noctem (DJ, Belltower)",
+      "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "sara-alured": {
+      "handle": "@saraalured",
+      "name": "Sara Alured (DJ, Belltower)",
+      "verified": "tagged in Belltower's Sep 28 post on The Pink Cactus's grid",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "honeybee": {
+      "handle": "@honeybeecoffeeco",
+      "name": "Honeybee Coffee Company",
+      "verified": "tagged in the Old Sevier District's Oct 24 pub-crawl post; live profile 'Honeybee Coffee Company' with a 'south knox' highlight (2026-10-26)",
+      "confidence": "high",
+      "added": "2026-10-26"
+    },
+    "ambc": {
+      "handle": "@ambcknox",
+      "name": "Appalachian Mountain Bike Club",
+      "verified": "the Instagram link in the ambcknox.org footer and on fallfest.ambcknox.org; live profile read 2026-11-02: 'AMBC — We develop, build, and maintain trails', linktr.ee/ambcknox",
+      "confidence": "high"
+    },
+    "cut-corners": {
+      "handle": "@cutcornersatl",
+      "name": "Cut Corners (Atlanta DJ collective; Fly by Night takeover Nov 7)",
+      "kind": "act",
+      "verified": "its own collab post on Fly by Night's grid announcing Nov 7 (instagram.com/cutcornersatl/p/DevHkq3jS4J/); live profile read 2026-11-02: 'Cut Corners — Engineering random acts of creativity through music, dancing, and interactive art, Atlanta'",
+      "confidence": "high"
+    },
+    "latin-knox": {
+      "handle": "@latin.knox",
+      "name": "Latin Knox (Latin house party promoter; Printshop Nov 6)",
+      "kind": "act",
+      "verified": "tagged in Printshop's own Oct 30 week-ahead post (instagram.com/printshopbeer/p/DfIKKpKpz1E/); live profile read 2026-11-02: 'Latin Knox — The best latin house events in Knoxville, See you all November 6', its Oct 6 post gives 1532 Island Home Ave, 9 PM, 21+, $20",
+      "confidence": "high"
+    },
+    "dj-ev": {
+      "handle": "@djev01",
+      "name": "DJ EV (Estiven Vargas; Latin.Knox)",
+      "kind": "act",
+      "verified": "tagged in Latin Knox's own DJ-reveal post (instagram.com/latin.knox/p/DesPqOUGjTk/); live profile read 2026-11-02: 'ESTIVEN VARGAS — TN 423'",
+      "confidence": "high"
+    },
+    "jason-davila": {
+      "handle": "@jasondavila.wav",
+      "name": "Jason Davila (DJ, Atlanta; Latin.Knox)",
+      "kind": "act",
+      "verified": "tagged in Latin Knox's own post (instagram.com/latin.knox/p/Deu3a3hmjRf/); live profile read 2026-11-02: 'Jason Davila', @themorninggroove",
+      "confidence": "high"
+    },
+    "knox-vintage-pet-project": {
+      "handle": "@knoxvintagepetproject",
+      "name": "Knox Vintage Pet Project (senior and special-needs pet rescue; Bow Wow Bingo)",
+      "kind": "act",
+      "verified": "tagged in Printshop's own Oct 30 post; its own Nov 1 post names Printshop, Sun Nov 8, 2-4 (instagram.com/knoxvintagepetproject/p/DfNZP_Ymk4E/); live profile 'Knox Vintage Pet Project — Finding forever homes for senior and special needs pets in the Knoxville, TN area'",
+      "confidence": "high"
+    },
+    "uptop": {
+      "handle": "@uptoprooftopbar",
+      "name": "Up Top Rooftop Bar (Kern's)",
+      "verified": "its own collab post on Kern's grid for the Nov 5 karaoke night (instagram.com/uptoprooftopbar/p/DfDSpKnJsgR/); live profile read 2026-11-02 links kernsbakery.com/sip",
+      "confidence": "high"
+    },
+    "paradise-chocolate": {
+      "handle": "@paradisechocolateco",
+      "name": "Paradise Chocolate Co (bean-to-bar chocolate; SoKno Sourdough First Friday)",
+      "kind": "act",
+      "verified": "its own collab post on SoKno Sourdough's grid (instagram.com/paradisechocolateco/p/Dexz7z2jC8z/); live profile read 2026-11-02: 'Paradise Chocolate Co — Small-batch, from-the-bean chocolate, Knoxville, TN', links paradisechocolate.co",
+      "confidence": "high"
+    },
+    "peter-riesing": {
+      "handle": "@peter.riesing",
+      "name": "Peter Riesing (artist; SoKno Sourdough First Friday)",
+      "kind": "act",
+      "verified": "tagged in Paradise Chocolate's collab post on SoKno Sourdough's grid; live profile read 2026-11-02: 'Peter MagikStix Riesing', portfolio peterriesing.github.io",
+      "confidence": "medium"
+    },
+    "sokno-sourdough": {
+      "handle": "@soknosourdough",
+      "name": "SoKno Sourdough",
+      "verified": "the handle in content/sources.json; live profile read 2026-11-02: 'SoKno Sourdough — Woman-owned, 100% sourdough bakery, Knoxville TN', links soknosourdough.com",
+      "confidence": "high"
+    },
+    "knoxaapi": {
+      "handle": "@knoxaapi",
+      "name": "Knox AAPI Business Association (the Asian Night Market)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire's own Nov 6 market post (instagram.com/hiwirebrewing_knx/p/DfamsXJDNwj/); its own vendor-spotlight posts name Fri Nov 13, 6-9, Hi-Wire; live profile read 2026-11-09: 'Knox AAPI Business Association', knoxaapi.com, followed by @oldsevierdistrict",
+      "confidence": "high",
+      "added": "2026-11-09"
+    },
+    "the-thread-tn": {
+      "handle": "@thethreadtn.magazine",
+      "name": "The Thread TN (AAPI magazine; presents the night market)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire's own Nov 6 market post and in Knox AAPI's posts as the presenting sponsor",
+      "confidence": "high",
+      "added": "2026-11-09"
+    },
+    "feyleux": {
+      "handle": "@feyleux",
+      "name": "Feyleux (NC darkwave duo; BellTower Presents at Fly by Night Nov 12)",
+      "kind": "act",
+      "verified": "tagged in BellTower's collab post on Fly by Night's own grid (instagram.com/belltowerknox/p/DfS1jYMTnXt/) and in the venue's November lineup post; live profile read 2026-11-09: 'Feyleux, they/them, Shadeweaver out NOW'",
+      "confidence": "high",
+      "added": "2026-11-09"
+    },
+    "darkness-dj": {
+      "handle": "@bradd27",
+      "name": "Darkness (DJ; BellTower Presents at Fly by Night)",
+      "kind": "act",
+      "verified": "tagged as 'Darkness/ @bradd27' in BellTower's collab post on Fly by Night's own grid (instagram.com/belltowerknox/p/DfS1jYMTnXt/)",
+      "confidence": "medium",
+      "added": "2026-11-09"
+    },
+    "purrahna": {
+      "handle": "@purrahna",
+      "name": "Purrahna Rivers (host of the MX Knoxville Goth Pageant at The Pink Cactus)",
+      "kind": "act",
+      "verified": "tagged as the pageant host in The Pink Cactus's own Alt Mart post (instagram.com/thepinkcactusknox/p/DeIO3DFlikG/); live profile read 2026-11-09: 'Purrahna Rivers' (no posts)",
+      "confidence": "medium",
+      "added": "2026-11-09"
+    },
+    "dj-freake": {
+      "handle": "@dj.freake",
+      "name": "DJ Chloe Freake (Aero Dream Y2K night at The Pink Cactus)",
+      "kind": "act",
+      "verified": "named as host in The Pink Cactus's own Nov 3 month post; her own grid carries the Aero Dream post (Fri Nov 13, 9-1, $10, 18+); live profile read 2026-11-09: 'DJ Chloe Freake, Knoxville, TN'",
+      "confidence": "high",
+      "added": "2026-11-09"
+    },
+    "comedy-sphere-knox": {
+      "handle": "@comedysphereknox",
+      "name": "The Comedy Sphere (public account; the After Brunch Special)",
+      "kind": "act",
+      "verified": "author of the Nov 9 'This week at The Comedy Sphere' post that names Saturday's After Brunch Special at The Pink Cactus; its posts sit on the venue's grid as collabs; live profile read 2026-11-09: 'The Comedy Sphere, pop-up comedy club in Knoxville, TN', thecomedysphere.com",
+      "confidence": "high",
+      "added": "2026-11-09",
+      "note": "@thecomedysphereknox (key comedy-sphere) is the private one Meta refuses in image tags; use this key in igTags."
+    },
+    "justin-chavez": {
+      "handle": "@justinchavezcomedy",
+      "name": "Justin Chavez (comic, owner of The Comedy Sphere; headlines the Nov 14 After Brunch Special)",
+      "kind": "act",
+      "verified": "tagged in The Comedy Sphere's own Nov 9 week-ahead post (instagram.com/comedysphereknox/p/DffZyWGuHYR/)",
+      "confidence": "high",
+      "added": "2026-11-09"
+    },
+    "alchemy": {
+      "handle": "@alchemylounge.cigar",
+      "name": "Alchemy Cigar Lounge (Sweaters, Flannels and Bourbon Barrels at UpTop)",
+      "kind": "act",
+      "verified": "the Instagram link on alchemyloungeandcigar.com, whose event page gives Nov 12, 7-9 PM, $40 at Kern's UpTop; Kern's own Nov 4 post links that page",
+      "confidence": "high",
+      "added": "2026-11-09"
+    },
+    "bigsomething": {
+      "handle": "@bigsomething",
+      "name": "Big Something (band)",
+      "kind": "act",
+      "verified": "the band's own profile, instagram.com/bigsomething/, read 2026-11-16: 'Big Something · Musician/band', 27.6K followers, followed by @808knox. Played The 808 on Nov 13 (No. 22) and the post tagged only the venue",
+      "confidence": "high"
+    },
+    "lespecial": {
+      "handle": "@lespecialmusic",
+      "name": "lespecial (progtronic power trio; The 808 Nov 19)",
+      "kind": "act",
+      "verified": "live profile read 2026-11-16: 'lespecial — Progtronic Power Trio', linktr.ee/lespecial; the show is on 808knox.com's schedule. @lespecial is someone else.",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "deadtronica": {
+      "handle": "@deadtronica",
+      "name": "Deadtronica (Aron Magner and Cloudchord; The 808 Nov 20)",
+      "kind": "act",
+      "verified": "live profile read 2026-11-16: 'Deadtronica reimagines the Grateful Dead thru a vibrant electronic lens. We are @aronmagner and @cloudchord'; Aron Magner's own bio links it; the show is on 808knox.com's schedule",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "aron-magner": {
+      "handle": "@aronmagner",
+      "name": "Aron Magner (The Disco Biscuits; Deadtronica)",
+      "kind": "act",
+      "verified": "live profile read 2026-11-16: 'Keys and lots of them: @thediscobiscuits @deadtronica'",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "summoners-circle": {
+      "handle": "@summonerscircle",
+      "name": "Summoner's Circle (extreme symphonic metal; The 808 Nov 21)",
+      "kind": "act",
+      "verified": "tagged in NinjaWitch's and Truckstop Dickpill's own reels on The 808's grid (instagram.com/ninjawitch_official/reel/Dfe5MyZRz1u/, instagram.com/truckstopdickpilltn/reel/DfaPglttgAa/); live profile read 2026-11-16, followed by @808knox",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "ninja-witch": {
+      "handle": "@ninjawitch_official",
+      "name": "NinjaWitch (cosmic space doom metal, Knoxville)",
+      "kind": "act",
+      "verified": "author of the Nov 8 reel on The 808's grid naming the Nov 21 bill; live profile read 2026-11-16",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "war-clown": {
+      "handle": "@warclownband",
+      "name": "War Clown",
+      "kind": "act",
+      "verified": "tagged in NinjaWitch's and Truckstop Dickpill's reels on The 808's grid; live profile read 2026-11-16 links reverbnation.com/warclown",
+      "confidence": "medium",
+      "added": "2026-11-16"
+    },
+    "truckstop-dickpill": {
+      "handle": "@truckstopdickpilltn",
+      "name": "Truckstop Dickpill (Knoxville death metal)",
+      "kind": "act",
+      "verified": "author of the Nov 6 reel on The 808's grid naming the Nov 21 show; live profile read 2026-11-16",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "jocelyn-fbn": {
+      "handle": "@_jocelot_",
+      "name": "Jocelyn Morin (owner, Fly by Night and Tern Club)",
+      "verified": "tagged in Benicio's Super Birthday collab post on Fly by Night's own grid (instagram.com/dj._.ba/p/DfpnSJRBAz4/) and the venue's November lineup; live profile read 2026-11-16: 'Follow our cocktail bars @ternclub @flybynightknox'",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "tiny-shaver": {
+      "handle": "@tiny.shaver",
+      "name": "Tiny (DJ; Fly by Night)",
+      "kind": "act",
+      "verified": "tagged in Benicio's Super Birthday collab post on Fly by Night's own grid and the venue's November lineup; live profile read 2026-11-16",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "marcel-sletten": {
+      "handle": "@marcelsletten",
+      "name": "Marcel Sletten (Athens, GA electronic musician; Primordial Void)",
+      "kind": "act",
+      "verified": "tagged in Fly by Night's own November lineup post (instagram.com/dj._.ba/p/DfYANaZvX2M/); live profile read 2026-11-16: 'Artist, @primordial.void'; his Nov 12 post says he and Oliver head to NC and TN next week",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "organically-programmed": {
+      "handle": "@organicallyprogrammed",
+      "name": "Organically Programmed (Athens, GA)",
+      "kind": "act",
+      "verified": "tagged in Fly by Night's own November lineup post; live profile read 2026-11-16, bio reads '11/21 KNOXVILLE TN @flybynightknox'",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "doomsayer": {
+      "handle": "@iamdoomsayer",
+      "name": "Doomsayer (bass producer; founder of Planet Doom)",
+      "kind": "act",
+      "verified": "named in Planet Doom's own First Bass post on The Pink Cactus's grid; live profile read 2026-11-16: 'shows @planetdoomshows', iamdoomsayer.com, followed by @808knox and @printshopbeer",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "nofvcks-bivens": {
+      "handle": "@nofvcksbivens",
+      "name": "Nofvcks Bivens (Las Vegas DJ; First Bass x Planet Doom Nov 21)",
+      "kind": "act",
+      "verified": "tagged in Planet Doom's own First Bass post on The Pink Cactus's grid (instagram.com/planetdoomshows/p/DffsVnLvwls/); live profile read 2026-11-16: 'Vegas DJ and producer'",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "goos3": {
+      "handle": "@goos.3sgander",
+      "name": "Goos:3 (DJ; Eras of House at The Pink Cactus Nov 22)",
+      "kind": "act",
+      "verified": "tagged in The Pink Cactus's own Nov 15 post (instagram.com/thepinkcactusknox/p/Dfxn4eKuHHk/) and its Nov 3 month post; live profile read 2026-11-16: 'Goos:3 — DJ, multi genre (EDM focused), Knoxville, TN'",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "piethagorean": {
+      "handle": "@piethagoreantn",
+      "name": "Piethagorean (stone-fired pizza truck; the Ujima dinner at Printshop Nov 20)",
+      "kind": "act",
+      "verified": "its own collab posts on Printshop's grid (instagram.com/piethagoreantn/p/DfaBx9CCsU8/); Printshop's Nov 14 post names it; live profile read 2026-11-16, followed by @printshopbeer; tickets at buytickets.at/piethagorean/2496218",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "ujima-soccer": {
+      "handle": "@ujimasoccer",
+      "name": "Ujima Soccer Academy (East Knoxville youth program)",
+      "kind": "act",
+      "verified": "tagged in Printshop's and Piethagorean's own posts; its own reel on Piethagorean's grid (instagram.com/ujimasoccer/reel/DfqjYF7xd2b/) gives $23; live profile read 2026-11-16 links ujimasoccer.org",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "visualize-art": {
+      "handle": "@visualizeart_studio",
+      "name": "Visualize Art Studio (glass workshops; Hi-Wire Nov 22, Ijams Nov 21)",
+      "kind": "act",
+      "verified": "tagged in Printshop's own Nov 14 post and the Old Sevier District's October First Friday post; live profile read 2026-11-16: 'Knoxville's premiere glass art teaching studio', 201 Center Park Dr; its Nov 15 post names Sunday's workshop at @hiwirebrewing_knx and visualizeartstudio.com/events books it",
+      "confidence": "high",
+      "added": "2026-11-16"
+    },
+    "breadlosers": {
+      "handle": "@breadlosersbluegrass",
+      "name": "The Breadlosers (bluegrass; Alliance Brewing's fourth-Sunday band)",
+      "kind": "act",
+      "verified": "the band's own reel on Alliance Brewing's grid announcing Sunday Nov 22 at 4 (instagram.com/breadlosersbluegrass/reel/DgDE8SVxpub/); read 2026-11-23. NOT @thebreadlosers, which is a podcast.",
+      "confidence": "high"
+    },
+    "knoxtronica": {
+      "handle": "@knoxtronicapresents",
+      "name": "Knoxtronica Presents (dance-party promoter; Deep Dished Chicago House at Fly by Night)",
+      "kind": "act",
+      "verified": "the promoter's own profile, instagram.com/knoxtronicapresents/, read 2026-11-30: 'We create dance parties in Knoxville, TN'; its Nov 11 post announces the Dec 3 show and tags @flybynightknox",
+      "confidence": "high"
+    },
+    "johnathan-thomas": {
+      "handle": "@johnathan_thomas_music",
+      "name": "Johnathan Thomas, JT (vinyl and digital DJ, producer, promoter; Knoxtronica)",
+      "kind": "act",
+      "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) says 'Vinyl + Digital DJ/Producer/Promoter (Knoxville, Tennessee)', followed by @808knox and @printshopbeer",
+      "confidence": "high"
+    },
+    "rick-styles": {
+      "handle": "@rickstylesthedj",
+      "name": "Rick Styles (DJ; Knoxtronica's Deep Dished Chicago House)",
+      "kind": "act",
+      "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) is 'Rick Styles' with a SoundCloud link, 189 followers",
+      "confidence": "medium"
+    },
+    "break-bandits": {
+      "handle": "@breakbandits",
+      "name": "Break Bandits (JT & Isaac, producer and DJ duo, Knoxville)",
+      "kind": "act",
+      "verified": "tagged in Knoxtronica Presents' own Dec 3 post; the profile (read 2026-11-30) says 'Producer and DJ Duo, Knoxville, TN', followed by @808knox",
+      "confidence": "high"
+    },
+    "surpassing-fancy": {
+      "handle": "@surpassingfancy",
+      "name": "Surpassing Fancy (host and curator of the Dark Market and the Krampuslauf)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 20 Krampuslauf post; the profile (read 2026-11-30) says 'Host of the Dark Market', followed by @printshopbeer",
+      "confidence": "high"
+    },
+    "knoxville-pet-photographer": {
+      "handle": "@knoxvillepetphotographer",
+      "name": "Cassie Krause, Knoxville Pet Photography (Santa Paws photos at Hi-Wire)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 28 Santa Paws post; the profile (read 2026-11-30) is 'Cassie Krause | Knoxville Pet Photography', pet and family portraits, rescues",
+      "confidence": "high"
+    },
+    "humane-society-tn-valley": {
+      "handle": "@hstv1885",
+      "name": "Humane Society of the Tennessee Valley (adoptable dogs at Santa Paws)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Brewing Knoxville's own Nov 28 Santa Paws post; the profile (read 2026-11-30) says founded 1885, the longest-standing shelter in Tennessee, 6717 Kingston Pike",
+      "confidence": "high"
+    },
+    "sofar-knox": {
+      "handle": "@sofarknox",
+      "name": "Sofar Sounds Knoxville (intimate concerts; the launch show at Ijams Nature Center)",
+      "kind": "act",
+      "verified": "the organizer's own profile, instagram.com/sofarknox/, read 2026-11-30: 'Intimate concerts in unexpected places', sofarsounds.com/knoxville; its Nov 29 post tags @ijamsnaturecenter and names the Dec 4 launch show",
+      "confidence": "high"
+    },
+    "sam-hatmaker": {
+      "handle": "@samhatmaker",
+      "name": "Sam Hatmaker (Knoxville-raised singer-songwriter; Sofar launch show)",
+      "kind": "act",
+      "verified": "tagged on the second slide of Sofar Sounds Knoxville's own Nov 29 artist-reveal carousel, whose caption tells her story",
+      "confidence": "medium"
+    },
+    "great-outdoor-market": {
+      "handle": "@thegreatoutdoormarket865",
+      "name": "The Great Outdoor Market (vintage and local-makers market; at Old Sevier Market Dec 6)",
+      "kind": "act",
+      "verified": "the market's own profile, instagram.com/thegreatoutdoormarket865/, read 2026-11-30: bio names '12/6 @oldseviermarket'; its Nov 24 post tags @oldseviermarket and the grocery's bio carries the date",
+      "confidence": "high"
+    },
+    "pasta-firenze": {
+      "handle": "@pasta_firenze",
+      "name": "Firenze (fresh pasta counter, Kern's Food Hall)",
+      "kind": "act",
+      "verified": "tagged in Kern's own grand-opening post (Nov 25); the profile (read 2026-11-30) says 'Fresh pasta. Made daily. 1st Location in Kerns Food Hall. Food truck'",
+      "confidence": "high"
+    },
+    "tvboo": {
+      "handle": "@musicbytvboo",
+      "name": "TVBOO (Mitch Draper; bass producer, DJ and podcaster from Jackson, Mississippi; The 808 Dec 10)",
+      "kind": "act",
+      "verified": "the act's own profile, instagram.com/musicbytvboo/, read 2026-12-07: 'TVBOO, Musician/band, Producer/Dj/Podcaster/Comedian, tvboomusic.com', 100K followers; the handle came from the Okeechobee Music Festival's artist page for TVBOO (okeechobeefest.com/artists/tvboo). @tvboo is a Brazilian pop-culture channel, not the DJ.",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "roland-dixon": {
+      "handle": "@rolandosedixon",
+      "name": "Roland Dixon (singer-songwriter; Fly by Night Dec 10 with Roger Alan Wade, Saddle and 20cats)",
+      "kind": "act",
+      "verified": "his own Nov 8 post (instagram.com/rolandosedixon/p/Dff40vhCYkx/) tags @flybynightknox and sits on the venue's grid; live profile read 2026-12-07: 'Roland Dixon, rolanddixonmusic.com'",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "roger-alan-wade": {
+      "handle": "@rogeralanwade",
+      "name": "Roger Alan Wade (Chattanooga singer-songwriter; co-host of Johnny Knoxville's Big Ass Happy Family Jubilee)",
+      "kind": "act",
+      "verified": "tagged in Roland Dixon's own Dec 10 show post and named on its flyer; live profile read 2026-12-07: 'Singer / songwriter from Chattanooga TN', 8,606 followers",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "saddle": {
+      "handle": "@saddle_official",
+      "name": "Saddle (band; Fly by Night Dec 10)",
+      "kind": "act",
+      "verified": "tagged in Roland Dixon's own Dec 10 show post and named on its flyer; live profile read 2026-12-07: 'Saddle, Band'",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "20cats": {
+      "handle": "@20catss",
+      "name": "20cats (Will Stevens's Knoxville band; Fly by Night Dec 10)",
+      "kind": "act",
+      "verified": "tagged in Roland Dixon's own Dec 10 show post and named on its flyer; live profile read 2026-12-07: '20cats is @will_stevens865 with help from friends, knoxville, tn'",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "cole-graham": {
+      "handle": "@colegrahammusic",
+      "name": "Cole Graham (country singer-songwriter, Knoxville and Nashville; Puckers Dec 10)",
+      "kind": "act",
+      "verified": "tagged in Puckers' own Dec 1 post announcing the Dec 10 show; live profile read 2026-12-07: 'Cole Graham, Country Artist, Singer-Songwriter', followed by @puckersknoxville",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "knox-trivia-guys": {
+      "handle": "@knoxtriviaguys",
+      "name": "Knox Trivia Guys (live team trivia; Sundays at The Pink Cactus, Wednesdays at Trailhead)",
+      "kind": "act",
+      "verified": "tagged in The Pink Cactus's own Nov 30 December post and Trailhead's Nov 25 post; live profile read 2026-12-07: 'East TN's premier Live Team Trivia company', playlivetrivia.com",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "euphoric-cheese": {
+      "handle": "@euphoriccheeseshop",
+      "name": "Euphoric Cheese Shop (Farragut cheese and charcuterie shop; Printshop's beer and cheese pairings)",
+      "kind": "act",
+      "verified": "tagged in Printshop Beer Co.'s own Dec 5 pairing post and its Small Business Saturday post; live profile read 2026-12-07: 'Cheese & charcuterie shop in Farragut', followed by @printshopbeer",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "east-tn-bluegrass": {
+      "handle": "@easttnbluegrassassociation",
+      "name": "East Tennessee Bluegrass Association (co-presents Pickin' on Christmas at Ijams Nature Center)",
+      "kind": "act",
+      "verified": "author of the Dec 2 Pickin' on Christmas post on Ijams Nature Center's grid (instagram.com/easttnbluegrassassociation/p/DgcbMvKEXD0/); live profile read 2026-12-07: 'Creating a community of Bluegrass in East TN', followed by @ijamsnaturecenter",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "evie-andrus": {
+      "handle": "@eviefiddles",
+      "name": "Evie Andrus (fiddler; Evie and the Elves, Pickin' on Christmas)",
+      "kind": "act",
+      "verified": "tagged in East Tennessee Bluegrass Association's own Dec 2 Pickin' on Christmas post; live profile read 2026-12-07: 'Evie Andrus, Fiddle music from the soul for the soul', followed by @ijamsnaturecenter and @trailheadbeer",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "mighty-mud": {
+      "handle": "@mightymudstudio",
+      "name": "Mighty Mud Studio (ceramics studio, classes and gallery, 1528 Island Home Ave)",
+      "verified": "content/sources.json entry; live profile read 2026-12-07: 'Studio space for Potters & Artists, Workshops & Classes', mightymud.com",
+      "confidence": "high",
+      "added": "2026-12-07"
+    },
+    "sevier-ave-burger": {
+      "handle": "@sevieraveburgerco",
+      "name": "Sevier Ave Burger Company",
+      "verified": "content/sources.json entry; live profile read 2026-12-07: 'Sevier Ave Burger Company, Restaurant, 1120 Sevier Ave', followed by @oldsevierdistrict",
+      "confidence": "high",
+      "added": "2026-12-07"
+    }
   }
- }
 }
