@@ -96,6 +96,16 @@ describe("the act in the picture (from No. 19)", () => {
     const ep = { ...withActs, stories: [...withActs.stories, { id: "x", label: "Old Sevier", social: { igTags: ["fly-by-night"] } }] };
     expect(checkResearch(registry, log, ep, handles).errors.join("\n")).toMatch(/x: no social.igAct/);
   });
+  it("refuses a tag with no contact record, and accepts one that resolves by key, handle or alias (Andy, 2026-12-08: everything tagged gets a note)", () => {
+    const contacts = { "fly-by-night": { instagram: "@flybynightknox" }, "comedy-sphere-knox": { instagram: "@comedysphereknox", aliases: ["justin-chavez"] } };
+    const ep = { ...withActs, stories: [], feature: { ...withActs.feature, social: { igTags: ["fly-by-night", "justin-chavez", "ahun"], igAct: { key: "ahun" } } } };
+    const errors = checkResearch(registry, log, ep, handles, contacts).errors.join("\n");
+    expect(errors).toMatch(/"ahun" is tagged but has no record in content\/contacts.json/);
+    expect(errors).not.toMatch(/"justin-chavez" is tagged/);
+    expect(errors).not.toMatch(/"fly-by-night" is tagged/);
+    expect(checkResearch(registry, log, ep, handles, { ...contacts, ahun: { instagram: "@ahungryhungarian" } }).errors.join("\n")).not.toMatch(/is tagged but/);
+    expect(checkResearch(registry, log, ep, handles).errors.join("\n")).not.toMatch(/is tagged but/);
+  });
   it("refuses an act that the picture would not tag, or that the registry does not know", () => {
     const untagged = { ...withActs, feature: { ...withActs.feature, social: { igTags: ["fly-by-night"], igAct: { key: "ahun" } } } };
     expect(checkResearch(registry, log, untagged, handles).errors.join("\n")).toMatch(/not in social.igTags/);

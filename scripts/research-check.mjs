@@ -19,8 +19,9 @@ if (!episode) { console.error(`no episode ${slug} in content/drafts or content/e
 const registry = read(path.join(root, "content/sources.json"));
 const log = read(path.join(root, "content/research", `${slug}.json`));
 const handles = read(path.join(root, "content/ig-handles.json"))?.handles ?? null;
+const contacts = read(path.join(root, "content/contacts.json"))?.contacts ?? null;
 
-const { errors, warnings, table } = checkResearch(registry, log, episode, handles);
+const { errors, warnings, table } = checkResearch(registry, log, episode, handles, contacts);
 console.log(`research check · ${slug} · No. ${episode.number}`);
 console.log("stories by place: " + Object.entries(table).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(" · "));
 if (log) console.log(`sources checked: ${Object.keys(log.checked ?? {}).length} of ${registry.sources.filter((s) => s.weekly !== false).length} · leads: ${(log.leads ?? []).length}`);

@@ -28,7 +28,7 @@ export function districtTable(episode) {
 /** Episodes from this date on must say who the act is (or that there is none). */
 export const ACT_GATE_FROM = "2026-10-21";
 
-export function checkResearch(registry, log, episode, handles = null) {
+export function checkResearch(registry, log, episode, handles = null, contacts = null) {
   const errors = [];
   const warnings = [];
   const rules = registry._rules ?? {};
@@ -107,6 +107,19 @@ export function checkResearch(registry, log, episode, handles = null) {
         if (handles && !handles[act.key]) errors.push(`${s.id}: the act "${act.key}" is not in content/ig-handles.json — add it, verified from the venue's post or the act's own profile`);
       } else if (!act.none || String(act.none).trim().length < 3) {
         errors.push(`${s.id}: social.igAct needs a key or a reason under "none"`);
+      }
+      // Everything tagged gets a note (Andy, 2026-12-08), so every tag needs a contact
+      // record: by key, by Instagram handle, or through a contact's aliases. No record
+      // means nobody researched a route; the fix is research, never dropping the tag.
+      if (contacts) {
+        const norm = (v) => String(v ?? "").replace(/^@/, "").toLowerCase();
+        const known = new Set();
+        for (const [k, c] of Object.entries(contacts)) { known.add(norm(k)); if (c.instagram) known.add(norm(c.instagram)); for (const a of c.aliases ?? []) known.add(norm(a)); }
+        for (const tag of social.igTags ?? []) {
+          const k = norm(tag);
+          const handle = norm(handles?.[k]?.handle);
+          if (!known.has(k) && !(handle && known.has(handle))) errors.push(`${s.id}: "${tag}" is tagged but has no record in content/contacts.json — research a route (site, email, form, DM) and add one; everything tagged gets a note`);
+        }
       }
     }
   }

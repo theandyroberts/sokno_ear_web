@@ -57,7 +57,10 @@ export function resolveVenues(episode, contacts) {
       const k = String(t).replace(/^@/, "").toLowerCase();
       if (contacts[k]) keys.add(k);
       else {
-        const byHandle = Object.entries(contacts).find(([, c]) => String(c.instagram ?? "").replace(/^@/, "").toLowerCase() === k);
+        const norm = (v) => String(v ?? "").replace(/^@/, "").toLowerCase();
+        // A handle, or an alias: a person whose own tag belongs with their business
+        // (Justin Chavez → The Comedy Sphere), so one note covers both.
+        const byHandle = Object.entries(contacts).find(([, c]) => norm(c.instagram) === k || (c.aliases ?? []).some((a) => norm(a) === k));
         if (byHandle) keys.add(byHandle[0]);
         else taggedUnknown.push({ id: s.id, tag: k });
       }
@@ -258,12 +261,18 @@ export function renderMessage({ episode, name, contact = {}, stories, first = fa
     return { subject: `${name} is in this week's South Knoxville Ear`, text, html };
   }
 
+  // A venue is covered regularly; an act, a shop from outside the neighborhood or an
+  // association is simply in this week's episode (Andy, 2026-12-08: everything tagged
+  // gets a note, so the first note has to fit whoever it is).
+  const isVenue = !contact.kind || contact.kind === "venue";
   const lines = [];
   if (first) {
     lines.push(
       `${who}`,
       "",
-      `I'm Andy Roberts. I live in SoKno and I edit The South Knoxville Ear (SoKno Events and Rumors), a fun weekly guide to what's happening in South Knoxville, and I wanted to make sure you knew we cover ${name} regularly. This week's episode (${ep}, ${when}) has ${n === 1 ? "a story" : `${n} stories`} about you:`,
+      isVenue
+        ? `I'm Andy Roberts. I live in SoKno and I edit The South Knoxville Ear (SoKno Events and Rumors), a fun weekly guide to what's happening in South Knoxville, and I wanted to make sure you knew we cover ${name} regularly. This week's episode (${ep}, ${when}) has ${n === 1 ? "a story" : `${n} stories`} about you:`
+        : `I'm Andy Roberts. I live in SoKno and I edit The South Knoxville Ear (SoKno Events and Rumors), a fun weekly guide to what's happening in South Knoxville, and I wanted you to know ${name} is in this week's episode (${ep}, ${when}). ${n === 1 ? "The story" : `The ${n} stories`}:`,
     );
   } else {
     lines.push(
@@ -280,7 +289,7 @@ export function renderMessage({ episode, name, contact = {}, stories, first = fa
     "",
     "If we've got a detail wrong, or there's something coming up you'd like us to know about, just reply to this email. You can also call or text me directly at 310-292-4925.",
     "",
-    first ? "Thanks for giving the neighborhood things to do." : "Thanks, as always, for keeping South Knoxville interesting.",
+    first ? (isVenue ? "Thanks for giving the neighborhood things to do." : "Thanks for giving South Knoxville a reason to go out.") : "Thanks, as always, for keeping South Knoxville interesting.",
     "",
     SIGNATURE,
   );
@@ -289,7 +298,9 @@ export function renderMessage({ episode, name, contact = {}, stories, first = fa
   const p = (t) => `<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#171512;">${t}</p>`;
   const list = stories.map((s) => `<li style="margin:0 0 8px;"><a href="${storyUrl(episode, s)}" style="color:#A94A34;">${esc(s.title)}</a></li>`).join("");
   const body = first
-    ? `I'm Andy Roberts. I live in SoKno and I edit <a href="${SITE}" style="color:#A94A34;">The South Knoxville Ear</a> (SoKno Events and Rumors), a fun weekly guide to what's happening in South Knoxville, and I wanted to make sure you knew we cover ${esc(name)} regularly. This week's episode (${ep}, ${esc(when)}) has ${n === 1 ? "a story" : `${n} stories`} about you:`
+    ? (isVenue
+      ? `I'm Andy Roberts. I live in SoKno and I edit <a href="${SITE}" style="color:#A94A34;">The South Knoxville Ear</a> (SoKno Events and Rumors), a fun weekly guide to what's happening in South Knoxville, and I wanted to make sure you knew we cover ${esc(name)} regularly. This week's episode (${ep}, ${esc(when)}) has ${n === 1 ? "a story" : `${n} stories`} about you:`
+      : `I'm Andy Roberts. I live in SoKno and I edit <a href="${SITE}" style="color:#A94A34;">The South Knoxville Ear</a> (SoKno Events and Rumors), a fun weekly guide to what's happening in South Knoxville, and I wanted you to know ${esc(name)} is in this week's episode (${ep}, ${esc(when)}). ${n === 1 ? "The story" : `The ${n} stories`}:`)
     : `${esc(name)} is in this week's <a href="${SITE}" style="color:#A94A34;">South Knoxville Ear</a> (${ep}, ${esc(when)}). ${n === 1 ? "The story" : `The ${n} stories`}:`;
   const html = `<!doctype html><html><body style="margin:0;padding:24px 16px;background:#ffffff;"><div style="max-width:560px;margin:0 auto;">
 ${p(esc(who))}
@@ -297,7 +308,7 @@ ${p(body)}
 <ul style="margin:0 0 14px 20px;padding:0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;">${list}</ul>
 ${p(`${esc(igLine).replace("@soknoear", `<a href="${IG_PROFILE}" style="color:#A94A34;">@soknoear</a>`)} We'd love a repost, a story, a link. ${ASK}`)}
 ${p(`If we've got a detail wrong, or there's something coming up you'd like us to know about, just reply to this email. You can also call or text me directly at 310-292-4925.`)}
-${p(first ? "Thanks for giving the neighborhood things to do." : "Thanks, as always, for keeping South Knoxville interesting.")}
+${p(first ? (isVenue ? "Thanks for giving the neighborhood things to do." : "Thanks for giving South Knoxville a reason to go out.") : "Thanks, as always, for keeping South Knoxville interesting.")}
 ${p(SIGNATURE.split("\n").map(esc).join("<br>"))}
 </div></body></html>`;
 
