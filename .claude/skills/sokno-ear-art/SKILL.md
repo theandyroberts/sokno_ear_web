@@ -13,13 +13,45 @@ when that grant is refused in a scheduled run, at chatgpt.com in the built-in br
 (Andy: "each week we want to use computer control and ChatGPT Image").** The Higgsfield recipes
 stay for the portrait and diagram modes and as a fallback.
 
+## Claude → ChatGPT engraving handoff on the Mac mini
+
+For every generated EaR engraving, open and read the Mac mini skill
+`~/.codex/skills/ear-framed-engravings/SKILL.md` before writing the handoff.
+Use its **Mandatory Post-Generation QA** section for weekly story art; keep this
+project's locked wrapper, pine palette and framing. Do not apply the framed
+collection's palette or reference requirements to ordinary weekly story art.
+
+- **If handing off to Codex on the Mac mini:** explicitly invoke
+  `$ear-framed-engravings` and ask it to apply Mandatory Post-Generation QA to
+  the rendered result.
+- **If handing off to the ChatGPT app or website:** do not assume the chat can
+  read a Mac file path or load a Codex skill. Name `ear-framed-engravings` in the
+  handoff and include the QA instruction in plain language after the locked
+  image brief, separate from the prompt wrapper: “After generation, open and
+  inspect the actual image. Count visible hands, arms and fingers, trace each
+  limb, and check overlap and grips. Verify object counts, crop, proportions,
+  aspect ratio, engraving style, palette and no-text restrictions. Flag any
+  defect or uncertainty. Let Claude decide whether to retry; do not start additional attempts on your own.”
+
+Claude must also open the returned image and inspect it at full size, zooming
+in on hands and other critical details before optimizing or placing it. A prompt,
+a file-existence check or an automated art check is not visual QA. If the local
+skill or rendered image cannot be opened, say what could not be verified and
+do not report a QA pass. When Claude sees an obvious anatomy or other glaring
+defect, regenerate with a targeted correction without asking Andy. Use the
+same brief and generation route, preserve the original and each attempt
+separately, and inspect each new render. Stop at the first pass or after two
+retries per image. Only escalate unresolved defects or a blocked inspection;
+never place failed or uninspected artwork in a draft or issue. This does not
+authorize edits to approved work or override a request to leave an image alone.
+
 ## Composition and expression across an issue
 
 Andy’s November 9 review applies to the whole lineup. In [the preferred muralist illustration](../../../public/assets/spots/no22_mural_painter_heron.jpg), the painter, heron and large dogwood fill the frame. The brush connects the motifs, and the brick establishes that the bird is painted. Give supporting motifs visual weight when they are central to the story. Let the important shapes determine the crop.
 
 Before generating, plan the cards in reading order. For each portrait, specify placement, facing direction, head angle, gaze and an expression that fits the action. Vary these across the issue, and use a hands or object study where appropriate. Left placement, rightward gaze and a lifted or tilted head can work for an individual card. Avoid repeating that combination on adjacent cards. Use concentration, calm, dry humor or quiet satisfaction where appropriate. Reserve broad grins and open-mouth laughter for scenes that earn them.
 
-Review the lineup at the actual newsletter card crop. If adjacent portraits repeat the same lean or orientation, or the issue reads as one repeated mood, revise the affected cards with an explicit pose or expression before shipping.
+Review the lineup at the actual newsletter card crop. If adjacent portraits repeat the same lean or orientation, or the issue reads as one repeated mood, flag the affected cards and propose a specific change before shipping. Get Andy’s authorization for subjective changes; follow the retry rule above for clear defects.
 
 ## The locked prompt (set with Andy, 2026-11-02)
 
@@ -40,7 +72,7 @@ Review the lineup at the actual newsletter card crop. If adjacent portraits repe
 
 - **A note about one picture changes that picture.** Keep the rest.
 - **A background is the rare exception:** one simple object when the picture wouldn't read without it, like one shelf of loaves behind the baker.
-- **To change a finished picture, edit it in its own ChatGPT chat** ("keep the subject exactly as drawn; replace the background with plain, clean warm cream paper #F3E8D2"). The subject holds. A new prompt redraws everything.
+- **If Andy authorizes a change to a finished picture, edit it in its own ChatGPT chat** ("keep the subject exactly as drawn; replace the background with plain, clean warm cream paper #F3E8D2"). The subject holds. A new prompt redraws everything.
 - **Subject lines stay ordinary:** "a laughing woman", not "mid-scream". The energy is in the action and props, as in the flying hat and cape.
 - **No rays, sunbursts, stripes, checkerboards or color fields.**
 - **Pine, not teal.** The site's `--teal` token is page chrome, not an art color.
@@ -114,7 +146,7 @@ over moss, a paddler drawn from under the chin, a hoop floating in front of a to
   Left unsaid, the model has drawn a yoga figure unclothed.
 
 **The test:** shrink it to 120 pixels wide. If you can't say what it is in two words,
-redo it closer.
+regenerate with a closer crop if the failure is clear, within the two-retry limit above; ask only if the change is subjective or the defect remains unresolved.
 
 - **Fallback model (Higgsfield only):** `recraft-v4-1`, `model_type: "standard"`, `colors` set to the
   five inks, same prompt.
