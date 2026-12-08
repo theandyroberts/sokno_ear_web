@@ -20,6 +20,7 @@ A living reference for how words are **said** (audio briefings / ElevenLabs) and
 | **LSU** | **"the Bengal Tigers"** | Spelled out as letters, the voice reads L, S, U unnaturally separated (Andy, 2026-11-16). In the audio script write **`the Bengal Tigers`**; written copy keeps LSU. For any opponent whose name is initials, say the mascot instead. |
 | **fungi** | **"FUN-guy"** — hard g, like *fun guy* | Andy's own way of saying it (2026-11-27). Left as "fungi", the voice says "FUN-jai" (No. 24's fungi walk). For TTS spell it **`fun-guy`**; written copy keeps "fungi". |
 | **playa** | **"PLY-uh"** — rhymes with *higher* | The Burning Man lakebed (Dust & Ember at The 808, No. 25). Left as "playa", the voice said "PLAY-uh" (Andy, 2026-11-30). For TTS spell it **`PLY-uh`**; written copy keeps "playa". |
+| **TVBOO** | **"ta-BOO"** — said exactly like *taboo* | The bass producer Mitch Draper (The 808, No. 26). The V is leetspeak standing in for the A; never spell it out as letters. For TTS spell it **`Taboo`**; written copy keeps "TVBOO". Andy, 2026-12-08 — the No. 26 briefing had been rendered as "T V Boo" and was re-recorded. |
 *(Add venue names, street names, and people as we confirm them.)*
 
 ---
