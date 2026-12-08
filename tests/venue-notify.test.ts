@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
-import { resolveVenues, planNotifications, renderMessage, upcomingStories, lastEventDay, SIGNATURE, outreachBcc } from "../scripts/venue-notify-lib.mjs";
+import { resolveVenues, planNotifications, renderMessage, renderIgLive, whenLine, upcomingStories, lastEventDay, SIGNATURE, outreachBcc } from "../scripts/venue-notify-lib.mjs";
+import { followUpsDue } from "../scripts/venue-ig-live.mjs";
 
 describe("outreachBcc", () => {
   it.each([
@@ -103,12 +104,42 @@ describe("renderMessage", () => {
   const { venues } = resolveVenues(episode, contacts);
   const now = new Date("2026-09-16T13:00:00-04:00").getTime();
 
-  it("keeps the weekly note to a hello and the week's links, each titled", () => {
+  it("puts the links right up top, each titled, then the ask and the three ways to share", () => {
     const { text, html, subject } = renderMessage({ episode, name: "Ijams Nature Center", contact: contacts.ijams, stories: venues.get("ijams")!.stories , now });
     expect(subject).toBe("Ijams Nature Center is in this week's South Knoxville Ear");
-    expect(text).toBe("Hiya Ijams Nature Center team,\n\nIjams Nature Center has 2 stories in this week's South Knoxville Ear:\n\nLOTR on the Ijams lawn\nhttps://soknoear.com/2026-09-16/lotr-lawn\n\nA guided caving trip\nhttps://soknoear.com/2026-09-16/caving-trip\n\nShare anything you like, it would be a big help.\n\nAndy");
+    expect(text.startsWith("Hiya Ijams Nature Center team,\n\nIjams Nature Center has 2 stories in this week's South Knoxville Ear. The links:\n\nLOTR on the Ijams lawn\nhttps://soknoear.com/2026-09-16/lotr-lawn\nInstagram: the week's picks go out from @soknoear, tagging @ijamsnaturecenter over the weekend.\n\nA guided caving trip\nhttps://soknoear.com/2026-09-16/caving-trip\n")).toBe(true);
+    expect(text).toContain("If you can give it a share, that's the help we need. Three quick ways:");
+    expect(text).toContain("1. Instagram:");
+    expect(text).toContain("2. Facebook");
+    expect(text).toContain("3. Everywhere else");
+    expect(text).toContain('"We\'re in this week\'s South Knoxville Ear: LOTR on the Ijams lawn. https://soknoear.com/2026-09-16/lotr-lawn"');
+    expect(text).not.toContain("Share anything you like");
+    expect(text).toContain("text me at 310-292-4925");
     expect(html).toContain('href="https://soknoear.com/2026-09-16/lotr-lawn"');
     expect(html).toContain('href="https://soknoear.com/2026-09-16/caving-trip"');
+    expect(html).toContain("/assets/email/share-instagram.png");
+    expect(html).toContain("/assets/email/share-facebook.png");
+    expect(html).toContain("/assets/email/share-anywhere.png");
+    // The links come before the how-to.
+    expect(html.indexOf("lotr-lawn")).toBeLessThan(html.indexOf("How to share it"));
+  });
+  it("shows the story's picture when it has one, linked to the story", () => {
+    const stories = [{ ...venues.get("ijams")!.stories[0], image: "/assets/spots/no14_owl.jpg" }];
+    const { html } = renderMessage({ episode, name: "Ijams Nature Center", contact: contacts.ijams, stories, now });
+    expect(html).toContain('<img src="https://soknoear.com/assets/spots/no14_owl.jpg"');
+  });
+  it("says when the Instagram post goes up, and links it once it is live", () => {
+    const stories = venues.get("ijams")!.stories;
+    const ig = { "lotr-lawn": { postAt: "2026-09-18T18:00:00-04:00", permalink: null }, "caving-trip": { postAt: "2026-09-19T09:00:00-04:00", permalink: "https://www.instagram.com/p/ABC123/" } };
+    const { text, html } = renderMessage({ episode, name: "Ijams Nature Center", contact: contacts.ijams, stories, now, ig });
+    expect(text).toContain("Instagram: our post about it goes up Friday around 6 PM from @soknoear, tagging @ijamsnaturecenter. I'll email you the link the moment it's live.");
+    expect(text).toContain("Instagram post: https://www.instagram.com/p/ABC123/");
+    expect(html).toContain('href="https://www.instagram.com/p/ABC123/"');
+  });
+  it("uses the event's day in the example line", () => {
+    const stories = [{ ...venues.get("ijams")!.stories[0], days: ["Sat"] }];
+    const { text } = renderMessage({ episode, name: "Ijams Nature Center", contact: contacts.ijams, stories, now });
+    expect(text).toContain("come see us Saturday: https://soknoear.com/2026-09-16/lotr-lawn");
   });
   it("addresses a named person by first name", () => {
     const { text } = renderMessage({ episode, name: "Puckers Sports Grill", contact: contacts.puckers, stories: venues.get("puckers")!.stories , now });
@@ -119,7 +150,7 @@ describe("renderMessage", () => {
     expect(subject).toBe("I featured Ijams Nature Center in this week's South Knoxville Ear");
     expect(text).toContain("I edit The South Knoxville Ear");
     expect(text).toContain("We'd love a repost");
-    expect(text).toContain("it would be a big help");
+    expect(text).toContain("If you can give it a share, that's the help we need.");
     expect(text).not.toContain("yours to share");
     expect(text).toContain("call or text me directly at 310-292-4925");
     expect(text).not.toContain("tip line");
@@ -127,7 +158,7 @@ describe("renderMessage", () => {
   });
   it("singularises one story", () => {
     const { text } = renderMessage({ episode, name: "Earl's", contact: contacts.earls, stories: venues.get("earls")!.stories , now });
-    expect(text).toContain("Earl's is in this week's South Knoxville Ear. Here's the link:");
+    expect(text).toContain("Earl's is in this week's South Knoxville Ear. The links:");
   });
 });
 
@@ -153,5 +184,58 @@ describe("upcomingStories", () => {
   it("keeps an event on the day it happens, in Knoxville time", () => {
     // 11:30 PM Thursday in Knoxville is already Friday in UTC.
     expect(upcomingStories(ep, [{ id: "thu", days: ["Thu"] }], Date.parse("2026-09-25T03:30:00Z"))).toHaveLength(1);
+  });
+});
+
+describe("whenLine", () => {
+  it("names the weekday and hour in Knoxville time", () => {
+    expect(whenLine("2026-12-11T10:00:00-05:00")).toBe("Friday around 10 AM");
+    expect(whenLine("2026-12-12T23:30:00Z")).toBe("Saturday around 6 PM");
+    expect(whenLine("nope")).toBeNull();
+  });
+});
+
+describe("renderIgLive", () => {
+  const story = { id: "lotr-lawn", title: "LOTR on the Ijams lawn", days: ["Fri"], social: { igBanner: ["Lord of the Rings on the lawn", "Friday at dusk"] } };
+  it("gives the post link, how to reshare it, and the story link", () => {
+    const { subject, text, html } = renderIgLive({ episode, name: "Ijams Nature Center", contact: contacts.ijams, story, permalink: "https://www.instagram.com/p/ABC123/" });
+    expect(subject).toBe("Our Instagram post about Lord of the Rings on the lawn is live");
+    expect(text).toBe("Hiya Ijams Nature Center team,\n\nThe Ear's Instagram post about Lord of the Rings on the lawn is up:\nhttps://www.instagram.com/p/ABC123/\n\nTap the arrow under it for \"Add post to your story\", or \"Repost\" to put it on your grid. We tagged @ijamsnaturecenter, so it's in your Tagged tab too.\n\nThe story, for anywhere else: https://soknoear.com/2026-09-16/lotr-lawn\n\nAndy");
+    expect(html).toContain('href="https://www.instagram.com/p/ABC123/"');
+  });
+  it("says when the venue's other posts follow", () => {
+    const { text } = renderIgLive({ episode, name: "Ijams Nature Center", contact: contacts.ijams, story, permalink: "https://www.instagram.com/p/ABC123/", more: [{ story: { id: "caving-trip", title: "A guided caving trip" }, postAt: "2026-09-19T09:00:00-04:00" }] });
+    expect(text).toContain("Our post about A guided caving trip follows Saturday around 9 AM.");
+  });
+});
+
+describe("followUpsDue", () => {
+  const now = Date.parse("2026-09-18T20:00:00Z"); // Friday afternoon of the episode week
+  const queue = { posts: [
+    { id: "lotr-lawn", status: "posted", postedAt: "2026-09-18T18:00:10Z", igPermalink: "https://www.instagram.com/p/LOTR/" },
+    { id: "caving-trip", status: "pending", postAt: "2026-09-19T09:00:00-04:00" },
+    { id: "kerns-rooftop", status: "posted", postedAt: "2026-09-18T13:00:10Z", igMediaId: "1" },
+    { id: "puckers-titans", status: "posted", postedAt: "2026-09-18T13:00:10Z", igPermalink: "https://www.instagram.com/p/PUCK/" },
+  ] };
+  const sentLog = { ijams: { to: "info@ijams.org" }, kerns: { to: "hello@kerns.example" }, puckers: { to: "team@puckers.example" } };
+
+  it("is due for a venue whose weekly note went out and whose first post is live, with the rest listed", () => {
+    const due = followUpsDue({ episode, queue, contacts, sentLog, now });
+    const ij = due.find((d) => d.key === "ijams")!;
+    expect(ij.story.id).toBe("lotr-lawn");
+    expect(ij.permalink).toBe("https://www.instagram.com/p/LOTR/");
+    expect(ij.more.map((m) => m.story.id)).toEqual(["caving-trip"]);
+    expect(ij.to).toBe("info@ijams.org");
+  });
+  it("waits for a permalink, and skips a venue already followed up or never noted", () => {
+    const due = followUpsDue({ episode, queue, contacts, sentLog, now });
+    expect(due.find((d) => d.key === "kerns")).toBeUndefined(); // posted, no permalink yet
+    expect(due.find((d) => d.key === "earls")).toBeUndefined(); // no weekly note (no email)
+    const again = followUpsDue({ episode, queue, contacts, sentLog, liveLog: { puckers: { at: "x" } }, now });
+    expect(again.find((d) => d.key === "puckers")).toBeUndefined();
+  });
+  it("sends nothing once the event has passed", () => {
+    const late = Date.parse("2026-09-22T12:00:00Z"); // the Tuesday after; every event is over
+    expect(followUpsDue({ episode, queue, contacts, sentLog, now: late })).toEqual([]);
   });
 });

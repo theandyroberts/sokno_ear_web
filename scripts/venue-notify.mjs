@@ -26,7 +26,10 @@ if (!["plan", "preview", "send"].includes(mode)) {
   console.error("usage: node scripts/venue-notify.mjs [plan|preview|send] [--slug YYYY-MM-DD]");
   process.exit(1);
 }
-const slugArg = (() => { const i = process.argv.indexOf("--slug"); return i > -1 ? process.argv[i + 1] : null; })();
+const argAfter = (flag) => { const i = process.argv.indexOf(flag); return i > -1 ? process.argv[i + 1] : null; };
+const slugArg = argAfter("--slug");
+const fileArg = argAfter("--file");   // any episode JSON, e.g. a draft, for a preview
+const onlyArg = argAfter("--only");   // one venue key, for a preview
 
 const FROM = process.env.VENUE_FROM || "Andy Roberts <andy@updates.note15.com>";
 const REPLY_TO = process.env.VENUE_REPLY_TO || process.env.SUBMIT_TO || "andy@note15.com";
@@ -35,7 +38,15 @@ const PREVIEW_TO = process.env.PREVIEW_TO || "andy@note15.com";
 const root = process.cwd();
 const episodesDir = path.join(root, "content", "episodes");
 const file = slugArg ? `${slugArg}.json` : fs.readdirSync(episodesDir).filter((f) => f.endsWith(".json")).sort().at(-1);
-const episode = JSON.parse(fs.readFileSync(path.join(episodesDir, file), "utf8"));
+const episode = JSON.parse(fs.readFileSync(fileArg ? path.resolve(fileArg) : path.join(episodesDir, file), "utf8"));
+if (fileArg && mode === "send") { console.error("--file is for plan and preview only"); process.exit(1); }
+// The Instagram plan, staged just before this runs at publish: when each story's post
+// goes up, or its link once it is live. Absent (a preview before staging), the note
+// says the picks go out over the weekend.
+const queuePath = path.join(root, "content", "ig-queue", `${episode.slug}.json`);
+const ig = fs.existsSync(queuePath)
+  ? Object.fromEntries(JSON.parse(fs.readFileSync(queuePath, "utf8")).posts.map((p) => [p.id, { postAt: p.postAt, permalink: p.igPermalink ?? null }]))
+  : null;
 const contacts = JSON.parse(fs.readFileSync(path.join(root, "content", "contacts.json"), "utf8")).contacts;
 
 const outDir = path.join(root, "content", "venue-notify");
@@ -51,7 +62,8 @@ for (const [k, v] of venues) {
   v.stories = upcomingStories(episode, v.stories);
   if (!v.stories.length) { venues.delete(k); past.push(contacts[k]?.name ?? k); }
 }
-const plan = planNotifications(venues, contacts, sentLog);
+const plan = planNotifications(venues, contacts, sentLog).filter((p) => !onlyArg || p.key === onlyArg);
+if (onlyArg && !plan.length) { console.error(`--only ${onlyArg}: no such venue in this episode`); process.exit(1); }
 
 console.log(`venue-notify · ${episode.slug} (No. ${episode.number}) · mode=${mode}`);
 console.log(`  ${venues.size} venue(s) referenced · ${plan.filter((p) => p.action === "send").length} to send · ${plan.filter((p) => p.action === "draft").length} first-contact draft(s) · ${plan.filter((p) => p.action === "no-email").length} with no email · ${plan.filter((p) => p.action === "done").length} already sent`);
@@ -69,7 +81,7 @@ if (mode !== "plan") {
 const drafts = [];
 for (const p of plan) {
   const first = p.action === "draft";
-  const msg = renderMessage({ episode, name: p.name, contact: p.contact, stories: p.stories, first });
+  const msg = renderMessage({ episode, name: p.name, contact: p.contact, stories: p.stories, first, ig });
   const draftPath = path.join(outDir, episode.slug, `${p.key}${first ? ".FIRST-CONTACT" : ""}.txt`);
   fs.writeFileSync(draftPath, `To: ${p.to ?? "(no email on file — DM " + (p.contact.instagram ?? "?") + ")"}\n${p.cc.length ? `Cc: ${p.cc.join(", ")}\n` : ""}Subject: ${msg.subject}\n\n${msg.text}\n`);
 

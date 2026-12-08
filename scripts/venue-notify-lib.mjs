@@ -127,16 +127,80 @@ export function planNotifications(venues, contacts, sentLog = {}) {
   return plan.sort((a, b) => a.name.localeCompare(b.name));
 }
 
-const storyUrl = (episode, s) => `${SITE}/${episode.slug}/${s.id}`;
+export const storyUrl = (episode, s) => `${SITE}/${episode.slug}/${s.id}`;
+export const HOWTO_IMAGES = {
+  instagram: `${SITE}/assets/email/share-instagram.png`,
+  facebook: `${SITE}/assets/email/share-facebook.png`,
+  anywhere: `${SITE}/assets/email/share-anywhere.png`,
+};
+
+const TZ = "America/New_York";
+const DAY_NAMES = { Sun: "Sunday", Mon: "Monday", Tue: "Tuesday", Wed: "Wednesday", Thu: "Thursday", Fri: "Friday", Sat: "Saturday" };
+/** "Friday around 10 AM", in Knoxville time, from a queue slot. */
+export function whenLine(iso) {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return null;
+  const weekday = new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: TZ }).format(d);
+  const hour = new Intl.DateTimeFormat("en-US", { hour: "numeric", timeZone: TZ }).format(d);
+  return `${weekday} around ${hour}`;
+}
+/** "Saturday" for a story's first listed day, else "this weekend". */
+const eventDay = (s) => DAY_NAMES[String(s.days?.[0] ?? "").slice(0, 3)] ?? "this weekend";
+const shortTitle = (s) => s.social?.igBanner?.[0] ?? s.title;
+
+const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const FONT = "font-family:Georgia,'Times New Roman',serif;";
+const P = `margin:0;${FONT}font-size:16px;line-height:1.55;color:#171512;`;
+const A = `style="color:#A94A34;"`;
+const cell = (inner, pad = "0 24px 14px") => `  <tr><td style="padding:${pad};${P}">${inner}</td></tr>\n`;
+const shell = (rows) => `<!doctype html><html><head><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only"></head><body style="margin:0;padding:0;background:#e9dcc4;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#e9dcc4;"><tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" style="width:100%;max-width:560px;background:#F3E8D2;border:1px solid #171512;">
+  <tr><td align="center" style="padding:18px 24px 10px;"><a href="${SITE}" target="_blank" style="text-decoration:none;color:#171512;"><div style="${FONT}font-size:19px;font-weight:bold;letter-spacing:0.02em;text-transform:uppercase;color:#171512;">★ The South Knoxville Ear ★</div><div style="${FONT}font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#A94A34;margin-top:4px;">South Knoxville Events &amp; Rumors</div></a></td></tr>
+  <tr><td style="padding:0 24px 16px;"><div style="border-top:2px solid #171512;font-size:0;line-height:0;height:0;">&nbsp;</div></td></tr>
+${rows}</table></td></tr></table></body></html>`;
+const heading = (txt) => cell(`<span style="${FONT}font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:#A94A34;">${esc(txt)}</span>`, "6px 24px 8px");
+
+// The ask. "Share anything you like, it would be a big help" (Andy, 2026-10-23) either
+// didn't land or confused people (Andy, 2026-12-08), so the note now says plainly what
+// a share is and shows three ways to do one.
+const ASK = "If you can give it a share, that's the help we need.";
+
+/**
+ * The Instagram line for one story: the live post if it is up, else when it goes up.
+ * `ig` is keyed by story id: { postAt, permalink }.
+ */
+function igLineFor(story, ig, contact, over) {
+  const info = ig?.[story.id];
+  const tag = contact.instagram ? `, tagging ${contact.instagram}` : "";
+  if (info?.permalink) return { text: `Instagram post: ${info.permalink}`, href: info.permalink, live: true };
+  const when = info?.postAt ? whenLine(info.postAt) : null;
+  if (when && !over) return { text: `Instagram: our post about it goes up ${when} from @soknoear${tag}. I'll email you the link the moment it's live.`, live: false };
+  return { text: `Instagram: ${over ? "it went" : "the week's picks go"} out from @soknoear${tag}${over ? "" : " over the weekend"}.`, live: false };
+}
+
+function howTo(lead, url) {
+  const day = eventDay(lead);
+  return {
+    steps: [
+      { key: "instagram", head: "Instagram", body: `When our post is up, tap the arrow under it and choose "Add post to your story", or "Repost" to put it on your grid. We tag you, so it also sits in your Tagged tab.` },
+      { key: "facebook", head: "Facebook (Nextdoor and LinkedIn work the same)", body: `Paste the link into a post. The picture and the headline appear on their own; add a line of yours above it.` },
+      { key: "anywhere", head: "Everywhere else", body: `Put the link in your newsletter, on your website or events page, on the chalkboard by the door, in a text to the regulars.` },
+    ],
+    examples: [
+      `We're in this week's South Knoxville Ear: ${shortTitle(lead)}. ${url}`,
+      `The Ear wrote us up. Read it, then come see us ${day}: ${url}`,
+    ],
+  };
+}
 
 /**
  * The weekly note. Plain text first — it has to read like a person wrote it —
- * with an HTML twin that is the same words, linked. `first` is the introduction
- * variant Andy sends himself.
+ * with an HTML twin that is the same words, linked, with the story's picture and
+ * the illustrated how-to. `first` is the introduction variant Andy sends himself.
+ * `ig` (optional) is the Instagram plan for this episode, keyed by story id.
  */
-const ASK = "Share anything you like, it would be a big help.";
-
-export function renderMessage({ episode, name, contact = {}, stories, first = false, now = Date.now() }) {
+export function renderMessage({ episode, name, contact = {}, stories, first = false, now = Date.now(), ig = null }) {
   const who = contact.salutation ?? (contact.people?.[0]?.name ? `Hi ${contact.people[0].name.split(" ")[0]},` : `Hiya ${name} team,`);
   const ep = `No. ${episode.number}`;
   const when = episode.shortDate ?? episode.dateLabel ?? episode.date;
@@ -150,27 +214,47 @@ export function renderMessage({ episode, name, contact = {}, stories, first = fa
     ? `It ${over ? "went" : "also goes"} out on Instagram ${over ? "" : "over the weekend "}from @soknoear${igTag}, too.`
     : `The week's picks ${over ? "went" : "go"} out on Instagram ${over ? "" : "over the weekend "}from @soknoear${igTag}, too.`;
 
-  // The weekly note to a venue we already know is a hello and one link (Andy,
-  // 2026-10-15: "much shorter than the initial notes... just say hi and here's the link").
-  // We're asking for their help, so the ask says so (Andy, 2026-10-23: "share anything
-  // you like, it would be a big help"); "Share anything you like." alone left Printshop
-  // asking what sharing meant. With several stories every one is listed, titled so the
-  // venue can tell which is theirs, its own story first (Andy, 2026-10-27).
+  // The weekly note to a venue we already know (Andy, 2026-12-08): the links right up
+  // top for the experienced — the story and its Instagram post — then the picture and
+  // an illustrated how-to for the rest. With several stories every one is listed,
+  // titled so the venue can tell which is theirs, its own story first (Andy, 2026-10-27).
   if (!first) {
-    const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-    const a = (url) => `<a href="${url}" style="color:#A94A34;">${url}</a>`;
-    const style = "font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#171512;";
-    let text, html;
-    if (n === 1) {
-      const url = storyUrl(episode, stories[0]);
-      const line = `${name} is in this week's South Knoxville Ear. Here's the link:`;
-      text = [who, "", line, "", url, "", ASK, "", "Andy"].join("\n");
-      html = `<div style="${style}">${esc(who)}<br><br>${esc(line)}<br><br>${a(url)}<br><br>${ASK}<br><br>Andy</div>`;
-    } else {
-      const line = `${name} has ${n} stories in this week's South Knoxville Ear:`;
-      text = [who, "", line, "", ...stories.flatMap((s) => [s.title, storyUrl(episode, s), ""]), ASK, "", "Andy"].join("\n");
-      html = `<div style="${style}">${esc(who)}<br><br>${esc(line)}<br><br>${stories.map((s) => `${esc(s.title)}<br>${a(storyUrl(episode, s))}`).join("<br><br>")}<br><br>${ASK}<br><br>Andy</div>`;
-    }
+    const lead = stories[0];
+    const leadUrl = storyUrl(episode, lead);
+    const { steps, examples } = howTo(lead, leadUrl);
+    const intro = n === 1 ? `${name} is in this week's South Knoxville Ear. The links:` : `${name} has ${n} stories in this week's South Knoxville Ear. The links:`;
+    const links = stories.map((s) => ({ story: s, url: storyUrl(episode, s), ig: igLineFor(s, ig, contact, over) }));
+
+    const text = [
+      who, "", intro, "",
+      ...links.flatMap((l) => [l.story.title, l.url, l.ig.text, ""]),
+      `${ASK} Three quick ways:`, "",
+      ...steps.map((st, i) => `${i + 1}. ${st.head}: ${st.body}`), "",
+      "Two lines you're welcome to lift:",
+      ...examples.map((e) => `"${e}"`), "",
+      "If we've got a detail wrong, or something's coming up we should know about, just reply, or text me at 310-292-4925.",
+      "", "Andy", "", "Andy Roberts · The South Knoxville Ear · soknoear.com · @soknoear",
+    ].join("\n");
+
+    const linkRows = links.map((l) => cell(
+      `<a href="${l.url}" target="_blank" style="color:#171512;text-decoration:none;"><strong>${esc(l.story.title)}</strong></a><br><a href="${l.url}" target="_blank" ${A}>${l.url}</a><br>`
+      + (l.ig.live ? `Instagram post: <a href="${l.ig.href}" target="_blank" ${A}>${l.ig.href}</a>` : esc(l.ig.text).replace("@soknoear", `<a href="${IG_PROFILE}" target="_blank" ${A}>@soknoear</a>`)),
+      "0 24px 16px")).join("");
+    const image = lead.image ? `  <tr><td style="padding:2px 24px 16px;"><a href="${leadUrl}" target="_blank"><img src="${SITE}${esc(lead.image)}" alt="${esc(lead.title)}" width="512" style="display:block;width:100%;max-width:512px;height:auto;border:2px solid #171512;border-radius:8px;"></a><div style="${FONT}font-size:13px;line-height:1.5;color:#7a7060;margin-top:6px;">Our engraving for the story. Use it with the link, any size.</div></td></tr>\n` : "";
+    const stepRows = steps.map((st, i) => `  <tr><td style="padding:0 24px 6px;"><img src="${HOWTO_IMAGES[st.key]}" alt="${esc(st.head)}" width="512" style="display:block;width:100%;max-width:512px;height:auto;"></td></tr>\n`
+      + cell(`<strong>${i + 1}. ${esc(st.head)}.</strong> ${esc(st.body)}`, "0 24px 18px")).join("");
+    const html = shell(
+      cell(esc(who)) + cell(esc(intro)) + linkRows + image
+      + cell(`<div style="border-top:1px solid #c9b896;font-size:0;line-height:0;height:0;">&nbsp;</div>`, "0 24px 14px")
+      + heading("How to share it")
+      + cell(`${esc(ASK)} Three quick ways:`)
+      + stepRows
+      + heading("Two lines you're welcome to lift")
+      + examples.map((e) => cell(`<span style="display:block;padding:10px 14px;background:#FBF5E8;border:1px solid #c9b896;border-radius:6px;font-size:15px;">${esc(e).replace(leadUrl, `<a href="${leadUrl}" target="_blank" ${A}>${leadUrl}</a>`)}</span>`, "0 24px 10px")).join("")
+      + cell(`If we've got a detail wrong, or something's coming up we should know about, just reply, or text me at 310-292-4925.`, "8px 24px 14px")
+      + cell(`Andy`)
+      + cell(`<span style="font-size:13px;color:#7a7060;">Andy Roberts · The South Knoxville Ear · <a href="${SITE}" target="_blank" ${A}>soknoear.com</a> · <a href="${IG_PROFILE}" target="_blank" ${A}>@soknoear</a></span>`, "0 24px 20px"),
+    );
     return { subject: `${name} is in this week's South Knoxville Ear`, text, html };
   }
 
@@ -202,7 +286,6 @@ export function renderMessage({ episode, name, contact = {}, stories, first = fa
   );
   const text = lines.join("\n");
 
-  const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const p = (t) => `<p style="margin:0 0 14px;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.55;color:#171512;">${t}</p>`;
   const list = stories.map((s) => `<li style="margin:0 0 8px;"><a href="${storyUrl(episode, s)}" style="color:#A94A34;">${esc(s.title)}</a></li>`).join("");
   const body = first
@@ -222,4 +305,34 @@ ${p(SIGNATURE.split("\n").map(esc).join("<br>"))}
     ? `I featured ${name} in this week's South Knoxville Ear`
     : `You're in this week's South Knoxville Ear (${ep})`;
   return { subject, text, html };
+}
+
+
+/**
+ * The one-line follow-up when a venue's Instagram post goes live (Andy, 2026-12-08):
+ * the real post link, how to reshare it, and the story link for anywhere else.
+ * `more` lists the venue's other posts still to come: [{ story, postAt }].
+ */
+export function renderIgLive({ episode, name, contact = {}, story, permalink, more = [] }) {
+  const who = contact.salutation ?? (contact.people?.[0]?.name ? `Hi ${contact.people[0].name.split(" ")[0]},` : `Hiya ${name} team,`);
+  const url = storyUrl(episode, story);
+  const tag = contact.instagram ? ` We tagged ${contact.instagram}, so it's in your Tagged tab too.` : "";
+  const next = more.map((m) => `Our post about ${shortTitle(m.story)} follows ${whenLine(m.postAt) ?? "later this week"}.`).join(" ");
+  const text = [
+    who, "",
+    `The Ear's Instagram post about ${shortTitle(story)} is up:`, permalink, "",
+    `Tap the arrow under it for "Add post to your story", or "Repost" to put it on your grid.${tag}`,
+    "", `The story, for anywhere else: ${url}`,
+    ...(next ? ["", next] : []),
+    "", "Andy",
+  ].join("\n");
+  const html = shell(
+    cell(esc(who))
+    + cell(`The Ear's Instagram post about <strong>${esc(shortTitle(story))}</strong> is up:<br><a href="${permalink}" target="_blank" ${A}>${esc(permalink)}</a>`)
+    + cell(`Tap the arrow under it for "Add post to your story", or "Repost" to put it on your grid.${esc(tag)}`)
+    + cell(`The story, for anywhere else: <a href="${url}" target="_blank" ${A}>${url}</a>`)
+    + (next ? cell(esc(next)) : "")
+    + cell("Andy", "4px 24px 20px"),
+  );
+  return { subject: `Our Instagram post about ${shortTitle(story)} is live`, text, html };
 }

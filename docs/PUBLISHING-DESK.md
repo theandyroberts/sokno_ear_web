@@ -24,7 +24,7 @@ episode's slug in a normal week.
 | **Mon** | Weekly Instagram review, 9 AM | Claude (`instagram-review` task) |
 | **Tue** | Research · episode draft to /next · audio briefing · party plan rebuilt, 9 AM | Claude (`tuesday-research-draft` task) |
 | **Wed** | "run it" · site live · party page live · newsletter and party notice sent for real · Instagram artwork + drip approved · venue notes · publish check at 2 PM | the pipeline (`publish-episode.mjs`) on Andy's "run it", then Claude (`wednesday-publish-check` task) |
-| **Wed–Sun** | Instagram posts go out one by one · first-contact venue drafts land in Gmail at 5:30 PM · Claude sends them before each event once Andy has said yes | Pipeline (cron, every 15 min) · Claude (`venue-drafts` task) |
+| **Wed–Sun** | Instagram posts go out one by one · the moment a venue's first post is live it gets the one-line follow-up with the post link (`venue-ig-live.mjs`, from the poster's tick; logged in `content/venue-notify/<slug>.ig-live.json`) · first-contact venue drafts land in Gmail at 5:30 PM · Claude sends them before each event once Andy has said yes | Pipeline (cron, every 15 min) · Claude (`venue-drafts` task) |
 
 ## Nothing waits on Andy
 

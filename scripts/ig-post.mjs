@@ -136,6 +136,13 @@ for (const file of files) {
       post.status = "posted";
       post.igMediaId = published.id;
       post.postedAt = new Date().toISOString();
+      // The post's public link, for the venue follow-up (venue-ig-live.mjs). Best
+      // effort: a miss here is backfilled on a later tick.
+      try {
+        const r = await fetch(`${GRAPH}/${published.id}?fields=permalink&access_token=${encodeURIComponent(IG_ACCESS_TOKEN)}`);
+        const j = await r.json();
+        if (j?.permalink) post.igPermalink = j.permalink;
+      } catch { /* backfilled later */ }
       posted++;
       console.log(`✓ posted ${q.slug}/${post.id} → ${published.id}`);
     } catch (err) {
@@ -186,6 +193,20 @@ if (alerts.length && !dryRun) {
   const { results, delivered } = await notify(subject, body);
   for (const r of results) console.log(`  alert ${r.channel}: ${r.sent ? "sent" : r.skipped ? `skipped (${r.skipped})` : `FAILED ${r.error}`}`);
   if (!delivered) console.error("  ⚠ alert reached NO channel — the failure above is unreported");
+}
+
+// Venues whose post just went live get the promised follow-up with the link
+// (Andy, 2026-12-08). Never on a dry run; never twice (venue-ig-live.mjs logs it).
+if (!dryRun && posted > 0) {
+  try {
+    const { runIgLive } = await import("./venue-ig-live.mjs");
+    for (const f of files) {
+      const r = await runIgLive({ slug: f.replace(/\.json$/, "") });
+      if (r.due) console.log(`venue follow-ups · ${f.replace(/\.json$/, "")} · ${r.sent} sent of ${r.due} due`);
+    }
+  } catch (e) {
+    console.error(`venue follow-ups failed: ${e.message}`);
+  }
 }
 
 // Publishing desk: this cron tick is the desk's heartbeat — every 15 minutes the
