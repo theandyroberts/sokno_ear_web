@@ -730,6 +730,31 @@
       "introduced": null,
       "source": "https://www.instagram.com/pasta_firenze/",
       "notes": "Fresh-pasta counter, Suite 127 inside Kern's Food Hall (2201 Kern's Rising Way); grand opening Wed Dec 2, 2026 (No. 25). It was only in ig-handles.json (as an act), so No. 25 filed the story under Kern's and no first-contact note was made. No email found on 2026-12-04 (Instagram bio, web search; only an ezCater catering listing). Route: Instagram DM until an address turns up. Added 2026-12-04. Hello DM drafted 2026-12-04 in andy@note15.com Gmail (draft r7900440438617705971, at Andy's yes), linking the No. 25 opening story and asking for their social person's email; mark introduced once he sends it."
+    },
+    "sevier-ave-burger": {
+      "name": "Sevier Ave Burger Co.",
+      "match": [
+        "Sevier Ave Burger",
+        "Sevier Avenue Burger"
+      ],
+      "instagram": "@sevieraveburgerco",
+      "website": "https://sevieravenueburgerco.com/",
+      "contactPage": "https://sevieravenueburgerco.com/contact/",
+      "email": null,
+      "to": null,
+      "phone": "(865) 381-2845",
+      "people": [
+        {
+          "name": "Jonathan Smith",
+          "role": "General manager; opened the restaurant with the owners of Alliance Brewing",
+          "email": null,
+          "source": "https://www.yahoo.com/news/smash-burger-restaurant-adds-flavor-090512815.html (Knoxville News Sentinel)"
+        }
+      ],
+      "salutation": "Hi Jonathan,",
+      "introduced": null,
+      "source": "https://sevieravenueburgerco.com/",
+      "notes": "1120 Sevier Ave, next door to Alliance Brewing, opened 2026-02-26 in the old Simpl space; a venture of GM Jonathan Smith and Alliance's owners. Smash burgers, full bar, Singo Wednesdays 7 PM, brunch Sat–Sun 11–2, catering. No email published anywhere (2026-12-08): the site (Wix) has a contact form, the phone and order links; the Instagram bio has the site, DoorDash, Heartland ordering and the catering page; the Facebook page is facebook.com/sevieraveburgercompany. Route for the first note: Instagram DM or the form, asking for their social person's email; Alliance (info@alliancebrewing.com, introduced) is the sister business if that stalls. Added 2026-12-08: tagged in No. 26's specials board (the Naughty List burger) and Andy said it should get a note."
     }
   }
 }
