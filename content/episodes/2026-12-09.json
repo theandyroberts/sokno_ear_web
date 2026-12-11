@@ -8,7 +8,7 @@
   "shortDate": "Dec 10–13",
   "place": "South Knoxville, TN",
   "newsletter": {
-    "subject": "TVBOO at The 808, Roland Dixon and Roger Alan Wade at Fly by Night, a try-not-to-dance night at The Pink Cactus, beer and cheese at Printshop, Pickin' on Christmas and the Geminids at Ijams Nature Center"
+    "subject": "TVBOO at The 808, Roland Dixon and Roger Alan Wade at Fly by Night, beer and cheese at Printshop, Pickin' on Christmas and the Geminids at Ijams Nature Center"
   },
   "feature": {
     "id": "tvboo-808",
@@ -354,84 +354,6 @@
       "image": "/assets/spots/no26_rave_glowsticks_dancer.jpg"
     },
     {
-      "id": "goos3-try-not-to-dance-pink-cactus",
-      "label": "Old Sevier",
-      "labelColor": "rust",
-      "days": [
-        "Fri"
-      ],
-      "layout": "imageLeft",
-      "title": "Goos:3 vs Dance: the DJ dares The Pink Cactus to stand still on Friday night, nine to one, ten dollars",
-      "deck": "He is doing the opposite of a DJ's job.",
-      "facts": [
-        {
-          "label": "When",
-          "value": "Fri Dec 11 · 9 PM – 1 AM"
-        },
-        {
-          "label": "Where",
-          "value": "The Pink Cactus · 1147 Sevier Ave · bar and patio downstairs, karaoke rooms upstairs"
-        },
-        {
-          "label": "Cost",
-          "value": "$10"
-        },
-        {
-          "label": "Who",
-          "value": "Goos:3 · the multi-genre, EDM-leaning Knoxville DJ who played the Eras of House night here in November"
-        },
-        {
-          "label": "Weather",
-          "value": "Clear and 30 overnight · the dance floor is inside"
-        }
-      ],
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "\"Normally people are encouraged to dance at DJ sets,\" Goos:3 wrote when he posted the flyer, \"but I am doing the opposite. Do NOT dance. I dare you.\" That is the whole premise of Goos:3 vs Dance, Friday at The Pink Cactus from 9 to 1, ten dollars: a set built to make standing still impossible, with the DJ scoring points every time somebody loses. He played the Eras of House night at the same bar three weeks ago, a walk through house music decade by decade, so he knows which records do it."
-        },
-        {
-          "type": "paragraph",
-          "text": "The Pink Cactus is the pink house at 1147 Sevier Avenue, cocktail bar and Latin-inspired kitchen downstairs, private karaoke rooms upstairs that book by the hour, and a front yard that will be too cold on Friday to count. The venue's December calendar has the weekend stacked: this on Friday, the After Brunch Special comedy show on Saturday afternoon and trivia on Sunday."
-        }
-      ],
-      "sources": [
-        {
-          "label": "Goos:3 on Instagram — Goos:3 vs Dance, Dec 11",
-          "url": "https://www.instagram.com/goos.3sgander/p/DgeGwaXKGot/"
-        },
-        {
-          "label": "The Pink Cactus on Instagram — December calendar",
-          "url": "https://www.instagram.com/thepinkcactusknox/p/DgYiTUZmSsu/"
-        },
-        {
-          "label": "The Pink Cactus — rooms, bar and patio",
-          "url": "https://www.thepinkcactusknox.com/"
-        }
-      ],
-      "event": {
-        "startDate": "2026-12-11T21:00:00-05:00",
-        "endDate": "2026-12-12T01:00:00-05:00",
-        "locationName": "The Pink Cactus",
-        "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
-      },
-      "social": {
-        "igTags": [
-          "pink-cactus",
-          "goos3"
-        ],
-        "igAct": {
-          "key": "goos3"
-        },
-        "igBanner": [
-          "Goos:3 vs Dance at The Pink Cactus",
-          "Friday, nine to one, $10"
-        ],
-        "igQuip": "Goos:3 dares The Pink Cactus not to dance Friday. Nobody will win."
-      },
-      "image": "/assets/spots/no26_dancer_frozen_still.jpg"
-    },
-    {
       "id": "raku-night-mighty-mud",
       "label": "Old Sevier",
       "labelColor": "rust",
@@ -601,85 +523,6 @@
         "igQuip": "Angelo pairs four beers with four cheeses at Printshop. Tickets close Wednesday."
       },
       "image": "/assets/spots/no26_cheese_board_beer_glass.jpg"
-    },
-    {
-      "id": "after-brunch-special-pink-cactus",
-      "label": "Old Sevier",
-      "labelColor": "rust",
-      "days": [
-        "Sat"
-      ],
-      "layout": "imageRight",
-      "title": "The After Brunch Special: seven comics and host Justin Chavez at The Pink Cactus on Saturday afternoon, ten dollars in advance",
-      "deck": "Stand-up at two-thirty, mimosa in hand.",
-      "facts": [
-        {
-          "label": "When",
-          "value": "Sat Dec 12 · doors 2 PM · show 2:30"
-        },
-        {
-          "label": "Where",
-          "value": "The Pink Cactus · 1147 Sevier Ave"
-        },
-        {
-          "label": "Cost",
-          "value": "$10 presale through The Comedy Sphere · $15 at the door"
-        },
-        {
-          "label": "Who",
-          "value": "Katelyn Hillen · Chris Tester · Becca Steinhoff · Alex Parsons · Lucas Evans · Brandon Morgan · Christian Siaviola · host Justin Chavez"
-        },
-        {
-          "label": "Weather",
-          "value": "Sunny and 57 · indoors, with the yard open"
-        }
-      ],
-      "ticket": {
-        "href": "https://www.instagram.com/comedysphereknox/",
-        "image": "/assets/spots/pink-cactus-tickets.svg",
-        "alt": "Get tickets through The Comedy Sphere"
-      },
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "The Comedy Sphere, the pop-up comedy club that runs shows around the city, brings its Saturday-afternoon format back to The Pink Cactus: the After Brunch Special, doors at 2, show at 2:30, built for the hour when brunch is over and nobody wants to go home yet. Seven comics are on the bill, Katelyn Hillen, Chris Tester, Becca Steinhoff, Alex Parsons, Lucas Evans, Brandon Morgan and Christian Siaviola, with Justin Chavez, who owns the Sphere, hosting."
-        },
-        {
-          "type": "paragraph",
-          "text": "Ten dollars in advance through the link on The Comedy Sphere's Instagram, fifteen at the door. The Pink Cactus's kitchen is Latin-inspired and the bar does a proper brunch cocktail, and Saturday is the one fully sunny day of the weekend, 57, so the front yard will be in use before and after. The Sphere also runs the bar's Last Tuesdays variety show, so this is a room it knows."
-        }
-      ],
-      "sources": [
-        {
-          "label": "The Comedy Sphere on Instagram — the After Brunch Special, Dec 12",
-          "url": "https://www.instagram.com/comedysphereknox/p/DgnyCOBuUJK/"
-        },
-        {
-          "label": "The Pink Cactus on Instagram — December calendar",
-          "url": "https://www.instagram.com/thepinkcactusknox/p/DgYiTUZmSsu/"
-        }
-      ],
-      "event": {
-        "startDate": "2026-12-12T14:30:00-05:00",
-        "locationName": "The Pink Cactus",
-        "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
-      },
-      "social": {
-        "igTags": [
-          "pink-cactus",
-          "comedy-sphere-knox",
-          "justin-chavez"
-        ],
-        "igAct": {
-          "key": "comedy-sphere-knox"
-        },
-        "igBanner": [
-          "After Brunch comedy at The Pink Cactus",
-          "Saturday at 2:30, $10 presale"
-        ],
-        "igQuip": "Seven comics after brunch at The Pink Cactus Saturday. Justin Chavez hosts."
-      },
-      "image": "/assets/spots/no26_comic_mic_mimosa.jpg"
     },
     {
       "id": "kerns-holiday-market-weekend-two",
@@ -1140,18 +983,6 @@
       "days": [
         "Fri"
       ],
-      "hot": true,
-      "image": "/assets/spots/no26_dancer_frozen_still.jpg",
-      "title": "Goos:3 vs Dance at The Pink Cactus",
-      "blurb": "Friday 9 to 1, $10. The DJ dares you not to.",
-      "href": "#goos3-try-not-to-dance-pink-cactus"
-    },
-    {
-      "label": "Old Sevier",
-      "labelColor": "rust",
-      "days": [
-        "Fri"
-      ],
       "hot": false,
       "image": "/assets/spots/no26_raku_tongs_glowing_pot.jpg",
       "title": "Raku night at Mighty Mud",
@@ -1268,14 +1099,6 @@
       },
       {
         "month": "DEC",
-        "day": "11",
-        "title": "Goos:3 vs Dance at The Pink Cactus",
-        "meta": "9 PM – 1 AM · $10",
-        "starred": true,
-        "href": "#goos3-try-not-to-dance-pink-cactus"
-      },
-      {
-        "month": "DEC",
         "day": "12",
         "title": "Kern's Holiday Market with free Santa photos",
         "meta": "market 11 – 6 · Santa noon – 3",
@@ -1297,14 +1120,6 @@
         "meta": "1 PM · $50 · tickets close Wed 11 PM",
         "starred": false,
         "href": "#beer-and-cheese-printshop"
-      },
-      {
-        "month": "DEC",
-        "day": "12",
-        "title": "The After Brunch Special at The Pink Cactus",
-        "meta": "doors 2 · show 2:30 · $10 presale",
-        "starred": false,
-        "href": "#after-brunch-special-pink-cactus"
       },
       {
         "month": "DEC",

@@ -148,15 +148,6 @@
         }
       },
       {
-        "id": "fri-goos3",
-        "time": "9:00 PM",
-        "venue": "The Pink Cactus · 1147 Sevier Ave",
-        "headline": "Goos:3 vs Dance: the DJ dares you not to",
-        "sub": "9 PM–1 AM · $10 · 1147 Sevier Ave",
-        "cat": "dance",
-        "href": "/2026-12-09/goos3-try-not-to-dance-pink-cactus"
-      },
-      {
         "id": "fri-flybynight",
         "time": "10:00 PM",
         "venue": "Fly by Night · 906 Sevier Ave",
@@ -218,19 +209,10 @@
         }
       },
       {
-        "id": "sat-comedy",
-        "time": "2:00 PM",
-        "venue": "The Pink Cactus · 1147 Sevier Ave",
-        "headline": "The After Brunch Special: seven comics, Justin Chavez hosting",
-        "sub": "Doors 2 · show 2:30 · $10 presale, $15 door · 1147 Sevier Ave",
-        "cat": "mic",
-        "href": "/2026-12-09/after-brunch-special-pink-cactus"
-      },
-      {
         "id": "sat-dumplings",
         "time": "6:00 PM",
         "venue": "Angry Dumplings · 1119 Sevier Ave",
-        "headline": "Dumplings and sweet tea after the comedy",
+        "headline": "Dumplings and sweet tea",
         "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
         "cat": "food",
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
