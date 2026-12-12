@@ -33,6 +33,11 @@ export type Venue = {
   address?: string;
   /** Named rooms inside a hall (Kern's), for the same lists; they draw the hall's logo. */
   inside?: { name: string; serves: ("eat" | "drink")[] }[];
+  /** false: no Ear artwork on this venue's stories. With showLogo false too, the venue is
+   *  plain — see scripts/venue-display.mjs (Andy, 2026-12-12). */
+  showArt?: boolean;
+  /** false: never draw this venue's logo; its name stands in. */
+  showLogo?: boolean;
 };
 
 export type VenueRegistry = Record<string, Venue>;
@@ -41,6 +46,8 @@ const FILE = path.join(process.cwd(), "content", "venues.json");
 
 export function loadVenues(file: string = FILE): VenueRegistry {
   const raw = JSON.parse(fs.readFileSync(file, "utf8")) as { venues: VenueRegistry };
+  // showLogo: false hides the mark everywhere by handing every caller no logo at all.
+  for (const v of Object.values(raw.venues)) if (v.showLogo === false) v.logo = null;
   return raw.venues;
 }
 

@@ -323,6 +323,22 @@ export function Paper({ episode, permalinks = true, storyView = false, venues, a
         </Page>
       </div>
 
+      {/* PLAIN STORIES — venues with both showArt and showLogo off (content/venues.json;
+          scripts/venue-display.mjs). The headline and the text, last on the page, just
+          above the footer: no art, logo, facts, ticket, links or share (Andy, 2026-12-12). */}
+      {!storyView && (episode.plainStories?.length ?? 0) > 0 && (
+        <div className="ear-plain-stories" style={{ borderTop: "var(--border-hair) solid var(--paper-edge)", padding: "8px 0 32px" }}>
+          <Page style={{ maxWidth: 760 }}>
+            {episode.plainStories!.map((s, i) => (
+              <section key={s.id} id={s.id} data-days={daysAttr(s.days)} style={{ padding: "24px 0", borderTop: i > 0 ? "var(--border-hair) solid var(--paper-edge)" : undefined }}>
+                <h2 style={{ fontFamily: "var(--font-display)", fontSize: "var(--headline-md, 1.6rem)", lineHeight: 1.2, color: "var(--ink-black)", margin: "0 0 12px" }}>{s.title}</h2>
+                <ArticleBody blocks={s.body} />
+              </section>
+            ))}
+          </Page>
+        </div>
+      )}
+
     </main>
   );
 }

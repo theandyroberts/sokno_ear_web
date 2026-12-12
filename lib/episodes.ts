@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { EpisodeSchema, type Episode } from "./schema";
+import { loadVenues } from "./venues";
+import { applyVenueDisplay } from "@/scripts/venue-display.mjs";
 
 const DEFAULT_DIR = path.join(process.cwd(), "content", "episodes");
 const DRAFTS_DIR = path.join(process.cwd(), "content", "drafts");
@@ -8,9 +10,12 @@ const DRAFTS_DIR = path.join(process.cwd(), "content", "drafts");
 export function loadEpisodes(dir: string = DEFAULT_DIR): Episode[] {
   if (!fs.existsSync(dir)) return [];
   const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json"));
+  // Each venue's showArt/showLogo switches (content/venues.json) apply here, once, so every
+  // page that reads an episode — home, story pages, day pages, search — sees the same thing.
+  const venues = loadVenues();
   const episodes = files.map((f) => {
     const raw = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
-    return EpisodeSchema.parse(raw);
+    return applyVenueDisplay(EpisodeSchema.parse(raw), venues);
   });
   return episodes.sort((a, b) => (a.slug < b.slug ? 1 : -1));
 }

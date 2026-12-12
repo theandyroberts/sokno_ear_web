@@ -37,6 +37,8 @@ drawtext); the quip audio is laid on the timeline with adelay + amix.
 """
 import hashlib, json, math, os, pathlib, re, subprocess, sys, urllib.request
 from PIL import Image, ImageDraw, ImageFont
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from venue_display import visible_stories
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "scripts" / "fonts"
@@ -333,7 +335,7 @@ def plan(slug, max_s):
     if not cover.exists():
         sys.exit(f"no episode card in {art_dir} (run scripts/ig-promos.py first)")
     quips = load_quips(slug)
-    stories = [ep["feature"], *ep["stories"]]
+    stories = visible_stories(ep)  # plain venues never go in the reel
     picks = []
     for s in stories:
         is_feature = s is ep["feature"]

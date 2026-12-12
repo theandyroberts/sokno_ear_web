@@ -125,6 +125,8 @@
         "The Pink Cactus",
         "Pink Cactus"
       ],
+      "showArt": false,
+      "showLogo": false,
       "site": "https://www.thepinkcactusknox.com/",
       "logo": "/assets/venues/ear/the-pink-cactus.svg",
       "source": "inline 631×334 <svg> in the thepinkcactusknox.com header",

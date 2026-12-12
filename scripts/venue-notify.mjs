@@ -19,6 +19,7 @@
 // Mac mini reads that over ssh and creates the Gmail drafts through the connector.
 import fs from "node:fs";
 import path from "node:path";
+import { applyVenueDisplay } from "./venue-display.mjs";
 import { resolveVenues, planNotifications, renderMessage, upcomingStories, lastEventDay, outreachBcc } from "./venue-notify-lib.mjs";
 
 const mode = process.argv[2] && !process.argv[2].startsWith("--") ? process.argv[2] : "plan";
@@ -38,7 +39,8 @@ const PREVIEW_TO = process.env.PREVIEW_TO || "andy@note15.com";
 const root = process.cwd();
 const episodesDir = path.join(root, "content", "episodes");
 const file = slugArg ? `${slugArg}.json` : fs.readdirSync(episodesDir).filter((f) => f.endsWith(".json")).sort().at(-1);
-const episode = JSON.parse(fs.readFileSync(fileArg ? path.resolve(fileArg) : path.join(episodesDir, file), "utf8"));
+// A plain venue's stories have no page to link to, so they are never in a venue note.
+const episode = applyVenueDisplay(JSON.parse(fs.readFileSync(fileArg ? path.resolve(fileArg) : path.join(episodesDir, file), "utf8")), JSON.parse(fs.readFileSync(path.join(root, "content", "venues.json"), "utf8")).venues);
 if (fileArg && mode === "send") { console.error("--file is for plan and preview only"); process.exit(1); }
 // The Instagram plan, staged just before this runs at publish: when each story's post
 // goes up, or its link once it is live. Absent (a preview before staging), the note

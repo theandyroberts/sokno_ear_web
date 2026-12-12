@@ -22,6 +22,8 @@ Square art gains a 25% band → exactly 4:5, Instagram's tallest feed ratio.
 """
 import json, math, pathlib, sys
 from PIL import Image, ImageDraw, ImageFont
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from venue_display import visible_stories
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "scripts" / "fonts"
@@ -167,7 +169,7 @@ def banner(src, dst, line1, line2, label_color):
 def main():
     slug = sys.argv[1]
     episode = json.loads((ROOT / "content" / "episodes" / f"{slug}.json").read_text())
-    stories = [episode["feature"], *episode["stories"]]
+    stories = visible_stories(episode)  # plain venues get no banner
     colors = band_colors(stories)
     if "--colors" in sys.argv:
         print(json.dumps(colors))

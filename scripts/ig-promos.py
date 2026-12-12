@@ -18,6 +18,8 @@ All text is rasterized real type — never AI-generated lettering.
 """
 import json, math, pathlib, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from venue_display import visible_stories
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "scripts" / "fonts"
@@ -185,7 +187,7 @@ TEASER_COLS, TEASER_ROWS, TEASER_GAP = 3, 4, 8
 def teaser_picks(ep, n):
     """The feature first, then one story per venue label in turn, so the sheet shows
     the whole week rather than four of one bar's nights."""
-    items = [ep["feature"], *ep["stories"]]
+    items = visible_stories(ep)  # plain venues get no promo
     seen, picks, lanes = set(), [], {}
     for s in items:
         img = s.get("image")

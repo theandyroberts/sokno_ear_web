@@ -10,6 +10,7 @@
 process.env.TZ = "America/New_York"; // all slot math is SoKno-local
 import fs from "node:fs";
 import path from "node:path";
+import { applyVenueDisplay } from "./venue-display.mjs";
 import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTimingArms, timingMode, SAME_DAY_GAP_H, MAX_VENUE_POSTS_PER_DAY , etIso, toIso } from "./ig-schedule.mjs";
 import { priorRunsById, pickRepeatsToDrop, standingKeyOf, isNewDate, newDateRidesOn, MAX_REPEATS_PER_EPISODE, FRESH_AFTER_DAYS } from "./ig-repeats.mjs";
 import { checkBanner } from "./ig-banner-check.mjs";
@@ -28,7 +29,8 @@ const slugArg = args.find((a) => !a.startsWith("--"));
 
 const episodesDir = path.join(process.cwd(), "content", "episodes");
 const slug = slugArg || fs.readdirSync(episodesDir).filter((f) => f.endsWith(".json")).sort().at(-1).replace(".json", "");
-const episode = JSON.parse(fs.readFileSync(path.join(episodesDir, `${slug}.json`), "utf8"));
+// Plain venues (content/venues.json showArt+showLogo false) never get a post, a roundup slide or a reel scene.
+const episode = applyVenueDisplay(JSON.parse(fs.readFileSync(path.join(episodesDir, `${slug}.json`), "utf8")), JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "venues.json"), "utf8")).venues);
 
 const handlesPath = path.join(process.cwd(), "content", "ig-handles.json");
 const registry = fs.existsSync(handlesPath) ? JSON.parse(fs.readFileSync(handlesPath, "utf8")) : { handles: {} };

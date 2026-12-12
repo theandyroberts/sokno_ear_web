@@ -107,6 +107,8 @@ export const StorySchema = z.object({
   /** Registry key (content/venues.json) for the framed mark in the facts box when it is not
    *  the event's location, or when the story has no event (Earl's specials board). */
   venueKey: z.string().optional(),
+  /** Set by scripts/venue-display.mjs on a plain venue's story (never in the JSON files). */
+  plain: z.boolean().optional(),
 });
 
 export const StoryCard = z.object({
@@ -154,6 +156,9 @@ export const EpisodeSchema = z.object({
     audio: Audio.optional(),
     calendar: z.array(CalEvent),
   }),
+  /** Filled at load by scripts/venue-display.mjs: stories at plain venues, headline and text
+   *  only, shown at the bottom of the page. Never written in the episode files. */
+  plainStories: z.array(StorySchema).optional(),
 });
 
 export type Episode = z.infer<typeof EpisodeSchema>;

@@ -41,6 +41,7 @@ beforeEach(() => {
       venue: { name: "Test venue", to: recipient, introduced },
     } });
     if (file.endsWith("/venue-notify/2099-01-07.json")) return JSON.stringify({ venue: { id: "prior-send" } });
+    if (file.endsWith("/venues.json")) return JSON.stringify({ venues: {} });
     throw new Error(`Unexpected file read: ${file}`);
   });
 });

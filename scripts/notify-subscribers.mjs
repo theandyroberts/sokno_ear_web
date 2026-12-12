@@ -11,6 +11,7 @@ import { Resend } from "resend";
 import Database from "better-sqlite3";
 import fs from "node:fs";
 import path from "node:path";
+import { applyVenueDisplay } from "./venue-display.mjs";
 import { buildNewsletter } from "./newsletter-template.mjs";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
@@ -39,7 +40,8 @@ try {
     ? `${slugArg}.json`
     : fs.readdirSync(EPISODES_DIR).filter((f) => f.endsWith(".json")).sort().at(-1);
   if (!file) throw new Error(`no episodes in ${EPISODES_DIR}`);
-  episode = JSON.parse(fs.readFileSync(path.join(EPISODES_DIR, file), "utf8"));
+  // Plain venues' stories stay out of the newsletter, as they stay out of every list.
+  episode = applyVenueDisplay(JSON.parse(fs.readFileSync(path.join(EPISODES_DIR, file), "utf8")), JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "venues.json"), "utf8")).venues);
 } catch (e) {
   console.error(`could not load episode: ${e.message}`);
   console.error("run this from the site root (/var/www/soknoear) so content/episodes resolves");

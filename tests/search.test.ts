@@ -30,12 +30,13 @@ describe("buildIndex — the real episodes", () => {
     const stories = index.articles.filter((a) => a.venueKey === "ijams-nature-center");
     expect(stories.length).toBeGreaterThan(40);
   });
-  it("uses the registry's key for Kern's, Hi-Wire and the Pink Cactus, with the logo", () => {
+  it("uses the registry's key for Kern's and Hi-Wire, with the logo; a plain venue (the Pink Cactus) is left out", () => {
     const kerns = index.venues.find((v) => v.key === "kerns")!;
     expect(kerns.name).toBe("Kern's");
     expect(kerns.logo).toBe("/assets/venues/ear/kerns.png");
     expect(index.venues.find((v) => v.key === "hi-wire")?.name).toBe("Hi-Wire Brewing");
-    expect(index.venues.find((v) => v.key === "the-pink-cactus")).toBeTruthy();
+    // showArt and showLogo off (2026-12-12): its stories are plain and stay out of search.
+    expect(index.venues.find((v) => v.key === "the-pink-cactus")).toBeFalsy();
     expect(index.venues.some((v) => v.key === "kerns-food-hall" || v.key === "hi-wire-brewing-knoxville")).toBe(false);
   });
   it("gives an unregistered venue a page of its own under a slug of its name", () => {
