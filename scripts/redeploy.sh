@@ -204,7 +204,7 @@ fi
 echo "→ verifying Next static bundle…"
 bundle_missing=0; bundle_checked=0
 for page in / /dirtysouthparty; do
-  for ref in $(curl -s "http://127.0.0.1:$PORT$page" | grep -oE '/_next/static/[A-Za-z0-9/_.-]+\.(js|css|woff2)' | sort -u); do
+  for ref in $(curl -sL "http://127.0.0.1:$PORT$page" | grep -oE '/_next/static/[A-Za-z0-9/_.-]+\.(js|css|woff2)' | sort -u); do
     bundle_checked=$((bundle_checked + 1))
     code=$(serve_code "$ref")
     if [ "$code" != "200" ]; then echo "  !! $ref → $code"; bundle_missing=$((bundle_missing + 1)); fi

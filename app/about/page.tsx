@@ -1,8 +1,6 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { getLatest } from "@/lib/episodes";
 import { Masthead } from "@/components/Masthead";
-import { ContactForm } from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: "About · The South Knoxville Ear",
@@ -103,29 +101,16 @@ export default function About() {
           <div>
             <p style={p}>
               The Ear is currently tended by a neighbor — long-time SoKno resident and South-Young High
-              grad Andy Roberts, who&apos;s driving down to the river most weekends anyway. By day he
-              works in AI and web marketing (at{" "}
-              <a href="https://note15.com" target="_blank" rel="noopener noreferrer">Note Fifteen</a>{" "}
-              and <a href="https://sparkpoint.studio" target="_blank" rel="noopener noreferrer">Spark Point Studio</a>),
-              and the Ear is a practical-AI experiment aimed at his own backyard: the research, writing,
-              spot art, and audio are AI-assisted, then read over by a human who actually lives here.
+              grad Andy Roberts, who&apos;s driving down to the river most weekends anyway.
               He&apos;s just the current caretaker — the neighborhood is the point.
             </p>
             <p style={p}>
               And he doesn&apos;t do it alone. Serena — chief morale officer, four legs, zero bylines —
               supervises every episode from the couch. The best tips come from neighbors, though: if you
               know about a grand opening, a fundraiser, a road closure, or a porch show the rest of us
-              would want in on, that&apos;s exactly what the Ear is for. Send it along.
+              would want in on, that&apos;s exactly what the Ear is for.
             </p>
           </div>
-        </div>
-
-        {/* Contact */}
-        <div style={{ maxWidth: 680, margin: "0 auto" }}>
-          <ContactForm />
-          <p style={{ marginTop: "var(--space-5)", textAlign: "center" }}>
-            <Link href="/">&#9733; Back to this week&rsquo;s Ear</Link>
-          </p>
         </div>
       </div>
     </main>

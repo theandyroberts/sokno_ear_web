@@ -18,7 +18,7 @@ alert() { node scripts/alert.mjs "$1" "$2" >/dev/null 2>&1 || echo "$(ts) (alert
 check() {
   local bad=0 html code ref page
   for page in / /dirtysouthparty; do
-    html=$(curl -s --max-time 10 "http://127.0.0.1:$PORT$page") || { echo "$page unreachable"; return 1; }
+    html=$(curl -sL --max-time 10 "http://127.0.0.1:$PORT$page") || { echo "$page unreachable"; return 1; }
     [ -n "$html" ] || { echo "$page returned empty body"; return 1; }
     for ref in $(echo "$html" | grep -oE '/_next/static/[A-Za-z0-9/_.-]+\.(js|css|woff2)' | sort -u | head -40); do
       code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 "http://127.0.0.1:$PORT$ref")

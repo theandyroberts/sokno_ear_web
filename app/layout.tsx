@@ -3,6 +3,7 @@ import "./globals.css";
 import { fontVars } from "@/lib/fonts";
 import { Analytics } from "@/components/Analytics";
 import { Footer } from "@/components/Footer";
+import { SITE_PAUSED } from "@/lib/site-paused";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://soknoear.com"),
@@ -23,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={fontVars}>
       <body>
         {children}
-        <Footer />
+        <Footer paused={SITE_PAUSED} />
         <Analytics />
       </body>
     </html>
