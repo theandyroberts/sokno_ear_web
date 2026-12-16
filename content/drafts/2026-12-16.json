@@ -824,7 +824,7 @@
     ],
     "igQuip": "Melt an icicle or lead a dove at Printshop Saturday. Visualize brings the torches."
    },
-   "image": "/assets/spots/no27_glass_torch_icicle_v2.jpg"
+   "image": "/assets/spots/no27_glass_icicle_stained_dove.jpg"
   },
   {
    "id": "infekt-808",
@@ -1539,7 +1539,7 @@
     "Sat"
    ],
    "hot": false,
-   "image": "/assets/spots/no27_glass_torch_icicle_v2.jpg",
+   "image": "/assets/spots/no27_glass_icicle_stained_dove.jpg",
    "title": "Glass workshops at Printshop",
    "blurb": "Melt an icicle ($45) or lead a dove ($80), Saturday 2 to 4:30.",
    "href": "#glass-workshops-printshop"
