@@ -1,0 +1,347 @@
+{
+ "_comment": "Research log for No. 27 (Thu Dec 17 - Sun Dec 20, 2026: the weekend before Christmas; no First Friday; the Vols host Iowa at Neyland on Saturday Dec 19 at noon in a College Football Playoff first-round game per ESPN, so the game-day angle is each venue's own offer, never the game itself). Read Wednesday Dec 16 (the Tuesday run did not fire; Andy started it by hand) in the built-in browser (Instagram, the Ear's own signed-in session, every one of the 25 profiles rendered; Hi-Wire's captions read by opening each post; the hub's Dec 10 December rundown, Kern's Dec 14 week slide and Ijams' Dec 14 week slide read as images) and with scripts/research-sweep.mjs (websites; Ijams Nature Center event pages read from their JSON-LD; The 808's event pages and TicketWeb opened in the pane because Cloudflare blocks curl). Forecast (NWS point 35.95,-83.90): Thu a slight chance of snow showers early then a chance of rain showers, partly sunny and 44 (rain showers likely before 1 AM, 32), Fri partly sunny and 44 (27), Sat mostly sunny and 44 (26), Sun sunny and 51 (30). Andy, 2026-12-16: The Pink Cactus and The 808 are plain venues (no logo, no ticket, no links, no artwork: headline and text only, at the foot of the page); SoKno Sourdough is never mentioned.",
+ "slug": "2026-12-16",
+ "checked": {
+  "old-sevier-district": {
+   "how": "both",
+   "found": 9,
+   "note": "The hub's Dec 10 'December in Old Sevier' carousel (10 slides, read in the pane) is the week's table: 12/17 Holiday Trivia 7-9 Printshop and Cozy House Night with DJ Soularia 8-12 Fly by Night; 12/18 Festivus all day Alliance, Holiday Photos with Beetlejuice Santa 7-9 Printshop, First Bass x Planet Doom 8-1 The Pink Cactus; 12/19 Stained & Hot Glass Workshops 2-4:30 Printshop, Holi-Slay Christmas Drag Show 9 Hi-Wire, Fuego Night 9 The Pink Cactus; 12/20 Koby's Christmas Paint n' Chill 12:30-3 Printshop, Stained Glass Class 3 Hi-Wire, Santa Paws 2-4 Hi-Wire, DIY Ornaments wool felting 3-6 Printshop. Later: Kindling the Light 12/21 Trailhead, A Charlie Brown Christmas 12/22 Fly by Night, NYE at Fly by Night and The Pink Cactus. Each was then confirmed on the venue's own feed or site. Site unchanged; the ics is stale (last entry June)."
+  },
+  "the-808": {
+   "how": "both",
+   "found": 3,
+   "note": "Site schedule, event pages and TicketWeb in the pane: Thu 12/17 Conexion 808 Latin networking event 6 PM (the venue's Dec 10 post, register by QR); Fri 12/18 The Art of House, doors 9, $8.71 all in (the Dec 15 post tags @theartofhouse, @artofhousekevin, @mattsilliman_dj); Sat 12/19 Infekt, doors 7, show 8-midnight, 18+, Tier 2 $30 + $7.78 fees, GA two-pack $27.50 each, six an order (the Dec 12 reel: 'one week away, Infekt returns to Knoxville, veggie gang'). Plain venue from this episode (Andy, 2026-12-16) and fewer 808 stories from Dec 16 (Andy, 2026-12-08): Infekt runs as a plain story, the other two are logged and skipped. Later: NYE by Planet Doom, Govinda 1/2, Truckstop Dickpill 1/16, Caleb Lee Hutchinson 1/28, Gray West 2/5, Carnifex 4/2."
+  },
+  "alliance": {
+   "how": "both",
+   "found": 1,
+   "note": "Dec 14 reel and Dec 7 post: Festivus, Friday Dec 18, the annual celebration with feats of strength, airing of grievances and episode viewing; no start time posted (the hub lists it as all day; the taproom opens at noon Tue-Sat). Dec 15 post: buy three crowlers through the end of the year and get a $10 digital gift card (no Crowler Club this year). The Dunkel dollar for the Epilepsy Foundation runs all December. Rueda de Casino Tuesdays at 7 (pinned), Singer/Songwriter Wednesday 7 (Dec 9 post). Site: hours Sun-Mon 12-8, Tue-Sat 12-10."
+  },
+  "hi-wire": {
+   "how": "both",
+   "found": 2,
+   "note": "Profile rendered (seen 12); captions read by opening each post in the signed-in pane. Dec 3 post: the Knoxville Holi-Slay, Saturday Dec 19, 9-11:30 PM, free, 18+, Morphine Drip, Twinkie Lotza Minailmi, Mercedes Alexander, Ida Carolina and Sweet T (tags @thevisioninred, @lotzaminnailmi, @themercedesalexander, @goodqueenida, @officialsweett), arrive early for a table, bring singles. Dec 9 post: Santa Paws is back on for Sunday Dec 20, 2-4, photos by Cassie Krause Photography, adoptable dogs from the Humane Society of the Tennessee Valley (@hstv1885). Jill Davis's Dec 11 post: no taproom yoga Dec 19-20 or 26-27. The simpletix 'Brenda's Holly Jolly Drag Show 12/19' is the Wilmington, NC taproom, not Knoxville. Dec 12 post is merch. The hub lists a Stained Glass Class at Hi-Wire Sunday 3 PM; visualizeartstudio.com books it ($80) but Hi-Wire's own feed has no post for it, so it is left out."
+  },
+  "fly-by-night": {
+   "how": "both",
+   "found": 2,
+   "note": "DJ Soularia's own Dec 9 post on the venue's grid (@tys_eye): a Craft Rave boogie Thursday Dec 17, four hours, bring a portable project or use the free community art station, 'in a seat or on yo feet'; Benicio's Dec 2 December post gives the cozy house night the same date; the hub gives 8 PM to midnight. The venue's Dec 10 post: A Charlie Brown Christmas is back, Tuesday Dec 22 at 7 with jazz by Nom de Plume, paper snowflakes and egg nog (later). Talon Bray's post: the Survivor finale watch party Wed Dec 16 at 7:45 (past by Thursday). Private-party closures were Dec 11-12 (past). Sunday karaoke: nothing posted for Dec 20. Hours Thu-Sat 4 PM-1 AM, Sun 2 PM-midnight."
+  },
+  "printshop": {
+   "how": "both",
+   "found": 6,
+   "note": "The brewery's own events page (printshopbeer.com/upcoming-events, read Dec 16): Thu 12/17 Holiday Trivia with Doc Laughter 7-9 (eight rounds, prizes, teams of six, $1 wings from Friends BBQ 5-9, 10% off cases); Fri 12/18 Holiday Photos with Beetlejuice Santa 7-9, $12 flights; Sat 12/19 yoga with Rigazzi Wellness 10:30, Stained and Hot Glass Workshops with Visualize Art Studio 2-4:30 (Visualize's own Dec 14 post: flameworking icicle ornament in a 30-minute session, stained glass dove, ornament or bear in two hours; its site books them at $45 and $80); Sun 12/20 Koby's Paint n' Chill 12:30-3 (Koby Hyde's own reel, tickets on Eventbrite) and the Rocky Top Rock Shop wool-felting ornament workshop 3-6. /specials/: Sat $1 off pints from 30 minutes before the Vols kickoff to the final whistle. Dungeons n' Drafts was Dec 16 (past). Searched Instagram for Doc Laughter (doclaughter): no matching profile."
+  },
+  "trailhead": {
+   "how": "instagram",
+   "found": 0,
+   "note": "No December flyer; the newest posts on the grid are Sage Sauna's Kindling the Light solstice night, Monday Dec 21, 5-8, $50 (free to stop by the chiminea). Nothing dated Dec 17-20."
+  },
+  "pink-cactus": {
+   "how": "both",
+   "found": 2,
+   "note": "Planet Doom's posts (@planetdoomshows, collab on the venue's grid): First Bass x Planet Doom December Drop, Friday Dec 18, 18+, $20, 11 DJs (Shmbls, Infinite Chlo, Lord Saliba, Mockingbird, Nark Angel, Gavin Hooper, Ahun, Bounceback865, Drop Wise, Yakota53, Pressure Method), two stages, Rhude Boy sound system, flash tattoos by Tommy Choppa, vendors, 8 PM per the Dec 16 reel; Fuego Night, Saturday Dec 19, 9 PM, 18+, DJs Mara, Chris Loor, Kasa and Jenny G, presale on loudstub (Planet Doom's Nov 30 post, the hub's table). The Comedy Sphere's next After Brunch Special is Jan 9. Plain venue (Andy, 2026-12-12 and 2026-12-16): both run as plain stories. Site: hours only."
+  },
+  "southside-garage": {
+   "how": "both",
+   "found": 2,
+   "note": "/specials/: Fri 12/18 open for lunch at 11 with the Dia de torta special; Sat 12/19 open noon to midnight; Sun 12/20 Dia de brunch with mimosa and Bloody Mary specials 11-3 (listed for Dec 20, unlike last week). /events/: free trivia Tuesdays at 7. Feed: Vols hoops watch posts, Dog of the Month, winter hours (Mon-Thu 4-11, Fri 11-12, Sat 12-12, Sun 11-10)."
+  },
+  "sevier-ave-burger": {
+   "how": "instagram",
+   "found": 1,
+   "note": "Dec 12 post: brunch Sat-Sun 11-2 and half off mimosas, Bellinis and Bloody Marys all day Sunday. The Naughty List burger of the month runs through December (Dec 9 post). Gift cards (Dec 15). Singo Wednesdays 7 (bio)."
+  },
+  "south-coast-pizza": {
+   "how": "both",
+   "found": 0,
+   "note": "No posts since Dec 2 in the window (seen 12, none dated); site events: New Year's Eve, National Pizza Day Feb 9. Hours Sun-Thu 11-9, Fri-Sat 11-10."
+  },
+  "redbud": {
+   "how": "instagram",
+   "found": 1,
+   "note": "Site returned 403 to the sweep. Dec 15 post: dine in for two weeks and get a red envelope, opened Jan 7 when the remodeled dining room reopens. Dec 10 post: happy hour $3 margs, $5 mixed drinks, a dollar off beer, $5 snacks. Gift cards 20% off until Christmas. Nothing dated Dec 17-20."
+  },
+  "mighty-mud": {
+   "how": "both",
+   "found": 1,
+   "note": "classes.mightymud.com: Wine & Wheel and Creature Creation, Friday Dec 18, 6-8, $60, both SOLD OUT on Dec 16 (the studio's Dec 10 post still offered Wine & Wheel). The Island of Misfit Pots sale runs all month. Holiday hours: closing early Dec 24 and 31, closed Dec 25-26 and Jan 1. Nothing bookable this Thu-Sun."
+  },
+  "borderland": {
+   "how": "both",
+   "found": 0,
+   "note": "Nothing in the window; the playhouse's next dates are the New Play Festival staged readings Jan 8-17. Feed is shirts."
+  },
+  "knoxville-theatre-club": {
+   "how": "both",
+   "found": 0,
+   "note": "Stickers, a tribute to Kirk McNeil, the Ramsey House tours wrapped; next is Imaginary Species Jan 8 and 16. Tickets page: Alas, Ajax on sale soon."
+  },
+  "old-sevier-market": {
+   "how": "both",
+   "found": 0,
+   "note": "Vendor posts (Daddy D's cookies, Mama Bear cookies, Whoa Doggie); the Great Outdoor Market ran Dec 13 (past). Hours 7-7 daily. Nothing dated Dec 17-20."
+  },
+  "angry-dumplings": {
+   "how": "instagram",
+   "found": 0,
+   "note": "Reels and a Farragut location (second shop); no dated events. In the party plan at 6 as always."
+  },
+  "honeybee": {
+   "how": "both",
+   "found": 0,
+   "note": "Winter menu launched Dec 9 (pho latte, rosemary bee, cranberry linzer cold brew shaker, peppermint pattie mocha). Nothing dated."
+  },
+  "kerns": {
+   "how": "both",
+   "found": 6,
+   "note": "Site (kernsbakery.com/winter-holidays) and the Dec 14 'final week' slide: Thu 12/17 Roni's trivia 6:30 and the Alchemy x UpTop Ugly Christmas Sweater Party 7-9 ($40 on alchemyloungeandcigar.com: a cigar, a cocktail, a T-Ralph's feature and a Knoxville Beverage tasting; 20 tickets left Dec 16); Fri-Sun live music (Milkshake Fatty, The Jazz Mixed Messengers Xmas Jazz Trio, An Ella Pinchok Xmas; the slide does not say which night is which); Momma's Soft Pretzels grand opening Fri Dec 18 and Sat Dec 19, 9 AM-10 PM, the first 50 in line each day get a free regular pretzel with purchase, a $50 gift card drawing (the Dec 14 post, @mommaspretzelsknoxville); Sat 12/19 UT vs Iowa playoff watch party, noon kickoff, doors early for coffee and breakfast, dozens of TVs inside and the big screen on the lawn, four-hour paid parking active for the game (the Dec 15 reel and Dec 13 post); Holiday Market final weekend Sat-Sun 11-6 with Santa's gingerbread-house workshop Sat 11-6 (Muse, free while supplies last), Letters to Santa, Santa photos Sun 1-4. Kern's Polar Express movie was Dec 16 (past). Later: The Santa Clause Dec 23, Christmas Eve close at 4, closed Dec 25."
+  },
+  "puckers": {
+   "how": "instagram",
+   "found": 1,
+   "note": "The venue's Dec 11 reel: Ugly Sweater Brunch, Sunday Dec 20, brunch 9-2, ugly-sweater holiday photos 11-2, no reservations. Trivia Mondays in December 7 PM (Dec 7). A basketball-season announcement teased for Dec 22. Pucker Hour weekdays 5-6; Friday happy hour 11-5. The site's 404 page is the feed."
+  },
+  "earls": {
+   "how": "both",
+   "found": 1,
+   "note": "/specials/: a rita a day (Thu $10 Patron mango, Fri $9 spicy pineapple, Sat $2 off all beer and $8 house margaritas, Sun $7 mimosas and Bloody Marys, 11-10) and the Game Day Special ($2 off drafts, $6 Orange Bliss, 6-for-5 beer buckets, $2 off pizza, $4-5 shots) which applies Saturday with the Vols at home. Dec 14 post: new menu items (pimento cheese burger, new sides, bourbons). Dec 9 post: Saturdays, post and tag from your visit for free chips and queso. $50 gift card with a $10 bonus voucher through Dec 31."
+  },
+  "ijams": {
+   "how": "both",
+   "found": 7,
+   "note": "Calendar slugs and event pages (JSON-LD): Fri 12/18 Family Owl Prowl 6-8, $15 (resident owls, then Barred, Eastern Screech and Great Horned owls on the trails); Sun 12/20 Winter Fungi ID: Beginner Workshop 10-noon, $15 (oyster, lion's mane, jelly fungus); Sun 12/20 Mosaic Glass Coaster Workshop 11-12:30, $56; Sun 12/20 Reset, Renew, Rejuvenate yoga and sauna 11:30-2, $41 full / $10 yoga; Sun 12/20 East Tennessee Bluegrass Association Monthly Jam 2-5, free, Visitor Center, beginners 2-3, open jam 3-5, no harmonicas or spoons; Sun 12/20 Carve and Create block printing 2:30-4:30; Sun 12/20 Family Owl Prowl 6-8. The Dec 14 week slide names the owl prowl, fungi ID and mosaic coasters. Later: Winter Solstice Wander and candlelight yoga Dec 21, Full Moon Hike Dec 23, First Day Hike Jan 1. Three stories kept (owl prowl, fungi ID, the jam); the classes and the sauna session skipped."
+  },
+  "ambc": {
+   "how": "web",
+   "found": 0,
+   "note": "Chill Holiday Ride with Kickstand Sat Dec 19, 6-7 PM, at Chilhowee Park: not the beat. Next South Knoxville date is the Jan 25 meeting at SouthSide Garage."
+  },
+  "legacy-parks": {
+   "how": "both",
+   "found": 0,
+   "note": "The site timed out on the sweep; the feed has no posts in the window (seen 12, none since Dec 2). Nothing dated."
+  },
+  "sokno-taco": {
+   "how": "web",
+   "found": 0,
+   "note": "Weekly specials unchanged: Thu Singo 7-9 and $13 domestic pitchers, Fri frozen coronaritas, Sat-Sun brunch 10-2, Sunday all-day happy hour."
+  },
+  "blank-news": {
+   "how": "web",
+   "found": 0,
+   "note": "The search page carries nothing new about South Knoxville."
+  },
+  "inside-of-knoxville": {
+   "how": "instagram",
+   "found": 0,
+   "note": "Site returned 403 to the sweep. The Dec 14 10-Day Planner (Dec 13-22) is downtown (Elf Jr., A Christmas Carol, Appalachian Equality Chorus); nothing South Knoxville."
+  }
+ },
+ "leads": [
+  {
+   "date": "2026-12-10",
+   "what": "The hub's 'December in Old Sevier' carousel: the week's table (trivia and Beetlejuice Santa at Printshop, DJ Soularia at Fly by Night, Festivus, First Bass and Fuego Night at The Pink Cactus, glass at Printshop, the Holi-Slay and Santa Paws at Hi-Wire, Koby's Paint n' Chill)",
+   "source": "old-sevier-district",
+   "story": "holi-slay-hiwire"
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Conexion 808 Latin networking event at The 808, 6 PM",
+   "source": "the-808",
+   "skipped": "fewer 808 stories from Dec 16 (Andy, 2026-12-08); a plain venue; the week's 808 story is Infekt"
+  },
+  {
+   "date": "2026-12-17",
+   "what": "DJ Soularia's Craft Rave cozy house night at Fly by Night, 8 PM-midnight",
+   "source": "fly-by-night",
+   "story": "dj-soularia-craft-rave-fly-by-night"
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Holiday Trivia with Doc Laughter at Printshop, 7-9, $1 wings",
+   "source": "printshop",
+   "story": "holiday-trivia-printshop"
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Alchemy x UpTop Ugly Christmas Sweater Party at Kern's, 7-9, $40",
+   "source": "kerns",
+   "story": "alchemy-ugly-sweater-party-kerns"
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Roni's Mac Bar trivia at Kern's, 6:30",
+   "source": "kerns",
+   "skipped": "a standing weekly; in the party plan"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Festivus at Alliance Brewing",
+   "source": "alliance",
+   "story": "festivus-alliance"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Holiday Photos with Beetlejuice Santa at Printshop, 7-9",
+   "source": "printshop",
+   "story": "beetlejuice-santa-printshop"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "First Bass x Planet Doom December Drop at The Pink Cactus, 8 PM, 18+, $20, 11 DJs",
+   "source": "pink-cactus",
+   "story": "first-bass-planet-doom-pink-cactus"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "The Art of House at The 808, doors 9, $8.71",
+   "source": "the-808",
+   "skipped": "fewer 808 stories from Dec 16 (Andy, 2026-12-08); a plain venue; the week's 808 story is Infekt"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Momma's Soft Pretzels grand opening at Kern's, Dec 18-19, 9 AM-10 PM, 100 free pretzels",
+   "source": "kerns",
+   "story": "mommas-pretzels-grand-opening-kerns"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Family Owl Prowl at Ijams Nature Center, 6-8, $15 (and again Sun Dec 20)",
+   "source": "ijams",
+   "story": "family-owl-prowl-ijams"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Wine & Wheel and Creature Creation at Mighty Mud, 6-8, $60",
+   "source": "mighty-mud",
+   "skipped": "both sold out on classes.mightymud.com by Dec 16"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "SouthSide Garage open for Friday lunch at 11 with the Dia de torta; Printshop $12 flights",
+   "source": "southside-garage",
+   "story": "specials-board"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "UT vs Iowa College Football Playoff watch party at Kern's, noon kickoff, final Holiday Market 11-6",
+   "source": "kerns",
+   "story": "kerns-playoff-watch-party"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Kern's Holiday Market final weekend, Sat-Sun 11-6, gingerbread houses Sat, Santa photos Sun 1-4",
+   "source": "kerns",
+   "story": "kerns-holiday-market-final-weekend"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Stained and Hot Glass Workshops with Visualize Art Studio at Printshop, 2-4:30, $45 / $80",
+   "source": "printshop",
+   "story": "glass-workshops-printshop"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Yoga with Rigazzi Wellness at Printshop, 10:30",
+   "source": "printshop",
+   "story": "specials-board"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Knoxville Holi-Slay drag show at Hi-Wire, 9-11:30 PM, free, 18+",
+   "source": "hi-wire",
+   "story": "holi-slay-hiwire"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Infekt at The 808, doors 7, 8 PM, 18+, $30 plus fees",
+   "source": "the-808",
+   "story": "infekt-808"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Fuego Night at The Pink Cactus, 9 PM, 18+, DJs Mara, Chris Loor, Kasa, Jenny G",
+   "source": "pink-cactus",
+   "story": "fuego-night-pink-cactus"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Earl's game-day special and $8 house margaritas; Printshop $1 off pints at kickoff; SouthSide Garage noon to midnight",
+   "source": "earls",
+   "story": "specials-board"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Chill Holiday Ride with Kickstand at Chilhowee Park, 6-7 PM",
+   "source": "ambc",
+   "skipped": "Chilhowee Park is East Knoxville, not the beat"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Ugly Sweater Brunch at Puckers, 9-2, photos 11-2",
+   "source": "puckers",
+   "story": "ugly-sweater-brunch-puckers"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Winter Fungi ID beginner workshop at Ijams Nature Center, 10-noon, $15",
+   "source": "ijams",
+   "story": "winter-fungi-id-ijams"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Mosaic Glass Coaster Workshop at Ijams Nature Center, 11-12:30, $56",
+   "source": "ijams",
+   "skipped": "a craft class; the park's cap and its share of the episode (Andy, 2026-10-02)"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Reset, Renew, Rejuvenate yoga and sauna at Ijams Nature Center, 11:30-2, $41",
+   "source": "ijams",
+   "skipped": "a recurring class (Dec 13, Dec 20, Dec 27, Jan 3); the park's cap"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Koby's Christmas Paint n' Chill at Printshop, 12:30-3",
+   "source": "printshop",
+   "story": "kobys-paint-n-chill-printshop"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Santa Paws at Hi-Wire, 2-4, with Humane Society of the Tennessee Valley adoptable dogs",
+   "source": "hi-wire",
+   "story": "santa-paws-hiwire"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "East Tennessee Bluegrass Association monthly jam at Ijams Nature Center, 2-5, free",
+   "source": "ijams",
+   "story": "etba-bluegrass-jam-ijams"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Carve and Create block printing at Ijams Nature Center, 2:30-4:30",
+   "source": "ijams",
+   "skipped": "a craft class; the park's cap and its share of the episode"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "Stained Glass Class at Hi-Wire, 3 PM (the hub's table; visualizeartstudio.com books it)",
+   "source": "old-sevier-district",
+   "skipped": "Hi-Wire's own feed carries no post for it; Visualize's Printshop workshop the day before is the story"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "DIY Ornaments wool felting workshop with Rocky Top Rock Shop at Printshop, 3-6",
+   "source": "printshop",
+   "skipped": "same room and afternoon as Koby's Paint n' Chill; named inside that story"
+  },
+  {
+   "date": "2026-12-20",
+   "what": "SouthSide Garage Dia de brunch 11-3; Sevier Ave Burger half-off mimosas; Earl's $7 mimosas and Bloody Marys; Cars & Coffee at Eggspectation 7-10 AM",
+   "source": "southside-garage",
+   "story": "specials-board"
+  }
+ ]
+}

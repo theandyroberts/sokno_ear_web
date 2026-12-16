@@ -1,0 +1,1775 @@
+{
+ "slug": "2026-12-16",
+ "volume": 1,
+ "number": 27,
+ "episode": "Weekend Episode",
+ "date": "2026-12-16",
+ "dateLabel": "Thu–Sun, Dec 17–20, 2026",
+ "shortDate": "Dec 17–20",
+ "place": "South Knoxville, TN",
+ "newsletter": {
+  "subject": "The Holi-Slay at Hi-Wire, Festivus at Alliance, a playoff watch party and Momma's Pretzels at Kern's, Santa Paws, owls and bluegrass at Ijams Nature Center"
+ },
+ "feature": {
+  "id": "holi-slay-hiwire",
+  "label": "Old Sevier",
+  "labelColor": "rust",
+  "days": [
+   "Sat"
+  ],
+  "layout": "imageTop",
+  "title": "The Knoxville Holi-Slay: five drag queens take over the Hi-Wire taproom on Saturday night, free, eighteen and up",
+  "deck": "Five queens, one taproom, no cover.",
+  "facts": [
+   {
+    "label": "When",
+    "value": "Sat Dec 19 · 9 – 11:30 PM · 18 and up"
+   },
+   {
+    "label": "Where",
+    "value": "Hi-Wire Brewing Knoxville · 2020 Barber St, the second-floor taproom"
+   },
+   {
+    "label": "Cost",
+    "value": "Free · bring singles for the cast · get there early for a table"
+   },
+   {
+    "label": "Who",
+    "value": "Morphine Drip · Lotza Minnailmi · Mercedes Alexander · Ida Carolina · Sweet T"
+   },
+   {
+    "label": "Parking",
+    "value": "Free street parking on Sevier Ave and the side streets; the Riverwalk Garage at Blount Ave and Kay St; the gravel lot under the James White Parkway bridge",
+    "zoom": "/assets/diagrams/dirty-south-parking-v5.svg"
+   },
+   {
+    "label": "Weather",
+    "value": "Mostly sunny and 44 on Saturday, 26 overnight · the show is indoors"
+   }
+  ],
+  "body": [
+   {
+    "type": "paragraph",
+    "text": "Hi-Wire's own words: sleigh bells are ringing, the lights are up, and the Knoxville Holi-Slay is bringing all the Christmas cheer and the high heels. Five drag performers take over the taproom on Barber Street on Saturday night from 9 to 11:30, and the brewery calls the price a holiday miracle: nothing. It is eighteen and up, the tables go to whoever arrives first, and the cast works for tips, so come with singles."
+   },
+   {
+    "type": "subhead",
+    "text": "The cast"
+   },
+   {
+    "type": "paragraph",
+    "text": "Morphine Drip is an East Tennessee drag artist who holds the Miss SoKno Pride title for life and hosts Drag Survivor. Lotza Minnailmi bills herself as a comedian first, working-class camp with a big heart. Mercedes Alexander is a show director at Core downtown with a following in the thousands. Ida Carolina is the self-styled Queen Elizabeth of the South and Potato Queen, Broadway comedy in kitschy glamour. Sweet T is a Knoxville queen serving, in her words, charisma, uniqueness, nerve and talent. Between them they have worked most of the stages in town; this is the first time Hi-Wire has put them all on one night."
+   },
+   {
+    "type": "subhead",
+    "text": "The room"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hi-Wire's Knoxville taproom takes the whole second floor of the building at 2020 Barber Street, off Sevier Avenue behind Redbud Kitchen: twenty taps, draft cocktails, pinball, two decks and 360 degrees of murals. Order food from Redbud downstairs and bring it up, or bring your own. The taproom is open until 11 on Saturday, so the show runs right to last call. Street parking on Sevier is free, the Riverwalk Garage sits at Blount and Kay, and the gravel lot under the James White Parkway bridge is the east-end option; the Parking row above opens the map."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Hi-Wire Brewing Knoxville on Instagram — the Holi-Slay lineup",
+    "url": "https://www.instagram.com/hiwirebrewing_knx/p/DggIoLJDTdf/"
+   },
+   {
+    "label": "Old Sevier District on Instagram — December in Old Sevier",
+    "url": "https://www.instagram.com/oldsevierdistrict/p/DgyWMJ9jfHf/"
+   },
+   {
+    "label": "Hi-Wire Brewing — Knoxville taproom hours",
+    "url": "https://hiwirebrewing.com/knoxville/"
+   }
+  ],
+  "event": {
+   "startDate": "2026-12-19T21:00:00-05:00",
+   "locationName": "Hi-Wire Brewing Knoxville",
+   "locationAddress": "2020 Barber St, Knoxville, TN 37920"
+  },
+  "social": {
+   "igTags": [
+    "hiwire",
+    "morphine-drip",
+    "lotza-minnailmi",
+    "mercedes-alexander",
+    "ida-carolina",
+    "sweet-t"
+   ],
+   "igAct": {
+    "key": "morphine-drip"
+   },
+   "igBanner": [
+    "The Holi-Slay drag show at Hi-Wire",
+    "Saturday, nine o'clock, free, 18+"
+   ],
+   "igQuip": "Five queens, one taproom, no cover. Saturday at nine at Hi-Wire."
+  },
+  "image": "/assets/spots/no27_drag_queen_santa_hat_wink.jpg"
+ },
+ "stories": [
+  {
+   "id": "dj-soularia-craft-rave-fly-by-night",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Thu"
+   ],
+   "layout": "imageRight",
+   "title": "DJ Soularia spins a Craft Rave at Fly by Night on Thursday night: four hours of vinyl, and bring your knitting",
+   "deck": "Dance, or crochet. She is doing both.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Thu Dec 17 · 8 PM – midnight"
+    },
+    {
+     "label": "Where",
+     "value": "Fly by Night · 906 Sevier Ave, Suite 126 · the seventies cocktail lounge"
+    },
+    {
+     "label": "Bring",
+     "value": "A portable project: sketching, crochet, collage, embroidery · or use the free community art station"
+    },
+    {
+     "label": "Who",
+     "value": "DJ Soularia (Ty's Eye) · vinyl, house and soul"
+    },
+    {
+     "label": "Weather",
+     "value": "Rain showers likely Thursday evening, 32 overnight · indoors"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "DJ Soularia's pitch is a night for crafters and dancers alike. She brings a Craft Rave boogie to Fly by Night on Thursday from 8 to midnight: four hours of nonstop grooving off vinyl, and an invitation to bring a portable project, sketching, crocheting, collaging, embroidering, or to grab supplies from a free community art station and finish the DIY holiday gifts you have been putting off. Come boogie in a seat or on your feet, she writes, and she will be crafting behind the turntables too."
+    },
+    {
+     "type": "paragraph",
+     "text": "Soularia is Ty, the analog-girl-in-a-digital-world behind Ty's Eye: film photography, clay and records under the Soularium Soundscapes banner. Benicio's December calendar for the lounge lists the night as her cozy house night, the room's last dance floor before the New Year's Eve party. Fly by Night is the seventies cocktail lounge in the building at 906 Sevier Avenue, open until 1 on Thursdays; the martini list, as the sign says, never goes out of style, and Thursday's rain is a reason to be inside."
+    }
+   ],
+   "sources": [
+    {
+     "label": "DJ Soularia on Instagram — the Craft Rave at Fly by Night",
+     "url": "https://www.instagram.com/tys_eye/p/DgvJ-n-kVci/"
+    },
+    {
+     "label": "Benicio on Instagram — December at Fly by Night",
+     "url": "https://www.instagram.com/dj._.ba/p/DgdMKmvJUtz/"
+    },
+    {
+     "label": "Fly by Night — hours",
+     "url": "https://www.flybynightknox.com/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-17T20:00:00-05:00",
+    "locationName": "Fly by Night",
+    "locationAddress": "906 Sevier Ave, Suite 126, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "fly-by-night",
+     "tys-eye"
+    ],
+    "igAct": {
+     "key": "tys-eye"
+    },
+    "igBanner": [
+     "DJ Soularia's Craft Rave at Fly by Night",
+     "Thursday, eight to midnight"
+    ],
+    "igQuip": "Vinyl and crochet at Fly by Night Thursday. DJ Soularia says bring a project."
+   },
+   "image": "/assets/spots/no27_dj_crochet_turntable.jpg"
+  },
+  {
+   "id": "holiday-trivia-printshop",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Thu"
+   ],
+   "layout": "imageLeft",
+   "title": "Holiday trivia with Doc Laughter at Printshop on Thursday: eight rounds, prizes, and dollar wings from the smoker outside",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Thu Dec 17 · 7 – 9 PM · wings from 5"
+    },
+    {
+     "label": "Where",
+     "value": "Printshop Beer Co. · 1532 Island Home Ave"
+    },
+    {
+     "label": "Cost",
+     "value": "Free to play · teams of six at most · $1 wings from Friends BBQ · 10% off cases to go all day"
+    },
+    {
+     "label": "Weather",
+     "value": "Rain showers likely into the evening · indoors"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Doc Laughter is back at Printshop on Thursday to kick off winter break with eight rounds of questions, the brewery says, designed to test your holiday and random knowledge. Prizes go to the winning team, teams are capped at six, and the game runs from 7 to 9 in the taproom on Island Home Avenue."
+    },
+    {
+     "type": "paragraph",
+     "text": "Thursday is also wing night: Friends BBQ sets the smoker up outside and the wings are a dollar apiece from 5 to 9, so a team can eat through the picture round. It is Thirsty Thursday on the to-go side as well, ten percent off any case, single style or mixed, all day. Printshop pours until 10."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Printshop Beer Co. — taproom events",
+     "url": "https://printshopbeer.com/upcoming-events/"
+    },
+    {
+     "label": "Old Sevier District on Instagram — December in Old Sevier",
+     "url": "https://www.instagram.com/oldsevierdistrict/p/DgyWMJ9jfHf/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-17T19:00:00-05:00",
+    "locationName": "Printshop Beer Co.",
+    "locationAddress": "1532 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "printshop"
+    ],
+    "igAct": {
+     "none": "the host, Doc Laughter, has no Instagram the Ear can find: searched doclaughter, which is an unrelated meme account; Printshop's page names no handle"
+    },
+    "igBanner": [
+     "Holiday trivia at Printshop",
+     "Thursday at seven, $1 wings"
+    ],
+    "igQuip": "Eight rounds of holiday trivia at Printshop Thursday. The wings are a dollar."
+   },
+   "image": "/assets/spots/no27_trivia_pencil_santa_hat.jpg"
+  },
+  {
+   "id": "alchemy-ugly-sweater-party-kerns",
+   "label": "Kern's",
+   "labelColor": "green",
+   "days": [
+    "Thu"
+   ],
+   "layout": "imageRight",
+   "title": "Alchemy and UpTop throw an ugly Christmas sweater party on the Kern's rooftop Thursday: a cigar, a cocktail and a whiskey tasting for forty dollars",
+   "deck": "Your worst sweater, their best cigar.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Thu Dec 17 · 7 – 9 PM"
+    },
+    {
+     "label": "Where",
+     "value": "UpTop, the rooftop bar at Kern's · 2201 Kern's Rising Way"
+    },
+    {
+     "label": "Cost",
+     "value": "$40 · a cigar, a cocktail, a T-Ralph's bite and a Knoxville Beverage tasting included · 20 tickets left Wednesday"
+    },
+    {
+     "label": "Who",
+     "value": "Alchemy Cigar Lounge · UpTop Bar · Knoxville Beverage · Crowned Head Cigars · T-Ralph's"
+    },
+    {
+     "label": "Weather",
+     "value": "44 and showery Thursday, 32 by closing · the rooftop has its covered bar"
+    }
+   ],
+   "ticket": {
+    "href": "https://alchemyloungeandcigar.com/our-event/ugly-christmas-sweater-party/",
+    "image": "/assets/spots/kerns-uptop-tickets.svg",
+    "alt": "Get tickets at UpTop, Kern's"
+   },
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Alchemy Cigar Lounge, the downtown lounge that borrows the Kern's rooftop a few times a year, is back on Thursday with an Ugly Christmas Sweater Party at UpTop. Wear the sweater you would not be seen in otherwise; forty dollars buys entry, a cocktail, a cigar from Crowned Head, a featured bite from T-Ralph's and a distributor's select tasting poured by Knoxville Beverage. Kern's own post puts it plainly: ugly sweaters, craft cocktails, fine cigars and good eats, say less."
+    },
+    {
+     "type": "paragraph",
+     "text": "Twenty tickets were left on Alchemy's site on Wednesday. UpTop is the small rooftop patio above the food hall at 2201 Kern's Rising Way, with its own bar and a covered section for a showery night. Earlier the same evening Roni's Mac Bar runs its weekly trivia downstairs in the Scruffy Bar at 6:30, if you want a warm-up."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alchemy Cigar Lounge — Ugly Christmas Sweater Party with UpTop Bar (tickets)",
+     "url": "https://alchemyloungeandcigar.com/our-event/ugly-christmas-sweater-party/"
+    },
+    {
+     "label": "Kern's on Instagram — the party",
+     "url": "https://www.instagram.com/kernsknox/p/DgsO8xoxlVP/"
+    },
+    {
+     "label": "Kern's on Instagram — this week at Kern's",
+     "url": "https://www.instagram.com/kernsknox/p/Dg74JA8CAP1/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-17T19:00:00-05:00",
+    "locationName": "UpTop at Kern's",
+    "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "kerns",
+     "alchemy"
+    ],
+    "igAct": {
+     "key": "alchemy"
+    },
+    "igBanner": [
+     "Ugly sweater party at UpTop, Kern's",
+     "Thursday, seven to nine, $40"
+    ],
+    "igQuip": "A cigar, a cocktail and your worst sweater on the Kern's rooftop Thursday."
+   },
+   "image": "/assets/spots/no27_ugly_sweater_cigar_cocktail.jpg"
+  },
+  {
+   "id": "festivus-alliance",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Fri"
+   ],
+   "layout": "imageLeft",
+   "title": "Festivus at Alliance Brewing on Friday: the pole goes up, the grievances get aired and the feats of strength are on",
+   "deck": "A Festivus for the rest of us.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Fri Dec 18 · the taproom opens at noon and closes at 10 · the brewery posts the hour-by-hour on Instagram"
+    },
+    {
+     "label": "Where",
+     "value": "Alliance Brewing · 1130 Sevier Ave"
+    },
+    {
+     "label": "Cost",
+     "value": "No cover · beer at the bar · $1 from every Dunkel to the Epilepsy Foundation of East Tennessee all month"
+    },
+    {
+     "label": "Weather",
+     "value": "Partly sunny and 44, 27 overnight · indoors, pole included"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Why waste money on decorations when you can just have a pole? Alliance Brewing's annual Festivus is Friday, December 18, and the brewery's countdown reel lists the program for newcomers: feats of strength, the airing of grievances, episode viewing, and so much more. It will be, they promise, a Festivus for the rest of us."
+    },
+    {
+     "type": "paragraph",
+     "text": "The brewery at 1130 Sevier Avenue opens at noon on Fridays and pours until 10; the reel says more details are coming, and Alliance's Instagram is where they land. Two standing things to know at the bar: a dollar from every Dunkel sold this month goes to the Epilepsy Foundation of East Tennessee in memory of Erin Chapin, the co-worker the brewery lost in April, and through the end of the year any three crowlers to go earn a ten-dollar digital gift card. Air a grievance, buy a Dunkel."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alliance Brewing on Instagram — the Festivus countdown",
+     "url": "https://www.instagram.com/alliancebrewing/reel/Dg76d5MBEfk/"
+    },
+    {
+     "label": "Alliance Brewing on Instagram — the date",
+     "url": "https://www.instagram.com/alliancebrewing/p/DgqLa74o9B0/"
+    },
+    {
+     "label": "Alliance Brewing on Instagram — the crowler deal",
+     "url": "https://www.instagram.com/alliancebrewing/p/Dg-gZ9HETYQ/"
+    },
+    {
+     "label": "Alliance Brewing — hours",
+     "url": "https://alliancebrewing.com/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-18T12:00:00-05:00",
+    "locationName": "Alliance Brewing",
+    "locationAddress": "1130 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "alliance"
+    ],
+    "igAct": {
+     "none": "a taproom holiday with no performer; the brewery is the act"
+    },
+    "igBanner": [
+     "Festivus at Alliance Brewing",
+     "Friday, noon to ten"
+    ],
+    "igQuip": "Alliance puts the pole up Friday. Bring a grievance."
+   },
+   "image": "/assets/spots/no27_festivus_pole_strongman.jpg"
+  },
+  {
+   "id": "beetlejuice-santa-printshop",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Fri"
+   ],
+   "layout": "imageRight",
+   "title": "Beetlejuice Santa sits for holiday photos at Printshop on Friday night, strange and unusual, with twelve-dollar flights",
+   "deck": "Say his name three times.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Fri Dec 18 · 7 – 9 PM"
+    },
+    {
+     "label": "Where",
+     "value": "Printshop Beer Co. · 1532 Island Home Ave"
+    },
+    {
+     "label": "Cost",
+     "value": "Free photos · $12 flights all day Friday · a can for the taproom tree gets $1 off your first pint"
+    },
+    {
+     "label": "Weather",
+     "value": "Partly sunny and 44, 27 overnight · indoors"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "To celebrate Christmas properly, Printshop says, it is once again summoning Beetlejuice Santa to the taproom. He sits from 7 to 9 on Friday night; swing by for those strange and unusual holiday pics while enjoying a beer or two. Say his name three times at your own risk."
+    },
+    {
+     "type": "paragraph",
+     "text": "Friday is flight day at the brewery on Island Home Avenue: twelve dollars, you pick four beers, from noon to 9. The taproom tree is still taking canned goods, a dollar off your first pint for each one, and Koby Hyde's Christmas painting series hangs on the walls through the holidays. Printshop is open until 10."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Printshop Beer Co. — taproom events",
+     "url": "https://printshopbeer.com/upcoming-events/"
+    },
+    {
+     "label": "Printshop Beer Co. — specials",
+     "url": "https://printshopbeer.com/specials/"
+    },
+    {
+     "label": "Printshop Beer Co. on Instagram — a can for the tree",
+     "url": "https://www.instagram.com/printshopbeer/p/DgVhS9oyYf-/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-18T19:00:00-05:00",
+    "locationName": "Printshop Beer Co.",
+    "locationAddress": "1532 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "printshop"
+    ],
+    "igAct": {
+     "none": "a photo night with a costumed Santa; Printshop names no performer"
+    },
+    "igBanner": [
+     "Beetlejuice Santa at Printshop",
+     "Friday, seven to nine"
+    ],
+    "igQuip": "Beetlejuice Santa takes photos at Printshop Friday. Say it three times."
+   },
+   "image": "/assets/spots/no27_beetlejuice_santa_striped.jpg"
+  },
+  {
+   "id": "mommas-pretzels-grand-opening-kerns",
+   "label": "Kern's",
+   "labelColor": "green",
+   "days": [
+    "Fri",
+    "Sat"
+   ],
+   "layout": "imageLeft",
+   "title": "Momma's Soft Pretzels opens for good inside Kern's on Friday and Saturday, with a free pretzel for the first fifty in line each day",
+   "deck": "Hand-rolled, and a hundred of them free.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Fri Dec 18 and Sat Dec 19 · 9 AM – 10 PM · the first 50 in line each day get a free regular pretzel with a purchase"
+    },
+    {
+     "label": "Where",
+     "value": "Momma's Soft Pretzels · inside Kern's Food Hall · 2201 Kern's Rising Way"
+    },
+    {
+     "label": "Also",
+     "value": "A $50 Momma's gift card drawing: follow and share their page and show the counter by 10 PM Saturday"
+    },
+    {
+     "label": "Hours after",
+     "value": "9 – 9 Mon–Thu · 9 – 10 Fri–Sat"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "A brand-new craving is officially landing at the Hall, Kern's says: Momma's Soft Pretzels, family-owned and hand-rolled, celebrates its grand opening inside the food hall on Friday and Saturday from 9 in the morning to 10 at night. To kick things off they are handing out a hundred free pretzels, the first fifty guests in line each day getting a free regular pretzel with a purchase, so, as Kern's puts it, set those alarms."
+    },
+    {
+     "type": "paragraph",
+     "text": "Momma's has been soft-open for a couple of weeks and already has a cinnamon-sugar pretzel with a cream-cheese icing dip that one early visitor's reel calls the reason to go. A fifty-dollar gift card goes to someone who follows Momma's on social, shares the page and shows the counter during opening weekend; the drawing closes at 10 PM Saturday. Saturday is also the Vols' playoff watch party and the last Holiday Market at Kern's, so the line will not be the only line."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Kern's on Instagram — Momma's grand opening",
+     "url": "https://www.instagram.com/kernsknox/p/Dg75enao75S/"
+    },
+    {
+     "label": "Momma's Soft Pretzels on Instagram",
+     "url": "https://www.instagram.com/mommaspretzelsknoxville/"
+    },
+    {
+     "label": "Wildly Creative KB on Instagram — the cinnamon-sugar pretzel",
+     "url": "https://www.instagram.com/wildlycreativekb/reel/Dg3Bz4aPDRg/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-18T09:00:00-05:00",
+    "locationName": "Kern's Food Hall",
+    "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "kerns",
+     "mommas-pretzels"
+    ],
+    "igAct": {
+     "key": "mommas-pretzels"
+    },
+    "igBanner": [
+     "Momma's Pretzels opens at Kern's",
+     "Friday and Saturday from nine"
+    ],
+    "igQuip": "Momma's Pretzels opens at Kern's Friday. The first fifty eat free."
+   },
+   "image": "/assets/spots/no27_pretzel_twist_salt.jpg"
+  },
+  {
+   "id": "family-owl-prowl-ijams",
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Fri",
+    "Sun"
+   ],
+   "layout": "imageRight",
+   "title": "The Family Owl Prowl runs twice this weekend at Ijams Nature Center, Friday and Sunday at six: meet the owls, then go call for wild ones in the dark",
+   "deck": "Two nights, three kinds of owl.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Fri Dec 18 and Sun Dec 20 · 6 – 8 PM"
+    },
+    {
+     "label": "Where",
+     "value": "Ijams Nature Center · 2915 Island Home Ave · meet at the Visitor Center"
+    },
+    {
+     "label": "Cost",
+     "value": "$15 plus a 38-cent fee · ages 10 and up · a waiver once a year at ijams.org/waiver"
+    },
+    {
+     "label": "Weather",
+     "value": "Friday 27 overnight, Sunday 30 · dress for it"
+    }
+   ],
+   "ticket": {
+    "href": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-18-18-00",
+    "image": "/assets/spots/ijams-nature-center-tickets.svg",
+    "alt": "Register at Ijams Nature Center"
+   },
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Ijams Nature Center's owl walk is on twice this weekend, Friday and Sunday evening from 6 to 8. It starts indoors with the park's resident owl ambassadors and a lesson in the adaptations that let them rule the night, then heads out onto the dark trails in search of Barred, Eastern Screech and Great Horned owls, practicing their calls along the way and, the park says, putting our own senses to the ultimate nocturnal test."
+    },
+    {
+     "type": "paragraph",
+     "text": "Tickets are fifteen dollars plus a small fee, the program is designed for ages 10 and up, and every participant needs the once-a-year waiver on file. Both nights will be clear and cold, in the twenties by the end, so this is a hat-and-gloves walk. The Friday date is the one that ran short last time; Sunday is the second chance."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Ijams Nature Center — Family Owl Prowl, Dec 18",
+     "url": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-18-18-00"
+    },
+    {
+     "label": "Ijams Nature Center — Family Owl Prowl, Dec 20",
+     "url": "https://www.ijams.org/event-details/family-owl-prowl-2026-12-20-18-00"
+    },
+    {
+     "label": "Ijams Nature Center on Instagram — this week at Ijams",
+     "url": "https://www.instagram.com/ijamsnaturecenter/p/Dg7fbXpjDoU/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-18T18:00:00-05:00",
+    "locationName": "Ijams Nature Center",
+    "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "ijams"
+    ],
+    "igAct": {
+     "none": "a naturalist-led walk; the owls are the act"
+    },
+    "igBanner": [
+     "Family Owl Prowl at Ijams Nature Center",
+     "Friday and Sunday at six, $15"
+    ],
+    "igQuip": "Owls at Ijams Nature Center Friday and Sunday. Bring gloves and your best hoot."
+   },
+   "image": "/assets/spots/no27_screech_owl_flashlight_kid.jpg"
+  },
+  {
+   "id": "first-bass-planet-doom-pink-cactus",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Fri"
+   ],
+   "layout": "textOnly",
+   "title": "First Bass x Planet Doom's December Drop at The Pink Cactus on Friday: eleven DJs on two stages, flash tattoos and vendors, twenty dollars, eighteen and up",
+   "facts": [],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Planet Doom's monthly bass night returns to The Pink Cactus at 1147 Sevier Avenue on Friday, December 18, at 8, and runs to 1. The December Drop promises eleven dubstep, trap and bass DJs across two stages on the Rhude Boy sound system, with flash tattoos by Tommy Choppa and vendors. The lineup: Shmbls, Infinite Chlo, Lord Saliba, Mockingbird, Nark Angel, Gavin Hooper, Ahun, Bounceback865, Drop Wise, Yakota53 and Pressure Method. Twenty dollars, eighteen and up. Planet Doom's note on the count: a mistake on their end means eleven DJs this month instead of ten."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Planet Doom on Instagram — First Bass x Planet Doom December Drop"
+    },
+    {
+     "label": "The Pink Cactus"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-18T20:00:00-05:00",
+    "locationName": "The Pink Cactus",
+    "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [],
+    "igAct": {
+     "none": "plain venue (Andy, 2026-12-16): its stories never post to Instagram, so nothing is tagged"
+    },
+    "igSkip": true
+   }
+  },
+  {
+   "id": "kerns-playoff-watch-party",
+   "label": "Kern's",
+   "labelColor": "green",
+   "days": [
+    "Sat"
+   ],
+   "layout": "imageTop",
+   "title": "Kern's opens early and puts the Vols' playoff game on every screen Saturday at noon, inside the hall and out on the lawn",
+   "deck": "Every screen, plus the lawn.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sat Dec 19 · kickoff at noon · doors early for coffee and breakfast"
+    },
+    {
+     "label": "Where",
+     "value": "Kern's · 2201 Kern's Rising Way · dozens of TVs in the hall, the big screen on the event lawn"
+    },
+    {
+     "label": "The game",
+     "value": "Iowa at Tennessee, Neyland Stadium · a College Football Playoff first-round game"
+    },
+    {
+     "label": "Parking",
+     "value": "Four-hour paid parking is in force for the game, Kern's says · plan on it"
+    },
+    {
+     "label": "Weather",
+     "value": "Mostly sunny and 44 · the lawn is the cold seat, the hall is the warm one"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Tennessee hosts Iowa at Neyland on Saturday at noon in a College Football Playoff first-round game, and Kern's wants the overflow. Your Saturday plans are officially locked in, the food hall's reel says: a UT vs. Iowa playoff watch party, doors open early for coffee and breakfast, dozens of TVs inside and the big screen on the pet-friendly event lawn, three bars, and food from breakfast through dinner. Loud crowds, cold pours and zero chill from kickoff to the final whistle is how an earlier post put it."
+    },
+    {
+     "type": "paragraph",
+     "text": "Two practical notes from Kern's itself. Parking, normally free, switches to four-hour paid parking for the game. And the hall is doing three other things at once that day: Momma's Soft Pretzels' grand opening from 9, the last Holiday Market from 11 to 6 with the gingerbread-house workshop, and live music later on. Wear orange, bring the crew, and leave early. The Ear's other game-day options are on the specials board below."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Kern's on Instagram — the playoff watch party",
+     "url": "https://www.instagram.com/kernsknox/reel/Dg-kntvIbL8/"
+    },
+    {
+     "label": "Kern's on Instagram — big orange playoff football at the Hall (parking)",
+     "url": "https://www.instagram.com/kernsknox/p/Dg5eYjeoB0t/"
+    },
+    {
+     "label": "ESPN — Iowa at Tennessee, Dec 19, noon",
+     "url": "https://www.espn.com/college-football/team/schedule/_/id/2633"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-19T12:00:00-05:00",
+    "locationName": "Kern's",
+    "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "kerns"
+    ],
+    "igAct": {
+     "none": "a watch party; the game is the occasion and no act is billed"
+    },
+    "igBanner": [
+     "Playoff watch party at Kern's",
+     "Saturday, noon kickoff"
+    ],
+    "igQuip": "Kern's puts the playoff game on every screen Saturday at noon. Parking is paid for the day."
+   },
+   "image": "/assets/spots/no27_football_fan_orange_scarf_tv.jpg"
+  },
+  {
+   "id": "glass-workshops-printshop",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat"
+   ],
+   "layout": "imageLeft",
+   "title": "Melt a glass icicle or cut a stained-glass dove at Printshop on Saturday afternoon, with Visualize Art Studio's torches and tools",
+   "deck": "Pick your fire: torch or lead.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sat Dec 19 · 2 – 4:30 PM · flameworking in 30-minute sessions, stained glass in a two-hour workshop"
+    },
+    {
+     "label": "Where",
+     "value": "Printshop Beer Co. · 1532 Island Home Ave"
+    },
+    {
+     "label": "Cost",
+     "value": "$45 for the icicle ornament · $80 for stained glass (dove, ornament or bear) · book at visualizeartstudio.com/events"
+    },
+    {
+     "label": "Who",
+     "value": "Visualize Art Studio · no experience needed"
+    }
+   ],
+   "ticket": {
+    "href": "https://visualizeartstudio.com/events",
+    "image": "/assets/spots/printshop-tickets.svg",
+    "alt": "Book a seat at Printshop"
+   },
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Visualize Art Studio brings two glass workshops to Printshop on Saturday afternoon, and you pick your fire. Flameworking is a thirty-minute session at the torch, melting your own one-of-a-kind glass icicle ornament, forty-five dollars. Stained glass is the two-hour version, cutting and leading a dove, an ornament or a bear to take home, eighty dollars. Grab a friend, make it a date, or come solo and try something new, the studio says; all levels, no experience required."
+    },
+    {
+     "type": "paragraph",
+     "text": "Visualize is the Knoxville glass-teaching studio that has been rotating through the Old Sevier taprooms this fall, Hi-Wire one month, Printshop the next. Seats are booked on its events page, and Printshop pours while you work; Saturday also brings the brewery's dollar-off pints from half an hour before the Vols' noon kickoff to the final whistle, so the room will be orange. Yoga with Rigazzi Wellness is in the same taproom that morning at 10:30."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Visualize Art Studio on Instagram — the workshops at Printshop",
+     "url": "https://www.instagram.com/visualizeart_studio/p/Dg8Ds6OkyC8/"
+    },
+    {
+     "label": "Visualize Art Studio — events and booking",
+     "url": "https://visualizeartstudio.com/events"
+    },
+    {
+     "label": "Printshop Beer Co. — taproom events",
+     "url": "https://printshopbeer.com/upcoming-events/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-19T14:00:00-05:00",
+    "locationName": "Printshop Beer Co.",
+    "locationAddress": "1532 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "printshop",
+     "visualize-art"
+    ],
+    "igAct": {
+     "key": "visualize-art"
+    },
+    "igBanner": [
+     "Glass workshops at Printshop",
+     "Saturday, two to four-thirty"
+    ],
+    "igQuip": "Melt an icicle or lead a dove at Printshop Saturday. Visualize brings the torches."
+   },
+   "image": "/assets/spots/no27_glass_torch_icicle_v2.jpg"
+  },
+  {
+   "id": "infekt-808",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat"
+   ],
+   "layout": "textOnly",
+   "title": "Infekt brings his dubstep tour to The 808 on Saturday night, doors at seven, eighteen and up, thirty dollars plus fees",
+   "facts": [],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Infekt returns to Knoxville, veggie gang, are you ready? That was The 808's one-week-out reel, and the answer arrives Saturday, December 19, at the music venue at 808 Sevier Avenue: doors at 7, the show from 8 to midnight, eighteen and up with ID. On TicketWeb the Tier 2 general admission is thirty dollars plus $7.78 in fees, a two-pack runs $27.50 a ticket plus fees, orders are capped at six, and e-tickets go out closer to the date. Infekt is the dubstep producer behind the vegetable-themed brand his fans wear; this is the room's last touring headliner before the New Year's Eve party."
+    }
+   ],
+   "sources": [
+    {
+     "label": "The 808 — Infekt, Dec 19"
+    },
+    {
+     "label": "TicketWeb — Infekt at The 808 (price tiers, age limit)"
+    },
+    {
+     "label": "The 808 on Instagram — one week away"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-19T20:00:00-05:00",
+    "locationName": "The 808",
+    "locationAddress": "808 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [],
+    "igAct": {
+     "none": "plain venue (Andy, 2026-12-16): its stories never post to Instagram, so nothing is tagged"
+    },
+    "igSkip": true
+   }
+  },
+  {
+   "id": "fuego-night-pink-cactus",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat"
+   ],
+   "layout": "textOnly",
+   "title": "Fuego Night, a Latin dance night from Planet Doom and DJ Mara, heats up The Pink Cactus on Saturday at nine, eighteen and up",
+   "facts": [],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Things are about to heat up, Planet Doom wrote when it announced Fuego Night, a Latin night at The Pink Cactus on Saturday, December 19, at 9 PM. DJ Mara headlines with Jenny G, Chris Loor and Kasa behind the decks downstairs at 1147 Sevier Avenue, eighteen and up, with discounted presale tickets on loudstub.com and the karaoke rooms upstairs open as usual until 1."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Planet Doom on Instagram — Fuego Night"
+    },
+    {
+     "label": "Old Sevier District on Instagram — December in Old Sevier"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-19T21:00:00-05:00",
+    "locationName": "The Pink Cactus",
+    "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [],
+    "igAct": {
+     "none": "plain venue (Andy, 2026-12-16): its stories never post to Instagram, so nothing is tagged"
+    },
+    "igSkip": true
+   }
+  },
+  {
+   "id": "kerns-holiday-market-final-weekend",
+   "label": "Kern's",
+   "labelColor": "green",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageRight",
+   "title": "Kern's Holiday Market closes out its run this weekend with free gingerbread houses on Saturday and the last Santa photos on Sunday",
+   "deck": "Gingerbread Saturday, Santa Sunday.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sat Dec 19 and Sun Dec 20 · 11 AM – 6 PM · in The Hall"
+    },
+    {
+     "label": "Where",
+     "value": "Kern's · 2201 Kern's Rising Way"
+    },
+    {
+     "label": "Saturday",
+     "value": "Gingerbread house workshop with Muse, 11 – 6, free for all ages while supplies last · Letters to Santa (times on Eventbrite)"
+    },
+    {
+     "label": "Sunday",
+     "value": "Free photos with Santa, 1 – 4 · Letters to Santa"
+    },
+    {
+     "label": "Music",
+     "value": "Milkshake Fatty, The Jazz Mixed Messengers' Christmas jazz trio and An Ella Pinchok Xmas play across the weekend · Kern's posts the night for each"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "The third and final weekend of Kern's Holiday Market is Saturday and Sunday, 11 to 6 in The Hall: local makers, hot cocoa and the food hall around it. Saturday's free workshop is the big one, gingerbread house building with Muse, free for all ages while the supplies last, all day from 11. Sunday brings the last free photos with Santa of the season, 1 to 4, and the Letters to Santa workshop runs both days with times on Kern's Eventbrite."
+    },
+    {
+     "type": "paragraph",
+     "text": "Three acts play the hall over the weekend, Milkshake Fatty, the Jazz Mixed Messengers' Christmas jazz trio and An Ella Pinchok Xmas, with the night for each on Kern's Instagram story. Saturday is also the playoff watch party, noon kickoff with paid four-hour parking in force, and Momma's Pretzels' grand opening runs Friday and Saturday, so Sunday is the calmer day for small children and strollers. Kern's closes at 4 on Christmas Eve and is closed Christmas Day."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Kern's — Holidays at Kern's (market dates, workshops, Santa)",
+     "url": "https://kernsbakery.com/winter-holidays/"
+    },
+    {
+     "label": "Kern's on Instagram — the final week of the Holiday Market",
+     "url": "https://www.instagram.com/kernsknox/p/Dg74JA8CAP1/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-19T11:00:00-05:00",
+    "locationName": "Kern's",
+    "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "kerns"
+    ],
+    "igAct": {
+     "none": "a market; the vendors and Santa are not billed accounts"
+    },
+    "igBanner": [
+     "Last Holiday Market weekend at Kern's",
+     "Saturday and Sunday, eleven to six"
+    ],
+    "igQuip": "Last call at the Kern's Holiday Market: gingerbread Saturday, Santa Sunday."
+   },
+   "image": "/assets/spots/no27_gingerbread_house_icing_hands.jpg"
+  },
+  {
+   "id": "ugly-sweater-brunch-puckers",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "Ugly Sweater Brunch at Puckers on Sunday: wear your Christmas worst, eat from nine, and get your holiday photo taken from eleven",
+   "deck": "Your Christmas worst, photographed.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sun Dec 20 · brunch 9 AM – 2 PM · ugly-sweater photos 11 – 2"
+    },
+    {
+     "label": "Where",
+     "value": "Puckers Sports Grill · 222 E Blount Ave, Suite 1030"
+    },
+    {
+     "label": "Cost",
+     "value": "No cover, no reservations · brunch menu prices"
+    },
+    {
+     "label": "Weather",
+     "value": "Sunny and 51 · the warmest day of the four"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "The uglier the sweater, the better the brunch, says Puckers, which is holding an Ugly Sweater Brunch on Sunday, December 20. Dig out the Christmas sweater you would not be caught dead in any other day, come hungry from 9, and strike a pose: holiday photos run from 11 to 2 for anyone in a sweater bad enough. No reservations needed, just come wearing your Christmas worst, and let's see who shows up in the ugliest."
+    },
+    {
+     "type": "paragraph",
+     "text": "Puckers is the sports grill on Blount Avenue below the South Banks apartments, a block off the river. Sunday is also the day the Vols' basketball team hosts Marist at 4, so the screens will turn orange after the plates clear, and the grill has been teasing a basketball-season announcement for Tuesday the 22nd. Jack Frost shots, their words, are on the bar."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Puckers on Instagram — Ugly Sweater Brunch",
+     "url": "https://www.instagram.com/puckersknoxville/reel/Dgz2J7pCAzj/"
+    },
+    {
+     "label": "Puckers on Instagram — December 22",
+     "url": "https://www.instagram.com/puckersknoxville/reel/Dg-UADgixYi/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-20T09:00:00-05:00",
+    "locationName": "Puckers Sports Grill",
+    "locationAddress": "222 E Blount Ave, Suite 1030, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "puckers"
+    ],
+    "igAct": {
+     "none": "a brunch; no performer"
+    },
+    "igBanner": [
+     "Ugly Sweater Brunch at Puckers",
+     "Sunday, nine to two"
+    ],
+    "igQuip": "Wear your worst sweater to Puckers Sunday. Brunch at nine, photos at eleven."
+   },
+   "image": "/assets/spots/no27_ugly_sweater_mimosa_toast.jpg"
+  },
+  {
+   "id": "winter-fungi-id-ijams",
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Sun"
+   ],
+   "layout": "imageRight",
+   "title": "A winter fungi walk for beginners at Ijams Nature Center on Sunday morning: oyster mushrooms, lion's mane and the jelly fungi of the cold months",
+   "deck": "Winter is mushroom season too.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sun Dec 20 · 10 AM – noon"
+    },
+    {
+     "label": "Where",
+     "value": "Ijams Nature Center · 2915 Island Home Ave"
+    },
+    {
+     "label": "Cost",
+     "value": "$15 plus a 38-cent fee · a waiver once a year at ijams.org/waiver"
+    },
+    {
+     "label": "Weather",
+     "value": "Sunny and 51 by afternoon, frosty at the start"
+    }
+   ],
+   "ticket": {
+    "href": "https://www.ijams.org/event-details/winter-fungi-id-beginner-workshop-2026-12-20-10-00",
+    "image": "/assets/spots/ijams-nature-center-tickets.svg",
+    "alt": "Register at Ijams Nature Center"
+   },
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Out in the field, fungi identification doesn't leave mush-room for guessing. That is the park's joke, and the point of Sunday's beginner workshop: between oyster mushrooms, lion's mane and the different species of jelly fungus, there is plenty to find and forage for in the colder months. An Ijams naturalist spends two hours on where to look for them, their anatomy and function, and the larger role fungi play in the ecosystem."
+    },
+    {
+     "type": "paragraph",
+     "text": "Fifteen dollars plus a small fee, 10 to noon, and the once-a-year waiver applies. Sunday is the clear, warming day of the weekend, which is good walking weather and poor mushroom weather, so expect the lesson to lean on the logs that hold moisture. The workshop repeats January 3 and 24 for anyone who misses it."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Ijams Nature Center — Winter Fungi ID: Beginner Workshop",
+     "url": "https://www.ijams.org/event-details/winter-fungi-id-beginner-workshop-2026-12-20-10-00"
+    },
+    {
+     "label": "Ijams Nature Center on Instagram — this week at Ijams",
+     "url": "https://www.instagram.com/ijamsnaturecenter/p/Dg7fbXpjDoU/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-20T10:00:00-05:00",
+    "locationName": "Ijams Nature Center",
+    "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "ijams"
+    ],
+    "igAct": {
+     "none": "a naturalist-led workshop; no billed act"
+    },
+    "igBanner": [
+     "Winter fungi walk at Ijams Nature Center",
+     "Sunday, ten to noon, $15"
+    ],
+    "igQuip": "Lion's mane and jelly fungus at Ijams Nature Center Sunday morning. Bring a basket and a hand lens."
+   },
+   "image": "/assets/spots/no27_oyster_mushrooms_hand_lens.jpg"
+  },
+  {
+   "id": "kobys-paint-n-chill-printshop",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "Koby Hyde's third Christmas Paint n' Chill fills the Printshop taproom with easels on Sunday afternoon, then the wool-felting ornaments move in",
+   "deck": "Beer in one hand, brush in the other.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sun Dec 20 · 12:30 – 3 PM · wool felting with Rocky Top Rock Shop 3 – 6"
+    },
+    {
+     "label": "Where",
+     "value": "Printshop Beer Co. · 1532 Island Home Ave"
+    },
+    {
+     "label": "Cost",
+     "value": "$28.52 on Eventbrite, supplies included · all levels"
+    },
+    {
+     "label": "Who",
+     "value": "Koby Hyde, ArtByKoby, the Knoxville muralist"
+    }
+   ],
+   "ticket": {
+    "href": "https://www.eventbrite.com/e/kobys-christmas-paint-n-chill-tickets-2006004434263",
+    "image": "/assets/spots/printshop-tickets.svg",
+    "alt": "Get tickets at Printshop"
+   },
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Jump into the Christmas spirit and join me this Sunday at Printshop, says Koby Hyde, the Knoxville muralist whose Christmas painting series has hung in the taproom all season. His third annual Christmas Paint N Chill runs 12:30 to 3: a guided painting with a beer beside it, whether you're a seasoned painter or just looking to try something new, as Printshop puts it, with a ticket on Eventbrite for $28.52 that covers the supplies."
+    },
+    {
+     "type": "paragraph",
+     "text": "When the easels come down at 3, Rocky Top Rock Shop takes the room until 6 with a wool-felting workshop, one-of-a-kind holiday ornaments or a custom felted piece, supplies included and the leftovers yours to keep crafting with. Between the two it is an afternoon of last-minute handmade gifts on Island Home Avenue, and the brewery pours until 9 on Sundays."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Koby Hyde on Instagram — this Sunday at Printshop",
+     "url": "https://www.instagram.com/artbykoby/reel/Dg8aJcQML3g/"
+    },
+    {
+     "label": "Eventbrite — Koby's Christmas Paint N Chill",
+     "url": "https://www.eventbrite.com/e/kobys-christmas-paint-n-chill-tickets-2006004434263"
+    },
+    {
+     "label": "Printshop Beer Co. — taproom events",
+     "url": "https://printshopbeer.com/upcoming-events/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-20T12:30:00-05:00",
+    "locationName": "Printshop Beer Co.",
+    "locationAddress": "1532 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "printshop",
+     "artbykoby"
+    ],
+    "igAct": {
+     "key": "artbykoby"
+    },
+    "igBanner": [
+     "Koby's Paint n' Chill at Printshop",
+     "Sunday, twelve-thirty, $28.52"
+    ],
+    "igQuip": "Paint a Christmas scene with Koby Hyde at Printshop Sunday. Felted ornaments follow at three."
+   },
+   "image": "/assets/spots/no27_painter_brush_canvas_beer.jpg"
+  },
+  {
+   "id": "santa-paws-hiwire",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sun"
+   ],
+   "layout": "imageRight",
+   "title": "Santa Paws is back on at Hi-Wire this Sunday afternoon: dog photos with Santa, questionable sweaters encouraged, and adoptable dogs from the Humane Society",
+   "deck": "Your dog, Santa, and dogs who need you.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sun Dec 20 · 2 – 4 PM · rescheduled from Dec 6"
+    },
+    {
+     "label": "Where",
+     "value": "Hi-Wire Brewing Knoxville · 2020 Barber St"
+    },
+    {
+     "label": "Cost",
+     "value": "Free to come · photos by Cassie Krause Photography"
+    },
+    {
+     "label": "Who",
+     "value": "Santa · your dog · adoptable dogs from the Humane Society of the Tennessee Valley"
+    },
+    {
+     "label": "Weather",
+     "value": "Sunny and 51 · the pet-friendly taproom, with two decks"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Plot twist, Hi-Wire says: Santa rearranged his schedule, and Santa Paws is officially back on for Sunday, December 20, from 2 to 4. Mother Nature tried to cancel us, failed, and now we're doing this thing for real. Bring your pup in their most questionable holiday sweater for a photo with the big guy, shot by Cassie Krause Photography, and meet the adoptable dogs the Humane Society of the Tennessee Valley is bringing along, each one looking for a home before Christmas."
+    },
+    {
+     "type": "paragraph",
+     "text": "Hi-Wire's taproom is pet-friendly top to bottom, which is why Santa sits there. It is a brighter, warmer day than the one that washed out the first date, with two decks to spill onto. Sunday is a mimosa-and-Bloody-Mary day in the taproom, and the Holi-Slay the night before means the staff will have swept up the glitter by two. Hi-Wire is open noon to 9 on Sundays."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Hi-Wire Brewing Knoxville on Instagram — Santa Paws is back on",
+     "url": "https://www.instagram.com/hiwirebrewing_knx/p/Dgu9do3F5Jr/"
+    },
+    {
+     "label": "Humane Society of the Tennessee Valley",
+     "url": "https://www.humanesocietytennessee.org/"
+    },
+    {
+     "label": "Hi-Wire Brewing — Knoxville taproom hours",
+     "url": "https://hiwirebrewing.com/knoxville/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-20T14:00:00-05:00",
+    "locationName": "Hi-Wire Brewing Knoxville",
+    "locationAddress": "2020 Barber St, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "hiwire",
+     "hstv"
+    ],
+    "igAct": {
+     "none": "a photo afternoon; the co-presenter, the Humane Society of the Tennessee Valley, is tagged as the organization"
+    },
+    "igBanner": [
+     "Santa Paws at Hi-Wire",
+     "Sunday, two to four"
+    ],
+    "igQuip": "Dog photos with Santa at Hi-Wire Sunday, and the Humane Society brings dogs you can take home."
+   },
+   "image": "/assets/spots/no27_dog_santa_hat_sweater.jpg"
+  },
+  {
+   "id": "etba-bluegrass-jam-ijams",
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "The East Tennessee Bluegrass Association's monthly jam is Sunday afternoon at Ijams Nature Center, free, and beginners get the first hour",
+   "deck": "Bring an instrument, not a harmonica.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sun Dec 20 · 2 – 5 PM · beginners' jam 2 – 3, open jam 3 – 5"
+    },
+    {
+     "label": "Where",
+     "value": "Ijams Nature Center · 2915 Island Home Ave · the Visitor Center"
+    },
+    {
+     "label": "Cost",
+     "value": "Free · bring an acoustic bluegrass instrument · no harmonicas or spoons"
+    },
+    {
+     "label": "Weather",
+     "value": "Sunny and 51"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Every third Sunday the East Tennessee Bluegrass Association and Ijams Nature Center bring folks together to create music in a beautiful space, and December's is the 20th, 2 to 5 at the Visitor Center. It is a community jam for all acoustic bluegrass instruments and all skill levels: the first hour, 2 to 3, is the beginners' jam, and 3 to 5 is open to all jammers. The one rule, in the park's words, is no harmonicas or spoons at this time."
+    },
+    {
+     "type": "paragraph",
+     "text": "The association ran Pickin' on Christmas in the same building last Saturday and plays the jam as its monthly open door; a listener needs nothing but a seat. It is free, the beer garden and concessions are the Visitor Center's own, and with the owl prowl at 6 it makes a full Sunday at the park. The jam skips no month in winter, and January's is the 17th."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Ijams Nature Center — East Tennessee Bluegrass Association Monthly Jam",
+     "url": "https://www.ijams.org/event-details/special-event-east-tennessee-bluegrass-association-monthly-jam-2026-12-20-14-00"
+    },
+    {
+     "label": "East Tennessee Bluegrass Association on Instagram",
+     "url": "https://www.instagram.com/easttnbluegrassassociation/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-20T14:00:00-05:00",
+    "locationName": "Ijams Nature Center",
+    "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "ijams",
+     "east-tn-bluegrass"
+    ],
+    "igAct": {
+     "key": "east-tn-bluegrass"
+    },
+    "igBanner": [
+     "Bluegrass jam at Ijams Nature Center",
+     "Sunday, two to five, free"
+    ],
+    "igQuip": "Bring a banjo to Ijams Nature Center Sunday at two. Beginners get the first hour."
+   },
+   "image": "/assets/spots/no27_mandolin_player_eyes_closed.jpg"
+  },
+  {
+   "id": "specials-board",
+   "label": "Suttree Landing",
+   "labelColor": "gold",
+   "days": [
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "The week's board: Earl's game-day special on top of its Saturday margaritas, a dollar off Printshop pints at kickoff, and brunch deals on both sides of the avenue Sunday",
+   "facts": [
+    {
+     "label": "Earl's",
+     "value": "Thu $10 Patrón mango ritas · Fri $9 spicy pineapple ritas · Sat $8 house margaritas, $2 off all beer, and the game-day special ($2 off drafts, $6 Orange Bliss, 6-for-5 buckets, $2 off pizza) · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM · 610 Waterfront Dr · no reservations"
+    },
+    {
+     "label": "Printshop",
+     "value": "Thu 10% off cases · Fri $12 flights · Sat $1 off pints from 30 minutes before the Vols' noon kickoff to the final whistle, yoga with Rigazzi Wellness 10:30 · a can for the taproom tree gets $1 off your first pint"
+    },
+    {
+     "label": "SouthSide Garage",
+     "value": "Fri lunch from 11 with the Dia de torta · Sat open noon to midnight · Sun Dia de brunch 11 – 3 with mimosa and Bloody Mary specials · 1014 Sevier Ave"
+    },
+    {
+     "label": "Sevier Ave Burger",
+     "value": "Brunch Sat–Sun 11 – 2 · half off mimosas, Bellinis and Bloody Marys all day Sunday · The Naughty List burger (bacon jam, hot honey) through December"
+    },
+    {
+     "label": "Elsewhere",
+     "value": "Alliance Brewing: three crowlers to go earn a $10 gift card through Dec 31, and $1 a Dunkel to the Epilepsy Foundation · Redbud Kitchen: happy hour $3 margaritas weekdays 4 – 6, and a red envelope with every dine-in to open Jan 7 · Honeybee's winter menu (pho latte, rosemary bee) · SoKno Taco: all-day happy hour Sunday"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Saturday is the day the board turns orange. Earl's, in its enclosed river patio on Waterfront Drive, stacks the game-day special on top of its standing Saturday deal while Iowa is at Neyland: two dollars off drafts, six-dollar Orange Bliss cocktails, six beers for the price of five in a bucket and two dollars off pizza, next to eight-dollar house margaritas and two dollars off every beer. The rest of the rita-a-day week holds, ten-dollar Patrón mango Thursday, nine-dollar spicy pineapple Friday, seven-dollar mimosas and Bloody Marys Sunday, 11 to 10, and the kitchen just added a pimento cheese burger and new bourbons. Post a photo from a Saturday visit, tag Earl's and show the staff, and the chips and queso are free."
+    },
+    {
+     "type": "subhead",
+     "text": "Kickoff on Island Home"
+    },
+    {
+     "type": "paragraph",
+     "text": "Printshop takes a dollar off pints from half an hour before the noon kickoff until the final whistle, after a 10:30 yoga class with Rigazzi Wellness, and keeps its Thursday ten percent off cases and Friday twelve-dollar flights. SouthSide Garage opens for Friday lunch at 11 with the Dia de Foods torta, runs noon to midnight Saturday and brings back the Dia de brunch Sunday from 11 to 3 with mimosa and Bloody Mary specials."
+    },
+    {
+     "type": "subhead",
+     "text": "Sunday on the avenue"
+    },
+    {
+     "type": "paragraph",
+     "text": "Sevier Ave Burger serves brunch 11 to 2 both weekend days and takes half off mimosas, Bellinis and Bloody Marys all day Sunday; The Naughty List, December's bacon-jam-and-hot-honey burger, is on until the 31st. Alliance Brewing's crowler deal, any three to go and a ten-dollar digital gift card back, runs through the end of the year beside the Dunkel dollar for the Epilepsy Foundation. Redbud Kitchen's happy hour is three-dollar margaritas and five-dollar snacks weekdays 4 to 6, and every dine-in for the next two weeks comes with a sealed red envelope to open January 7, when its remodeled dining room reopens. Honeybee's winter menu landed last week, pho latte and rosemary bee among them, and SoKno Taco's Sunday happy hour runs all day."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Earl's — weekly specials and the game-day special",
+     "url": "https://earlsknox.com/specials/"
+    },
+    {
+     "label": "Earl's on Instagram — new menu items",
+     "url": "https://www.instagram.com/earlsknoxville/p/Dg7n6DvFsN8/"
+    },
+    {
+     "label": "Earl's on Instagram — the Saturday chips-and-queso post",
+     "url": "https://www.instagram.com/earlsknoxville/p/Dgu5QtVllyj/"
+    },
+    {
+     "label": "Printshop Beer Co. — specials",
+     "url": "https://printshopbeer.com/specials/"
+    },
+    {
+     "label": "SouthSide Garage — specials",
+     "url": "https://www.southsidegarageknox.com/specials/"
+    },
+    {
+     "label": "Sevier Ave Burger on Instagram — brunch and Sunday half-off",
+     "url": "https://www.instagram.com/sevieraveburgerco/p/Dg2oTPLnNld/"
+    },
+    {
+     "label": "Alliance Brewing on Instagram — the crowler deal",
+     "url": "https://www.instagram.com/alliancebrewing/p/Dg-gZ9HETYQ/"
+    },
+    {
+     "label": "Redbud Kitchen on Instagram — red envelopes",
+     "url": "https://www.instagram.com/redbudkitchenknox/p/Dg_DXG1kS9C/"
+    },
+    {
+     "label": "Redbud Kitchen on Instagram — happy hour",
+     "url": "https://www.instagram.com/redbudkitchenknox/p/DgyC_ZGkWw5/"
+    },
+    {
+     "label": "Honeybee Coffee on Instagram — the winter menu",
+     "url": "https://www.instagram.com/honeybeecoffeeco/p/DgsEFUpKwhN/"
+    },
+    {
+     "label": "SoKno Taco Cantina — specials",
+     "url": "https://soknotaco.com/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-19T11:00:00-05:00",
+    "locationName": "Earl's",
+    "locationAddress": "610 Waterfront Dr, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "earls",
+     "printshop",
+     "southside-garage",
+     "sevier-ave-burger",
+     "alliance"
+    ],
+    "igAct": {
+     "none": "a specials roundup; there is no act"
+    },
+    "igBannerSkipCheck": true,
+    "igBanner": [
+     "Game-day specials at Earl's, kickoff pints at Printshop",
+     "Saturday, noon kickoff · the week's board"
+    ],
+    "igQuip": "Earl's game-day board, Printshop's kickoff pints, Sunday brunch deals up and down Sevier."
+   },
+   "venueKey": "earls",
+   "image": "/assets/spots/no27_beer_bucket_ice_orange_ribbon.jpg"
+  }
+ ],
+ "scanner": [
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Thu"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no27_dj_crochet_turntable.jpg",
+   "title": "DJ Soularia's Craft Rave at Fly by Night",
+   "blurb": "Vinyl till midnight Thursday; bring a project or use the free art station.",
+   "href": "#dj-soularia-craft-rave-fly-by-night"
+  },
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Fri"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no27_festivus_pole_strongman.jpg",
+   "title": "Festivus at Alliance Brewing",
+   "blurb": "Feats of strength, airing of grievances, the pole. Friday, no cover.",
+   "href": "#festivus-alliance"
+  },
+  {
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Fri",
+    "Sun"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no27_screech_owl_flashlight_kid.jpg",
+   "title": "Family Owl Prowl at Ijams Nature Center",
+   "blurb": "Friday and Sunday at 6, $15, ages 10+. Meet the owls, then call for wild ones.",
+   "href": "#family-owl-prowl-ijams"
+  },
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat"
+   ],
+   "hot": true,
+   "image": "/assets/spots/no27_drag_queen_santa_hat_wink.jpg",
+   "title": "The Holi-Slay drag show at Hi-Wire",
+   "blurb": "Five queens Saturday 9 to 11:30, free, 18+. Get there early for a table.",
+   "href": "#holi-slay-hiwire"
+  },
+  {
+   "label": "Kern's",
+   "labelColor": "green",
+   "days": [
+    "Sat"
+   ],
+   "hot": true,
+   "image": "/assets/spots/no27_football_fan_orange_scarf_tv.jpg",
+   "title": "Playoff watch party at Kern's",
+   "blurb": "Iowa at Tennessee, noon kickoff, every screen and the lawn. Paid parking for the day.",
+   "href": "#kerns-playoff-watch-party"
+  },
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no27_glass_torch_icicle_v2.jpg",
+   "title": "Glass workshops at Printshop",
+   "blurb": "Melt an icicle ($45) or lead a dove ($80), Saturday 2 to 4:30.",
+   "href": "#glass-workshops-printshop"
+  },
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sun"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no27_dog_santa_hat_sweater.jpg",
+   "title": "Santa Paws at Hi-Wire",
+   "blurb": "Dog photos with Santa Sunday 2 to 4, plus adoptable dogs from the Humane Society.",
+   "href": "#santa-paws-hiwire"
+  },
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sun"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no27_ugly_sweater_mimosa_toast.jpg",
+   "title": "Ugly Sweater Brunch at Puckers",
+   "blurb": "Brunch from 9, sweater photos 11 to 2, no reservations.",
+   "href": "#ugly-sweater-brunch-puckers"
+  }
+ ],
+ "sidebar": {
+  "audio": {
+   "title": "Weekend Audio Briefing",
+   "intro": "Andy reads the weekend.",
+   "description": "Vol. 1 No. 27 · Dec 17–20",
+   "duration": "6:08",
+   "src": "/audio/2026-12-16.mp3"
+  },
+  "calendar": [
+   {
+    "month": "DEC",
+    "day": "17",
+    "title": "Alchemy and UpTop's ugly sweater party at Kern's",
+    "meta": "7 – 9 PM · $40 · a cigar, a cocktail, a tasting",
+    "starred": false,
+    "href": "#alchemy-ugly-sweater-party-kerns"
+   },
+   {
+    "month": "DEC",
+    "day": "17",
+    "title": "Holiday trivia at Printshop",
+    "meta": "7 – 9 PM · free · $1 wings from 5",
+    "starred": false,
+    "href": "#holiday-trivia-printshop"
+   },
+   {
+    "month": "DEC",
+    "day": "17",
+    "title": "DJ Soularia's Craft Rave at Fly by Night",
+    "meta": "8 PM – midnight · bring a project",
+    "starred": true,
+    "href": "#dj-soularia-craft-rave-fly-by-night"
+   },
+   {
+    "month": "DEC",
+    "day": "17",
+    "title": "Earl's $10 Patrón mango ritas; Printshop 10% off cases",
+    "meta": "11 AM – 10 PM · a rita a day all weekend",
+    "starred": false,
+    "href": "#specials-board"
+   },
+   {
+    "month": "DEC",
+    "day": "18",
+    "title": "Momma's Soft Pretzels grand opening at Kern's",
+    "meta": "9 AM – 10 PM, Fri and Sat · first 50 in line eat free",
+    "starred": false,
+    "href": "#mommas-pretzels-grand-opening-kerns"
+   },
+   {
+    "month": "DEC",
+    "day": "18",
+    "title": "Festivus at Alliance Brewing",
+    "meta": "noon – 10 PM · the pole, the grievances, the feats",
+    "starred": true,
+    "href": "#festivus-alliance"
+   },
+   {
+    "month": "DEC",
+    "day": "18",
+    "title": "Family Owl Prowl at Ijams Nature Center, night one",
+    "meta": "6 – 8 PM · $15 · ages 10+",
+    "starred": false,
+    "href": "#family-owl-prowl-ijams"
+   },
+   {
+    "month": "DEC",
+    "day": "18",
+    "title": "Beetlejuice Santa photos at Printshop",
+    "meta": "7 – 9 PM · free · $12 flights all day",
+    "starred": false,
+    "href": "#beetlejuice-santa-printshop"
+   },
+   {
+    "month": "DEC",
+    "day": "18",
+    "title": "First Bass x Planet Doom at The Pink Cactus",
+    "meta": "8 PM – 1 AM · 18+ · $20 · 11 DJs",
+    "starred": false,
+    "href": "#first-bass-planet-doom-pink-cactus"
+   },
+   {
+    "month": "DEC",
+    "day": "19",
+    "title": "Kern's Holiday Market, final weekend, with gingerbread houses",
+    "meta": "11 – 6 · free workshop while supplies last",
+    "starred": false,
+    "href": "#kerns-holiday-market-final-weekend"
+   },
+   {
+    "month": "DEC",
+    "day": "19",
+    "title": "Playoff watch party at Kern's",
+    "meta": "noon kickoff · doors early · paid parking",
+    "starred": true,
+    "href": "#kerns-playoff-watch-party"
+   },
+   {
+    "month": "DEC",
+    "day": "19",
+    "title": "Earl's game-day special and $8 margaritas; Printshop $1 off pints at kickoff",
+    "meta": "11 AM – 10 PM · SouthSide Garage noon – midnight",
+    "starred": false,
+    "href": "#specials-board"
+   },
+   {
+    "month": "DEC",
+    "day": "19",
+    "title": "Stained and hot glass workshops at Printshop",
+    "meta": "2 – 4:30 PM · $45 / $80 · book ahead",
+    "starred": false,
+    "href": "#glass-workshops-printshop"
+   },
+   {
+    "month": "DEC",
+    "day": "19",
+    "title": "Infekt at The 808",
+    "meta": "doors 7 · show 8 · 18+ · $30 + fees",
+    "starred": false,
+    "href": "#infekt-808"
+   },
+   {
+    "month": "DEC",
+    "day": "19",
+    "title": "The Knoxville Holi-Slay drag show at Hi-Wire",
+    "meta": "9 – 11:30 PM · free · 18+",
+    "starred": true,
+    "href": "#holi-slay-hiwire"
+   },
+   {
+    "month": "DEC",
+    "day": "19",
+    "title": "Fuego Night at The Pink Cactus",
+    "meta": "9 PM · 18+ · DJ Mara, Jenny G, Chris Loor, Kasa",
+    "starred": false,
+    "href": "#fuego-night-pink-cactus"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "Ugly Sweater Brunch at Puckers",
+    "meta": "9 AM – 2 PM · photos 11 – 2 · no reservations",
+    "starred": false,
+    "href": "#ugly-sweater-brunch-puckers"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "Winter fungi ID workshop at Ijams Nature Center",
+    "meta": "10 AM – noon · $15",
+    "starred": false,
+    "href": "#winter-fungi-id-ijams"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "Kern's Holiday Market, last day, with Santa photos",
+    "meta": "11 – 6 · Santa 1 – 4 · free",
+    "starred": false,
+    "href": "#kerns-holiday-market-final-weekend"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "SouthSide Garage Dia de brunch; half-off mimosas at Sevier Ave Burger",
+    "meta": "11 – 3 · Earl's $7 mimosas and Bloody Marys",
+    "starred": false,
+    "href": "#specials-board"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "Koby's Christmas Paint n' Chill at Printshop",
+    "meta": "12:30 – 3 PM · $28.52 · wool felting 3 – 6",
+    "starred": false,
+    "href": "#kobys-paint-n-chill-printshop"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "Santa Paws at Hi-Wire",
+    "meta": "2 – 4 PM · free · adoptable dogs",
+    "starred": true,
+    "href": "#santa-paws-hiwire"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "East Tennessee Bluegrass Association jam at Ijams Nature Center",
+    "meta": "2 – 5 PM · free · beginners 2 – 3",
+    "starred": false,
+    "href": "#etba-bluegrass-jam-ijams"
+   },
+   {
+    "month": "DEC",
+    "day": "20",
+    "title": "Family Owl Prowl at Ijams Nature Center, night two",
+    "meta": "6 – 8 PM · $15 · ages 10+",
+    "starred": false,
+    "href": "#family-owl-prowl-ijams"
+   }
+  ]
+ }
+}

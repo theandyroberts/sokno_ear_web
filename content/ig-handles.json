@@ -783,6 +783,78 @@
       "verified": "content/sources.json entry; live profile read 2026-12-07: 'Sevier Ave Burger Company, Restaurant, 1120 Sevier Ave', followed by @oldsevierdistrict",
       "confidence": "high",
       "added": "2026-12-07"
+    },
+    "tys-eye": {
+      "handle": "@tys_eye",
+      "name": "DJ Soularia (Ty's Eye; vinyl DJ, the Craft Rave cozy house night at Fly by Night Dec 17)",
+      "kind": "act",
+      "verified": "her own Dec 9 post on Fly by Night's grid announcing the Craft Rave (instagram.com/tys_eye/p/DgvJ-n-kVci/), and Benicio's Dec 2 month post naming DJ Soularia (@tys_eye) for Dec 17; live profile read 2026-12-16: 'DJ Soularia, Soularium Soundscapes, Spinning Vinyl', linktr.ee/tyseye",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "artbykoby": {
+      "handle": "@artbykoby",
+      "name": "Koby Hyde (ArtByKoby, muralist; Koby's Christmas Paint n' Chill at Printshop Dec 20)",
+      "kind": "act",
+      "verified": "his own reel on Printshop's grid ('join me this Sunday at print shop beer, 12:30-3'); Printshop's Nov 29 Small Business Saturday post tags him; live profile read 2026-12-16: 'ArtByKoby | Muralist | Knoxville, TN', links eventbrite.com/o/73657688683",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "morphine-drip": {
+      "handle": "@thevisioninred",
+      "name": "Morphine Drip (East TN drag artist; the Knoxville Holi-Slay at Hi-Wire Dec 19)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Knoxville's own Dec 3 Holi-Slay post (instagram.com/hiwirebrewing_knx/p/DggIoLJDTdf/); live profile read 2026-12-16: 'Morphine Drip, East TN Drag Artist, Miss SoKno Pride Forever, Host of Drag Survivor', followed by @hiwirebrewing_knx",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "lotza-minnailmi": {
+      "handle": "@lotzaminnailmi",
+      "name": "Twinkie Lotza Minnailmi (drag comedian; the Knoxville Holi-Slay at Hi-Wire Dec 19)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Knoxville's own Dec 3 Holi-Slay post; live profile read 2026-12-16: 'Lotza Minnailmi, Comedian', 1,107 followers",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "mercedes-alexander": {
+      "handle": "@themercedesalexander",
+      "name": "Mercedes Alexander (drag performer, show director at Core; the Knoxville Holi-Slay at Hi-Wire Dec 19)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Knoxville's own Dec 3 Holi-Slay post; live profile read 2026-12-16: 'Mercedes Alexander, Public figure, Show Director at @core.knoxbar', 6,478 followers",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "ida-carolina": {
+      "handle": "@goodqueenida",
+      "name": "Ida Carolina (drag performer; the Knoxville Holi-Slay at Hi-Wire Dec 19)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Knoxville's own Dec 3 Holi-Slay post; live profile read 2026-12-16: 'Ida Carolina, (Drag) Queen Elizabeth of the South & Potato Queen', 3,154 followers",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "sweet-t": {
+      "handle": "@officialsweett",
+      "name": "Sweet T (Knoxville drag queen; the Knoxville Holi-Slay at Hi-Wire Dec 19)",
+      "kind": "act",
+      "verified": "tagged in Hi-Wire Knoxville's own Dec 3 Holi-Slay post; live profile read 2026-12-16: 'Sweet T., A Knoxville queen serving up charisma, uniqueness, nerve, talent', followed by @hiwirebrewing_knx",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "mommas-pretzels": {
+      "handle": "@mommaspretzelsknoxville",
+      "name": "Momma's Soft Pretzels (new stall in Kern's Food Hall; grand opening Dec 18-19)",
+      "kind": "business",
+      "verified": "tagged in Kern's own Dec 14 grand-opening post (instagram.com/kernsknox/p/Dg75enao75S/); live profile read 2026-12-16: 'Momma's Soft Pretzels - Knoxville, family-owned, hand-rolled pretzels, Kerns Food Hall, 9a-9p Mon-Thurs, 9a-10p Fri-Sat', 2201 Kerns Rising Way",
+      "confidence": "high",
+      "added": "2026-12-16"
+    },
+    "hstv": {
+      "handle": "@hstv1885",
+      "name": "Humane Society of the Tennessee Valley (adoptable dogs at Santa Paws, Hi-Wire Dec 20)",
+      "kind": "org",
+      "verified": "tagged in Hi-Wire Knoxville's own Dec 9 Santa Paws post (instagram.com/hiwirebrewing_knx/p/Dgu9do3F5Jr/); live profile read 2026-12-16: 'Humane Society, TN Valley, founded in 1885', 6717 Kingston Pike, links humanesocietytennessee.org",
+      "confidence": "high",
+      "added": "2026-12-16"
     }
   }
 }

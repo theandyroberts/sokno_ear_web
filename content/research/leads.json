@@ -1,72 +1,7 @@
 {
   "_comment": "Dated things found during research that fall AFTER the episode being drafted. The next research pass starts here: confirm each against the venue, then it becomes a story or is dropped with a reason. Delete a lead once its date has passed.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-16",
   "leads": [
-    {
-      "date": "2026-12-15",
-      "what": "Knox Bingo at Kern's, 6:30; Jordan Butzine's Big Fun throwing-large class at Mighty Mud Tuesdays Dec 15/22/29, 6-9, $150",
-      "source": "kerns"
-    },
-    {
-      "date": "2026-12-16",
-      "what": "Free movie at Kern's: The Polar Express, 6:30; Dec 17 Alchemy x UpTop ugly sweater whiskey tasting 7 PM",
-      "source": "kerns"
-    },
-    {
-      "date": "2026-12-16",
-      "what": "Improv in the Wild with Manatee Vanity Improv at Ijams Nature Center",
-      "source": "ijams"
-    },
-    {
-      "date": "2026-12-17",
-      "what": "DJ Soularia's cozy house night at Fly by Night (Benicio's Dec 2 post)",
-      "source": "fly-by-night"
-    },
-    {
-      "date": "2026-12-18",
-      "what": "Wine & Wheel at Mighty Mud, 6-8, $60",
-      "source": "mighty-mud"
-    },
-    {
-      "date": "2026-12-18",
-      "what": "The Art of House at The 808 (Matt Silliman, Kevin Nowell, Jericho), 9 PM, 18+; Wine & Wheel at Mighty Mud 6-8",
-      "source": "the-808"
-    },
-    {
-      "date": "2026-12-18",
-      "what": "First Bass x Planet Doom at The Pink Cactus, 18+, $20, 11 DJs (Shmbls, Infinite Chlo, Lord Saliba, Mockingbird, Nark Angel, Gavin Hooper, Ahun, Bounceback865, Drop Wise, Yakota53, Pressure Method), flash tattoos, vendors",
-      "source": "pink-cactus"
-    },
-    {
-      "date": "2026-12-18",
-      "what": "Creature Creation at Mighty Mud 6-8, $60 (with Wine & Wheel the same night); Family Owl Prowl at Ijams Nature Center 6 PM",
-      "source": "mighty-mud"
-    },
-    {
-      "date": "2026-12-19",
-      "what": "Infekt at The 808, doors 7, 18+; Visualize stained glass at Printshop Dec 19 and Hi-Wire Dec 20",
-      "source": "the-808"
-    },
-    {
-      "date": "2026-12-19",
-      "what": "Kern's Holiday Market with Santa's gingerbread workshop (Dec 20 Santa photos 1-4); Infekt at The 808",
-      "source": "kerns"
-    },
-    {
-      "date": "2026-12-19",
-      "what": "Knoxville Holi-Slay drag show at Hi-Wire, 9-11:30 PM, free, 18+ (Morphine Drip, Twinkie Lotza Minailmi, Mercedes Alexander, Ida Carolina, Sweet T); simpletix also lists Brenda's Holly Jolly Drag Show 8-10",
-      "source": "hi-wire"
-    },
-    {
-      "date": "2026-12-19",
-      "what": "Fuego Night, a Latin night at The Pink Cactus by Planet Doom and DJ Mara, 9 PM, 18+ (Mara, Jenny G, Chris Loor, Kasa), tickets on loudstub",
-      "source": "pink-cactus"
-    },
-    {
-      "date": "2026-12-20",
-      "what": "Winter fungi ID workshop 10 AM, ETBA monthly jam 2 PM, carve-and-create block printing 2:30, mosaic coasters, Family Owl Prowl 6 PM, all at Ijams Nature Center; Cars & Coffee at Eggspectation 7-10 AM",
-      "source": "ijams"
-    },
     {
       "date": "2026-12-21",
       "what": "Ijams Winter Break Camp Dec 21-22, ages 6-12",
@@ -83,6 +18,21 @@
       "source": "ijams"
     },
     {
+      "date": "2026-12-21",
+      "what": "Winter Solstice Wander 6-9 and candlelight yoga with Hope Irwin 6-7 at Ijams Nature Center; Kindling the Light at Trailhead with Sage Sauna 5-8, $50",
+      "source": "ijams"
+    },
+    {
+      "date": "2026-12-22",
+      "what": "A Charlie Brown Christmas at Fly by Night, 7 PM: jazz by Nom de Plume (@nomdeplumejazz), paper snowflakes, egg nog (the venue's Dec 10 post)",
+      "source": "fly-by-night"
+    },
+    {
+      "date": "2026-12-22",
+      "what": "Puckers teases a basketball-season announcement for Dec 22 ('shoot your shot')",
+      "source": "puckers"
+    },
+    {
       "date": "2026-12-23",
       "what": "Free movie at Kern's: The Santa Clause, 6:30; Ijams Full Moon Hike 6 PM",
       "source": "kerns"
@@ -91,6 +41,11 @@
       "date": "2026-12-24",
       "what": "Kern's closes at 4 (closed Dec 25); The Pink Cactus closed Dec 24-25; Mighty Mud closes 2-3 Dec 24, closed Dec 25-26",
       "source": "kerns"
+    },
+    {
+      "date": "2026-12-27",
+      "what": "Reset, Renew, Rejuvenate yoga and sauna at Ijams Nature Center 11:30-2; The Breadlosers' fourth Sunday at Alliance (unconfirmed for December)",
+      "source": "ijams"
     },
     {
       "date": "2026-12-31",
@@ -108,9 +63,19 @@
       "source": "the-808"
     },
     {
+      "date": "2027-01-01",
+      "what": "First Day Hike at Ijams Nature Center, 10-noon",
+      "source": "ijams"
+    },
+    {
       "date": "2027-01-02",
       "what": "Govinda & Subsqwad, the Remystify tour, at The 808",
       "source": "the-808"
+    },
+    {
+      "date": "2027-01-07",
+      "what": "Redbud Kitchen's remodeled dining room reopens; red envelopes from December dine-ins open that day",
+      "source": "redbud"
     },
     {
       "date": "2027-01-08",
@@ -118,9 +83,19 @@
       "source": "mighty-mud"
     },
     {
+      "date": "2027-01-09",
+      "what": "The After Brunch Special at The Pink Cactus, doors 2, show 2:30, $10 presale (Lance Adams, Ashley Saturday, Joe Feeney, Shellyta Chatman, Worth Osborne, Gabe Grindstaff, Kris Bell, host Trevor Hutto)",
+      "source": "pink-cactus"
+    },
+    {
       "date": "2027-01-11",
       "what": "A Court of Forgotten Melody Midnight Release Ball at Hi-Wire, 7 PM-12:30 AM (simpletix)",
       "source": "hi-wire"
+    },
+    {
+      "date": "2027-01-16",
+      "what": "Truckstop Dickpill with Die for the Guild, Ritual Killer and Unresponsive at The 808, doors 7, 18+",
+      "source": "the-808"
     },
     {
       "date": "2027-01-19",
@@ -136,6 +111,11 @@
       "date": "2027-01-25",
       "what": "AMBC monthly meeting at SouthSide Garage, 7 PM",
       "source": "ambc"
+    },
+    {
+      "date": "2027-01-28",
+      "what": "Caleb Lee Hutchinson's Long Line of Losers Tour at The 808 with Alpine and Ella Pinchok",
+      "source": "the-808"
     },
     {
       "date": "2027-01-30",
@@ -163,6 +143,11 @@
       "source": "the-808"
     },
     {
+      "date": "2027-04-02",
+      "what": "Carnifex, The North American Misery Tour, at The 808 with Left To Suffer, Crown Magnetar, Pathology and The Crimson Armada",
+      "source": "the-808"
+    },
+    {
       "date": "2027-04-09",
       "what": "Late Night Radio and Artifakts, Relic Frequencies Tour, at The 808",
       "source": "the-808"
@@ -178,32 +163,36 @@
       "day": "Tue",
       "what": "Free Casino Rueda salsa at Alliance Brewing, 7 PM",
       "source": "alliance",
-      "seen": "2026-12-07",
-      "note": "The brewery's Nov 17 reel: every Tuesday at 7 in the side two room, free."
+      "seen": "2026-12-16",
+      "note": "Pinned post on the brewery's grid: every Tuesday at 7, free."
     },
     {
       "day": "Tue",
       "what": "Free team trivia at SouthSide Garage, 7 PM",
       "source": "southside-garage",
-      "seen": "2026-12-07"
+      "seen": "2026-12-16",
+      "note": "/events/ lists it for Dec 15, every Tuesday at 7."
     },
     {
       "day": "Wed",
       "what": "Singer & Songwriter Night open mic at Alliance Brewing, 7-10, led by Tom Smith",
       "source": "alliance",
-      "seen": "2026-11-12"
+      "seen": "2026-12-09",
+      "note": "The brewery's Dec 9 post: tonight at 7, open to everybody."
     },
     {
       "day": "Wed",
       "what": "Survivor watch party at Fly by Night, 8 PM",
       "source": "fly-by-night",
-      "seen": "2026-09-30"
+      "seen": "2026-12-16",
+      "note": "Talon Bray's post: the season finale party Wed Dec 16 at 7:45; the season is over after this."
     },
     {
       "day": "Wed",
       "what": "Singo at Sevier Ave Burger Co., 7 PM",
       "source": "sevier-ave-burger",
-      "seen": "2026-12-07"
+      "seen": "2026-12-16",
+      "note": "In the bio: SINGO Wednesdays 7 PM."
     },
     {
       "day": "Thu",
@@ -231,7 +220,7 @@
       "what": "Hi-Wire weekly lineup ($5 Mug Monday 20 oz flagship, Tue $5 flagship pints, Wed trivia at 7, Sat yoga at 11, Sunday mimosas and Bloodys)",
       "source": "hi-wire",
       "seen": "2026-11-21",
-      "note": "The venue's Nov 21 week post names all of these; yoga skipped Nov 28-29. The profile renders in the signed-in pane but its own captions only read when each post is opened there."
+      "note": "The venue's Nov 21 week post named all of these; Jill Davis's Dec 11 post says taproom yoga is off Dec 19-20 and 26-27. December lineup not reposted; unconfirmed this month."
     },
     {
       "day": "Wed",
@@ -244,14 +233,15 @@
       "day": "Thu",
       "what": "$1 wing night with Friends BBQ at Printshop, 5-9 (Fri $12 flights all day, Sat yoga 10:30)",
       "source": "printshop",
-      "seen": "2026-11-14",
-      "note": "The venue's Nov 14 week-ahead post names Thursday $1 wing night with Friends BBQ again (no time). /specials/ for Nov 17-21: Tue $16 pitchers, Thu 10% off cases, Fri $12 flights, Sat $1 off pints around the Vols kickoff."
+      "seen": "2026-12-16",
+      "note": "printshopbeer.com/upcoming-events: $1 Wing Night with Friends BBQ every Thursday 5-9; Thirsty Thursday 10% off cases; Friday $12 flights; Saturday yoga with Rigazzi Wellness 10:30."
     },
     {
       "day": "Thu",
       "what": "Roni's Mac Bar themed trivia at the Kern's Scruffy Bar, 6:30 PM; UpTop karaoke nights are one-offs (Nov 5)",
       "source": "kerns",
-      "seen": "2026-11-09"
+      "seen": "2026-12-16",
+      "note": "Kern's Dec 14 week slide: Roni's trivia Thursday Dec 17 at 6:30."
     },
     {
       "day": "Sun",
@@ -266,6 +256,13 @@
       "source": "kerns",
       "seen": "2026-12-07",
       "note": "Dec 20 on the December slide, 7-10 AM."
+    },
+    {
+      "day": "Mon",
+      "what": "Trivia at Puckers, 7 PM, 90 minutes, every Monday in December",
+      "source": "puckers",
+      "seen": "2026-12-07",
+      "note": "The venue's Dec 7 post."
     }
   ]
 }
