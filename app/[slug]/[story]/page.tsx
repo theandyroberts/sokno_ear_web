@@ -1,6 +1,6 @@
 import { getBySlug, getDraftBySlug, promoteStory } from "@/lib/episodes";
 import { Paper } from "@/components/Paper";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 
 // One page per story per episode: /{slug}/{storyId} is the story's own article
@@ -45,6 +45,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const { slug, story } = await params;
   const { episode } = resolveEpisode(slug);
   const promoted = episode ? promoteStory(episode, story) : null;
-  if (!promoted) notFound();
+  if (!promoted) {
+    // A story at a plain venue (scripts/venue-display.mjs) has no page of its own; it runs as
+    // text at the foot of its episode. Its old permalink, already in Google and in shared
+    // links, goes there rather than to a 404 (SEO check, 2026-12-16).
+    if (episode?.plainStories?.some((s) => s.id === story)) permanentRedirect(`/${slug}#${story}`);
+    notFound();
+  }
   return <Paper episode={promoted} storyView />;
 }
