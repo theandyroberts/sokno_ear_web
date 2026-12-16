@@ -11,9 +11,10 @@ entry.
 ## 2026-12-16
 
 Ninth regular check, run a day late (scheduled Dec 15 9 AM; ran Dec 16 noon). Deltas vs.
-2026-12-01. **Search Console could not be read: signed out again** (the pane landed on Google's
-"Verify it's you" for andy@sparkpoint.studio; Claude in Chrome was not connected, two tries).
-Alert sent. **One fix shipped:** The Pink Cactus's old story links were 404ing to readers;
+2026-12-01. **The morning run could not read Search Console: signed out again** (the pane landed
+on Google's "Verify it's you" for andy@sparkpoint.studio; Claude in Chrome was not connected,
+two tries). Alert sent; Andy signed in as andy@note15.com in the pane the same afternoon and
+Search Console was read in full (below). **One fix shipped:** The Pink Cactus's old story links were 404ing to readers;
 they now redirect to their episode (`aa67191`).
 
 ### Fixed
@@ -42,10 +43,23 @@ still clean.
 
 No. 27 (Dec 16) was not yet published at the time of the check.
 
-### Search Console
+### Search Console (as andy@note15.com, read after Andy re-signed in)
 
-**Not read.** Expect a new "Page with redirect" or "Not found (404)" group for the Pink
-Cactus URLs at the next read; both are fine now that they redirect.
+| Measure | Value | Delta |
+| --- | --- | --- |
+| Indexed / not indexed | **235 / 142** (page indexing last updated 2026-12-10) | +25 / +11 |
+| Not-indexed reasons | alternate canonical 56, discovered not crawled 61, crawled not indexed 15, redirect 4, robots 1 (`/stats`), **Excluded by 'noindex' tag 5 (new)** | +3, +1, +2, 0, 0, +5 |
+| Noindex (new reason, first detected Dec 11) | `/paused`, `/2026-11-11/feyleux-belltower-fbn`, `/2026-11-18/twilight-kerns`, two Pink Cactus stories; all crawled Dec 12 | — |
+| Performance, 28 days (Nov 17 – Dec 14) | **28 clicks**, 1,020 impressions, CTR 2.7%, avg position 9.1 | −2 clicks, +245 impressions, position 0 |
+| Top queries | marcel sletten 1/4, the ear knoxville tn 0/26, meteor shower tonight knoxville tn 0/10, kerns bar 0/7, krampus parade knoxville 0/5 | — |
+| Top pages | `/` 11/237, `/2026-10-14/the-808-parking-map` 4/86, `/2026-09-09/kerns-bars` 3/137 | homepage was 6 |
+| Daily clicks Dec 1–14 | 0, 0, 1, 3, 3, 0, 1, 0, 2, 1, 0, 0, 1, 1 = **13** | — |
+
+The new noindex reason is the Dec 11–12 site pause (`8ed44e1`, lifted `bd21d1f`): Google
+crawled while every page went to `/paused`, which is `noindex` by design. The two real stories
+are 200 and `index, follow` again and will clear on recrawl; `/paused` should stay out; the two
+Pink Cactus stories now redirect. No action. ChatGPT sent 21 people against Google's 13 clicks
+over Dec 1–14, so ChatGPT is back in front (Dec 1: Google 17, ChatGPT 14).
 
 ### AI and agents (the Ear's own log, Dec 1 14:12 – Dec 16 17:05 UTC, 15 days)
 
@@ -64,14 +78,15 @@ Cactus URLs at the next read; both are fine now that they redirect.
 
 Same method as Dec 1: probes (`.env`, `.git`, config, `../`, `.php`, `wp-`) dropped; page
 requests exclude `/_next`, `/assets`, `/stats`, `/api` and file extensions. Both periods now
-come from the Ear's own log. ChatGPT readers recovered on the December market stories;
-no Google comparison this time (Search Console unread). Page 3 of `docs/SEO-health-check.pdf`
-redrawn for Dec 1 – 16 (ChatGPT only, Google left out and said so); the status page updated.
+come from the Ear's own log. ChatGPT readers recovered on the December market stories.
+Page 3 of `docs/SEO-health-check.pdf` redrawn for Dec 1 – 16 with the Google comparison; the
+status page updated with the Search Console read.
 
 ### Alerting
 
 Alert for Search Console signed out (0 days) and text alerts off (32 days): **email sent**;
-**SMS skipped** (`AGENTPHONE_API_KEY` unset); **PushNotification requested** (mobile push).
+**SMS skipped** (`AGENTPHONE_API_KEY` unset); **PushNotification requested** (mobile push). Email landed and
+Andy signed in the same day; Search Console item closed.
 
 ---
 
