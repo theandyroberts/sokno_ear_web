@@ -8,6 +8,73 @@ entry.
 
 ---
 
+## 2026-12-16
+
+Ninth regular check, run a day late (scheduled Dec 15 9 AM; ran Dec 16 noon). Deltas vs.
+2026-12-01. **Search Console could not be read: signed out again** (the pane landed on Google's
+"Verify it's you" for andy@sparkpoint.studio; Claude in Chrome was not connected, two tries).
+Alert sent. **One fix shipped:** The Pink Cactus's old story links were 404ing to readers;
+they now redirect to their episode (`aa67191`).
+
+### Fixed
+
+The Dec 12 plain-venue switch (`de1cac5`) took the story pages away from The Pink Cactus's
+20 stories. Their URLs were in Google and in ChatGPT answers, and the Ear's log showed ~12
+human hits on them in two days, all 404. `app/[slug]/[story]/page.tsx` now sends a plain
+story's permalink to `/{episode}#{story}` (308, permanent), where the plain text still runs.
+Deployed through `scripts/redeploy.sh`; verified on three old links (308 → episode, anchor
+present on the page), a non-existent story still 404s, normal stories still 200, full sweep
+still clean.
+
+### Site-side audit
+
+| Check | Result | Delta |
+| --- | --- | --- |
+| `sitemap.xml` | 200, 43,725 bytes, **275 URLs** (6 static + 26 episodes + 243 stories), lastmod to 2026-12-09 | −6 (+1 static, +1 episode, −8 stories) |
+| Why stories fell | No. 26 added ~10; the Pink Cactus's 20 stories left the sitemap as plain stories on Dec 12 (by design) | — |
+| Full sweep | **275/275 200**, 0 noindexed, 0 canonical mismatches, NewsArticle on 243/243 stories | — |
+| Static URLs | `/parking` new in the sitemap (Dirty South parking map) | +1 |
+| Canonicals | `/` and latest `/2026-12-09` → `/`; older `/2026-12-02` → self; stories self; feature `/2026-12-09/tvboo-808` → `/2026-12-09`, absent from sitemap | ✓ |
+| `robots.txt` | `Allow: /`, `Disallow: /next`, `/draft/`, `/desk/`, `Host:`, `Sitemap:` | unchanged |
+| Noindex | `/next`, `/draft/*` 404 + `noindex`; `/dashboard` `noindex, nofollow` | ✓ |
+| `www` / `http` → apex | 301 on all four probes | ✓ still fixed (since 2026-09-15) |
+| `/stats/script.js` | 200 | ✓ |
+
+No. 27 (Dec 16) was not yet published at the time of the check.
+
+### Search Console
+
+**Not read.** Expect a new "Page with redirect" or "Not found (404)" group for the Pink
+Cactus URLs at the next read; both are fine now that they redirect.
+
+### AI and agents (the Ear's own log, Dec 1 14:12 – Dec 16 17:05 UTC, 15 days)
+
+| Measure | This period | Previous (Nov 15 – Dec 1, 16 days) |
+| --- | --- | --- |
+| People from ChatGPT answers | **21 IPs (25 IP-days), 34 visits**; 28 on iPhone | 14 IPs, 17 visits, 6 iPhone — **+7 people, double the visits** |
+| ChatGPT by day (people) | Dec 2 1, Dec 3 1, Dec 4 6, Dec 5 3, Dec 6 1, Dec 8 1, Dec 9 2, Dec 10 4, Dec 11 4, Dec 12 2; **none Dec 13 – 16** | none Nov 28 – Dec 1 |
+| Landing pages | `/` 18, `/2026-12-02/dark-market-krampuslauf-hiwire` 10, `/2026-12-02/great-outdoor-market-old-sevier` 3, Santa Paws 1, 2000s rave 1, a Pink Cactus story 1 | `/` 11 of 17 |
+| OAI-SearchBot | 3,988 requests, 1,111 Ear page requests, 43 pages | 7,510 / 1,683 / 80 |
+| ChatGPT-User | 278 page requests, 59 pages | 144 / 46 |
+| GPTBot | 52 requests, 2 page requests | 629 / 479 |
+| ClaudeBot / Claude-User | 225 page requests, 225 pages / 8 | 0 / 0 |
+| Amazonbot / Applebot / meta-externalagent | 677 (308 pages) / 80 (45) / 94 (54) | 637 / 80 / 31 |
+| Perplexity / CCBot / Bytespider | 2 / 0 / 0 | 3 / 0 / 0 |
+| Googlebot / bingbot | 387 (199 pages) / 380 (159 pages) | 150 / 316 |
+
+Same method as Dec 1: probes (`.env`, `.git`, config, `../`, `.php`, `wp-`) dropped; page
+requests exclude `/_next`, `/assets`, `/stats`, `/api` and file extensions. Both periods now
+come from the Ear's own log. ChatGPT readers recovered on the December market stories;
+no Google comparison this time (Search Console unread). Page 3 of `docs/SEO-health-check.pdf`
+redrawn for Dec 1 – 16 (ChatGPT only, Google left out and said so); the status page updated.
+
+### Alerting
+
+Alert for Search Console signed out (0 days) and text alerts off (32 days): **email sent**;
+**SMS skipped** (`AGENTPHONE_API_KEY` unset); **PushNotification requested** (mobile push).
+
+---
+
 ## 2026-12-01
 
 Eighth regular check. Deltas vs. 2026-11-15. **The morning run could not read Search Console:

@@ -68,7 +68,7 @@ that rides and what it reads; the specials board still held. *Close:* after the 
 week that has a dated repeat reads as designed.
 
 ### 3. Text alerts are off
-**Opened:** 2026-11-14 · **Age: 23 days** (as of 2026-12-07) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire); named again in the SEO alert email 2026-12-01
+**Opened:** 2026-11-14 · **Age: 23 days** (as of 2026-12-07) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire); named again in the SEO alert emails 2026-12-01 and 2026-12-16
 
 `scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env`
 has `AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO`, so no alert has ever gone out as a
@@ -86,12 +86,21 @@ pass), expecting `.ear-past--closed` on the day page. It depends on the weekday 
 on; every other run of the suite this autumn was on a weekday. *To close:* pin the test's
 "today" (or make the day page's fold independent of it) and run the suite on a Sunday.
 
+### 5. Search Console signed out again
+**Opened:** 2026-12-16 · **Age: 0 days** · **Andy's hands** · alerting — email sent 2026-12-16, SMS skipped, push requested
+
+The Dec 16 SEO check could not read Search Console: the Browser pane landed on Google's "Verify
+it's you" page (as andy@sparkpoint.studio) and Claude in Chrome was not connected. Second time
+(Dec 1 the same). Claude does not type passwords. *To close:* sign in as andy@note15.com in the
+Claude browser pane; the next check reads it in full.
+
 ---
 
 ## Closed
 
 | Item | Opened | Closed | What fixed it |
 | --- | --- | --- | --- |
+| The Pink Cactus's 20 old story links returned 404 to readers after its stories went plain (Dec 12) | 2026-12-16 | 2026-12-16 | `aa67191`: a plain story's permalink redirects (308) to `/{episode}#{story}`, where its text still runs; verified live on three links, sweep still 275/275 |
 | Every venue is invited as a collaborator on its post (the two-week test, Nov 25 – Dec 6) | 2026-11-23 | 2026-12-07 | Judged: 18 invites, none accepted; 15 pending on the post, The 808's 3 show no invite (it likely takes requests only from accounts it follows); invited posts shared 4 of 18 (22%), inside the eight-week 25–33%. The invite stays, once a week per venue (open item 1); `collab-invites` closed; `docs/ig-reviews/2026-12-07.md` |
 | Search Console signed out: the Dec 1 SEO check could not read it (Google asked to verify the sign-in in Chrome and in the pane) | 2026-12-01 | 2026-12-01 | Andy got the alert email and signed in as andy@note15.com in the Claude browser pane the same day; the check then read it in full (210 indexed, 30 clicks in 28 days) |
 | Every dated post goes out a day early (the timing test's result) | 2026-11-23 | 2026-11-30 | First live week clean: five of five dated posts 24 hours before their old slot, five posts on publish Wednesday (roundup, feature, Reel, karaoke, Opt Outside), nothing before publish day, nothing dropped, every post on its slot. `assignTimingArms` keeps `all-early` as the default; `all-posts-early` closed; `docs/ig-reviews/2026-11-30.md` |
