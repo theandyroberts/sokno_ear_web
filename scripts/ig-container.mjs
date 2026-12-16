@@ -63,9 +63,38 @@ export const MAX_IMAGE_TAGS = 5;
 export const COLLAB_MOVE = "collab-invites";
 /** Instagram allows three collaborators on a post; the venue alone is the ask. */
 export const MAX_COLLABORATORS = 1;
+/**
+ * The invites are OFF (decided 2026-12-16). Three weeks, 26 invites, none accepted: 21 sit
+ * "invited but hasn't accepted yet" on the post, four (every one of The 808's) never
+ * showed, one went down with its post. The invite asks a venue to put the Ear's engraving
+ * on its own grid, and in the same fortnight two venues objected to the art itself. The
+ * tag stays: it has run since September without a word against it. Andy's "Don't" on
+ * `collab-invites-off` puts the once-a-week invite back.
+ */
+export const COLLAB_OFF_MOVE = "collab-invites-off";
+export const COLLAB_INVITES_HELD = true;
 
-export function collabInvitesOn(moves) {
-  return !(moves ?? []).some((m) => m.key === COLLAB_MOVE && m.answer === "no");
+export function collabInvitesOn(moves, { held = COLLAB_INVITES_HELD } = {}) {
+  const list = moves ?? [];
+  if (list.some((m) => m.key === COLLAB_MOVE && m.answer === "no")) return false;
+  if (!held) return true;
+  return list.some((m) => m.key === COLLAB_OFF_MOVE && m.answer === "no");
+}
+
+/**
+ * Instagram is FROZEN: Andy, 2026-12-11, "freeze all new instagram posts until further
+ * notice", after two venues objected to the AI artwork. The posting cron on the VPS is
+ * commented out (`scripts/ig-freeze.sh status`), and while this is true `ig-queue.mjs`
+ * stages a week without approving it and `ig-approve.mjs` refuses to approve one. His
+ * "Go ahead" on the dashboard move `instagram-restart` is his word: the task that reads it
+ * runs `scripts/ig-freeze.sh thaw` on the VPS, approves the week and flips this to false.
+ */
+export const FREEZE_MOVE = "instagram-restart";
+export const INSTAGRAM_FROZEN = true;
+
+export function instagramFrozen(moves, { frozen = INSTAGRAM_FROZEN } = {}) {
+  if (!frozen) return false;
+  return !(moves ?? []).some((m) => m.key === FREEZE_MOVE && m.answer === "go");
 }
 
 /**

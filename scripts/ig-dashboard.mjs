@@ -137,7 +137,7 @@ function weekStrip(week, legend) {
   const cells = week.map((p, i) => `<div class="g-cell${p.group ? ` g-cell--${esc(p.group)}` : ""}${i && week[i - 1].day !== p.day ? " g-cell--newday" : ""}" title="${esc(p.title)}">
   <div class="g-cell-img"><img src="${esc(p.img)}" alt="${esc(p.title)}" loading="lazy"></div>
   <div class="g-cell-bar"><i style="height:${Math.max(6, Math.round((p.reach / top) * 100))}%"></i></div>
-  <div class="g-cell-n">${esc(p.reach)}</div>
+  <div class="g-cell-n">${esc(p.reachLabel ?? p.reach)}</div>
   <div class="g-cell-t">${esc(p.day)} ${esc(p.time)}</div>
 </div>`).join("\n");
   const key = (legend ?? []).map((l) => `<span><i class="g-key g-key--${esc(l.group)}"></i>${esc(l.label)}</span>`).join("");
@@ -290,9 +290,10 @@ export const CSS = `
   .g-cell-t{font-family:var(--mono);font-size:9.5px;color:var(--gray-lite);margin-top:1px;white-space:nowrap;overflow:hidden}
   .g-cell--hot .g-cell-img{border-bottom-color:var(--alert)} .g-cell--hot .g-cell-bar i{background:var(--alert)}
   .g-cell--lead .g-cell-img{border-bottom-color:var(--yellow-deep)} .g-cell--lead .g-cell-bar i{background:var(--yellow-deep)}
+  .g-cell--gone .g-cell-img{opacity:.42;filter:grayscale(1)} .g-cell--gone .g-cell-bar i{background:var(--line)} .g-cell--gone .g-cell-n{color:var(--ink-soft)}
   .g-legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-family:var(--mono);font-size:12px;color:var(--gray)}
   .g-key{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--gray-lite)}
-  .g-key--hot{background:var(--alert)} .g-key--lead{background:var(--yellow-deep)}
+  .g-key--hot{background:var(--alert)} .g-key--lead{background:var(--yellow-deep)} .g-key--gone{background:var(--line)}
   .g-two{display:grid;grid-template-columns:1fr 1fr;gap:34px}
   .g-two--wide{grid-template-columns:1.15fr 1fr}
   .g-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}

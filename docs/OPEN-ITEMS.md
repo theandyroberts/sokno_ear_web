@@ -36,39 +36,51 @@ tickets the Instagram reviews used until 2026-09-28 (A1–A16) meant nothing to 
 retired; where an old one appears below, its name is beside it. Things Andy can answer are
 **moves** on the dashboard (`node scripts/pub-status.mjs moves`).
 
-### 1. One invite a week per venue — first week Wed Dec 9
-**Opened:** 2026-12-07 · **Claude's** · **Move:** `one-invite-a-week` · **Due: Wed 2026-12-09**
+### 1. Instagram is frozen — Andy's decision, Dec 11; the way back is a button
+**Opened:** 2026-12-11 · **Age: 5 days** (as of 2026-12-16) · **Claude's** · **Move:** `instagram-restart` (asks permission) · **Due: Wed 2026-12-23** · not alerting (his own decision, made knowingly)
 
-The invites were judged on Dec 7 (closed below): two weeks, 18 sent, none accepted. The ask
-stays, once: a venue's first story post of the week carries `collaborators`, its later posts
-the tag alone (`capInvitesPerVenue` in `scripts/ig-container.mjs`, run in `scripts/ig-queue.mjs`
-after the slots are final; the held handle is kept on the post as `inviteHeld`). Under the
-rule No. 25 would have sent 8 invites, not 12. Andy's Don't puts the invite back on every
-post. Five tests in `tests/ig-collab.test.ts`. *Measures, Mon Dec 14:* the "already invited on
-an earlier post this week" lines in the No. 26 build; invites sent against story posts; any
-acceptance (the post on the venue's profile); `droppedCollaborators`. *Close:* after the first
-live week reads as designed.
+Andy, 2026-12-11: "freeze all new instagram posts until further notice", after The 808 (Dec 8) and
+The Pink Cactus (Dec 11) objected to the AI artwork. The VPS cron line that runs `ig-post.mjs` is
+commented (`#FROZEN 2026-12-11`; `bash scripts/ig-freeze.sh status`), the No. 26 queue is
+`approved: false`, and its two Sunday Ijams posts never went (now `skipped`). Four No. 26 posts
+came off the grid the same day (the roundup, the Reel, both Pink Cactus posts). **Dec 16:**
+`INSTAGRAM_FROZEN` in `scripts/ig-container.mjs`; `ig-queue.mjs` stages without approving and
+`ig-approve.mjs` refuses while frozen; `scripts/ig-freeze.sh thaw` puts the cron back. *When he
+answers Go ahead:* thaw on the VPS, `ig-approve.mjs <slug> --force`, flip the constant, commit,
+`handled`. *Close:* the first thawed week's posts on their slots. `docs/ig-reviews/2026-12-16.md`.
 
-### 2. A class on a new date is a new post, not a repeat — second week Wed Dec 9
-**Opened:** 2026-11-30 · **Age: 7 days** (as of 2026-12-07) · **Claude's** · **Move:** `new-date-rides` · **Due: Wed 2026-12-02**
+### 2. Collaborator invites off — first drip without them is the first thawed week
+**Opened:** 2026-12-16 · **Claude's** · **Move:** `collab-invites-off` · **Due: Wed 2026-12-23**
 
-The standing-item cap (`scripts/ig-repeats.mjs`, built for the specials board) counted the
-Fall Fungi walk and the Block Printing class as repeats in No. 24 because their keys had run
-on Nov 11, fourteen days earlier on different dates; it held both with the specials board and
-gave its one slot to the karaoke hour (declared standing, no history, so first in the
-rotation), which read 24 unshared. The first Fall Fungi post read 329, the third-best post
-ever. Now `isNewDate`: a dated story whose key last ran more than `FRESH_AFTER_DAYS` (10)
-before the episode date is a new post unless declared standing; a weekly item (seven days
-back) is still a repeat. `ig-queue.mjs` logs each story that rides under the rule;
-`newDateRidesOn(moves)` reads Andy's Don't. Seven tests in `tests/ig-repeats.test.ts`,
-one the real No. 24 line-up. **2026-12-07:** No. 25 was all first-run stories; the specials
-board rode as the one repeat (25) and no dated repeat came round, so the rule has not been
-exercised live. *Measures, Mon Dec 14:* the warning line in the No. 26 build; any dated repeat
-that rides and what it reads; the specials board still held. *Close:* after the first live
-week that has a dated repeat reads as designed.
+Three weeks, 26 invites, none accepted (21 pending on the post, four never showed — all The 808's —
+one gone with its post); invited posts shared 16% against the ten-week 23%. The invite asks a venue
+to put the Ear's engraving on its own grid, and two venues objected to the art in the same
+fortnight. `COLLAB_INVITES_HELD = true` in `scripts/ig-container.mjs`; Andy's Don't puts the
+once-a-week invite back; the tag stays. Nine tests in `tests/ig-collab.test.ts`. *Measures:* the
+"collaborator invites off" line in the next build; no `collaborators` on any post; the share rate
+of tagged posts holds at 20–30%. *Close:* after the first live week.
 
-### 3. Text alerts are off
-**Opened:** 2026-11-14 · **Age: 23 days** (as of 2026-12-07) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire); named again in the SEO alert emails 2026-12-01 and 2026-12-16
+### 3. A class on a new date is a new post, not a repeat — still untested
+**Opened:** 2026-11-30 · **Age: 16 days** (as of 2026-12-16) · **Claude's** · **Move:** `new-date-rides` · **Due: Wed 2026-12-02**
+
+`isNewDate` in `scripts/ig-repeats.mjs` (a dated story whose key last ran more than ten days
+before the episode is a new post unless declared standing). No. 25 was all first-run stories;
+No. 26's Kern's Holiday Market weekend two is a different key from Dec 4's, so no repeat came
+round; No. 24's Fall Fungi and Block Printing (held as repeats, 329 on the first run) are the case
+it was built for. *Measures:* the warning line in the next build; any dated repeat that rides and
+what it reads. *Close:* after the first live week that has one.
+
+### 4. The Mac mini missed its Monday and Tuesday tasks (Dec 14–15)
+**Opened:** 2026-12-16 · **Claude's** · alerting — push sent 2026-12-16
+
+The Instagram review scheduled for Mon Dec 14 09:00 fired on Wed Dec 16 at 12:04; the Tuesday
+research pass, episode draft, audio and party plan for No. 27 had not run as of noon Wednesday
+(the desk shows them undone). Nothing posts (the freeze), but the publish has no draft to publish.
+*To close:* find why the scheduler slept (the Mac asleep or the app closed over the weekend?) and
+see the Dec 21–22 tasks fire on time.
+
+### 5. Text alerts are off
+**Opened:** 2026-11-14 · **Age: 32 days** (as of 2026-12-16) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire); named again in the SEO alert email 2026-12-01
 
 `scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env`
 has `AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO`, so no alert has ever gone out as a
@@ -77,22 +89,17 @@ while Remote Control is on. Nothing in the pipeline is blocked by it; it means a
 post failure reaches Andy by email and push only. *To close:* an AgentPhone API key and
 Andy's mobile number in that `.env`; then send a test with `node --env-file=.env scripts/notify.mjs`.
 
-### 4. `tests/venue-page.test.tsx` fails on a Sunday
-**Opened:** 2026-12-07 · **Claude's** · not alerting (nothing live is affected)
+### 6. Two tests fail on the unchanged tree
+**Opened:** 2026-12-07 (`venue-page`), 2026-12-16 (`venue-notify-sender`) · **Age: 9 days** · **Claude's** · not alerting (nothing live is affected)
 
-Found by the Dec 7 Instagram review's full `vitest run`: "this Saturday first, then the
-filigree, 'Last Saturday' inside the fold" fails on the unchanged tree as well (518 of 519
-pass), expecting `.ear-past--closed` on the day page. It depends on the weekday the suite runs
-on; every other run of the suite this autumn was on a weekday. *To close:* pin the test's
-"today" (or make the day page's fold independent of it) and run the suite on a Sunday.
-
-### 5. Search Console signed out again
-**Opened:** 2026-12-16 · **Age: 0 days** · **Andy's hands** · alerting — email sent 2026-12-16, SMS skipped, push requested
-
-The Dec 16 SEO check could not read Search Console: the Browser pane landed on Google's "Verify
-it's you" page (as andy@sparkpoint.studio) and Claude in Chrome was not connected. Second time
-(Dec 1 the same). Claude does not type passwords. *To close:* sign in as andy@note15.com in the
-Claude browser pane; the next check reads it in full.
+`tests/venue-page.test.tsx` "this Saturday first, then the filigree, 'Last Saturday' inside the
+fold" fails on the unchanged tree (found on a Sunday, Dec 7; failing on a Wednesday too, Dec 16),
+expecting `.ear-past--closed` on the day page. `tests/venue-notify-sender.test.ts` "preserves the
+already-sent guard" fails since the Dec 8 venue-notes change: the sender reads
+`content/ig-queue/<slug>.json` (for the post link) and the test's `readFileSync` mock throws on
+it. 534 of 537 pass; the third failure on Dec 16 (`tests/venue-mark.test.tsx`, The 808's framed
+mark) belongs to the uncommitted change making The 808 plain. *To close:* pin the day page's
+"today"; mock the queue read; re-aim or drop the 808 mark test with that commit.
 
 ---
 
@@ -100,6 +107,7 @@ Claude browser pane; the next check reads it in full.
 
 | Item | Opened | Closed | What fixed it |
 | --- | --- | --- | --- |
+| One invite a week per venue (the invite cap, first week Dec 9) | 2026-12-07 | 2026-12-16 | First live week as designed: 8 invites sent, 4 held as "already invited this week", none accepted, The 808's never showed. Three weeks in all: 26 sent, 0 accepted. Superseded by *collaborator invites off* (open item 2); `one-invite-a-week` closed; `docs/ig-reviews/2026-12-16.md` |
 | The Pink Cactus's 20 old story links returned 404 to readers after its stories went plain (Dec 12) | 2026-12-16 | 2026-12-16 | `aa67191`: a plain story's permalink redirects (308) to `/{episode}#{story}`, where its text still runs; verified live on three links, sweep still 275/275 |
 | Every venue is invited as a collaborator on its post (the two-week test, Nov 25 – Dec 6) | 2026-11-23 | 2026-12-07 | Judged: 18 invites, none accepted; 15 pending on the post, The 808's 3 show no invite (it likely takes requests only from accounts it follows); invited posts shared 4 of 18 (22%), inside the eight-week 25–33%. The invite stays, once a week per venue (open item 1); `collab-invites` closed; `docs/ig-reviews/2026-12-07.md` |
 | Search Console signed out: the Dec 1 SEO check could not read it (Google asked to verify the sign-in in Chrome and in the pane) | 2026-12-01 | 2026-12-01 | Andy got the alert email and signed in as andy@note15.com in the Claude browser pane the same day; the check then read it in full (210 indexed, 30 clicks in 28 days) |

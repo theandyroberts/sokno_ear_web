@@ -1,14 +1,39 @@
 // @vitest-environment node
 import { describe, it, expect } from "vitest";
-import { collaboratorsFor, collabInvitesOn, dropCollaborators, publishPost, COLLAB_MOVE, MAX_COLLABORATORS } from "../scripts/ig-container.mjs";
+import { collaboratorsFor, collabInvitesOn, dropCollaborators, publishPost, COLLAB_MOVE, COLLAB_OFF_MOVE, COLLAB_INVITES_HELD, MAX_COLLABORATORS, instagramFrozen, FREEZE_MOVE, INSTAGRAM_FROZEN } from "../scripts/ig-container.mjs";
 
 describe("collabInvitesOn", () => {
-  it("invites unless Andy answered Don't on the dashboard", () => {
-    expect(collabInvitesOn([])).toBe(true);
-    expect(collabInvitesOn(undefined)).toBe(true);
-    expect(collabInvitesOn([{ key: COLLAB_MOVE, answer: "go" }])).toBe(true);
-    expect(collabInvitesOn([{ key: "tag-every-post", answer: "no" }])).toBe(true);
-    expect(collabInvitesOn([{ key: COLLAB_MOVE, answer: "no" }])).toBe(false);
+  it("is off since Dec 16 (26 invites in three weeks, none accepted) unless Andy answers Don't to turning them off", () => {
+    expect(COLLAB_INVITES_HELD).toBe(true);
+    expect(collabInvitesOn([])).toBe(false);
+    expect(collabInvitesOn(undefined)).toBe(false);
+    expect(collabInvitesOn([{ key: COLLAB_OFF_MOVE, answer: "go" }])).toBe(false);
+    expect(collabInvitesOn([{ key: "tag-every-post", answer: "no" }])).toBe(false);
+    expect(collabInvitesOn([{ key: COLLAB_OFF_MOVE, answer: "no" }])).toBe(true);
+  });
+  it("before the hold, invited unless Andy answered Don't on the first move", () => {
+    expect(collabInvitesOn([], { held: false })).toBe(true);
+    expect(collabInvitesOn(undefined, { held: false })).toBe(true);
+    expect(collabInvitesOn([{ key: COLLAB_MOVE, answer: "go" }], { held: false })).toBe(true);
+    expect(collabInvitesOn([{ key: COLLAB_MOVE, answer: "no" }], { held: false })).toBe(false);
+  });
+  it("his old Don't on the first move still wins, whatever he says about the hold", () => {
+    expect(collabInvitesOn([{ key: COLLAB_MOVE, answer: "no" }, { key: COLLAB_OFF_MOVE, answer: "no" }])).toBe(false);
+  });
+});
+
+describe("instagramFrozen", () => {
+  it("is frozen (Andy, 2026-12-11) until he answers Go ahead on the restart move", () => {
+    expect(INSTAGRAM_FROZEN).toBe(true);
+    expect(instagramFrozen([])).toBe(true);
+    expect(instagramFrozen(undefined)).toBe(true);
+    expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "no" }])).toBe(true);
+    expect(instagramFrozen([{ key: "collab-invites-off", answer: "go" }])).toBe(true);
+    expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "go" }])).toBe(false);
+  });
+  it("is nothing once the constant is flipped back", () => {
+    expect(instagramFrozen([], { frozen: false })).toBe(false);
+    expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "no" }], { frozen: false })).toBe(false);
   });
 });
 

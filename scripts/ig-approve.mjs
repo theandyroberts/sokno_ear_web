@@ -16,6 +16,22 @@ if (!fs.existsSync(p)) {
   process.exit(1);
 }
 const q = JSON.parse(fs.readFileSync(p, "utf8"));
+
+// Instagram is frozen (Andy, 2026-12-11) until he answers Go ahead on the dashboard move
+// `instagram-restart`; approving a week while it is frozen would post the moment the cron
+// is thawed. --force is for the task that acts on his Go ahead (and flips INSTAGRAM_FROZEN).
+if (!flags.includes("--revoke") && !flags.includes("--force")) {
+  const { instagramFrozen } = await import("./ig-container.mjs");
+  let moves = [];
+  try {
+    const { hasStore, openStore } = await import("./pub-status-store.mjs");
+    if (hasStore()) { const { listMoves } = await import("./pub-status-lib.mjs"); const db = await openStore(); moves = listMoves(db, { all: true }); db.close(); }
+  } catch { /* no store here: the constant decides */ }
+  if (instagramFrozen(moves)) {
+    console.error(`✗ ${slug} not approved — Instagram is frozen (Andy, 2026-12-11). His Go ahead on the dashboard move instagram-restart lifts it; then: bash scripts/ig-freeze.sh thaw (on the VPS), node scripts/ig-approve.mjs ${slug} --force, and set INSTAGRAM_FROZEN = false in scripts/ig-container.mjs.`);
+    process.exit(2);
+  }
+}
 const drop = new Set((flags.find((f) => f.startsWith("--drop="))?.split("=")[1] ?? "").split(",").filter(Boolean));
 
 if (flags.includes("--revoke")) {

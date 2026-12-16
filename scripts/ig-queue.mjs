@@ -15,7 +15,7 @@ import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTiming
 import { priorRunsById, pickRepeatsToDrop, standingKeyOf, isNewDate, newDateRidesOn, MAX_REPEATS_PER_EPISODE, FRESH_AFTER_DAYS } from "./ig-repeats.mjs";
 import { checkBanner } from "./ig-banner-check.mjs";
 import { buildRoundup, buildVenueRoundup, pickSingles, roundupIsOn, roundupSlideTagsOn, venueCarouselsOn, MAX_SINGLES_PER_VENUE } from "./ig-roundup.mjs";
-import { userTagsFor, imageTagsOn, artistTagsOn, adIsOn, abBucket, collaboratorsFor, collabInvitesOn, capInvitesPerVenue, oneInviteAWeekOn } from "./ig-container.mjs";
+import { userTagsFor, imageTagsOn, artistTagsOn, adIsOn, abBucket, collaboratorsFor, collabInvitesOn, capInvitesPerVenue, oneInviteAWeekOn, instagramFrozen } from "./ig-container.mjs";
 import { reelIsOn, buildReelPost } from "./ig-reel.mjs";
 
 const SITE = "https://soknoear.com";
@@ -269,7 +269,7 @@ let prevQueue = null;
 try { prevQueue = JSON.parse(fs.readFileSync(queuePath, "utf8")); } catch { /* first staging */ }
 const wentOutTheOldWay = Boolean(prevQueue?.posts?.some((p) => p.id === "episode-drop" && p.status !== "pending"));
 
-if (!collabInvitesOn(moves)) warnings.push("collaborator invites off — Andy answered “Don't” on the dashboard; the venue is tagged, not invited");
+if (!collabInvitesOn(moves)) warnings.push("collaborator invites off (decided 2026-12-16: 26 sent in three weeks, none accepted) — the venue is tagged, not invited; Andy's “Don't” on collab-invites-off puts them back");
 
 // Andy answering "Don't" to tagging every picture puts the old 50/50 split back.
 if (!imageTagsOn(moves)) {
@@ -563,11 +563,17 @@ if (fs.existsSync(path.join(promoDir, "teaser.jpg"))) {
 const { posts: spacedPosts, moved } = spaceOutPosts(posts, Date.now());
 if (moved) warnings.push(`${moved} post(s) were past due or too tightly packed — rescheduled to keep ${MIN_GAP_MIN} min between posts`);
 
+// Instagram is frozen (Andy, 2026-12-11) until he answers "Go ahead" on the dashboard
+// move `instagram-restart`: the week is staged so it is ready, but never approved.
+const frozen = instagramFrozen(moves);
+if (frozen) warnings.push("INSTAGRAM FROZEN (Andy, 2026-12-11) — staged, not approved; nothing posts until he answers Go ahead on “Start the drip again”, then scripts/ig-freeze.sh thaw on the VPS and ig-approve.mjs --force");
+
 const queue = {
   slug: episode.slug,
   episode: `Vol. ${episode.volume} — No. ${episode.number}`,
   approved: false,
   posts: spacedPosts,
+  ...(frozen ? { pausedAt: new Date().toISOString(), pausedNote: "Instagram frozen (Andy, 2026-12-11). Answer Go ahead on the dashboard move instagram-restart, then scripts/ig-freeze.sh thaw and ig-approve.mjs --force." } : {}),
 };
 
 const outDir = path.join(process.cwd(), "content", "ig-queue");
@@ -580,7 +586,7 @@ const outPath = path.join(outDir, `${episode.slug}.json`);
 if (fs.existsSync(outPath)) {
   try {
     const prev = JSON.parse(fs.readFileSync(outPath, "utf8"));
-    queue.approved = prev.approved ?? false;
+    queue.approved = frozen ? false : (prev.approved ?? false);
     let kept = 0;
     for (const p of queue.posts) {
       const old = (prev.posts ?? []).find((o) => o.id === p.id);

@@ -1,0 +1,132 @@
+{
+ "run": 20,
+ "date": "2026-12-16",
+ "next": "2026-12-21",
+ "episode": 26,
+ "kicker": "Week of Dec 8 · episode No. 26 · read Dec 16",
+ "railKind": "491 followers · frozen since Dec 11",
+ "headline": "Thirteen posts, then the freeze: four taken down, two never went.",
+ "verdicts": [
+  { "label": "Growth", "tone": "warn", "text": "+8 followers; 0–4 a day since the freeze" },
+  { "label": "Reach", "tone": "ok", "text": "958 people reached, the most since mid-November" },
+  { "label": "The drip", "tone": "bad", "text": "Frozen since Dec 11; four posts taken down" },
+  { "label": "Invites", "tone": "bad", "text": "26 in three weeks, none accepted; stopping" }
+ ],
+ "tiles": [
+  {
+   "label": "Followers", "value": "491", "good": "up",
+   "series": [46, 49, 59, 66, 74, 86, 95, 100, 101, 111, 156, 195, 244, 333, 378, 423, 448, 471, 483, 491],
+   "vsLast": { "dir": "up", "tone": "warn", "text": "+8 in nine days, was +12 in seven; 2, 0, 3, 1, 3, 3, 2, 4 a day; 14 followed and 11 unfollowed in the week" },
+   "vsBase": "46 on Aug 11"
+  },
+  {
+   "label": "Reach per post", "value": "49", "good": "up",
+   "series": [16.1, 10.5, 10.5, 14.2, 10.4, 8.2, 8.1, 6.8, 7.8, 4.9, 5.9, 54.5, 37.5, 50.8, 60.1, 58.3, 97.9, 25.2, 74.1, 59.9, 49.2],
+   "vsLast": { "dir": "down", "tone": "warn", "text": "60 last week; median 46, the highest since October, but it counts only the nine posts still on the grid, none of them shared" },
+   "vsBase": "10.5 in early Aug"
+  },
+  {
+   "label": "Reach, whole week", "value": "443", "good": "up",
+   "series": [113, 84, 63, 128, 104, 106, 89, 41, 101, 69, 47, 926, 675, 966, 1081, 874, 1763, 505, 593, 899, 443],
+   "vsLast": { "dir": "down", "tone": "bad", "text": "899 last week on 15 posts; nine posts on the grid this week, four came down on Dec 11 and two never went" },
+   "vsBase": "best before October was 128"
+  },
+  {
+   "label": "People reached this week", "value": "958", "good": "up",
+   "series": [19, 11, 21, 25, 20, 686, 517, 702, 709, 656, 1078, 288, 476, 573, 958],
+   "vsLast": { "dir": "up", "tone": "ok", "text": "573 last week; 883 of them don't follow us. Dec 11 alone reached 632, the account's biggest day, on posts that are no longer on the grid" },
+   "vsBase": "19 in September"
+  },
+  {
+   "label": "New people reached · 28 days", "value": "1,772", "good": "up",
+   "series": [10, 10, 6, 9, 12, 13, 675, 1059, 1595, 2147, 2118, 2328, 2052, 1837, 1714, 1772],
+   "vsLast": { "dir": "up", "tone": "ok", "text": "1,714 last Monday; 94% of everyone reached in the window" },
+   "vsBase": "10 in September"
+  }
+ ],
+ "tilesNote": "Lines run from July to now. Reach per post counts the nine posts still on the grid, at five to eight days old. The roundup, the Reel and the two Pink Cactus posts came down on Dec 11 with the freeze; the account's own ledger still counts the people they reached, the grid does not.",
+ "lifetime": { "posts": 271, "reach": 11982, "views": 18593, "likes": 278, "shares": 56, "comments": 15, "saves": 6 },
+ "week": [
+  { "id": "weekend-roundup", "day": "Tue", "time": "14:01", "reach": 0, "reachLabel": "gone", "title": "Weekend roundup · 9 stories · taken down Dec 11 with the freeze; its numbers went with it", "img": "/insta/img/soknoear/2026-12-09_episode-drop.jpg", "group": "gone" },
+  { "id": "teaser", "day": "Tue", "time": "17:45", "reach": 53, "title": "Guess the week · the teaser · the best of six", "img": "/insta/img/soknoear/2026-12-09_teaser.jpg", "group": "lead" },
+  { "id": "tvboo-808", "day": "Wed", "time": "09:00", "reach": 46, "title": "TVBOO at The 808 · the feature · The 808's invite never shows, as every week", "img": "/insta/img/soknoear/2026-12-09_tvboo-808.jpg" },
+  { "id": "reel", "day": "Wed", "time": "13:00", "reach": 0, "reachLabel": "gone", "title": "The Reel · taken down Dec 11 with the freeze", "img": "/insta/img/soknoear/2026-12-09_reel.jpg", "group": "gone" },
+  { "id": "cole-graham-puckers", "day": "Wed", "time": "14:00", "reach": 44, "title": "Cole Graham at Puckers · a day early · a comment · invite pending", "img": "/insta/img/soknoear/2026-12-09_cole-graham-puckers.jpg" },
+  { "id": "roland-dixon-fly-by-night", "day": "Wed", "time": "18:00", "reach": 91, "title": "Roland Dixon at Fly by Night · five handles tagged · six likes, a follow · the week's best · invite pending", "img": "/insta/img/soknoear/2026-12-09_roland-dixon-fly-by-night.jpg" },
+  { "id": "kerns-holiday-market-weekend-two", "day": "Thu", "time": "12:00", "reach": 35, "title": "Kern's Holiday Market, weekend two · a day early · invite pending", "img": "/insta/img/soknoear/2026-12-09_kerns-holiday-market-weekend-two.jpg" },
+  { "id": "raku-night-mighty-mud", "day": "Thu", "time": "14:00", "reach": 42, "title": "Raku night at Mighty Mud · a new venue's first post · invite pending", "img": "/insta/img/soknoear/2026-12-09_raku-night-mighty-mud.jpg" },
+  { "id": "goos3-try-not-to-dance-pink-cactus", "day": "Thu", "time": "16:00", "reach": 0, "reachLabel": "gone", "title": "Goos:3 vs Dance at The Pink Cactus · taken down Dec 11; The Pink Cactus is a plain venue now", "img": "/insta/img/soknoear/2026-12-09_goos3-try-not-to-dance-pink-cactus.jpg", "group": "gone" },
+  { "id": "2000s-rave-808", "day": "Thu", "time": "18:00", "reach": 50, "title": "The 2000's Rave at The 808 · a day early · The 808's second post, so tagged, not invited", "img": "/insta/img/soknoear/2026-12-09_2000s-rave-808.jpg" },
+  { "id": "pickin-on-christmas-ijams", "day": "Thu", "time": "21:00", "reach": 52, "title": "Pickin' on Christmas at Ijams · three handles tagged · invite pending", "img": "/insta/img/soknoear/2026-12-09_pickin-on-christmas-ijams.jpg" },
+  { "id": "beer-and-cheese-printshop", "day": "Fri", "time": "09:00", "reach": 30, "title": "Beer and cheese at Printshop · the week's lowest banner · invite pending", "img": "/insta/img/soknoear/2026-12-09_beer-and-cheese-printshop.jpg" },
+  { "id": "after-brunch-special-pink-cactus", "day": "Fri", "time": "11:00", "reach": 0, "reachLabel": "gone", "title": "The After Brunch Special at The Pink Cactus · the last post before the freeze · taken down Dec 11", "img": "/insta/img/soknoear/2026-12-09_after-brunch-special-pink-cactus.jpg", "group": "gone" }
+ ],
+ "weekLegend": [
+  { "group": "lead", "label": "The teaser" },
+  { "group": "gone", "label": "Taken down Dec 11" },
+  { "group": "plain", "label": "Single posts, the venue tagged" }
+ ],
+ "worked": [
+  { "title": "Roland Dixon at Fly by Night", "reach": 91, "img": "/insta/img/soknoear/2026-12-09_roland-dixon-fly-by-night.jpg", "why": "Five handles in the picture, six likes, a follow. The week's best, and nobody shared it." },
+  { "title": "Guess the week", "reach": 53, "img": "/insta/img/soknoear/2026-12-09_teaser.jpg", "why": "The best teaser of six; two likes. Guess-the-week keeps earning its slot." },
+  { "title": "Pickin' on Christmas at Ijams", "reach": 52, "img": "/insta/img/soknoear/2026-12-09_pickin-on-christmas-ijams.jpg", "why": "Three handles tagged, Thursday at nine for Saturday; two profile visits, Ijams silent." }
+ ],
+ "didnt": [
+  { "title": "Beer and cheese at Printshop", "reach": 30, "img": "/insta/img/soknoear/2026-12-09_beer-and-cheese-printshop.jpg", "why": "Printshop has shared five of eight posts; not this one. The week's lowest banner." },
+  { "title": "Kern's Holiday Market, weekend two", "reach": 35, "img": "/insta/img/soknoear/2026-12-09_kerns-holiday-market-weekend-two.jpg", "why": "Kern's second holiday-market post in seven days; the first read 34. Nobody shared either." },
+  { "title": "Raku night at Mighty Mud", "reach": 42, "img": "/insta/img/soknoear/2026-12-09_raku-night-mighty-mud.jpg", "why": "A new venue's first post, invited and tagged, for a Friday class; no likes, no share." }
+ ],
+ "learned": {
+  "title": "Three weeks of invites: twenty-six asked, none accepted",
+  "note": "The once-a-week cap ran as designed: eight invites, four held, and every one still sits on its post as 'invited but hasn't accepted yet'. The 808's never shows, as every week. The invite asks a venue to put the Ear's engraving on its own grid, and in the same fortnight two venues objected to the art itself. The tag has run since September without a word against it; it stays. The invites stop.",
+  "rows": [
+   { "label": "Invites sent, Nov 25 – Dec 11", "value": 26, "note": "eighteen, then eight under the cap", "tone": "ink" },
+   { "label": "Still pending on the post", "value": 21, "note": "seen, not answered", "tone": "warn" },
+   { "label": "Never showed", "value": 4, "note": "every one of The 808's", "tone": "warn" },
+   { "label": "Went down with its post", "value": 1, "note": "Goos:3 at The Pink Cactus", "tone": "warn" },
+   { "label": "Accepted", "value": 0, "note": "none, any week", "tone": "bad" }
+  ]
+ },
+ "dials": [
+  { "label": "Posts delivered", "value": 13, "max": 15, "display": "13/15", "note": "every one on its slot; the two Sunday Ijams posts never went, the freeze came Dec 11", "tone": "warn" },
+  { "label": "Followers who saw a post", "value": 14, "max": 100, "display": "14%", "note": "70 of 491, this week; was 16%", "tone": "warn" },
+  { "label": "Reach that was new people", "value": 94, "max": 100, "display": "94%", "note": "1,772 of 1,880, in 28 days", "tone": "ok" },
+  { "label": "Invites accepted", "value": 0, "max": 26, "display": "0/26", "note": "three weeks; 21 pending, four never showed, one gone", "tone": "bad" }
+ ],
+ "bestEver": [
+  { "title": "Opt Outside at Ijams", "reach": 389, "img": "/insta/img/soknoear/2026-11-25_opt-outside-ijams.jpg", "why": "A naturalist's family hike on Black Friday morning. Nov 25, a day early. The best ever." },
+  { "title": "The Enchanted Forest at Ijams", "reach": 354, "img": "/insta/img/soknoear/2026-10-21_enchanted-forest.jpg", "why": "Puppets and animal ambassadors at the quarry. Oct 24." },
+  { "title": "Fall Fungi ID at Ijams", "reach": 330, "img": "/insta/img/soknoear/2026-11-11_fall-fungi-ijams.jpg", "why": "A mushroom and lichen walk for beginners. Nov 13, a day early." },
+  { "title": "Feral Kitty at Fly by Night", "reach": 295, "img": "/insta/img/soknoear/2026-10-07_feral-kitty-release.jpg", "why": "A release show at a cocktail lounge. Oct 9." },
+  { "title": "Kern's Fall Festival", "reach": 293, "img": "/insta/img/soknoear/2026-10-14_kerns-fall-fest.jpg", "why": "A free fair on the bakery lawn, shared five times. Oct 14." },
+  { "title": "Boos & Brews at Puckers", "reach": 293, "img": "/insta/img/soknoear/2026-10-28_puckers-boos-and-brews.jpg", "why": "A costume contest, beer pong and shot roulette. Oct 29." }
+ ],
+ "moves": [
+  {
+   "key": "instagram-restart", "owner": "claude", "title": "Start the drip again",
+   "why": "Frozen since Dec 11 on your word. The account's reach is venue reshares, and a week without posts is a week without them; followers slowed to a trickle.",
+   "plan": "Nothing posts until you answer: the cron is off and no week gets approved. Go ahead: I turn the posting cron back on the same day and the next publish's drip runs, with the plain venues left out. Don't: frozen another week.",
+   "due": "2026-12-23"
+  },
+  {
+   "key": "collab-invites-off", "owner": "claude", "title": "No more collaborator invites",
+   "why": "Three weeks, 26 invites, none accepted. The invite asks a venue to put our engraving on its own grid; two venues objected to the art this fortnight.",
+   "plan": "From the next drip no post asks the venue to be a collaborator; every venue is still tagged in the picture and the caption. Say don't and the once-a-week invite comes back.",
+   "due": "2026-12-23"
+  },
+  {
+   "key": "hiwire-hello", "owner": "andy", "title": "A word with Hi-Wire",
+   "why": "Eight tagged posts, two invites, a weekly note since October, never a share. It hosts First Friday. Nothing in the pipeline moves that; nine days open.",
+   "plan": "Only a person at the bar can. Next time you're on Sevier Avenue, tell them the Ear is covering them and ask what they'd like us to know about. Mark Done when you've talked to them.",
+   "due": "2026-12-14"
+  }
+ ],
+ "done": [
+  { "title": "Thirteen of fifteen posted, every one on its slot.", "text": "Then the freeze on Dec 11: the two Sunday Ijams posts never went and are marked skipped, not failed." },
+  { "title": "Four posts are off the grid.", "text": "The roundup, the Reel and the two Pink Cactus posts came down on Dec 11. The grid is 271 posts, from 275." },
+  { "title": "The invite cap ran as designed, once.", "text": "Eight invites, four held, none accepted. Now the invites stop; the tag stays. Say don't to bring them back." },
+  { "title": "The queue knows about the freeze.", "text": "A staged week is never approved while Instagram is frozen, and the approve script refuses. Your Go ahead lifts both." },
+  { "title": "The Pink Cactus is plain, and The 808 is next.", "text": "Plain venues get no post, slide or Reel scene. The 808 goes plain from No. 27; you set it up today." },
+  { "title": "No. 25 kept growing.", "text": "899 at a week old is 1,064 now: Sofar at Ijams 185, the roundup 213, Firenze 157." }
+ ]
+}
