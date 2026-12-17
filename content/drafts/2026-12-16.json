@@ -106,7 +106,7 @@
    ],
    "igQuip": "Five queens, one taproom, no cover. Saturday at nine at Hi-Wire."
   },
-  "image": "/assets/spots/no27_drag_queen_santa_hat_wink.jpg"
+  "image": "/assets/spots/no27_drag_queen_bills_in_hatband.jpg"
  },
  "stories": [
   {
@@ -555,7 +555,7 @@
     ],
     "igQuip": "Momma's Pretzels opens at Kern's Friday. The first fifty eat free."
    },
-   "image": "/assets/spots/no27_pretzel_twist_salt.jpg"
+   "image": "/assets/spots/no27_pretzel_basket_no_hands.jpg"
   },
   {
    "id": "family-owl-prowl-ijams",
@@ -1339,7 +1339,7 @@
     ],
     "igQuip": "Bring a banjo to Ijams Nature Center Sunday at two. Beginners get the first hour."
    },
-   "image": "/assets/spots/no27_mandolin_player_eyes_closed.jpg"
+   "image": "/assets/spots/no27_mandolin_player_hands_hidden.jpg"
   },
   {
    "id": "specials-board",
@@ -1515,7 +1515,7 @@
     "Sat"
    ],
    "hot": true,
-   "image": "/assets/spots/no27_drag_queen_santa_hat_wink.jpg",
+   "image": "/assets/spots/no27_drag_queen_bills_in_hatband.jpg",
    "title": "The Holi-Slay drag show at Hi-Wire",
    "blurb": "Five queens Saturday 9 to 11:30, free, 18+. Get there early for a table.",
    "href": "#holi-slay-hiwire"
