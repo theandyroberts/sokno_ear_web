@@ -12,8 +12,9 @@
 // is fixed here and the data file can only fill it in:
 //   · the picture comes first — numbers against last week and against the start,
 //     dials, the posts themselves as images;
-//   · at most THREE moves, named in plain words, each either Claude's ("going ahead
-//     unless you say no") or Andy's, each answerable on the page;
+//   · at most THREE action items (Andy's name for them, 2026-12-17; the data key is
+//     still `moves`), named in plain words, each either Claude's ("going ahead unless
+//     you say no") or Andy's, each answerable on the page;
 //   · the long analysis stays in docs/ig-reviews/<date>.md.
 // validate() refuses a data file that breaks those rules, so a run cannot drift back.
 import fs from "node:fs";
@@ -149,9 +150,11 @@ function bars(rows) {
   return `<div class="g-bars">${rows.map((r) => `<div class="g-bar"><span class="g-bar-l">${esc(r.label)}</span><span class="g-bar-t"><i class="g-tone--${esc(r.tone ?? "ink")}" style="width:${Math.round((r.value / top) * 100)}%"></i></span><span class="g-bar-v">${esc(r.value)}</span><span class="g-bar-n">${esc(r.note ?? "")}</span></div>`).join("")}</div>`;
 }
 
-const OWNER = { claude: "Claude is doing this", andy: "Only you can do this" };
+// Andy's words for these (2026-12-17): "action items", never "moves"; the first
+// wording ("Go ahead" / "Don't" under a heading that said "Two moves") did not read.
+const OWNER = { claude: "Claude does this unless you say no", andy: "Only you can do this" };
 const BUTTONS = {
-  claude: [["go", "Go ahead"], ["no", "Don&rsquo;t"]],
+  claude: [["go", "Yes, do it"], ["no", "No, don&rsquo;t"]],
   andy: [["done", "Done"], ["later", "Not this week"]],
 };
 
@@ -216,7 +219,8 @@ ${d.bestEver?.length ? `        <h3 class="g-h" style="margin-top:30px">Best eve
       </section>
 
       <section id="${r}-moves" class="g-sec">
-        <h3 class="g-h">${d.moves.length === 1 ? "One move" : `${["", "", "Two", "Three"][d.moves.length]} moves`}</h3>
+        <h3 class="g-h">Action items</h3>
+        <p class="g-foot" style="margin:-6px 0 14px">From this week's review. Each needs one answer from you; Claude's own items go ahead unless you say no.</p>
         <div class="g-moves">
 ${d.moves.map(move).join("\n")}
         </div>
@@ -509,7 +513,7 @@ export const JS = `
 })();
 (function () {
   var API = ${JSON.stringify(API)};
-  var WORD = { go: "Go ahead", no: "Don\\u2019t", done: "Done", later: "Not this week" };
+  var WORD = { go: "Yes, do it", no: "No, don\\u2019t", done: "Done", later: "Not this week" };
   var key = null;
   try {
     // The key arrives once in the fragment (from the dashboard's link), then lives here.

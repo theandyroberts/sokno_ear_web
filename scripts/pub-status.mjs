@@ -9,8 +9,9 @@
 //   node scripts/pub-status.mjs undo <task>             remove a mark (evidence can't be undone)
 //   node scripts/pub-status.mjs url                     print the dashboard's address
 //   node scripts/pub-status.mjs url --insta             the Instagram dashboard, with the key for its buttons
-//   node scripts/pub-status.mjs moves                   open moves and what Andy answered (READ THIS FIRST)
-//   node scripts/pub-status.mjs move <key> --title "…" --owner claude|andy [--plan "…"] [--due YYYY-MM-DD]
+//   node scripts/pub-status.mjs actions                 open action items and what Andy answered (READ THIS FIRST)
+//   node scripts/pub-status.mjs action <key> --title "…" --owner claude|andy [--plan "…"] [--due YYYY-MM-DD]
+//       (Andy calls them action items, 2026-12-17; `moves` / `move` still work as aliases)
 //   node scripts/pub-status.mjs handled <key> "what you did about his answer"
 //   node scripts/pub-status.mjs close <key> "why it's finished"
 //   --week YYYY-MM-DD   any date in the week you mean (an episode slug works). Default: today.
@@ -89,12 +90,13 @@ switch (cmd) {
     break;
   }
   case "url": console.log(argv.includes("--insta") ? await dashboardUrl() : await deskUrl()); break;
+  case "actions":
   case "moves": {
     const db = await openStore();
     const moves = listMoves(db);
     const waiting = new Set(pendingAnswers(db).map((m) => m.key));
     db.close();
-    if (!moves.length) { console.log("no open moves"); break; }
+    if (!moves.length) { console.log("no open action items"); break; }
     console.log("");
     for (const m of moves) {
       console.log(`${waiting.has(m.key) ? "▶" : " "} ${m.title}   [${m.key}]`);
@@ -106,11 +108,12 @@ switch (cmd) {
     console.log(waiting.size ? `\n  ${waiting.size} answer(s) not acted on yet (▶). Act, then: pub-status.mjs handled <key> "…"\n` : "\n  Every answer has been acted on.\n");
     break;
   }
+  case "action":
   case "move": {
     const db = await openStore();
     putMove(db, { key: task, title: flag("--title"), owner: flag("--owner"), plan: flag("--plan"), due: flag("--due") });
     db.close();
-    console.log(`✎ move ${task}`);
+    console.log(`✎ action item ${task}`);
     break;
   }
   case "handled": case "close": {
@@ -123,5 +126,5 @@ switch (cmd) {
     break;
   }
   default:
-    console.error("usage: node scripts/pub-status.mjs [show|sync|done|note|undo|url|moves|move|handled|close] …"); process.exit(1);
+    console.error("usage: node scripts/pub-status.mjs [show|sync|done|note|undo|url|actions|action|handled|close] …"); process.exit(1);
 }
