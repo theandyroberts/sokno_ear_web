@@ -3,8 +3,9 @@ import * as React from "react";
 /**
  * Tiny two-colour marks that sit in front of a story's links (Andy, 2026-12-16:
  * the source links "run together and look more like footnotes"). Each is drawn in
- * the Ear's ink and rust only, sized to the label font beside it (1em, resting on
- * the baseline) so a row of them reads as part of the line, not as buttons.
+ * the Ear's ink and rust only. They started at 1em, the label's own height, but at
+ * that size Andy could not tell what they were, so they run at twice the label font
+ * (2em), centred on the line of text beside them.
  *
  *  • Instagram — the rounded frame in ink, the lens and the dot in rust
  *  • web       — a globe: the ring in ink, equator and meridian in rust
@@ -14,10 +15,10 @@ const INK = "var(--ink-black)";
 const RUST = "var(--rust)";
 
 const base: React.CSSProperties = {
-  width: "1em",
-  height: "1em",
-  verticalAlign: "-0.14em",
-  marginRight: "0.42em",
+  width: "2em",
+  height: "2em",
+  verticalAlign: "middle",
+  marginRight: "0.5em",
   flex: "none",
   display: "inline-block",
 };
