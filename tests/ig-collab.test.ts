@@ -23,15 +23,16 @@ describe("collabInvitesOn", () => {
 });
 
 describe("instagramFrozen", () => {
-  it("is frozen (Andy, 2026-12-11) until he answers Go ahead on the restart move", () => {
-    expect(INSTAGRAM_FROZEN).toBe(true);
-    expect(instagramFrozen([])).toBe(true);
-    expect(instagramFrozen(undefined)).toBe(true);
-    expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "no" }])).toBe(true);
-    expect(instagramFrozen([{ key: "collab-invites-off", answer: "go" }])).toBe(true);
-    expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "go" }])).toBe(false);
+  it("was frozen (Andy, 2026-12-11) until he answered Go ahead on the restart move; thawed 2026-12-17", () => {
+    expect(INSTAGRAM_FROZEN).toBe(false);
+    expect(instagramFrozen([], { frozen: true })).toBe(true);
+    expect(instagramFrozen(undefined, { frozen: true })).toBe(true);
+    expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "no" }], { frozen: true })).toBe(true);
+    expect(instagramFrozen([{ key: "collab-invites-off", answer: "go" }], { frozen: true })).toBe(true);
+    expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "go" }], { frozen: true })).toBe(false);
   });
-  it("is nothing once the constant is flipped back", () => {
+  it("is nothing now the constant is flipped back", () => {
+    expect(instagramFrozen([])).toBe(false);
     expect(instagramFrozen([], { frozen: false })).toBe(false);
     expect(instagramFrozen([{ key: FREEZE_MOVE, answer: "no" }], { frozen: false })).toBe(false);
   });
