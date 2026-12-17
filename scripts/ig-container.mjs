@@ -90,7 +90,7 @@ export function collabInvitesOn(moves, { held = COLLAB_INVITES_HELD } = {}) {
  * runs `scripts/ig-freeze.sh thaw` on the VPS, approves the week and flips this to false.
  */
 export const FREEZE_MOVE = "instagram-restart";
-export const INSTAGRAM_FROZEN = true;
+export const INSTAGRAM_FROZEN = false;
 
 export function instagramFrozen(moves, { frozen = INSTAGRAM_FROZEN } = {}) {
   if (!frozen) return false;
