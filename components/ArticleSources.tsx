@@ -1,12 +1,12 @@
 import * as React from "react";
 import type { Source } from "@/lib/schema";
-import { LinkIcon } from "@/components/LinkIcons";
+import { SourceLink } from "@/components/SourceLink";
 
 // Attribution line at the foot of an article. Sources with a url render as links,
 // each led by a tiny ink-and-rust mark (Instagram's glyph or a globe) so the row reads
 // as links rather than footnotes (Andy, 2026-12-16); sources without one render as
-// plain credit text (e.g. "Info from A. Roberts").
-export function ArticleSources({ sources }: { sources?: Source[] }) {
+// plain credit text (e.g. "Info from A. Roberts"). Each click is counted (see SourceLink).
+export function ArticleSources({ sources, story }: { sources?: Source[]; story?: string }) {
   if (!sources || sources.length === 0) return null;
   return (
     <div
@@ -29,10 +29,7 @@ export function ArticleSources({ sources }: { sources?: Source[] }) {
       {sources.map((s, i) => (
         <React.Fragment key={i}>
           {s.url ? (
-            <a href={s.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--link)", whiteSpace: "normal" }}>
-              <LinkIcon url={s.url} />
-              {s.label}
-            </a>
+            <SourceLink href={s.url} label={s.label} story={story} />
           ) : (
             <span>{s.label}</span>
           )}

@@ -1,6 +1,7 @@
 "use client";
 import * as React from "react";
 import { ShareIcon } from "@/components/LinkIcons";
+import { track } from "@/lib/track";
 
 /**
  * Share affordance for a single story. The whole point is to hand the reader a
@@ -77,6 +78,9 @@ export function ShareStory({ slug, id, title }: { slug: string; id: string; titl
 
   async function handleClick(e: React.MouseEvent<HTMLAnchorElement>) {
     // Let modified / non-primary clicks do their native thing (new tab, etc.).
+    // Counted before anything else happens, modified clicks included: Umami's
+    // `share-click` carries the story id (counting began 2026-12-17).
+    track("share-click", { story: id });
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     e.preventDefault();
 

@@ -24,6 +24,9 @@
 // play in a visit, `audio-half` past the middle and `audio-finish` at the end, each with
 // the episode slug. `events(w)` returns them as { name, count }; the CLI prints them,
 // so the Monday review can say how many people listened, not just how many loaded the page.
+// Since 2026-12-17 (the night the engraved link marks went in) every story's source links send
+// `source-click` { kind: instagram|web, host, story } and the share line sends `share-click`
+// { story }; `image-expand` is the picture zoom. There is no count of link clicks before that day.
 
 const DEFAULT_BASE = "https://stats.note15.com";
 const TZ = "America/New_York";
@@ -92,7 +95,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.log("");
   }
   const events = await u.events(w);
-  console.log("  events (audio-play = pressed play once this visit · audio-half · audio-finish)");
+  console.log("  events (audio-play = pressed play once this visit · audio-half · audio-finish · source-click/share-click = story links, counted since 2026-12-17)");
   if (!events.length) console.log("    (none yet)");
   for (const e of events) console.log(`    ${String(e.name).padEnd(44)} ${e.count}`);
   console.log("");
