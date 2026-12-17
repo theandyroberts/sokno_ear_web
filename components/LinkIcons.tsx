@@ -11,12 +11,14 @@ import * as React from "react";
  *  • web       — a hatched globe with a rust equator and meridian
  *  • share     — three rust discs joined by two ink bars
  *
- * Each runs at twice the label font (2em, 1em was too small to tell apart), centred
- * on the line of text beside it; the PNGs are 160 px so they stay crisp on a retina screen.
+ * Each runs at 4.3em of the label font, about 52 px, the middle size on the contact
+ * sheet Andy picked from (1em was too small to tell apart, 2em still too small to
+ * enjoy), centred on the line of text beside it; the PNGs are 160 px so they stay
+ * crisp on a retina screen.
  */
 const base: React.CSSProperties = {
-  width: "2em",
-  height: "2em",
+  width: "4.3em",
+  height: "4.3em",
   verticalAlign: "middle",
   marginRight: "0.5em",
   flex: "none",
