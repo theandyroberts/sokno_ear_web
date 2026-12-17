@@ -1,5 +1,6 @@
 "use client";
 import * as React from "react";
+import { ShareIcon } from "@/components/LinkIcons";
 
 /**
  * Share affordance for a single story. The whole point is to hand the reader a
@@ -125,7 +126,8 @@ export function ShareStory({ slug, id, title }: { slug: string; id: string; titl
           cursor: "pointer",
         }}
       >
-        <span aria-hidden>★</span> {label}
+        <ShareIcon style={{ marginRight: 0 }} />
+        {label}
       </a>
       {state === "manual" && (
         <div style={{ marginTop: 6, display: "flex", flexWrap: "wrap", alignItems: "center", gap: "4px 10px" }}>
