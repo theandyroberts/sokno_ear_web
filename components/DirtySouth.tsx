@@ -2,6 +2,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { TicketLink } from "@/components/TicketLink";
+import { track } from "@/lib/track";
 import type { NightDay, NightItem, Sponsor } from "@/lib/nightlife";
 import { NightIcon, type NightCat } from "@/components/DirtySouthIcons";
 import {
@@ -296,7 +297,7 @@ function OptionRow({ option, checked, onPick, fontClass, idx }: {
               </div>
             ) : null}
           </a>
-          {option.ticket && <TicketLink {...option.ticket} showCaption={false} />}
+          {option.ticket && <TicketLink {...option.ticket} showCaption={false} story={option.id} place="planner" />}
         </div>
         <LogoTile logo={option.logo} brand={option.brand} fontClass={fontClass} tilt={idx % 2 ? 1.1 : -1.1} dimmed={false} />
       </div>
@@ -616,6 +617,12 @@ export function DirtySouth({
     return () => { cancelled = true; window.clearTimeout(t); };
   }, [plan, query, dayName]);
 
+  // A friend opening a shared plan is counted once (`plan-opened`, since 2026-12-17), so
+  // shares can be set against arrivals.
+  React.useEffect(() => {
+    if (fromLink) track("plan-opened", { day: firstDay });
+  }, [fromLink, firstDay]);
+
   // A friend arriving from a shared link (…#game-plan) lands on the plan itself. The
   // browser's own jump to the anchor gets undone as the page hydrates and its fonts and
   // pictures settle, so make the jump once the page is ready.
@@ -654,6 +661,8 @@ export function DirtySouth({
 
   function pick(cat: PlanCat, id: string) {
     touch();
+    // Counted since 2026-12-17: which venues get picked, for which night and kind.
+    if ((picks[day] ?? {})[cat] !== id) track("plan-pick", { day, cat, option: id });
     setPicks((prev) => {
       const forDay = { ...(prev[day] ?? {}) };
       if (forDay[cat] === id) delete forDay[cat];
@@ -701,13 +710,16 @@ export function DirtySouth({
           await navigator.share({ title, text, url });
         }
         setStatus("shared");
+        track("plan-share", { day, how: "sheet", picks: plan.length });
         return;
       }
     } catch (err) {
       if ((err as DOMException)?.name === "AbortError") return; // they closed the sheet
     }
     // No share sheet, or it errored: put the link to this exact plan on the clipboard.
-    setStatus((await copyText(url)) ? "copied" : "failed");
+    const copied = await copyText(url);
+    setStatus(copied ? "copied" : "failed");
+    if (copied) track("plan-share", { day, how: "copy", picks: plan.length });
   }
 
   return (

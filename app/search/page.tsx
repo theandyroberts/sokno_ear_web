@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { SearchForm } from "@/components/SearchForm";
+import { SearchSeen } from "@/components/SearchSeen";
 import { EventRow } from "@/components/EventRow";
 import { PastSection } from "@/components/PastSection";
 import { VenueTile } from "@/components/VenueTile";
@@ -110,6 +111,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Query
         Search the Ear{q && <> &mdash; results</>}
       </h1>
       <SearchForm q={q} className="ear-search-page" autoFocus={!q} />
+      {q && <SearchSeen q={q} results={(results?.articles.length ?? 0) + (results?.venues.length ?? 0) + (results?.categories.length ?? 0)} />}
       {results ? (
         <Results q={q} results={results} />
       ) : (

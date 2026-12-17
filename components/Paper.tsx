@@ -18,6 +18,7 @@ import { AlertBanner } from "@/components/AlertBanner";
 import { activeAlerts, type EarAlert } from "@/lib/alerts";
 import { ArticleSources } from "@/components/ArticleSources";
 import { ShareStory } from "@/components/ShareStory";
+import { StorySeen } from "@/components/StorySeen";
 import { JsonLd } from "@/components/JsonLd";
 import { calendarRowDay } from "@/lib/episodes";
 import { liftCount } from "@/lib/layout";
@@ -169,6 +170,7 @@ export function Paper({ episode, permalinks = true, storyView = false, venues, a
       <section id={s.id} style={{ padding: "24px 0" }}>
         <SectionHeader>{s.label}</SectionHeader>
         <Article id={s.id} label={s.label} labelColor={s.labelColor} days={s.days} image={s.image} imageCaption={s.imageCaption} imageZoom={s.imageZoom} ticket={s.ticket} venue={storyVenue(s, registry)} title={s.title} deck={s.deck} facts={factNodes(s.facts)} layout={s.layout}>
+          <StorySeen story={s.id} />
           <ArticleBody blocks={s.body} />
           {!s.hideLinks && <ArticleSources sources={s.sources} story={s.id} />}
           {permalinks && !s.hideLinks && <ShareStory slug={episode.slug} id={s.id} title={s.title} />}
@@ -229,6 +231,7 @@ export function Paper({ episode, permalinks = true, storyView = false, venues, a
           <div className={`ear-twocol${storyView ? " ear-story-columns" : ""}`} style={{ display: "grid", gridTemplateColumns: "minmax(0, 1.9fr) minmax(0, 1fr)", gap: 36, alignItems: "start" }}>
             <div className="ear-maincol">
               <Article id={feature.id} label={feature.label} labelColor={feature.labelColor} days={feature.days} image={feature.image} imageCaption={feature.imageCaption} imageZoom={feature.imageZoom} ticket={feature.ticket} venue={storyVenue(feature, registry)} title={feature.title} deck={feature.deck} facts={factNodes(feature.facts)} layout={feature.layout}>
+                <StorySeen story={feature.id} />
                 <ArticleBody blocks={feature.body} />
                 {!feature.hideLinks && <ArticleSources sources={feature.sources} story={feature.id} />}
                 {permalinks && !feature.hideLinks && <ShareStory slug={episode.slug} id={feature.id} title={feature.title} />}

@@ -154,7 +154,7 @@ export function Article({
           ))}
         </dl>
         )}
-        {ticket && <TicketLink {...ticket} showCaption={false} />}
+        {ticket && <TicketLink {...ticket} showCaption={false} story={id} />}
         </div>
         </div>
   ) : null;

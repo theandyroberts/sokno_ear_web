@@ -1,6 +1,6 @@
 "use client";
 import * as React from "react";
-import { track } from "@/lib/track";
+import { track, beacon } from "@/lib/track";
 
 type Props = { title?: string; intro?: string; description: string; duration: string; src: string };
 
@@ -23,12 +23,36 @@ export function AudioBriefingPlayer({
   // One `audio-play` per page load on the first press, `audio-half` once the listener
   // is past the middle, `audio-finish` when the file runs out. Pausing and replaying
   // within a visit don't count again, so a play is a person, not a fidget.
-  const sent = React.useRef({ play: false, half: false, finish: false });
-  const mark = (step: "play" | "half" | "finish") => {
+  // Since 2026-12-17 (Andy: "do we know how long into the audio people listen?") there
+  // are also `audio-quarter` and `audio-three-quarter` marks, and `audio-left`: when the
+  // listener leaves the page (or the tab goes to the background) the furthest second they
+  // reached goes out once, with the percent of the file that is, so the Monday review can
+  // draw where people drop off rather than just three milestones.
+  const sent = React.useRef({ play: false, quarter: false, half: false, "three-quarter": false, finish: false });
+  const mark = (step: keyof typeof sent.current) => {
     if (sent.current[step]) return;
     sent.current[step] = true;
     track(`audio-${step}`, { episode: episodeOf(src) });
   };
+  const furthest = React.useRef(0);
+  const reported = React.useRef(-1);
+  const reportLeft = React.useCallback(() => {
+    const a = audioRef.current;
+    if (!sent.current.play || !a || !a.duration) return;
+    const seconds = Math.round(furthest.current);
+    if (seconds === reported.current) return;
+    reported.current = seconds;
+    beacon("audio-left", { episode: episodeOf(src), seconds, pct: Math.min(100, Math.round((seconds / a.duration) * 100)) });
+  }, [src]);
+  React.useEffect(() => {
+    const onHide = () => { if (document.visibilityState === "hidden") reportLeft(); };
+    window.addEventListener("pagehide", reportLeft);
+    document.addEventListener("visibilitychange", onHide);
+    return () => {
+      window.removeEventListener("pagehide", reportLeft);
+      document.removeEventListener("visibilitychange", onHide);
+    };
+  }, [reportLeft]);
 
   const bars = React.useMemo(
     () => Array.from({ length: 52 }, (_, i) => 18 + Math.round(30 * Math.abs(Math.sin(i * 1.4) * Math.cos(i * 0.5)))),
@@ -49,7 +73,11 @@ export function AudioBriefingPlayer({
     const a = audioRef.current; if (!a || !a.duration) return;
     setProgress(a.currentTime / a.duration);
     setElapsed(fmt(a.currentTime));
-    if (a.currentTime / a.duration >= 0.5) mark("half");
+    if (a.currentTime > furthest.current) furthest.current = a.currentTime;
+    const at = a.currentTime / a.duration;
+    if (at >= 0.25) mark("quarter");
+    if (at >= 0.5) mark("half");
+    if (at >= 0.75) mark("three-quarter");
   };
   const seek = (e: React.MouseEvent<HTMLDivElement>) => {
     const a = audioRef.current; if (!a || !a.duration) return;
@@ -66,7 +94,7 @@ export function AudioBriefingPlayer({
     <section style={{ background: "var(--paper-bright)", border: "var(--border-ink) solid var(--ink-black)",
       borderRadius: "var(--radius-md)", padding: "var(--space-5)", boxShadow: "var(--shadow-lift)" }}>
       <audio ref={audioRef} src={src} preload="metadata"
-        onTimeUpdate={onTime} onEnded={() => { setPlaying(false); mark("finish"); }} />
+        onTimeUpdate={onTime} onEnded={() => { setPlaying(false); const a = audioRef.current; if (a?.duration) furthest.current = a.duration; mark("finish"); }} />
       <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 10,
         fontFamily: "var(--font-label)", fontSize: "var(--label-md)", letterSpacing: "var(--tracking-label)",
         textTransform: "uppercase", color: "var(--ink-black)", paddingBottom: 10, marginBottom: 14,
