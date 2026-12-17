@@ -117,16 +117,19 @@ describe("renderMessage", () => {
     expect(text).toContain("text me at 310-292-4925");
     expect(html).toContain('href="https://soknoear.com/2026-09-16/lotr-lawn"');
     expect(html).toContain('href="https://soknoear.com/2026-09-16/caving-trip"');
-    expect(html).toContain("/assets/email/share-instagram.png");
-    expect(html).toContain("/assets/email/share-facebook.png");
-    expect(html).toContain("/assets/email/share-anywhere.png");
+    // No pictures in venue or artist emails (Andy, 2026-12-17): text and links only.
+    expect(html).not.toContain("<img");
+    expect(html).toContain("1. Instagram.");
+    expect(html).toContain("3. Everywhere else.");
     // The links come before the how-to.
     expect(html.indexOf("lotr-lawn")).toBeLessThan(html.indexOf("How to share it"));
   });
-  it("shows the story's picture when it has one, linked to the story", () => {
+  it("never embeds the story's picture, even when it has one", () => {
     const stories = [{ ...venues.get("ijams")!.stories[0], image: "/assets/spots/no14_owl.jpg" }];
-    const { html } = renderMessage({ episode, name: "Ijams Nature Center", contact: contacts.ijams, stories, now });
-    expect(html).toContain('<img src="https://soknoear.com/assets/spots/no14_owl.jpg"');
+    const { html, text } = renderMessage({ episode, name: "Ijams Nature Center", contact: contacts.ijams, stories, now });
+    expect(html).not.toContain("<img");
+    expect(html).not.toContain("no14_owl.jpg");
+    expect(text).not.toContain("no14_owl.jpg");
   });
   it("says when the Instagram post goes up, and links it once it is live", () => {
     const stories = venues.get("ijams")!.stories;

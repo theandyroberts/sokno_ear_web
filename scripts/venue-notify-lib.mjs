@@ -131,11 +131,6 @@ export function planNotifications(venues, contacts, sentLog = {}) {
 }
 
 export const storyUrl = (episode, s) => `${SITE}/${episode.slug}/${s.id}`;
-export const HOWTO_IMAGES = {
-  instagram: `${SITE}/assets/email/share-instagram.png`,
-  facebook: `${SITE}/assets/email/share-facebook.png`,
-  anywhere: `${SITE}/assets/email/share-anywhere.png`,
-};
 
 const TZ = "America/New_York";
 const DAY_NAMES = { Sun: "Sunday", Mon: "Monday", Tue: "Tuesday", Wed: "Wednesday", Thu: "Thursday", Fri: "Friday", Sat: "Saturday" };
@@ -199,8 +194,9 @@ function howTo(lead, url) {
 
 /**
  * The weekly note. Plain text first — it has to read like a person wrote it —
- * with an HTML twin that is the same words, linked, with the story's picture and
- * the illustrated how-to. `first` is the introduction variant Andy sends himself.
+ * with an HTML twin that is the same words, linked. No pictures in any venue or
+ * artist email (Andy, 2026-12-17): text and links only. `first` is the
+ * introduction variant Andy sends himself.
  * `ig` (optional) is the Instagram plan for this episode, keyed by story id.
  */
 export function renderMessage({ episode, name, contact = {}, stories, first = false, now = Date.now(), ig = null }) {
@@ -218,8 +214,8 @@ export function renderMessage({ episode, name, contact = {}, stories, first = fa
     : `The week's picks ${over ? "went" : "go"} out on Instagram ${over ? "" : "over the weekend "}from @soknoear${igTag}, too.`;
 
   // The weekly note to a venue we already know (Andy, 2026-12-08): the links right up
-  // top for the experienced — the story and its Instagram post — then the picture and
-  // an illustrated how-to for the rest. With several stories every one is listed,
+  // top for the experienced — the story and its Instagram post — then a plain how-to
+  // for the rest. With several stories every one is listed,
   // titled so the venue can tell which is theirs, its own story first (Andy, 2026-10-27).
   if (!first) {
     const lead = stories[0];
@@ -243,11 +239,9 @@ export function renderMessage({ episode, name, contact = {}, stories, first = fa
       `<a href="${l.url}" target="_blank" style="color:#171512;text-decoration:none;"><strong>${esc(l.story.title)}</strong></a><br><a href="${l.url}" target="_blank" ${A}>${l.url}</a><br>`
       + (l.ig.live ? `Instagram post: <a href="${l.ig.href}" target="_blank" ${A}>${l.ig.href}</a>` : esc(l.ig.text).replace("@soknoear", `<a href="${IG_PROFILE}" target="_blank" ${A}>@soknoear</a>`)),
       "0 24px 16px")).join("");
-    const image = lead.image ? `  <tr><td style="padding:2px 24px 16px;"><a href="${leadUrl}" target="_blank"><img src="${SITE}${esc(lead.image)}" alt="${esc(lead.title)}" width="512" style="display:block;width:100%;max-width:512px;height:auto;border:2px solid #171512;border-radius:8px;"></a><div style="${FONT}font-size:13px;line-height:1.5;color:#7a7060;margin-top:6px;">Our engraving for the story. Use it with the link, any size.</div></td></tr>\n` : "";
-    const stepRows = steps.map((st, i) => `  <tr><td style="padding:0 24px 6px;"><img src="${HOWTO_IMAGES[st.key]}" alt="${esc(st.head)}" width="512" style="display:block;width:100%;max-width:512px;height:auto;"></td></tr>\n`
-      + cell(`<strong>${i + 1}. ${esc(st.head)}.</strong> ${esc(st.body)}`, "0 24px 18px")).join("");
+    const stepRows = steps.map((st, i) => cell(`<strong>${i + 1}. ${esc(st.head)}.</strong> ${esc(st.body)}`, "0 24px 12px")).join("");
     const html = shell(
-      cell(esc(who)) + cell(esc(intro)) + linkRows + image
+      cell(esc(who)) + cell(esc(intro)) + linkRows
       + cell(`<div style="border-top:1px solid #c9b896;font-size:0;line-height:0;height:0;">&nbsp;</div>`, "0 24px 14px")
       + heading("How to share it")
       + cell(`${esc(ASK)} Three quick ways:`)
