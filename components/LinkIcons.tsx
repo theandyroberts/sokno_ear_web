@@ -5,7 +5,7 @@ import * as React from "react";
  * links "run together and look more like footnotes"). The first cut was three
  * hand-coded SVGs; Andy found them "simplistic and bland", so these are engravings
  * made in ChatGPT in the Ear's own style, cut off their cream paper and two-toned
- * in ink and rust by scripts/link-icons.py (prompts in data/art/icons/prompts.json):
+ * in ink and rust by scripts/link-icons.py (prompts in content/link-icons.art.json):
  *
  *  • Instagram — the rounded frame in ink, the lens and the dot in rust
  *  • web       — a hatched globe with a rust equator and meridian
