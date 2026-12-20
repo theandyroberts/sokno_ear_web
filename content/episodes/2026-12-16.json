@@ -1052,69 +1052,31 @@
     "Sun"
    ],
    "layout": "imageRight",
-   "title": "A winter fungi walk for beginners at Ijams Nature Center on Sunday morning: oyster mushrooms, lion's mane and the jelly fungi of the cold months",
-   "deck": "Winter is mushroom season too.",
+   "title": "Canceled: Sunday’s Winter Fungi ID workshop at Ijams Nature Center",
+   "deck": "Ijams canceled the Sunday, Dec. 20, 10 a.m. workshop.",
    "facts": [
     {
-     "label": "When",
+     "label": "Originally scheduled",
      "value": "Sun Dec 20 · 10 AM – noon"
     },
     {
-     "label": "Where",
-     "value": "Ijams Nature Center · 2915 Island Home Ave"
-    },
-    {
-     "label": "Cost",
-     "value": "$15 plus a 38-cent fee · a waiver once a year at ijams.org/waiver"
-    },
-    {
-     "label": "Weather",
-     "value": "Sunny and 51 by afternoon, frosty at the start"
+     "label": "Status",
+     "value": "Canceled by Ijams Nature Center",
+     "href": "https://www.ijams.org/event-details/winter-fungi-id-beginner-workshop-2026-12-20-10-00"
     }
    ],
-   "ticket": {
-    "href": "https://www.ijams.org/event-details/winter-fungi-id-beginner-workshop-2026-12-20-10-00",
-    "image": "/assets/spots/ijams-nature-center-tickets.svg",
-    "alt": "Register at Ijams Nature Center"
-   },
    "body": [
     {
      "type": "paragraph",
-     "text": "Out in the field, fungi identification doesn't leave mush-room for guessing. That is the park's joke, and the point of Sunday's beginner workshop: between oyster mushrooms, lion's mane and the different species of jelly fungus, there is plenty to find and forage for in the colder months. An Ijams naturalist spends two hours on where to look for them, their anatomy and function, and the larger role fungi play in the ecosystem."
-    },
-    {
-     "type": "paragraph",
-     "text": "Fifteen dollars plus a small fee, 10 to noon, and the once-a-year waiver applies. Sunday is the clear, warming day of the weekend, which is good walking weather and poor mushroom weather, so expect the lesson to lean on the logs that hold moisture. The workshop repeats January 3 and 24 for anyone who misses it."
+     "text": "Correction: An earlier version listed the Dec. 20 workshop as scheduled. Ijams Nature Center canceled that session. The recorded briefing predates this update."
     }
    ],
    "sources": [
     {
-     "label": "Ijams Nature Center — Winter Fungi ID: Beginner Workshop",
+     "label": "Ijams Nature Center’s cancellation notice",
      "url": "https://www.ijams.org/event-details/winter-fungi-id-beginner-workshop-2026-12-20-10-00"
-    },
-    {
-     "label": "Ijams Nature Center on Instagram — this week at Ijams",
-     "url": "https://www.instagram.com/ijamsnaturecenter/p/Dg7fbXpjDoU/"
     }
    ],
-   "event": {
-    "startDate": "2026-12-20T10:00:00-05:00",
-    "locationName": "Ijams Nature Center",
-    "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
-   },
-   "social": {
-    "igTags": [
-     "ijams"
-    ],
-    "igAct": {
-     "none": "a naturalist-led workshop; no billed act"
-    },
-    "igBanner": [
-     "Winter fungi walk at Ijams Nature Center",
-     "Sunday, ten to noon, $15"
-    ],
-    "igQuip": "Lion's mane and jelly fungus at Ijams Nature Center Sunday morning. Bring a basket and a hand lens."
-   },
    "image": "/assets/spots/no27_oyster_mushrooms_hand_lens.jpg"
   },
   {
@@ -1717,8 +1679,8 @@
    {
     "month": "DEC",
     "day": "20",
-    "title": "Winter fungi ID workshop at Ijams Nature Center",
-    "meta": "10 AM – noon · $15",
+    "title": "Canceled: Winter Fungi ID workshop at Ijams Nature Center",
+    "meta": "Dec 20 · 10 AM workshop canceled",
     "starred": false,
     "href": "#winter-fungi-id-ijams"
    },
