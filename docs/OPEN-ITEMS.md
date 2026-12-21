@@ -34,72 +34,49 @@ is not sufficient: Andy runs 100+ unread on a normal day.
 **Names, not numbers.** Items are called what they are ("Venue outreach"). The lettered
 tickets the Instagram reviews used until 2026-09-28 (A1–A16) meant nothing to Andy and are
 retired; where an old one appears below, its name is beside it. Things Andy can answer are
-**moves** on the dashboard (`node scripts/pub-status.mjs moves`).
+**action items** on the dashboard (`node scripts/pub-status.mjs actions`; he does not want
+them called "moves", 2026-12-17).
 
-### 1. Instagram is frozen — Andy's decision, Dec 11; the way back is a button
-**Opened:** 2026-12-11 · **Age: 5 days** (as of 2026-12-16) · **Claude's** · **Move:** `instagram-restart` (asks permission) · **Due: Wed 2026-12-23** · not alerting (his own decision, made knowingly)
+### 1. A late start won't stack the drip — shipped Dec 21, untested live
+**Opened:** 2026-12-21 · **Claude's** · **Action item:** `late-start-spread` · **Due: Wed 2026-12-23**
 
-Andy, 2026-12-11: "freeze all new instagram posts until further notice", after The 808 (Dec 8) and
-The Pink Cactus (Dec 11) objected to the AI artwork. The VPS cron line that runs `ig-post.mjs` is
-commented (`#FROZEN 2026-12-11`; `bash scripts/ig-freeze.sh status`), the No. 26 queue is
-`approved: false`, and its two Sunday Ijams posts never went (now `skipped`). Four No. 26 posts
-came off the grid the same day (the roundup, the Reel, both Pink Cactus posts). **Dec 16:**
-`INSTAGRAM_FROZEN` in `scripts/ig-container.mjs`; `ig-queue.mjs` stages without approving and
-`ig-approve.mjs` refuses while frozen; `scripts/ig-freeze.sh thaw` puts the cron back. *When he
-answers Go ahead:* thaw on the VPS, `ig-approve.mjs <slug> --force`, flip the constant, commit,
-`handled`. *Close:* the first thawed week's posts on their slots. `docs/ig-reviews/2026-12-16.md`.
+No. 27 was published at 00:45 on Thursday Dec 17 (the Mac mini missed Tuesday, item 3), so every
+Wednesday slot was past when the week was approved and `spaceOutPosts` walked nine posts into
+Thursday's lead window twenty minutes apart (09:01–11:45): roundup 25, teaser 31, Reel 16, trivia 15.
+`dripFloorDay` in `scripts/ig-schedule.mjs` makes the floor the staging day when it is after
+publish day; `ig-queue.mjs` passes it to `assignTimingArms` (a post whose day-before has passed is
+`no-room` and keeps its own day and hour) and `placeDaySlots`; four tests in `tests/ig-timing.test.ts`.
+Andy's "No, don't" keeps the old floor (`lateStartFloorOn`). *Measures:* the "late start" warning
+the next time a week is staged after its date; no run of more than three posts inside an hour;
+the roundup back above 45. *Close:* after the first live late start, or after four clean weeks.
+`docs/ig-reviews/2026-12-21.md`, finding 4.
 
-### 2. Collaborator invites off — first drip without them is the first thawed week
-**Opened:** 2026-12-16 · **Claude's** · **Move:** `collab-invites-off` · **Due: Wed 2026-12-23**
+### 2. Collaborator invites off — first week measured, Andy's answer still open
+**Opened:** 2026-12-16 · **Age: 5 days** (as of 2026-12-21) · **Claude's** · **Action item:** `collab-invites-off` · **Due: Wed 2026-12-23**
 
-Three weeks, 26 invites, none accepted (21 pending on the post, four never showed — all The 808's —
-one gone with its post); invited posts shared 16% against the ten-week 23%. The invite asks a venue
-to put the Ear's engraving on its own grid, and two venues objected to the art in the same
-fortnight. `COLLAB_INVITES_HELD = true` in `scripts/ig-container.mjs`; Andy's Don't puts the
-once-a-week invite back; the tag stays. Nine tests in `tests/ig-collab.test.ts`. *Measures:* the
-"collaborator invites off" line in the next build; no `collaborators` on any post; the share rate
-of tagged posts holds at 20–30%. *Close:* after the first live week.
+Three weeks, 26 invites, none accepted; `COLLAB_INVITES_HELD = true` in `scripts/ig-container.mjs`.
+First live week (No. 27): no `collaborators` on any of 19 posts; 5 of 19 shared (26%), inside the
+20–30% band. Andy's note on Dec 16: the question was confusing. Re-registered Dec 21 as "Keep
+collaborator invites off?" with Yes (stay off) and No (one invite per venue per week back from
+Wednesday) spelled out; `handled`. *Close:* on his answer, or at the Dec 28 review if none.
 
-### 3. A class on a new date is a new post, not a repeat — still untested
-**Opened:** 2026-11-30 · **Age: 16 days** (as of 2026-12-16) · **Claude's** · **Move:** `new-date-rides` · **Due: Wed 2026-12-02**
+### 3. The Mac mini missed its Monday and Tuesday tasks (Dec 14–15)
+**Opened:** 2026-12-16 · **Age: 5 days** (as of 2026-12-21) · **Claude's** · alerting — push sent 2026-12-16
 
-`isNewDate` in `scripts/ig-repeats.mjs` (a dated story whose key last ran more than ten days
-before the episode is a new post unless declared standing). No. 25 was all first-run stories;
-No. 26's Kern's Holiday Market weekend two is a different key from Dec 4's, so no repeat came
-round; No. 24's Fall Fungi and Block Printing (held as repeats, 329 on the first run) are the case
-it was built for. *Measures:* the warning line in the next build; any dated repeat that rides and
-what it reads. *Close:* after the first live week that has one.
+The Dec 14 Instagram review fired on Dec 16 at 12:04; the Dec 15 research, draft, audio and party
+plan had not run by noon Wednesday, so No. 27 was published at 00:45 Thursday and the drip ran
+Thursday to Saturday (item 1 is the consequence). **Dec 21:** the Monday review fired at 09:00 on
+time. *To close:* the Tuesday Dec 22 tasks fire on time (the Dec 23 publish check will say).
 
-### 4. The Mac mini missed its Monday and Tuesday tasks (Dec 14–15)
-**Opened:** 2026-12-16 · **Claude's** · alerting — push sent 2026-12-16
-
-The Instagram review scheduled for Mon Dec 14 09:00 fired on Wed Dec 16 at 12:04; the Tuesday
-research pass, episode draft, audio and party plan for No. 27 had not run as of noon Wednesday
-(the desk shows them undone). Nothing posts (the freeze), but the publish has no draft to publish.
-*To close:* find why the scheduler slept (the Mac asleep or the app closed over the weekend?) and
-see the Dec 21–22 tasks fire on time.
-
-### 5. Text alerts are off
-**Opened:** 2026-11-14 · **Age: 32 days** (as of 2026-12-16) · **Andy's hands** · alerting — email sent 2026-11-14 and 2026-11-15 (SMS skipped, push not delivered both times); push re-sent 2026-11-30 at age 16 (the 14-day re-fire); named again in the SEO alert email 2026-12-01
+### 4. Text alerts are off
+**Opened:** 2026-11-14 · **Age: 37 days** (as of 2026-12-21) · **Andy's hands** · **Action item:** `text-alerts-on` (new Dec 21) · alerting — email sent 2026-11-14 and 2026-11-15, push re-sent 2026-11-30 (age 16), named in the SEO alert email 2026-12-01; on the Instagram dashboard from 2026-12-21
 
 `scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env`
 has `AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO`, so no alert has ever gone out as a
-text. Email works (test landed 2026-11-14), and `PushNotification` reaches the phone only
-while Remote Control is on. Nothing in the pipeline is blocked by it; it means a permanent
-post failure reaches Andy by email and push only. *To close:* an AgentPhone API key and
-Andy's mobile number in that `.env`; then send a test with `node --env-file=.env scripts/notify.mjs`.
-
-### 6. Two tests fail on the unchanged tree
-**Opened:** 2026-12-07 (`venue-page`), 2026-12-16 (`venue-notify-sender`) · **Age: 9 days** · **Claude's** · not alerting (nothing live is affected)
-
-`tests/venue-page.test.tsx` "this Saturday first, then the filigree, 'Last Saturday' inside the
-fold" fails on the unchanged tree (found on a Sunday, Dec 7; failing on a Wednesday too, Dec 16),
-expecting `.ear-past--closed` on the day page. `tests/venue-notify-sender.test.ts` "preserves the
-already-sent guard" fails since the Dec 8 venue-notes change: the sender reads
-`content/ig-queue/<slug>.json` (for the post link) and the test's `readFileSync` mock throws on
-it. 534 of 537 pass; the third failure on Dec 16 (`tests/venue-mark.test.tsx`, The 808's framed
-mark) belongs to the uncommitted change making The 808 plain. *To close:* pin the day page's
-"today"; mock the queue read; re-aim or drop the 808 mark test with that commit.
+text. Email works, and `PushNotification` reaches the phone only while Remote Control is on.
+Nothing in the pipeline is blocked by it; it means a permanent post failure reaches Andy by
+email and push only. *To close:* the key and his mobile number in that `.env` (the dashboard
+item says exactly that); then a test with `node --env-file=.env scripts/notify.mjs`.
 
 ---
 
@@ -107,6 +84,10 @@ mark) belongs to the uncommitted change making The 808 plain. *To close:* pin th
 
 | Item | Opened | Closed | What fixed it |
 | --- | --- | --- | --- |
+| Instagram frozen (Andy's decision, Dec 11; the way back was the `instagram-restart` button) | 2026-12-11 | 2026-12-21 | Andy answered Go on Dec 16 17:32Z; thawed 01:05 Dec 17 (`ig-freeze.sh thaw`, `ig-approve.mjs --force`, `INSTAGRAM_FROZEN` off). First thawed week: 19 of 19 posted on their slots, nothing failed; `docs/ig-reviews/2026-12-21.md` |
+| A class on a new date is a new post, not a repeat (`isNewDate`, untested for three weeks) | 2026-11-30 | 2026-12-21 | First live case: Santa Paws at Hi-Wire ran Dec 4 (52, unshared), was postponed, and rode the No. 27 drip on Dec 19 as a new post — 355 reach, two shares, the second-best post ever. `new-date-rides` closed |
+| A word with Hi-Wire (Andy's, the venue had never shared one of ten tagged posts) | 2026-12-07 | 2026-12-21 | Andy marked Done on Dec 16; Hi-Wire's Santa Paws post was shared twice on Dec 19 and the Holi-Slay feature once. Both carried a second organisation's handle; `hiwire-hello` closed |
+| Two tests fail on the unchanged tree (`venue-page`, then `venue-mark` and `venue-notify-sender`) | 2026-12-07 | 2026-12-21 | `venue-page` passes again on its own; `tests/venue-mark.test.tsx` re-aimed at Printshop's framed mark (The 808 is plain since Dec 16); `tests/venue-notify-sender.test.ts` mocks the `ig-queue/<slug>.json` read the Dec 8 sender change added. 550 of 550 pass |
 | Search Console signed out again: the Dec 16 SEO check could not read it (Google asked the pane to verify andy@sparkpoint.studio; Claude in Chrome not connected) | 2026-12-16 | 2026-12-16 | Andy got the alert and signed in as andy@note15.com in the Claude browser pane the same afternoon; the check then read it in full (235 indexed, 28 clicks in 28 days) |
 | One invite a week per venue (the invite cap, first week Dec 9) | 2026-12-07 | 2026-12-16 | First live week as designed: 8 invites sent, 4 held as "already invited this week", none accepted, The 808's never showed. Three weeks in all: 26 sent, 0 accepted. Superseded by *collaborator invites off* (open item 2); `one-invite-a-week` closed; `docs/ig-reviews/2026-12-16.md` |
 | The Pink Cactus's 20 old story links returned 404 to readers after its stories went plain (Dec 12) | 2026-12-16 | 2026-12-16 | `aa67191`: a plain story's permalink redirects (308) to `/{episode}#{story}`, where its text still runs; verified live on three links, sweep still 275/275 |

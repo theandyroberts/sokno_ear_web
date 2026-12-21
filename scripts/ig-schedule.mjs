@@ -306,6 +306,33 @@ export function timingMode(moves) {
   return "all-early";
 }
 
+/** The dashboard action item for the late-start floor (2026-12-21). Andy's "No, don't"
+ *  goes back to walking every past-due post forward into the staging morning. */
+export const LATE_START_MOVE = "late-start-spread";
+export function lateStartFloorOn(moves) {
+  return !(moves ?? []).some((m) => m.key === LATE_START_MOVE && m.answer === "no");
+}
+
+/**
+ * The earliest day a dated post may be moved to: publish day, or the staging day when
+ * the week is staged after its publish day. No. 27 (dated Wed Dec 16) was staged and
+ * approved at 01:05 on Thursday Dec 17; every Thursday post's day-before slot was already
+ * past, so spaceOutPosts walked nine posts into Thursday's lead window twenty minutes
+ * apart (09:00–11:45) and they read 15–56, median 28, against a floor in the mid-forties
+ * the weeks before. With the floor on the staging day, assignTimingArms keeps a post whose
+ * day-before is gone on its own day and hour ("no-room"), and placeDaySlots spaces that
+ * day at two hours like any other.
+ *
+ * @param {string} episodeDate "YYYY-MM-DD", publish day
+ * @param {number} [nowMs] the staging instant
+ * @param {{on?: boolean}} [opts] `on: false` (Andy's "No, don't") keeps the old floor
+ */
+export function dripFloorDay(episodeDate, nowMs = Date.now(), opts = {}) {
+  if (opts.on === false) return episodeDate;
+  const today = etParts(nowMs).day;
+  return today > episodeDate ? today : episodeDate;
+}
+
 export function assignTimingArms(items, opts = {}) {
   const { floorDay, flip = false, mode = "all-early" } = opts;
   const dayBefore = (day) => {

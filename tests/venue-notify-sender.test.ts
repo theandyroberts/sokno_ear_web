@@ -42,6 +42,8 @@ beforeEach(() => {
     } });
     if (file.endsWith("/venue-notify/2099-01-07.json")) return JSON.stringify({ venue: { id: "prior-send" } });
     if (file.endsWith("/venues.json")) return JSON.stringify({ venues: {} });
+    // The sender reads the week's Instagram queue for the post link (Dec 8); the test week has none posted.
+    if (file.endsWith("/ig-queue/2099-01-07.json")) return JSON.stringify({ posts: [] });
     throw new Error(`Unexpected file read: ${file}`);
   });
 });

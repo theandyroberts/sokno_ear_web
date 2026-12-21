@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { assignTimingArms, earlyPostsOn, timingMode, EARLY_POSTS_MOVE, ALL_EARLY_MOVE } from "../scripts/ig-schedule.mjs";
+import { assignTimingArms, earlyPostsOn, timingMode, dripFloorDay, lateStartFloorOn, EARLY_POSTS_MOVE, ALL_EARLY_MOVE, LATE_START_MOVE } from "../scripts/ig-schedule.mjs";
 
 const post = (key: string, day: string, hour: number, venue?: string) => ({ key, day, hour, venue });
 const dayBefore = (day: string) => { const [y, m, d] = day.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d - 1)).toISOString().slice(0, 10); };
@@ -95,5 +95,41 @@ describe("earlyPostsOn", () => {
     expect(earlyPostsOn([{ key: EARLY_POSTS_MOVE, answer: "go" }])).toBe(true);
     expect(earlyPostsOn([{ key: "weekend-roundup", answer: "no" }])).toBe(true);
     expect(earlyPostsOn([{ key: EARLY_POSTS_MOVE, answer: "no" }])).toBe(false);
+  });
+});
+
+describe("dripFloorDay — a late start keeps its posts on their own day (No. 27, Dec 17)", () => {
+  const ep = "2026-12-16"; // Wednesday, publish day
+  const at = (iso: string) => new Date(iso).getTime();
+
+  it("is publish day when the week is staged before or on it", () => {
+    expect(dripFloorDay(ep, at("2026-12-15T22:30:00-05:00"))).toBe(ep);
+    expect(dripFloorDay(ep, at("2026-12-16T00:45:00-05:00"))).toBe(ep);
+    expect(dripFloorDay(ep, at("2026-12-16T23:59:00-05:00"))).toBe(ep);
+  });
+
+  it("is the staging day when the week is staged after publish day (01:05 Thursday, in Knoxville, not UTC)", () => {
+    expect(dripFloorDay(ep, at("2026-12-17T01:05:00-05:00"))).toBe("2026-12-17");
+    // 23:30 Wednesday in Knoxville is already Thursday in UTC; the floor is still Wednesday.
+    expect(dripFloorDay(ep, at("2026-12-16T23:30:00-05:00"))).toBe(ep);
+  });
+
+  it("with that floor, Thursday's posts stay on Thursday at their own hour and Friday's go out Thursday", () => {
+    const floor = dripFloorDay(ep, at("2026-12-17T01:05:00-05:00"));
+    const out = assignTimingArms([
+      post("trivia-thu", "2026-12-17", 13, "@printshopbeer"),
+      post("alchemy-thu", "2026-12-17", 15, "@kernsknox"),
+      post("festivus-fri", "2026-12-18", 9, "@alliancebrewing"),
+    ], { floorDay: floor, mode: "all-early" });
+    expect(out.get("trivia-thu")).toEqual({ arm: "no-room", day: "2026-12-17", hour: 13 });
+    expect(out.get("alchemy-thu")).toEqual({ arm: "no-room", day: "2026-12-17", hour: 15 });
+    expect(out.get("festivus-fri")).toEqual({ arm: "early", day: "2026-12-17", hour: 9 });
+  });
+
+  it("Andy's No, don't on the dashboard keeps the old floor", () => {
+    expect(lateStartFloorOn([])).toBe(true);
+    expect(lateStartFloorOn([{ key: LATE_START_MOVE, answer: "go" }])).toBe(true);
+    expect(lateStartFloorOn([{ key: LATE_START_MOVE, answer: "no" }])).toBe(false);
+    expect(dripFloorDay(ep, at("2026-12-17T01:05:00-05:00"), { on: false })).toBe(ep);
   });
 });

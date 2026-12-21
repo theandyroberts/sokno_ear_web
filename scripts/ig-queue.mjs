@@ -11,7 +11,7 @@ process.env.TZ = "America/New_York"; // all slot math is SoKno-local
 import fs from "node:fs";
 import path from "node:path";
 import { applyVenueDisplay } from "./venue-display.mjs";
-import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTimingArms, timingMode, SAME_DAY_GAP_H, MAX_VENUE_POSTS_PER_DAY , etIso, toIso } from "./ig-schedule.mjs";
+import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTimingArms, timingMode, dripFloorDay, lateStartFloorOn, SAME_DAY_GAP_H, MAX_VENUE_POSTS_PER_DAY , etIso, toIso } from "./ig-schedule.mjs";
 import { priorRunsById, pickRepeatsToDrop, standingKeyOf, isNewDate, newDateRidesOn, MAX_REPEATS_PER_EPISODE, FRESH_AFTER_DAYS } from "./ig-repeats.mjs";
 import { checkBanner } from "./ig-banner-check.mjs";
 import { buildRoundup, buildVenueRoundup, pickSingles, roundupIsOn, roundupSlideTagsOn, venueCarouselsOn, MAX_SINGLES_PER_VENUE } from "./ig-roundup.mjs";
@@ -334,6 +334,17 @@ else {
   }
 }
 
+// ── The floor: publish day, or the staging day when the week is staged after it
+// (dripFloorDay in scripts/ig-schedule.mjs). No. 27 was staged at 01:05 the day after
+// its date and nine posts whose day-before slots had passed were walked into that
+// morning twenty minutes apart; they read half the usual. A post too close to move
+// now keeps its own day and hour. Andy's "No, don't" on `late-start-spread` keeps the
+// old floor.
+const floorDay = dripFloorDay(episode.date, Date.now(), { on: lateStartFloorOn(moves) });
+if (floorDay !== episode.date) {
+  warnings.push(`late start: staged on ${floorDay}, after the episode's ${episode.date} — a dated post whose day-before has passed keeps its own day and hour instead of piling into this morning`);
+}
+
 // ── Timing: every dated post goes out the day before (assignTimingArms in
 // scripts/ig-schedule.mjs). The rule since 2026-11-23, when four weeks of the half-and-
 // half test read early shared 9 of 27 against day-of 6 of 27, ahead three weeks of four
@@ -346,7 +357,7 @@ else {
   const dated = posts.filter((p) => p.dated);
   const arms = assignTimingArms(
     dated.map((p) => ({ key: p.id, day: p.postAt.slice(0, 10), hour: Number(p.postAt.slice(11, 13)), venue: p.tags[0]?.toLowerCase() })),
-    { floorDay: episode.date, flip: Number(episode.number) % 2 === 1, mode },
+    { floorDay, flip: Number(episode.number) % 2 === 1, mode },
   );
   for (const p of dated) {
     const a = arms.get(p.id);
@@ -375,7 +386,7 @@ else {
       hour: Number(p.postAt.slice(11, 13)),
       venue: p.tags[0]?.toLowerCase(),
     })),
-    { floorDay: episode.date },
+    { floorDay },
   );
   for (const p of posts) {
     const s = slots.get(p.id);

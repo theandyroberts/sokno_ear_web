@@ -24,17 +24,18 @@ describe("the venue's framed mark in the facts box", () => {
     expect(storyVenue({ event: { locationName: "Borderland Playhouse" } }, registry)).toMatchObject({ key: "borderland-playhouse", logo: null });
   });
 
+  // The 808 went plain on 2026-12-16 (no mark, no ticket), so Printshop stands in for the framed mark.
   it("sits in the box with the facts, links to the venue page, and the ticket follows it", () => {
-    const venue = storyVenue({ event: { locationName: "The 808" } }, registry)!;
+    const venue = storyVenue({ event: { locationName: "Printshop Beer Co." } }, registry)!;
     const { container } = render(
       <Article title="A show" facts={facts} ticket={ticket} venue={venue}><ArticleBody blocks={body} /></Article>,
     );
     const box = container.querySelector(".ear-facts-box")!;
     expect(box.className).toBe("ear-facts-box ear-facts-box--logo ear-facts-box--ticket");
     expect(box.parentElement!.className).toBe("ear-facts-wrap");
-    const mark = screen.getByRole("link", { name: "The 808: every story in the Ear" });
-    expect(mark).toHaveAttribute("href", "/venue/the-808");
-    expect(mark.querySelector("img")).toHaveAttribute("src", "/assets/venues/ear/the-808.png");
+    const mark = screen.getByRole("link", { name: "Printshop Beer Co.: every story in the Ear" });
+    expect(mark).toHaveAttribute("href", "/venue/printshop");
+    expect(mark.querySelector("img")).toHaveAttribute("src", "/assets/venues/ear/printshop.png");
     const dl = container.querySelector("dl")!;
     const ticketLink = screen.getByRole("link", { name: /Get tickets at The 808/ });
     expect(mark.compareDocumentPosition(dl) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();

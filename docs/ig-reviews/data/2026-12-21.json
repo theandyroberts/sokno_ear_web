@@ -1,0 +1,580 @@
+{
+ "run": 21,
+ "date": "2026-12-21",
+ "next": "2026-12-28",
+ "episode": 27,
+ "kicker": "Week of Dec 14 · episode No. 27 · read Dec 21",
+ "railKind": "511 followers · back on Dec 17",
+ "headline": "Back on: 19 posts, Hi-Wire's first share, a Thursday stack.",
+ "verdicts": [
+  {
+   "label": "Growth",
+   "tone": "ok",
+   "text": "+20 followers in five days, two unfollowed"
+  },
+  {
+   "label": "Reach",
+   "tone": "ok",
+   "text": "1,215 on 19 posts; Santa Paws 355"
+  },
+  {
+   "label": "The drip",
+   "tone": "warn",
+   "text": "Nine posts in one morning, late publish"
+  },
+  {
+   "label": "Shares",
+   "tone": "ok",
+   "text": "Five of 19 shared; Hi-Wire's first"
+  }
+ ],
+ "tiles": [
+  {
+   "label": "Followers",
+   "value": "511",
+   "good": "up",
+   "series": [
+    46,
+    49,
+    59,
+    66,
+    74,
+    86,
+    95,
+    100,
+    101,
+    111,
+    156,
+    195,
+    244,
+    333,
+    378,
+    423,
+    448,
+    471,
+    483,
+    491,
+    511
+   ],
+   "vsLast": {
+    "dir": "up",
+    "tone": "ok",
+    "text": "+20 in five days, was +8 in nine; 4, 1, 2, 0, 7, 5 a day through Friday; 19 followed and 2 unfollowed in the week, the cleanest week yet"
+   },
+   "vsBase": "46 on Aug 11"
+  },
+  {
+   "label": "Reach per post",
+   "value": "64",
+   "good": "up",
+   "series": [
+    16.1,
+    10.5,
+    10.5,
+    14.2,
+    10.4,
+    8.2,
+    8.1,
+    6.8,
+    7.8,
+    4.9,
+    5.9,
+    54.5,
+    37.5,
+    50.8,
+    60.1,
+    58.3,
+    97.9,
+    25.2,
+    74.1,
+    59.9,
+    49.2,
+    63.9
+   ],
+   "vsLast": {
+    "dir": "up",
+    "tone": "warn",
+    "text": "49 last week; three shared posts carry it. The median is 28 and an unshared post reads 26, the lowest floor since October, at two to four days old"
+   },
+   "vsBase": "10.5 in early Aug"
+  },
+  {
+   "label": "Reach, whole week",
+   "value": "1,215",
+   "good": "up",
+   "series": [
+    113,
+    84,
+    63,
+    128,
+    104,
+    106,
+    89,
+    41,
+    101,
+    69,
+    47,
+    926,
+    675,
+    966,
+    1081,
+    874,
+    1763,
+    505,
+    593,
+    899,
+    443,
+    1215
+   ],
+   "vsLast": {
+    "dir": "up",
+    "tone": "ok",
+    "text": "443 last week on nine posts; 19 posts this week, all still up. Santa Paws 355, the winter fungi walk 170, Koby's Paint n' Chill 157"
+   },
+   "vsBase": "best before October was 128"
+  },
+  {
+   "label": "People reached this week",
+   "value": "872",
+   "good": "up",
+   "series": [
+    19,
+    11,
+    21,
+    25,
+    20,
+    686,
+    517,
+    702,
+    709,
+    656,
+    1078,
+    288,
+    476,
+    573,
+    958,
+    872
+   ],
+   "vsLast": {
+    "dir": "down",
+    "tone": "ok",
+    "text": "958 last week, with the 632-person day that came down; 797 of this week's don't follow us. Saturday Dec 19 alone reached 511"
+   },
+   "vsBase": "19 in September"
+  },
+  {
+   "label": "New people reached · 28 days",
+   "value": "2,237",
+   "good": "up",
+   "series": [
+    10,
+    10,
+    6,
+    9,
+    12,
+    13,
+    675,
+    1059,
+    1595,
+    2147,
+    2118,
+    2328,
+    2052,
+    1837,
+    1714,
+    1772,
+    2237
+   ],
+   "vsLast": {
+    "dir": "up",
+    "tone": "ok",
+    "text": "1,772 last Monday; 96% of everyone reached in the window, and the most people the account has reached in 28 days"
+   },
+   "vsBase": "10 in September"
+  }
+ ],
+ "tilesNote": "Lines run from July to now. Reach per post counts all 19 posts at two to four days old; a post usually grows another third by its second week. The publish landed the night of Dec 16, so the drip ran Thursday to Saturday instead of Wednesday to Sunday.",
+ "lifetime": {
+  "posts": 290,
+  "reach": 13326,
+  "views": 20607,
+  "likes": 302,
+  "shares": 63,
+  "comments": 17,
+  "saves": 6
+ },
+ "week": [
+  {
+   "id": "weekend-roundup",
+   "day": "Thu",
+   "time": "09:01",
+   "reach": 25,
+   "title": "Weekend roundup · 9 stories · the lowest roundup since the first; eight posts followed it within three hours",
+   "img": "/insta/img/soknoear/2026-12-16_episode-drop.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "teaser",
+   "day": "Thu",
+   "time": "09:30",
+   "reach": 31,
+   "title": "Guess the week · the teaser",
+   "img": "/insta/img/soknoear/2026-12-16_teaser.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "holi-slay-hiwire",
+   "day": "Thu",
+   "time": "09:45",
+   "reach": 56,
+   "title": "The Knoxville Holi-Slay at Hi-Wire · the feature · six handles tagged · shared once, a follow",
+   "img": "/insta/img/soknoear/2026-12-16_holi-slay-hiwire.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "holiday-trivia-printshop",
+   "day": "Thu",
+   "time": "10:00",
+   "reach": 15,
+   "title": "Holiday trivia at Printshop · for Thursday night, posted Thursday morning · the week's lowest",
+   "img": "/insta/img/soknoear/2026-12-16_holiday-trivia-printshop.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "reel",
+   "day": "Thu",
+   "time": "10:31",
+   "reach": 16,
+   "title": "The Reel · 27 s · the lowest of nine Reels · watched 5.4 s on average",
+   "img": "/insta/img/soknoear/2026-12-16_reel.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "alchemy-ugly-sweater-party-kerns",
+   "day": "Thu",
+   "time": "10:45",
+   "reach": 105,
+   "title": "Alchemy's ugly sweater party on the Kern's rooftop · for Thursday night · shared once · the stack's best",
+   "img": "/insta/img/soknoear/2026-12-16_alchemy-ugly-sweater-party-kerns.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "dj-soularia-craft-rave-fly-by-night",
+   "day": "Thu",
+   "time": "11:00",
+   "reach": 26,
+   "title": "DJ Soularia's Craft Rave at Fly by Night · for Thursday night · two profile visits",
+   "img": "/insta/img/soknoear/2026-12-16_dj-soularia-craft-rave-fly-by-night.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "mommas-pretzels-grand-opening-kerns",
+   "day": "Thu",
+   "time": "11:30",
+   "reach": 48,
+   "title": "Momma's Soft Pretzels opens inside Kern's · four likes, three profile visits · unshared",
+   "img": "/insta/img/soknoear/2026-12-16_mommas-pretzels-grand-opening-kerns.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "festivus-alliance",
+   "day": "Thu",
+   "time": "11:45",
+   "reach": 30,
+   "title": "Festivus at Alliance Brewing · a day early · the ninth post of the morning",
+   "img": "/insta/img/soknoear/2026-12-16_festivus-alliance.jpg",
+   "group": "stack"
+  },
+  {
+   "id": "family-owl-prowl-ijams",
+   "day": "Thu",
+   "time": "14:00",
+   "reach": 28,
+   "title": "The Family Owl Prowl at Ijams · a day early · held by the freeze last week, out this week",
+   "img": "/insta/img/soknoear/2026-12-16_family-owl-prowl-ijams.jpg"
+  },
+  {
+   "id": "beetlejuice-santa-printshop",
+   "day": "Thu",
+   "time": "16:00",
+   "reach": 26,
+   "title": "Beetlejuice Santa at Printshop · a day early · a like",
+   "img": "/insta/img/soknoear/2026-12-16_beetlejuice-santa-printshop.jpg"
+  },
+  {
+   "id": "kerns-holiday-market-final-weekend",
+   "day": "Thu",
+   "time": "21:00",
+   "reach": 21,
+   "title": "Kern's Holiday Market, the last weekend · Kern's third post of the day · the third market post in three weeks",
+   "img": "/insta/img/soknoear/2026-12-16_kerns-holiday-market-final-weekend.jpg"
+  },
+  {
+   "id": "kerns-playoff-watch-party",
+   "day": "Fri",
+   "time": "09:00",
+   "reach": 32,
+   "title": "The Vols' playoff game at Kern's · a day early · four readers on the site",
+   "img": "/insta/img/soknoear/2026-12-16_kerns-playoff-watch-party.jpg"
+  },
+  {
+   "id": "glass-workshops-printshop",
+   "day": "Fri",
+   "time": "11:00",
+   "reach": 25,
+   "title": "Glass workshops at Printshop with Visualize Art Studio · a day early · their first note went out Dec 17",
+   "img": "/insta/img/soknoear/2026-12-16_glass-workshops-printshop.jpg"
+  },
+  {
+   "id": "winter-fungi-id-ijams",
+   "day": "Fri",
+   "time": "17:00",
+   "reach": 170,
+   "title": "A winter fungi walk at Ijams · a day early · shared once · the fall walk read 330",
+   "img": "/insta/img/soknoear/2026-12-16_winter-fungi-id-ijams.jpg",
+   "group": "shared"
+  },
+  {
+   "id": "ugly-sweater-brunch-puckers",
+   "day": "Fri",
+   "time": "19:00",
+   "reach": 26,
+   "title": "Ugly Sweater Brunch at Puckers · a day early · unshared",
+   "img": "/insta/img/soknoear/2026-12-16_ugly-sweater-brunch-puckers.jpg"
+  },
+  {
+   "id": "kobys-paint-n-chill-printshop",
+   "day": "Fri",
+   "time": "21:00",
+   "reach": 157,
+   "title": "Koby's Paint n' Chill at Printshop · a day early · shared twice, a comment",
+   "img": "/insta/img/soknoear/2026-12-16_kobys-paint-n-chill-printshop.jpg",
+   "group": "shared"
+  },
+  {
+   "id": "santa-paws-hiwire",
+   "day": "Sat",
+   "time": "09:00",
+   "reach": 355,
+   "title": "Santa Paws at Hi-Wire with the Humane Society · a day early · shared twice, nine likes, ten profile visits, a follow · the second-best post ever",
+   "img": "/insta/img/soknoear/2026-12-16_santa-paws-hiwire.jpg",
+   "group": "shared"
+  },
+  {
+   "id": "etba-bluegrass-jam-ijams",
+   "day": "Sat",
+   "time": "11:00",
+   "reach": 23,
+   "title": "The bluegrass jam at Ijams · a day early · the association's first note went out Dec 18",
+   "img": "/insta/img/soknoear/2026-12-16_etba-bluegrass-jam-ijams.jpg"
+  }
+ ],
+ "weekLegend": [
+  {
+   "group": "stack",
+   "label": "Thursday morning, twenty minutes apart"
+  },
+  {
+   "group": "shared",
+   "label": "The venue or the act shared it"
+  },
+  {
+   "group": "plain",
+   "label": "Single posts on their own slot"
+  }
+ ],
+ "worked": [
+  {
+   "title": "Santa Paws at Hi-Wire",
+   "reach": 355,
+   "img": "/insta/img/soknoear/2026-12-16_santa-paws-hiwire.jpg",
+   "why": "Shared twice, nine likes, ten profile visits, a follow. Hi-Wire's first share in ten posts."
+  },
+  {
+   "title": "The winter fungi walk at Ijams",
+   "reach": 170,
+   "img": "/insta/img/soknoear/2026-12-16_winter-fungi-id-ijams.jpg",
+   "why": "Shared once. The fall fungi walk read 330 in November; mushroom walks are our surest post."
+  },
+  {
+   "title": "Koby's Paint n' Chill at Printshop",
+   "reach": 157,
+   "img": "/insta/img/soknoear/2026-12-16_kobys-paint-n-chill-printshop.jpg",
+   "why": "Shared twice, a comment. The artist tagged beside the taproom; Printshop's sixth shared post of twelve."
+  }
+ ],
+ "didnt": [
+  {
+   "title": "Holiday trivia at Printshop",
+   "reach": 15,
+   "img": "/insta/img/soknoear/2026-12-16_holiday-trivia-printshop.jpg",
+   "why": "Fourth of nine posts in one morning, for that same night. The week's lowest post."
+  },
+  {
+   "title": "The Reel",
+   "reach": 16,
+   "img": "/insta/img/soknoear/2026-12-16_reel.jpg",
+   "why": "The lowest of nine Reels, watched 5.4 seconds of 27, fifth in the Thursday stack."
+  },
+  {
+   "title": "The weekend roundup",
+   "reach": 25,
+   "img": "/insta/img/soknoear/2026-12-16_episode-drop.jpg",
+   "why": "Ten runs read 34 to 265. This one opened a nine-post morning and read 25."
+  }
+ ],
+ "learned": {
+  "title": "The week ran in three days, twelve posts on Thursday",
+  "note": "The publish landed at 00:45 on Thursday, so every Wednesday slot was already past and the scheduler walked nine posts into Thursday's lead window twenty minutes apart. Across the autumn, days with three or four posts read best; the one day with twelve read lowest. An unshared post this week reads 26 against 41 and 53 the two weeks before (at two to four days old; it grows). From Wednesday a post whose day-before has passed keeps its own day and hour.",
+  "rows": [
+   {
+    "label": "Days with 1–2 posts",
+    "value": 36,
+    "note": "31 posts · median reach · 19% shared",
+    "tone": "ink"
+   },
+   {
+    "label": "Days with 3–4 posts",
+    "value": 43,
+    "note": "73 posts · 23% shared",
+    "tone": "ok"
+   },
+   {
+    "label": "Days with 5–6 posts",
+    "value": 34,
+    "note": "58 posts · 26% shared",
+    "tone": "ink"
+   },
+   {
+    "label": "Thursday Dec 17, twelve posts",
+    "value": 27,
+    "note": "the only day with more than six · 17% shared",
+    "tone": "bad"
+   }
+  ]
+ },
+ "dials": [
+  {
+   "label": "Posts delivered",
+   "value": 19,
+   "max": 19,
+   "display": "19/19",
+   "note": "every one on its slot; nothing failed, nothing retried, nothing dropped",
+   "tone": "ok"
+  },
+  {
+   "label": "Followers who saw a post",
+   "value": 15,
+   "max": 100,
+   "display": "15%",
+   "note": "79 of 511, this week; was 14%",
+   "tone": "warn"
+  },
+  {
+   "label": "Reach that was new people",
+   "value": 96,
+   "max": 100,
+   "display": "96%",
+   "note": "2,237 of 2,338, in 28 days; the most ever",
+   "tone": "ok"
+  },
+  {
+   "label": "Posts the venue or act shared",
+   "value": 5,
+   "max": 19,
+   "display": "5/19",
+   "note": "seven shares; none of nine last week",
+   "tone": "ok"
+  }
+ ],
+ "bestEver": [
+  {
+   "title": "Opt Outside at Ijams",
+   "reach": 389,
+   "img": "/insta/img/soknoear/2026-11-25_opt-outside-ijams.jpg",
+   "why": "A naturalist's family hike on Black Friday morning. Nov 25, a day early. The best ever."
+  },
+  {
+   "title": "Santa Paws at Hi-Wire",
+   "reach": 355,
+   "img": "/insta/img/soknoear/2026-12-16_santa-paws-hiwire.jpg",
+   "why": "Dog photos with Santa and adoptable dogs from the Humane Society. Dec 19, a day early. New this week."
+  },
+  {
+   "title": "The Enchanted Forest at Ijams",
+   "reach": 354,
+   "img": "/insta/img/soknoear/2026-10-21_enchanted-forest.jpg",
+   "why": "Puppets and animal ambassadors at the quarry. Oct 24."
+  },
+  {
+   "title": "Fall Fungi ID at Ijams",
+   "reach": 330,
+   "img": "/insta/img/soknoear/2026-11-11_fall-fungi-ijams.jpg",
+   "why": "A mushroom and lichen walk for beginners. Nov 13, a day early."
+  },
+  {
+   "title": "Feral Kitty at Fly by Night",
+   "reach": 295,
+   "img": "/insta/img/soknoear/2026-10-07_feral-kitty-release.jpg",
+   "why": "A release show at a cocktail lounge. Oct 9."
+  },
+  {
+   "title": "Boos & Brews at Puckers",
+   "reach": 294,
+   "img": "/insta/img/soknoear/2026-10-28_puckers-boos-and-brews.jpg",
+   "why": "A costume contest, beer pong and shot roulette. Oct 29."
+  }
+ ],
+ "moves": [
+  {
+   "key": "late-start-spread",
+   "owner": "claude",
+   "title": "A late start won't stack the drip",
+   "why": "The publish landed after midnight Thursday, so nine posts went out twenty minutes apart that morning. It reads like a flood and buried the roundup at 25.",
+   "plan": "When the week is staged after its publish day, a post whose day-before slot has already passed keeps its own day and hour instead of piling into that morning. Live for Wednesday's drip, with tests. Yes, do it: it stays. No, don't: back to the old walk-forward.",
+   "due": "2026-12-23"
+  },
+  {
+   "key": "collab-invites-off",
+   "owner": "claude",
+   "title": "Keep collaborator invites off?",
+   "why": "Three weeks, 26 invites, none accepted. The first week without them: five of 19 posts shared, the tag alone did it. You asked for a clearer question.",
+   "plan": "They are off now: no post asks a venue to co-author it, and every venue is still tagged in the picture and the caption. Yes, do it: they stay off. No, don't: one invite per venue per week comes back from Wednesday.",
+   "due": "2026-12-23"
+  },
+  {
+   "key": "text-alerts-on",
+   "owner": "andy",
+   "title": "Text alerts need your phone number",
+   "why": "Alerts reach you by email and push only, 37 days now. A post that fails for good would wait in an inbox with a hundred unread.",
+   "plan": "On the VPS, open /var/www/soknoear/.env and fill in AGENTPHONE_API_KEY (the Ear's AgentPhone key) and ALERT_SMS_TO (your mobile). I send the test text on the next run. Mark Done when they are in.",
+   "due": "2026-12-28"
+  }
+ ],
+ "done": [
+  {
+   "title": "The drip is back on.",
+   "text": "Thawed Dec 17 on your Go. Nineteen of nineteen posted, every one on its slot; the restart item is closed."
+  },
+  {
+   "title": "Hi-Wire shared a post, at last.",
+   "text": "Santa Paws read 355 with two shares, after ten tagged posts and none. Your Hi-Wire item is closed."
+  },
+  {
+   "title": "A rescheduled event rode as a new post, and won.",
+   "text": "Santa Paws ran Dec 4 (52), was postponed, and came back Dec 19 as a new post. The new-date rule is proven and closed."
+  },
+  {
+   "title": "The first week without collaborator invites.",
+   "text": "No post asked a venue to co-author; five of 19 were shared anyway. The question above is the clearer one you asked for."
+  },
+  {
+   "title": "The late-start fix is in, with four tests.",
+   "text": "Staged after publish day, a post whose day-before has passed keeps its own day and hour. Say no and it comes out."
+  },
+  {
+   "title": "The account follows 476 accounts, from 442.",
+   "text": "Thirty-four new follows this week. Nothing in the pipeline follows anyone, so that was a person; just so you know it shows."
+  }
+ ]
+}
