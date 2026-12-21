@@ -1,5 +1,5 @@
 {
- "_comment": "Art prompts for No. 28, 2026-12-23. Every prompt is the LOCKED wrapper in content/art-style.json word for word: one subject, large, crisp black ink, plain cream paper. Made in ChatGPT Image at chatgpt.com in the built-in browser pane, one chat per picture, with the ear-framed-engravings QA instruction after the brief. Optimized to public/assets/spots/no28_<file> at 900 px, JPEG q84. Every person has a named view, head angle and expression so no two faces in the week match (Andy, 2026-11-09): the collage woman three-quarter from her right, head down, calm half smile; the quarry man front from slightly below, eyes shut, gasping; the pajama boy three-quarter from his left, head tipped up, laughing; the yoga woman in profile facing left, eyes closed, serene. The retriever, the burger, the crowlers, the envelope, the torta and the margarita are animal and object studies. ASPECT: the feature is 3:2 and every other picture is 1:1 (Andy, 2026-11-16). The Pink Cactus is a plain venue (Andy, 2026-12-16): no art for the trivia story.",
+ "_comment": "Art prompts for No. 28, 2026-12-23. Every prompt is the LOCKED wrapper in content/art-style.json word for word: one subject, large, crisp black ink, plain cream paper. Made in ChatGPT Image at chatgpt.com in the built-in browser pane, one chat per picture, with the ear-framed-engravings QA instruction after the brief. Optimized to public/assets/spots/no28_<file> at 900 px, JPEG q84. Every person has a named view, head angle and expression so no two faces in the week match (Andy, 2026-11-09): the collage woman three-quarter from her right, head down, calm half smile; the quarry man front from slightly below, eyes shut, gasping; the pajama boy three-quarter from his left, head tipped up, laughing; the yoga woman in profile facing left, eyes closed, serene. The girl on the new bike is in profile facing right, grinning down at the landing. The burger, the crowlers, the envelope, the torta and the margarita are animal and object studies. ASPECT: the feature is 3:2 and every other picture is 1:1 (Andy, 2026-11-16). The Pink Cactus is a plain venue (Andy, 2026-12-16): no art for the trivia story.",
  "suffix": " Predominantly crisp black ink linework with stipple dots and cross-hatch shading, strong contrast, slight engraving texture, restrained accents in muted pine green and rust red. Charming and specific, not generic. Hand-drawn local newspaper engraving, not a photograph, not flat vector. No text or letters anywhere.",
  "images": {
   "cozy-crafting-fly-by-night": {
@@ -7,12 +7,6 @@
    "aspect": "3:2",
    "prompt": "A vintage local-newspaper engraving: a young woman in a chunky cable-knit sweater and round glasses bent over a cocktail-lounge table, her right hand spread flat on a cut-out paper star with the thumb out to the side and all five fingertips showing, her left hand holding a glue stick upright at the table edge, seen three-quarter from her right with her head tilted down and a calm half smile, a martini glass, a pair of scissors and curls of colored paper around the work, cropped at the elbows so the sweater, the glasses and the collage fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page.",
    "note": "Second render. The first hid the pressing hand's thumb under the palm; this brief says where the thumb is and the render shows five digits on each hand (checked at double size 2026-12-21)."
-  },
-  "christmas-day-trails-ijams": {
-   "file": "retriever_red_bandana_trail.jpg",
-   "aspect": "1:1",
-   "prompt": "A vintage local-newspaper engraving: a golden retriever in a red bandana trotting straight at the viewer, tongue out, ears flying, eyes bright, seen head-on from low down at dog height with one front paw lifted mid-stride, a few fallen oak leaves under its paws and nothing at all drawn behind the dog, cropped at the shoulders so the face and the bandana fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page.",
-   "note": "Second render. The first drew a whole winter wood behind the dog; dropping 'bare winter branches behind its ears' from the brief gave plain cream."
   },
   "sauna-house-meads-quarry": {
    "file": "quarry_plunge_man_wool_hat.jpg",
@@ -53,6 +47,12 @@
    "file": "mango_margarita_salt_rim.jpg",
    "aspect": "1:1",
    "prompt": "A vintage local-newspaper engraving: a mango margarita in a wide coupe glass with a thick salted rim, a fan of mango slices and a lime wheel on the edge, condensation beading down the bowl of the glass, a squeezed lime wedge and a bar spoon lying beside the foot, cropped so the glass and the rim fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+  },
+  "new-bike-baker-creek": {
+   "file": "new_bike_girl_jump_red_bow.jpg",
+   "aspect": "1:1",
+   "prompt": "A vintage local-newspaper engraving: a girl of about ten in a mountain-bike helmet standing on the pedals of a brand-new bike with a big red bow still tied to the handlebars, both wheels just off the lip of a small asphalt jump, seen in profile facing right with a determined grin and her eyes on the landing, both hands on the grips, cropped tight so the helmet, the bow and the front wheel fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page.",
+   "note": "Replaces the Christmas Day trails retriever: Andy (2026-12-21) asked for a try-out-your-new-bike Urban Wilderness story in place of the Ijams Nature Center trails one. The girl is in profile facing right, grinning, eyes down: no other face in the week shares that view."
   }
  }
 }

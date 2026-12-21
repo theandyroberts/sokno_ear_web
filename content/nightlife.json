@@ -58,16 +58,16 @@
         "headline": "Christmas Day on the trails: the grounds are open eight to dusk, every day of the year",
         "sub": "Twelve miles of trail and the River Boardwalk · $5 to park · the bars and kitchens are closed today · 2915 Island Home Ave",
         "cat": "star",
-        "href": "/2026-12-23/christmas-day-trails-ijams"
+        "href": "https://www.ijams.org/hours-directions"
       },
       {
-        "id": "fri-quarry",
-        "time": "2:00 PM",
-        "venue": "Mead's Quarry, Ijams Nature Center · 3518 Island Home Pike",
-        "headline": "The quarry loop before the light goes, sunset a little after 5:30",
-        "sub": "Sunny and 39 · the concession stand and boat rentals are closed for the season · 3518 Island Home Pike",
+        "id": "fri-bike-park",
+        "time": "10:00 AM",
+        "venue": "Baker Creek Bike Park · 3700 Lancaster Dr",
+        "headline": "Take the new bike to the pump tracks and jump lines, asphalt and open",
+        "sub": "Sunrise to sunset · free · park at the Gateway Park lot, 1515 Tilson St · the dirt reads caution, check ambcknox.org · 3700 Lancaster Dr",
         "cat": "star",
-        "href": "/2026-12-23/christmas-day-trails-ijams"
+        "href": "/2026-12-23/new-bike-baker-creek"
       },
       {
         "id": "fri-book-sauna",
@@ -97,6 +97,15 @@
         "sub": "10 to 6 · book on saunahouse.com, the Mobile Sauna location · $5 to park · 3518 Island Home Pike",
         "cat": "star",
         "href": "/2026-12-23/sauna-house-meads-quarry"
+      },
+      {
+        "id": "sat-bike-park",
+        "time": "10:00 AM",
+        "venue": "Baker Creek Bike Park · 3700 Lancaster Dr",
+        "headline": "Day two on the new bike: the jump lines, and the dirt if the club's status says dry",
+        "sub": "Sunrise to sunset · free · ambcknox.org/trails for Devil's Racetrack and the Preserve · 3700 Lancaster Dr",
+        "cat": "star",
+        "href": "/2026-12-23/new-bike-baker-creek"
       },
       {
         "id": "sat-printshop-yoga",

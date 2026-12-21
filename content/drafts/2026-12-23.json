@@ -8,7 +8,7 @@
  "shortDate": "Dec 24–27",
  "place": "South Knoxville, TN",
  "newsletter": {
-  "subject": "A cozy crafting night at Fly by Night, a wood-fired sauna and a cold plunge at Mead's Quarry, Christmas Day on the Ijams Nature Center trails, and the Naughty List burger's last weekend"
+  "subject": "A cozy crafting night at Fly by Night, a wood-fired sauna and a cold plunge at Mead's Quarry, the new bike at Baker Creek Bike Park on Christmas Day, and the Naughty List burger's last weekend"
  },
  "feature": {
   "id": "cozy-crafting-fly-by-night",
@@ -106,72 +106,110 @@
  },
  "stories": [
   {
-   "id": "christmas-day-trails-ijams",
-   "label": "Ijams Nature Center",
-   "labelColor": "teal",
+   "id": "new-bike-baker-creek",
+   "label": "Urban Wilderness",
+   "labelColor": "ink",
    "days": [
-    "Fri"
+    "Fri",
+    "Sat",
+    "Sun"
    ],
    "layout": "imageRight",
-   "title": "The Ijams Nature Center trails are open on Christmas Day, eight in the morning until dusk, like every other day of the year",
-   "deck": "Walk off the dinner. Five dollars to park.",
+   "venueKey": "ambc",
+   "title": "Take the new bike to Baker Creek Bike Park: the pump tracks and jump lines are asphalt, open sunrise to sunset, Christmas Day included",
+   "deck": "The dirt may be muddy. The asphalt never is.",
    "facts": [
     {
      "label": "When",
-     "value": "Fri Dec 25 · the grounds open at 8 AM and close at dusk, every day of the year"
+     "value": "Fri Dec 25 – Sun Dec 27 · sunrise to sunset every day · the bike park closes Monday mornings 7 – 9 for maintenance"
     },
     {
      "label": "Where",
-     "value": "Ijams Nature Center · 2915 Island Home Ave · twelve miles of trail, the River Boardwalk and Mead's Quarry"
+     "value": "Baker Creek Bike Park, Knoxville's Urban Wilderness · at Baker Creek Preserve, 3700 Lancaster Dr · park at the Gateway Park lot, 1515 Tilson St, or at Baker Creek Bottoms"
     },
     {
      "label": "Cost",
-     "value": "$5 a car to park, by the QR code in the lot · free for members"
+     "value": "Free · a City of Knoxville park, built and kept up by the Appalachian Mountain Bike Club"
     },
     {
-     "label": "Closed",
-     "value": "The Outpost beer garden and the boat rentals are closed for the season · the Visitor Center keeps 10 – 5 Sun–Fri and 9 – 5 Sat, so plan on the trails themselves on the holiday"
+     "label": "Trail status",
+     "value": "Monday 8:43 AM: Baker Creek Bike Park, Gateway Park and Marie Myers Park OPEN / GO RIDE · Baker Creek Preserve CAUTION / SOME MUDDY AREAS · check before you ride the dirt",
+     "href": "https://www.ambcknox.org/trails/"
     },
     {
      "label": "Weather",
-     "value": "Mostly sunny and 39 on Christmas Day, 26 overnight · dress for it"
+     "value": "Rain Wednesday, a chance of showers Christmas Eve, then mostly sunny: 39 on Christmas Day, 43 Saturday, 44 Sunday"
     }
    ],
    "body": [
     {
      "type": "paragraph",
-     "text": "Most of South Knoxville is shut on Christmas Day, and the one place that is not is the biggest: the grounds at Ijams Nature Center are open every day of the year from 8 in the morning until dusk, the park's own hours page says, and that includes Friday. Twelve miles of trail start from the Visitor Center lot on Island Home Avenue, the River Boardwalk hangs over the Tennessee just downhill from it, and Mead's Quarry, a mile on, is the long still loop where the light goes first."
+     "text": "If there is a bike under the tree, the place to take it on Christmas morning is the one park in South Knoxville built for exactly that. Baker Creek Bike Park sits just outside Baker Creek Preserve, where Lancaster Drive meets the end of James White Parkway, and it is asphalt and crushed stone, not dirt: a large pump track, a smaller one for beginners, an asphalt jump line, a crushed-stone jump line and a run of skills lines. The Appalachian Mountain Bike Club, which built it with the City in 2020 and keeps it up, calls it the go-to spot for practicing jumps and tricks, open to wheels of all sorts, from scooters and skateboards to dirt jumpers and BMX bikes, with something for all ages. Good luck, the club says, wiping the grin off your face."
+    },
+    {
+     "type": "subhead",
+     "text": "The asphalt and the dirt"
     },
     {
      "type": "paragraph",
-     "text": "The practical part: parking is five dollars a car, paid by the QR code posted in the lot (members park free on their hangtags), the Outpost concession stand and the boat rentals are closed for the winter, and the sun sets a little after 5:30, so a two o'clock start gives you the whole loop and the walk back in daylight. The forecast is mostly sunny and 39, which is sweater-and-gloves weather on the boardwalk and perfect in the woods."
+     "text": "The club posts a status for every trail system it maintains, and on Monday morning the bike park, the Gateway Park and the all-weather Year Round Get Down trails at Marie Myers Park next door all read OPEN / GO RIDE, while the Preserve's own dirt, the Sycamore Loop up through Cruze Valley, Barn Burner and Devil's Racetrack, read CAUTION / SOME MUDDY AREAS. Wednesday's rain will not help it, and the club's rule is plain: ride dirt trails, not mud trails; if you are leaving a rut, it is too wet. The bike park is the answer to that rule, which is why it was built, and the Trail status row above opens the club's live page so you can see how the dirt has dried by Saturday."
+    },
+    {
+     "type": "subhead",
+     "text": "Getting there"
+    },
+    {
+     "type": "paragraph",
+     "text": "The easy way in is the Urban Wilderness Gateway Park lot at 1515 Tilson Street, where James White Parkway ends at Sevierville Pike: four restrooms, water, a pavilion and the playscape that opened in February, with the greenway and its trail features running from the lot to the bike park, which is the warm-up. Baker Creek Preserve is a Legacy Parks property run as a City park, open sunrise to sunset, free, and the only closure on its calendar is the bike park's Monday-morning maintenance window from 7 to 9. When the legs are done, SoKno Taco is a short ride up Sevierville Pike."
     }
    ],
    "sources": [
     {
-     "label": "Ijams Nature Center — hours, parking and directions",
-     "url": "https://www.ijams.org/hours-directions"
+     "label": "Appalachian Mountain Bike Club — Baker Creek Bike Park, trail status",
+     "url": "https://ambcknox.org/trail/baker-creek-bike-park/"
+    },
+    {
+     "label": "Appalachian Mountain Bike Club — Baker Creek Preserve, trail status",
+     "url": "https://ambcknox.org/trail/baker-creek-preserve/"
+    },
+    {
+     "label": "Appalachian Mountain Bike Club — Marie Myers Park, trail status",
+     "url": "https://ambcknox.org/trail/marie-myers-park-aka-the-year-round-get-down/"
+    },
+    {
+     "label": "Appalachian Mountain Bike Club — Gateway Park and trail etiquette",
+     "url": "https://ambcknox.org/trail/gateway-park/"
+    },
+    {
+     "label": "Legacy Parks Foundation — Baker Creek Preserve: hours, address, the Monday maintenance window",
+     "url": "https://legacyparks.org/places/baker-creek-preserve/"
+    },
+    {
+     "label": "City of Knoxville — the Urban Wilderness Gateway Park",
+     "url": "https://www.knoxvilletn.gov/832/Knoxvilles-Urban-Wilderness-Gateway-Park"
     }
    ],
    "event": {
     "startDate": "2026-12-25T08:00:00-05:00",
-    "locationName": "Ijams Nature Center",
-    "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+    "endDate": "2026-12-27T17:30:00-05:00",
+    "locationName": "Baker Creek Bike Park, Knoxville's Urban Wilderness",
+    "locationAddress": "3700 Lancaster Dr, Knoxville, TN 37920"
    },
    "social": {
     "igTags": [
-     "ijams"
+     "ambc",
+     "legacy-parks"
     ],
     "igAct": {
-     "none": "a walk in a park; no performer or organizer, the park itself is the subject"
+     "key": "ambc"
     },
     "igBanner": [
-     "Christmas Day on the Ijams Nature Center trails",
-     "Friday, eight to dusk, $5 to park"
+     "New bike? Baker Creek Bike Park is open",
+     "Christmas Day on, sunrise to sunset"
     ],
-    "igQuip": "The Ijams Nature Center trails are open Christmas Day, eight to dusk."
+    "igQuip": "New bike under the tree? Baker Creek's pump track and jump lines are asphalt, and open Christmas Day."
    },
-   "image": "/assets/spots/no28_retriever_red_bandana_trail.jpg"
+   "image": "/assets/spots/no28_new_bike_girl_jump_red_bow.jpg"
   },
   {
    "id": "sauna-house-meads-quarry",
@@ -865,16 +903,18 @@
    "href": "#cozy-crafting-fly-by-night"
   },
   {
-   "label": "Ijams Nature Center",
-   "labelColor": "teal",
+   "label": "Urban Wilderness",
+   "labelColor": "ink",
    "days": [
-    "Fri"
+    "Fri",
+    "Sat",
+    "Sun"
    ],
-   "hot": false,
-   "image": "/assets/spots/no28_retriever_red_bandana_trail.jpg",
-   "title": "Christmas Day on the Ijams Nature Center trails",
-   "blurb": "The grounds are open 8 to dusk every day of the year. $5 to park.",
-   "href": "#christmas-day-trails-ijams"
+   "hot": true,
+   "image": "/assets/spots/no28_new_bike_girl_jump_red_bow.jpg",
+   "title": "New bike? Baker Creek Bike Park is open",
+   "blurb": "Asphalt pump tracks and jump lines, sunrise to sunset, Christmas Day included. Check the dirt's status first.",
+   "href": "#new-bike-baker-creek"
   },
   {
    "label": "Ijams Nature Center",
@@ -932,7 +972,7 @@
    "title": "Weekend Audio Briefing",
    "intro": "Andy reads the weekend.",
    "description": "Vol. 1 No. 28 · Dec 24–27",
-   "duration": "4:47",
+   "duration": "5:16",
    "src": "/audio/2026-12-23.mp3"
   },
   "calendar": [
@@ -947,10 +987,10 @@
    {
     "month": "DEC",
     "day": "25",
-    "title": "Christmas Day on the Ijams Nature Center trails",
-    "meta": "8 AM – dusk · $5 to park · the Visitor Center is the only question",
+    "title": "Take the new bike to Baker Creek Bike Park",
+    "meta": "sunrise – sunset · free · asphalt, so it rides after the rain",
     "starred": true,
-    "href": "#christmas-day-trails-ijams"
+    "href": "#new-bike-baker-creek"
    },
    {
     "month": "DEC",

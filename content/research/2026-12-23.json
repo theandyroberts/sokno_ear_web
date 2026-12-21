@@ -114,13 +114,13 @@
   },
   "ambc": {
    "how": "web",
-   "found": 0,
-   "note": "Events list: Concord work party Jan 2 (off the beat), Joy Ride at Sharp's Ridge Jan 10, North Boundary gravel Jan 24, the monthly meeting at SouthSide Garage Jan 25, the Urban Wilderness work party Feb 6. Nothing Dec 24-27."
+   "found": 1,
+   "note": "Events list: Concord work party Jan 2 (off the beat), Joy Ride at Sharp's Ridge Jan 10, North Boundary gravel Jan 24, the monthly meeting at SouthSide Garage Jan 25, the Urban Wilderness work party Feb 6. Trail status pages (ambcknox.org/trail/<system>, read in the pane Dec 21): Baker Creek Bike Park OPEN / GO RIDE (8:43 AM), Gateway Park OPEN, Marie Myers Park (the all-weather Year Round Get Down) OPEN, Baker Creek Preserve CAUTION / SOME MUDDY AREAS; the club's rule is ride dirt, not mud. Legacy Parks' Baker Creek Preserve page: 3700 Lancaster Dr, open sunrise to sunset, the bike park closes Monday mornings 7-9 for maintenance. @ambcknox: a year-in-review post Dec 21, the Whip Off recap (Fall Fest Nov 5-6, 2027), Trail Blazers spring registration opens Jan 12, a Holston River Park pump track grant (north Knoxville)."
   },
   "legacy-parks": {
    "how": "instagram",
    "found": 0,
-   "note": "legacyparks.org timed out for curl; the feed was read in the pane. Dec 17: a year-end giving post. Nothing dated."
+   "note": "legacyparks.org timed out for curl; the feed was read in the pane. Dec 17: a year-end giving post. Nothing dated. legacyparks.org/places/baker-creek-preserve (read in the pane): hours, address and the Monday maintenance window for the Baker Creek Bike Park story."
   },
   "sokno-taco": {
    "how": "web",
@@ -139,24 +139,120 @@
   }
  },
  "leads": [
-  { "date": "2026-12-26", "what": "Knox Dyke Nite's Cozy Crafting at Fly by Night, 7 PM", "source": "fly-by-night", "story": "cozy-crafting-fly-by-night" },
-  { "date": "2026-12-26", "what": "Sauna House's wood-fired sauna and cold plunge at Mead's Quarry, Sat and Sun 10-6", "source": "ijams", "story": "sauna-house-meads-quarry" },
-  { "date": "2026-12-27", "what": "Reset, Renew, Rejuvenate: yoga with Hope Irwin and a sauna session at Ijams Nature Center, 11:30-2", "source": "ijams", "story": "reset-renew-rejuvenate-ijams" },
-  { "date": "2026-12-25", "what": "Ijams Nature Center grounds open Christmas Day, 8 AM to dusk", "source": "ijams", "story": "christmas-day-trails-ijams" },
-  { "date": "2026-12-26", "what": "The Naughty List burger's last weekend at Sevier Ave Burger; brunch Sat-Sun 11-2, half-off mimosas Sunday", "source": "sevier-ave-burger", "story": "naughty-list-last-weekend-sevier-ave-burger" },
-  { "date": "2026-12-27", "what": "Dia de brunch at SouthSide Garage 11-3 with mimosa and Bloody Mary specials; open noon to midnight Saturday", "source": "southside-garage", "story": "dia-de-brunch-southside-garage" },
-  { "date": "2026-12-27", "what": "Knox Trivia Guys at The Pink Cactus, Sunday", "source": "pink-cactus", "story": "trivia-sunday-pink-cactus" },
-  { "date": "2026-12-27", "what": "Pajamas and cartoons at Kern's, 8 AM every Sunday in December; Kern's closes at 4 on Christmas Eve and is closed Christmas Day", "source": "kerns", "story": "pajamas-and-cartoons-kerns" },
-  { "date": "2026-12-26", "what": "Three crowlers to go earn a $10 Alliance gift card through Dec 31; $1 a Dunkel to the Epilepsy Foundation all December", "source": "alliance", "story": "crowler-gift-card-alliance" },
-  { "date": "2026-12-26", "what": "Redbud Kitchen's red envelopes with every dine-in until the dining room closes for its remodel; opened Jan 7-31", "source": "redbud", "story": "red-envelopes-redbud" },
-  { "date": "2026-12-24", "what": "Earl's rita-a-day week and the gift-card bonus through Dec 31; Printshop's Saturday yoga; SoKno Taco's Sunday happy hour", "source": "earls", "story": "specials-board" },
-  { "date": "2026-12-24", "what": "Printshop's recurring Thursday wings and cases and Friday flights listed on Christmas Eve and Christmas Day", "source": "printshop", "skipped": "weekly template entries on the holidays with no holiday hours posted; not confirmed" },
-  { "date": "2026-12-25", "what": "SouthSide Garage 'open for lunch at 11' on Christmas Day", "source": "southside-garage", "skipped": "the weekly specials template on Christmas Day, no holiday post; not confirmed" },
-  { "date": "2026-12-27", "what": "The Breadlosers' fourth Sunday at Alliance Brewing", "source": "alliance", "skipped": "nothing posted by the band or the brewery for Dec 27" },
-  { "date": "2026-12-27", "what": "Karaoke at Fly by Night, Sunday", "source": "fly-by-night", "skipped": "nothing posted for Dec 27" },
-  { "date": "2026-12-23", "what": "Full Moon Hike: Celebrating the Cold Moon at Ijams Nature Center, 6-8", "source": "ijams", "skipped": "Wednesday, publish day, before the Thu-Sun window" },
-  { "date": "2026-12-26", "what": "South Coast Pizza resumes normal hours Saturday Dec 26", "source": "south-coast-pizza", "skipped": "a reopening notice, not an event; in the party plan" },
-  { "date": "2026-12-26", "what": "Mighty Mud closed Dec 25-26, closing early Dec 24", "source": "mighty-mud", "skipped": "closures, nothing on" }
+  {
+   "date": "2026-12-26",
+   "what": "Knox Dyke Nite's Cozy Crafting at Fly by Night, 7 PM",
+   "source": "fly-by-night",
+   "story": "cozy-crafting-fly-by-night"
+  },
+  {
+   "date": "2026-12-26",
+   "what": "Sauna House's wood-fired sauna and cold plunge at Mead's Quarry, Sat and Sun 10-6",
+   "source": "ijams",
+   "story": "sauna-house-meads-quarry"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Reset, Renew, Rejuvenate: yoga with Hope Irwin and a sauna session at Ijams Nature Center, 11:30-2",
+   "source": "ijams",
+   "story": "reset-renew-rejuvenate-ijams"
+  },
+  {
+   "date": "2026-12-25",
+   "what": "Baker Creek Bike Park (asphalt pump tracks, jump lines, skills lines) open sunrise to sunset; AMBC status Dec 21 8:43 AM: bike park, Gateway Park and Marie Myers OPEN, Baker Creek Preserve CAUTION / some muddy areas",
+   "source": "ambc",
+   "story": "new-bike-baker-creek"
+  },
+  {
+   "date": "2026-12-25",
+   "what": "Ijams Nature Center grounds open Christmas Day, 8 AM to dusk",
+   "source": "ijams",
+   "skipped": "written, then replaced on Andy's call (2026-12-21) by the Baker Creek Bike Park story; the trails stay in the party plan"
+  },
+  {
+   "date": "2026-12-26",
+   "what": "The Naughty List burger's last weekend at Sevier Ave Burger; brunch Sat-Sun 11-2, half-off mimosas Sunday",
+   "source": "sevier-ave-burger",
+   "story": "naughty-list-last-weekend-sevier-ave-burger"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Dia de brunch at SouthSide Garage 11-3 with mimosa and Bloody Mary specials; open noon to midnight Saturday",
+   "source": "southside-garage",
+   "story": "dia-de-brunch-southside-garage"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Knox Trivia Guys at The Pink Cactus, Sunday",
+   "source": "pink-cactus",
+   "story": "trivia-sunday-pink-cactus"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Pajamas and cartoons at Kern's, 8 AM every Sunday in December; Kern's closes at 4 on Christmas Eve and is closed Christmas Day",
+   "source": "kerns",
+   "story": "pajamas-and-cartoons-kerns"
+  },
+  {
+   "date": "2026-12-26",
+   "what": "Three crowlers to go earn a $10 Alliance gift card through Dec 31; $1 a Dunkel to the Epilepsy Foundation all December",
+   "source": "alliance",
+   "story": "crowler-gift-card-alliance"
+  },
+  {
+   "date": "2026-12-26",
+   "what": "Redbud Kitchen's red envelopes with every dine-in until the dining room closes for its remodel; opened Jan 7-31",
+   "source": "redbud",
+   "story": "red-envelopes-redbud"
+  },
+  {
+   "date": "2026-12-24",
+   "what": "Earl's rita-a-day week and the gift-card bonus through Dec 31; Printshop's Saturday yoga; SoKno Taco's Sunday happy hour",
+   "source": "earls",
+   "story": "specials-board"
+  },
+  {
+   "date": "2026-12-24",
+   "what": "Printshop's recurring Thursday wings and cases and Friday flights listed on Christmas Eve and Christmas Day",
+   "source": "printshop",
+   "skipped": "weekly template entries on the holidays with no holiday hours posted; not confirmed"
+  },
+  {
+   "date": "2026-12-25",
+   "what": "SouthSide Garage 'open for lunch at 11' on Christmas Day",
+   "source": "southside-garage",
+   "skipped": "the weekly specials template on Christmas Day, no holiday post; not confirmed"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "The Breadlosers' fourth Sunday at Alliance Brewing",
+   "source": "alliance",
+   "skipped": "nothing posted by the band or the brewery for Dec 27"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Karaoke at Fly by Night, Sunday",
+   "source": "fly-by-night",
+   "skipped": "nothing posted for Dec 27"
+  },
+  {
+   "date": "2026-12-23",
+   "what": "Full Moon Hike: Celebrating the Cold Moon at Ijams Nature Center, 6-8",
+   "source": "ijams",
+   "skipped": "Wednesday, publish day, before the Thu-Sun window"
+  },
+  {
+   "date": "2026-12-26",
+   "what": "South Coast Pizza resumes normal hours Saturday Dec 26",
+   "source": "south-coast-pizza",
+   "skipped": "a reopening notice, not an event; in the party plan"
+  },
+  {
+   "date": "2026-12-26",
+   "what": "Mighty Mud closed Dec 25-26, closing early Dec 24",
+   "source": "mighty-mud",
+   "skipped": "closures, nothing on"
+  }
  ],
  "quiet": {
   "Old Sevier": "The hub's December table has nothing between Dec 22 and Dec 31 and The 808, Hi-Wire, Printshop, Trailhead, Alliance and Fly by Night posted no dated holiday-weekend event except Knox Dyke Nite's Saturday crafting night; the Old Sevier stories here are that night, two brunch services, the burger of the month's last weekend, a crowler deal and the plain Pink Cactus trivia."
