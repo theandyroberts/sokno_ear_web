@@ -16,6 +16,9 @@ export interface DeskItem {
   time?: string;
   due?: string | null;
   state?: TaskState;
+  /** Text Andy pastes himself (an Instagram DM), shown with a copy button. */
+  copy?: string | null;
+  copyLabel?: string;
 }
 
 export interface SettledItem extends DeskItem {

@@ -208,8 +208,10 @@ export function deriveWeek(f) {
     done: Boolean(f.queue?.approved), detail: f.queue ? `${posts.length} posts${f.queue.approved ? "" : " · NOT approved"}` : "",
   });
 
-  // Venue notes. Introduced venues are mailed by the pipeline. A first contact is a
-  // Gmail draft in Andy's account; Claude sends it once he has said yes, before the event.
+  // Venue notes. Introduced venues are mailed by the pipeline. A first contact with an
+  // email goes out from the VPS (Resend, clean links) the moment Andy ticks the week's
+  // permission box; one with no email is an Instagram DM shown here with a copy button,
+  // which Andy pastes and ticks (2026-12-21; the Gmail drafts are gone).
   const ran = f.venueDrafts !== null && f.venueDrafts !== undefined;
   const auto = (f.venues ?? []).filter((v) => v.introduced && v.introduced < f.week && v.to);
   const autoSent = auto.filter((v) => f.venueLog?.[v.key]);
@@ -220,12 +222,16 @@ export function deriveWeek(f) {
     detail: auto.length ? `${autoSent.length} of ${auto.length} sent · ${auto.map((v) => v.name).join(", ")}` : published ? "no introduced venues in this episode yet" : "",
   });
   const drafts = Object.values(f.venueDrafts ?? {}).filter((d) => !d.superseded);
-  const inGmail = drafts.filter((d) => d.gmailDraftId && d.gmailAccount === "andy@note15.com");
+  const byEmail = drafts.filter((d) => d.to), byDm = drafts.filter((d) => !d.to);
+  // Written = the text exists (an email, a DM, or, before 2026-12-21, a Gmail draft).
+  const written = drafts.filter((d) => Boolean(d.text) || Boolean(d.dm) || Boolean(d.gmailDraftId));
   add(wed, {
-    id: "venue-drafts", channel: "venues", title: "First-contact drafts in Gmail", who: "Claude", time: "5:30 PM",
-    done: drafts.length > 0 && inGmail.length === drafts.length,
+    id: "venue-drafts", channel: "venues", title: "First notes written — the text is on this page", who: "Claude",
+    done: drafts.length > 0 && written.length === drafts.length,
     state: ran && drafts.length === 0 ? "na" : undefined,
-    detail: drafts.length ? `${inGmail.length} of ${drafts.length} in andy@note15.com` : ran ? "nobody new this week" : "",
+    detail: drafts.length
+      ? [byEmail.length ? `${byEmail.length} by email, sent on your tick below` : "", byDm.length ? `${byDm.length} by Instagram DM: copy the text, paste it, tick when sent` : ""].filter(Boolean).join(" · ")
+      : ran ? "nobody new this week" : "",
   });
   const today = todayET(now);
   const byKey = Object.fromEntries((f.venues ?? []).map((v) => [v.key, v]));
@@ -239,8 +245,8 @@ export function deriveWeek(f) {
       id: "venue-send", channel: "venues", title: "Permission to send this week's first notes", who: "Claude", kind: "mark",
       done: drafts.every(isSent), due,
       state: mailable.length === 0 && !drafts.every(isSent) ? "na" : undefined,
-      detail: mailable.length ? `${mailable.map((d) => d.name).join(", ")} · from andy@note15.com` : "",
-      ...(mailable.length ? { ask: `Send the first note to ${mailable.map((d) => d.name).join(", ")} from andy@note15.com? Tick to say yes.` } : {}),
+      detail: mailable.length ? `${mailable.map((d) => d.name).join(", ")} · by email, reply-to andy@note15.com` : "",
+      ...(mailable.length ? { ask: `Send the first note to ${mailable.map((d) => d.name).join(", ")} by email? Tick to say yes; it goes within fifteen minutes.` } : {}),
     });
   }
   for (const d of drafts.sort((a, b) => String(a.lastDay).localeCompare(String(b.lastDay)) || a.name.localeCompare(b.name))) {
@@ -254,8 +260,10 @@ export function deriveWeek(f) {
       state: missed ? "missed" : undefined,
       detail: [
         sent ? `sent ${dayLabel(d.sentAt ? d.sentAt.slice(0, 10) : introduced)}` : d.lastDay ? `${missed ? "event passed" : "send by"} ${dayLabel(d.lastDay)}` : "",
-        d.to ? `to ${d.to}` : `no email yet — Claude is finding one (${d.instagram ?? "no Instagram"})`,
+        d.to ? `to ${d.to}` : d.dm ? `Instagram DM to ${d.instagram ?? "?"} — copy the text, paste it, tick this box when it's sent` : `no email yet — Claude is finding one (${d.instagram ?? "no Instagram"})`,
       ].filter(Boolean).join(" · "),
+      // The DM itself, with a copy button, while it is still worth sending.
+      ...(!d.to && d.dm && !sent && !missed ? { copy: d.dm, copyLabel: `Copy the DM for ${d.instagram ?? d.name}` } : {}),
     });
   }
   add(wed, { id: "publish-check", channel: "site", title: "Publish check — every channel went", who: "Claude", kind: "mark", time: "2:00 PM" });

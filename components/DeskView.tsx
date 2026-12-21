@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { db } from "@/lib/db";
 import { getDeskWeek } from "@/lib/desk";
-import { DeskCheck, DeskRefresh } from "@/components/DeskCheck";
+import { DeskCheck, DeskRefresh, DeskCopy } from "@/components/DeskCheck";
 import type { SettledItem, ChannelKey } from "@/scripts/pub-status-lib.mjs";
 
 // The dashboard: one week, every channel, every box. Served at /dashboard (a device
@@ -44,6 +44,7 @@ function Task({ i, token, week, asking = false }: { i: SettledItem; token: strin
           {i.time && <span>{i.time}</span>}
           {i.detail && <span className="desk-detail">{i.detail}</span>}
         </div>
+        {i.copy && <DeskCopy text={i.copy} label={i.copyLabel ?? "Copy"} />}
       </div>
     </li>
   );
@@ -177,6 +178,12 @@ const CSS = `
 .desk-chan{display:inline-flex;align-items:center;gap:5px;text-transform:uppercase;letter-spacing:.08em}
 .desk-chan i{width:8px;height:8px;border-radius:2px;display:inline-block}
 .desk-detail{font-family:var(--font-body);font-size:13.5px;letter-spacing:0;overflow-wrap:anywhere}
+.desk-copy{margin:8px 0 2px;max-width:560px}
+.desk-copy-btn{font-family:var(--font-label);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--paper-bright);background:var(--rust);border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+.desk-copy-btn:hover{background:var(--rust-dark)}
+.desk-copy-btn:focus-visible{outline:3px solid var(--green-bridge);outline-offset:2px}
+.desk-copy-text{white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--font-body);font-size:14.5px;line-height:1.45;color:var(--ink-black);background:var(--paper-bright);border:1px solid var(--paper-edge);border-radius:6px;padding:10px 12px;margin:8px 0 0;cursor:text;user-select:all}
+.desk-copy-count{display:block;font-family:var(--font-label);font-size:10.5px;letter-spacing:.06em;color:var(--ink-faded);margin-top:4px}
 .desk-flag{font-family:var(--font-label);font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:var(--rust);color:var(--paper-cream);padding:2px 6px;border-radius:3px}
 .desk-flag--due{background:var(--gold);color:var(--ink-black)}
 .desk-flag--quiet{background:transparent;color:var(--ink-faded);border:1px solid var(--paper-edge)}

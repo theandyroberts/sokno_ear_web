@@ -65,3 +65,42 @@ export function DeskRefresh({ seconds = 60 }: { seconds?: number }) {
   return null;
 }
 
+
+/**
+ * Text Andy pastes himself — an Instagram DM to a venue with no email (2026-12-21: the
+ * Gmail-draft route mangled the links and read like an email). One button copies it;
+ * the text sits under it, selectable in one click, in case the clipboard is refused.
+ */
+export function DeskCopy({ text, label }: { text: string; label: string }) {
+  const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
+  async function copy() {
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch { /* no clipboard API, or refused: fall through */ }
+    if (!ok) {
+      // The old way still works on a tap in every browser Andy uses.
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { ok = document.execCommand("copy"); } catch { ok = false; }
+      document.body.removeChild(ta);
+    }
+    setState(ok ? "copied" : "failed");
+    setTimeout(() => setState("idle"), 2500);
+  }
+  function selectAll(e: React.MouseEvent<HTMLPreElement>) {
+    const range = document.createRange();
+    range.selectNodeContents(e.currentTarget);
+    const sel = window.getSelection();
+    sel?.removeAllRanges();
+    sel?.addRange(range);
+  }
+  return (
+    <div className="desk-copy">
+      <button type="button" className="desk-copy-btn" onClick={copy} aria-live="polite">
+        {state === "copied" ? "Copied ✓" : state === "failed" ? "Couldn't copy — select the text below" : label}
+      </button>
+      <pre className="desk-copy-text" onClick={selectAll} title="Click to select it all">{text}</pre>
+      <span className="desk-copy-count">{text.length} characters</span>
+    </div>
+  );
+}

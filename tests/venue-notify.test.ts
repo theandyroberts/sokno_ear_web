@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { resolveVenues, planNotifications, renderMessage, renderIgLive, whenLine, upcomingStories, lastEventDay, SIGNATURE, outreachBcc } from "../scripts/venue-notify-lib.mjs";
+import { resolveVenues, planNotifications, renderMessage, renderDm, DM_MAX_CHARS, renderIgLive, whenLine, upcomingStories, lastEventDay, SIGNATURE, outreachBcc } from "../scripts/venue-notify-lib.mjs";
 import { followUpsDue } from "../scripts/venue-ig-live.mjs";
 
 describe("outreachBcc", () => {
@@ -240,5 +240,52 @@ describe("followUpsDue", () => {
   it("sends nothing once the event has passed", () => {
     const late = Date.parse("2026-09-22T12:00:00Z"); // the Tuesday after; every event is over
     expect(followUpsDue({ episode, queue, contacts, sentLog, now: late })).toEqual([]);
+  });
+});
+
+describe("renderDm — the Instagram DM Andy pastes from the dashboard (2026-12-21)", () => {
+  const ep = { slug: "2026-12-16", date: "2026-12-16", number: 27, shortDate: "Dec 17–20", stories: [] } as any;
+  const rave = { id: "dj-soularia-craft-rave-fly-by-night", title: "DJ Soularia spins a Craft Rave at Fly by Night on Thursday night: four hours of vinyl, and bring your knitting", days: ["Thu Dec 17"] } as any;
+  const second = { id: "another-night", title: "Another night", days: ["Sat Dec 19"] } as any;
+  const act = { name: "DJ Soularia", instagram: "@tys_eye", kind: "act", people: [], notes: "Knoxville vinyl DJ" };
+  const now = new Date("2026-12-17T08:00:00-05:00").getTime();
+
+  it("is short, first person, one link straight to the story page, and asks for a share and an email", () => {
+    const { text, chars } = renderDm({ episode: ep, name: "DJ Soularia", contact: act, stories: [rave], first: true, now });
+    expect(chars).toBeLessThan(600);
+    expect(chars).toBeLessThanOrEqual(DM_MAX_CHARS);
+    expect(text.match(/https?:\/\//g)).toHaveLength(1);
+    expect(text).toContain("https://soknoear.com/2026-12-16/dj-soularia-craft-rave-fly-by-night");
+    expect(text).not.toContain("google.com");
+    expect(text).toMatch(/^Hey there — Andy here\./);
+    expect(text).toContain("If you can give it a share, that's the help we need.");
+    expect(text).toMatch(/good email for whoever runs your social/);
+    // Nothing that reads like the email: no subject, no signature block, no bullet list.
+    expect(text).not.toContain("Note Fifteen");
+    expect(text).not.toContain("•");
+    expect(text).not.toMatch(/hub of the whole district/);
+  });
+
+  it("names the person when we know one, says when the post goes up, and nods to an earlier DM", () => {
+    const ig = { [rave.id]: { postAt: "2026-12-17T11:00:00-05:00", permalink: null } };
+    const { text } = renderDm({ episode: ep, name: "DJ Soularia", contact: { ...act, people: [{ name: "Ty Jones" }], notes: "Andy DM'd them 2026-12-10, no reply" }, stories: [rave], first: true, now, ig });
+    expect(text).toMatch(/^Hey Ty — Andy here, again\./);
+    expect(text).toContain("goes up on @soknoear Thursday around 11 AM with you tagged");
+  });
+
+  it("points at the live post once it is up, and the weekly DM to a venue we know skips the introduction", () => {
+    const ig = { [rave.id]: { postAt: "2026-12-17T11:00:00-05:00", permalink: "https://www.instagram.com/p/DhDjqb-G0Nc/" } };
+    const { text } = renderDm({ episode: ep, name: "DJ Soularia", contact: act, stories: [rave, second], first: false, now, ig });
+    expect(text).toMatch(/^Hey there — DJ Soularia is in this week's South Knoxville Ear \(2 stories this week; here's the first\):/);
+    expect(text).toContain('the arrow under the post has "Add to story"');
+    expect(text).not.toContain("Andy here");
+    expect(text).not.toMatch(/good email/);
+    // Still one link: the story page, never the post link in the DM.
+    expect(text.match(/https?:\/\//g)).toHaveLength(1);
+  });
+
+  it("says the post went out when the week is over", () => {
+    const { text } = renderDm({ episode: ep, name: "DJ Soularia", contact: act, stories: [rave], first: true, now: new Date("2026-12-24T12:00:00-05:00").getTime() });
+    expect(text).toContain("It went out on @soknoear with you tagged.");
   });
 });

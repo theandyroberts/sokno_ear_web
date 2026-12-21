@@ -106,7 +106,9 @@ describe("logo chip on the checklist", () => {
     for (const chip of container.querySelectorAll(".ds-logo")) {
       expect(chip.getAttribute("aria-hidden")).toBe("true");
     }
-    // and the row still names the venue for a screen reader
-    expect(screen.getAllByText(/Earl's/).length).toBeGreaterThan(0);
+    // and the row still names the venue for a screen reader (whichever venue leads Friday
+    // this week; the plan rotates, and pinning Earl's sat red the week it dropped out)
+    const lead = (days.Fri[0].brand ?? days.Fri[0].venue.split(" · ")[0]).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    expect(screen.getAllByText(new RegExp(lead)).length).toBeGreaterThan(0);
   });
 });

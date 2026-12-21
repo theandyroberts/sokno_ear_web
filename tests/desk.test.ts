@@ -125,3 +125,39 @@ describe("the store, against a repo on disk", () => {
     expect(isDeskToken(store, url.split("/").pop()!)).toBe(true);
   });
 });
+
+describe("first notes on the dashboard (2026-12-21: no more Gmail drafts)", () => {
+  const facts = () => ({
+    week: "2026-09-23", now, episode, draft: null, hasAudio: true, igAssets: 3,
+    queue: { approved: true, posts: [] }, nightlife: { weekend: "Sep 24–27", updated: "2026-09-22" }, reviews: [], venues: [], venueLog: {},
+    venueDrafts: {
+      kerns: { key: "kerns", name: "Kern's Food Hall", action: "draft", to: "events@kernsbakery.com", lastDay: "2026-09-26", text: "Hi Kern's team, …", dm: "Hey there — Andy here. …" },
+      tys: { key: "tys", name: "DJ Soularia", action: "draft", to: null, instagram: "@tys_eye", lastDay: "2026-09-27", text: "(email)", dm: "Hey there — Andy here. I write The South Knoxville Ear … https://soknoear.com/2026-09-23/rave" },
+      gone: { key: "gone", name: "Last Week's Act", action: "draft", to: null, instagram: "@gone", lastDay: "2026-09-24", text: "(email)", dm: "Hey — too late" },
+    },
+  });
+  const items = () => { const w = deriveWeek(facts() as any); return Object.fromEntries([...w.days.flatMap((d) => d.items), ...w.stray].map((i) => [i.id, i])); };
+
+  it("shows the DM with a copy button only while it is still worth sending", () => {
+    const it_ = items();
+    expect(it_["venue-sent:tys"]).toMatchObject({ copy: expect.stringContaining("https://soknoear.com/2026-09-23/rave"), copyLabel: "Copy the DM for @tys_eye" });
+    expect(it_["venue-sent:tys"].detail).toContain("Instagram DM to @tys_eye");
+    expect(it_["venue-sent:kerns"].copy).toBeUndefined();
+    expect(it_["venue-sent:kerns"].detail).toContain("to events@kernsbakery.com");
+    expect(it_["venue-sent:gone"]).toMatchObject({ state: "missed" });
+    expect(it_["venue-sent:gone"].copy).toBeUndefined();
+  });
+
+  it("the first-notes box is done once every note's text is written, and says how each goes", () => {
+    const box = items()["venue-drafts"];
+    expect(box.done).toBe(true);
+    expect(box.title).not.toContain("Gmail");
+    expect(box.detail).toBe("1 by email, sent on your tick below · 2 by Instagram DM: copy the text, paste it, tick when sent");
+  });
+
+  it("the permission box asks for the email sends only, and says they go within fifteen minutes", () => {
+    const ask = items()["venue-send"];
+    expect(ask.ask).toBe("Send the first note to Kern's Food Hall by email? Tick to say yes; it goes within fifteen minutes.");
+    expect(ask.detail).not.toContain("andy@note15.com?");
+  });
+});

@@ -66,7 +66,7 @@ of every publish. Never mark these; if one is empty, the work isn't done or didn
 | `ig-queue` | the queue is staged **and approved** |
 | `ig-post:<id>` | the queue says `posted` (or shows `failed` / dropped) |
 | `venue-auto` | every introduced venue in the episode is in the send log |
-| `venue-drafts` | every first-contact draft has a Gmail draft id in andy@note15.com |
+| `venue-drafts` | every first-contact note's text is written in `content/venue-notify/<slug>/drafts.json` (an email, or a short Instagram DM shown on the page with a copy button) |
 | `venue-sent:<key>` | the venue's `introduced` date in `content/contacts.json` falls in this week |
 | `ig-review` | `docs/ig-reviews/<date>.md` exists for a date in this week |
 
@@ -82,7 +82,7 @@ mini proves nothing — commit, push, and redeploy, then `sync`.
 | `party-notice` | `notify-dsparty.mjs` on a real send | same, and the script refuses a stale party plan |
 | `venue-send` | Andy's tick on the page, or you when he says yes in chat | his yes to send the week's first notes |
 | `publish-check` | you | the Wednesday 2 PM check found every channel out, or fixed what wasn't |
-| `venue-sent:<key>` | you | the note went some way Gmail can't show — a contact form, a phone call |
+| `venue-sent:<key>` | you, or Andy | an email ticks itself from `sentAt` once `send-first` has mailed it on Andy's permission tick; a DM is Andy's: he copies the text from the page, pastes it into Instagram and ticks the box |
 
 ## The rules
 

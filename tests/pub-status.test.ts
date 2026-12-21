@@ -91,10 +91,10 @@ describe("deriveWeek — a published week", () => {
     expect(find(w, "venue-sent:puckers").detail).toBe("send by Sun Sep 27 · no email yet — Claude is finding one (@puckersknoxville)");
     expect(find(w, "venue-send")).toMatchObject({
       who: "Claude", kind: "mark", done: false, due: "2026-09-26",
-      ask: "Send the first note to Kern's Food Hall from andy@note15.com? Tick to say yes.",
+      ask: "Send the first note to Kern's Food Hall by email? Tick to say yes; it goes within fifteen minutes.",
     }); // Puckers has no address, so it isn't in the ask
     expect(find(w, "venue-sent:old")).toBeUndefined(); // superseded drafts are gone
-    expect(find(w, "venue-drafts")).toMatchObject({ done: true, detail: "2 of 2 in andy@note15.com" });
+    expect(find(w, "venue-drafts")).toMatchObject({ done: true, detail: "1 by email, sent on your tick below · 1 by Instagram DM: copy the text, paste it, tick when sent" });
   });
   it("says there was nobody to auto-mail rather than showing a failure", () => {
     expect(find(w, "venue-auto")).toMatchObject({ done: false, state: "na" });
