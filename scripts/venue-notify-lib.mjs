@@ -318,9 +318,9 @@ ${p(SIGNATURE.split("\n").map(esc).join("<br>"))}
  * on the dashboard with a copy button (Andy, 2026-12-21: the Gmail-draft route "isn't
  * working" — the drafts folder mangled the links, and the text "reads like an email and
  * is way too long to be seen as a personal DM"). So: a few lines, first person, one link
- * straight to the story page, the ask as the ask ("if you can give it a share, that's
- * the help we need"), no praise (Andy, 2026-10-23), and on a first contact a request for
- * the social person's email. Under 600 characters; a test holds the line at 900.
+ * straight to the story page, the ask in Andy's own words ("if you can give it a share,
+ * that'd be cool"), no praise (Andy, 2026-10-23), and on a first contact an offer to
+ * switch to email. Under 600 characters; a test holds the line at 900.
  * `ig` (optional) is the Instagram plan for this episode, keyed by story id.
  */
 export const DM_MAX_CHARS = 900;
@@ -329,23 +329,25 @@ export function renderDm({ episode, name, contact = {}, stories, first = false, 
   const url = storyUrl(episode, lead);
   const n = stories.length;
   const person = contact.people?.[0]?.name?.split(" ")[0];
-  const hey = person ? `Hey ${person}` : "Hey there";
+  const hiya = person ? `Hiya ${person}!` : "Hiya!";
   // Andy already DM'd them once (noted on the contact): a follow-up nod, not a cold open.
   const again = first && /\b(DM'?d|DMed|DM sent|sent (?:a|the|them a) DM)\b/i.test(contact.notes ?? "");
   const over = now > new Date(`${episode.date}T00:00:00-05:00`).getTime() + 6 * 86400000;
   const info = ig?.[lead.id];
   const more = n > 1 ? ` (${n} stories this week; here's the first)` : "";
 
+  // Andy's wording, 2026-12-21.
   const opener = first
-    ? `${hey} — Andy here${again ? ", again" : ""}. I write The South Knoxville Ear, a weekly guide to what's on in South Knoxville, and ${name} is in this week's issue${more}:`
-    : `${hey} — ${name} is in this week's South Knoxville Ear${more}:`;
-  const post = info?.permalink
-    ? `It's up on @soknoear too, with you tagged; the arrow under the post has "Add to story". ${ASK}`
+    ? `${hiya} Andy here${again ? " again" : ""}. I write the SoKnoEar.com, South Knoxville Events and Rumors, and ${name} is in this week's issue${more}:`
+    : `${hiya} Andy here. ${name} is in this week's SoKnoEar.com${more}:`;
+  const shout = info?.permalink
+    ? "the event's up now with you tagged"
     : over
-      ? `It went out on @soknoear with you tagged. ${ASK}`
-      : `It goes up on @soknoear ${info?.postAt ? whenLine(info.postAt) : "this week"} with you tagged. ${ASK}`;
+      ? "gave the event a shout with you tagged"
+      : `I'll give the event a shout ${info?.postAt ? whenLine(info.postAt) : "this week"} with you tagged`;
+  const post = `I also post on Insta @soknoear and ${shout}. If you can give it a share, that'd be cool.`;
   const lines = [opener, url, "", post];
-  if (first) lines.push("", "Who's a good email for whoever runs your social? I'll send the link there each time you're in.");
+  if (first) lines.push("", "If email is a better way to connect, shoot me the address.");
   const text = lines.join("\n");
   return { text, chars: text.length };
 }

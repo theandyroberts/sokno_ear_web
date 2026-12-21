@@ -257,9 +257,9 @@ describe("renderDm — the Instagram DM Andy pastes from the dashboard (2026-12-
     expect(text.match(/https?:\/\//g)).toHaveLength(1);
     expect(text).toContain("https://soknoear.com/2026-12-16/dj-soularia-craft-rave-fly-by-night");
     expect(text).not.toContain("google.com");
-    expect(text).toMatch(/^Hey there — Andy here\./);
-    expect(text).toContain("If you can give it a share, that's the help we need.");
-    expect(text).toMatch(/good email for whoever runs your social/);
+    expect(text).toMatch(/^Hiya! Andy here\. I write the SoKnoEar\.com, South Knoxville Events and Rumors, and DJ Soularia is in this week's issue:/);
+    expect(text).toContain("I also post on Insta @soknoear and I'll give the event a shout this week with you tagged. If you can give it a share, that'd be cool.");
+    expect(text).toMatch(/If email is a better way to connect, shoot me the address\.$/);
     // Nothing that reads like the email: no subject, no signature block, no bullet list.
     expect(text).not.toContain("Note Fifteen");
     expect(text).not.toContain("•");
@@ -269,23 +269,23 @@ describe("renderDm — the Instagram DM Andy pastes from the dashboard (2026-12-
   it("names the person when we know one, says when the post goes up, and nods to an earlier DM", () => {
     const ig = { [rave.id]: { postAt: "2026-12-17T11:00:00-05:00", permalink: null } };
     const { text } = renderDm({ episode: ep, name: "DJ Soularia", contact: { ...act, people: [{ name: "Ty Jones" }], notes: "Andy DM'd them 2026-12-10, no reply" }, stories: [rave], first: true, now, ig });
-    expect(text).toMatch(/^Hey Ty — Andy here, again\./);
-    expect(text).toContain("goes up on @soknoear Thursday around 11 AM with you tagged");
+    expect(text).toMatch(/^Hiya Ty! Andy here again\./);
+    expect(text).toContain("I'll give the event a shout Thursday around 11 AM with you tagged");
   });
 
   it("points at the live post once it is up, and the weekly DM to a venue we know skips the introduction", () => {
     const ig = { [rave.id]: { postAt: "2026-12-17T11:00:00-05:00", permalink: "https://www.instagram.com/p/DhDjqb-G0Nc/" } };
     const { text } = renderDm({ episode: ep, name: "DJ Soularia", contact: act, stories: [rave, second], first: false, now, ig });
-    expect(text).toMatch(/^Hey there — DJ Soularia is in this week's South Knoxville Ear \(2 stories this week; here's the first\):/);
-    expect(text).toContain('the arrow under the post has "Add to story"');
-    expect(text).not.toContain("Andy here");
-    expect(text).not.toMatch(/good email/);
+    expect(text).toMatch(/^Hiya! Andy here\. DJ Soularia is in this week's SoKnoEar\.com \(2 stories this week; here's the first\):/);
+    expect(text).toContain("the event's up now with you tagged");
+    expect(text).not.toContain("I write the");
+    expect(text).not.toMatch(/shoot me the address/);
     // Still one link: the story page, never the post link in the DM.
     expect(text.match(/https?:\/\//g)).toHaveLength(1);
   });
 
   it("says the post went out when the week is over", () => {
     const { text } = renderDm({ episode: ep, name: "DJ Soularia", contact: act, stories: [rave], first: true, now: new Date("2026-12-24T12:00:00-05:00").getTime() });
-    expect(text).toContain("It went out on @soknoear with you tagged.");
+    expect(text).toContain("I also post on Insta @soknoear and gave the event a shout with you tagged.");
   });
 });
