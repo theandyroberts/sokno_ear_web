@@ -11,6 +11,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { deriveWeek, weekOf, addDays, todayET, SCHEMA } from "./pub-status-lib.mjs";
 import { resolveVenues } from "./venue-notify-lib.mjs";
+import { applyVenueDisplay } from "./venue-display.mjs";
 
 export const DB_PATH = process.env.SQLITE_PATH || "/var/lib/soknoear/ear.db";
 export const SITE = "https://soknoear.com";
@@ -48,8 +49,12 @@ export function gatherFacts(root, week, now = Date.now()) {
   const weeksOn = lastEp ? Math.round((new Date(`${week}T12:00:00Z`) - new Date(`${weekOf(lastEp.slug)}T12:00:00Z`)) / (7 * 86400000)) : 0;
 
   const contacts = readJson(path.join(root, "content", "contacts.json"))?.contacts ?? {};
-  const venues = ep
-    ? [...resolveVenues(ep, contacts).venues.keys()].map((key) => {
+  // A plain venue's stories carry no page to link to, so venue-notify never writes
+  // them a note (The Pink Cactus, No. 28): count the venues it sees, not every one
+  // the episode names, or the box reads "9 of 10" for ever.
+  const shown = ep ? applyVenueDisplay(ep, readJson(path.join(root, "content", "venues.json"))?.venues) : ep;
+  const venues = shown
+    ? [...resolveVenues(shown, contacts).venues.keys()].map((key) => {
         const c = contacts[key] ?? {};
         return { key, name: c.name ?? key, introduced: c.introduced ?? null, to: c.to ?? c.email ?? null };
       })
