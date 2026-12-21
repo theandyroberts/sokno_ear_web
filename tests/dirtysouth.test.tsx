@@ -46,9 +46,21 @@ describe("DirtySouth page", () => {
     fireEvent.click(screen.getByRole("tab", { name: "Sun" }));
     expect(screen.getByText("Sunday night")).toBeInTheDocument();
   });
-  it("shows the booking ticket on the Friday 808 event, separate from its article link", () => {
-    render(<DirtySouth days={nightlife.days} defaultDay="Fri" weekend={nightlife.weekend} fontClass="" />);
-    const item = nightlife.days.Fri.find((i) => i.id === "fri-808")!;
+  it("shows the booking ticket on a Friday 808 event, separate from its article link", () => {
+    // A fixture, not the live file: The 808 does not play every Friday, and since 2026-12-16 it
+    // is a plain venue whose listings carry no ticket (Andy), so the live plan may never have one.
+    const item = {
+      id: "fri-808",
+      time: "9:00 PM",
+      venue: "The 808 · 808 Sevier Ave",
+      headline: "The Art of House: doors at nine",
+      sub: "9 PM · 18+ · 808 Sevier Ave",
+      cat: "music" as const,
+      href: "/2026-12-16/art-of-house-808",
+      ticket: { href: "https://808knox.com/tm-event/the-art-of-house/", image: "/assets/spots/the-808-tickets-dirty-south.svg", alt: "Get tickets at The 808" },
+    };
+    const days = { ...nightlife.days, Fri: [item, ...nightlife.days.Fri.filter((i) => i.id !== "fri-808")] };
+    render(<DirtySouth days={days} defaultDay="Fri" weekend={nightlife.weekend} fontClass="" />);
     expect(item.time).toMatch(/ PM$/);
     const ticket = screen.getByRole("link", { name: "Get tickets at The 808 (opens in a new tab)" });
     expect(ticket).toHaveAttribute("href", item.ticket!.href);

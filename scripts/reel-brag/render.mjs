@@ -3,10 +3,15 @@ import { spawn } from "node:child_process";
 import fs from "node:fs";
 const [page, out, fpsArg, only] = process.argv.slice(2);
 const fps = Number(fpsArg || 30);
-const BIN = `${process.env.HOME}/Library/Caches/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-mac-arm64/chrome-headless-shell`;
+// The playwright headless shell was removed from the mini between No. 27 and No. 28 (2026-12-21); Google Chrome
+// in headless mode renders the same frames. REEL_CHROME overrides the binary.
+const SHELL = `${process.env.HOME}/Library/Caches/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-mac-arm64/chrome-headless-shell`;
+const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const BIN = process.env.REEL_CHROME || (fs.existsSync(SHELL) ? SHELL : CHROME);
+const HEADLESS = BIN === SHELL ? [] : ["--headless=new", "--disable-gpu"];
 fs.mkdirSync(out, { recursive: true });
 const port = 9300 + Math.floor(Math.random() * 500);
-const ch = spawn(BIN, [`--remote-debugging-port=${port}`, "--hide-scrollbars", "--force-device-scale-factor=1", `--user-data-dir=${out}/.prof`, "about:blank"], { stdio: "ignore" });
+const ch = spawn(BIN, [...HEADLESS, `--remote-debugging-port=${port}`, "--hide-scrollbars", "--force-device-scale-factor=1", `--user-data-dir=${out}/.prof`, "about:blank"], { stdio: "ignore" });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let targets;
 for (let i = 0; i < 50; i++) { try { targets = await (await fetch(`http://127.0.0.1:${port}/json`)).json(); break; } catch { await sleep(200); } }

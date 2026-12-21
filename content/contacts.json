@@ -1,1266 +1,1322 @@
 {
-  "_comment": "Who to tell when the Ear covers a place. One entry per venue/organizer, keyed like content/ig-handles.json so a story's social.igTags resolves here too; `match` strings catch untagged stories by their Where/Venue fact. Every email/phone/name here is one the organization PUBLISHES ITSELF (its site, its official socials) and `source` says where — nothing scraped from people-search sites. `to` overrides `email` as the address the weekly note goes to; `cc` copies more people on every weekly note. `introduced` is the date Andy sent the FIRST note himself; until it's set, scripts/venue-notify.mjs only drafts. `salutation` overrides the greeting (default: first name of people[0], else 'Hiya <name> team,').",
-  "contacts": {
-    "ijams": {
-      "name": "Ijams Nature Center",
-      "match": [
-        "Ijams",
-        "Mead's Quarry",
-        "Meads Quarry",
-        "Nature Playscape",
-        "Island Home Pike"
-      ],
-      "instagram": "@ijamsnaturecenter",
-      "website": "https://www.ijams.org/",
-      "contactPage": "https://www.ijams.org/staff",
-      "email": "publicprograms@ijams.org",
-      "to": "chassil@ijams.org",
-      "cc": [
-        "sbrobst@ijams.org"
-      ],
-      "phone": "865-577-4717",
-      "people": [
-        {
-          "name": "Cindy Hassil",
-          "role": "Development Director; named Media Contact on most Ijams press releases (ext. 1006)",
-          "email": "chassil@ijams.org",
-          "source": "https://www.ijams.org/news-information"
-        },
-        {
-          "name": "Paige Crane",
-          "role": "Education Director; Media Contact on the Jul 2026 Hummingbird Festival release (ext. 1010)",
-          "email": "pcrane@ijams.org",
-          "source": "https://www.ijams.org/news-information"
-        },
-        {
-          "name": "Melanie Thomas",
-          "role": "Chief of Operations (ext. 1003)",
-          "email": "mthomas@ijams.org",
-          "source": "https://www.ijams.org/staff"
-        },
-        {
-          "name": "Sarah Brobst",
-          "role": "Visitor Services Director (ext. 1008); shares the Ear's notes to the Ijams stories, copied on every weekly note (Cindy Hassil asked, 2026-11-03)",
-          "email": "sbrobst@ijams.org",
-          "source": "https://www.ijams.org/staff"
-        },
-        {
-          "name": "Katie Brittian",
-          "role": "Private Events Manager (ext. 1011)",
-          "email": "kbrittian@ijams.org",
-          "source": "https://www.ijams.org/staff"
-        }
-      ],
-      "salutation": null,
-      "introduced": "2026-10-01",
-      "source": "https://www.ijams.org/staff",
-      "notes": "No general info@ inbox; publicprograms@ijams.org is the public-programs/events inbox. No marketing/PR role on staff — press releases name Hassil (most often) or Crane as Media Contact, so the note goes to Cindy. President & CEO Amber Parker left Aug 14 2026; CEO search open (start Jan 2027), no interim named on ijams.org as of 2026-09-23."
+ "_comment": "Who to tell when the Ear covers a place. One entry per venue/organizer, keyed like content/ig-handles.json so a story's social.igTags resolves here too; `match` strings catch untagged stories by their Where/Venue fact. Every email/phone/name here is one the organization PUBLISHES ITSELF (its site, its official socials) and `source` says where — nothing scraped from people-search sites. `to` overrides `email` as the address the weekly note goes to; `cc` copies more people on every weekly note. `introduced` is the date Andy sent the FIRST note himself; until it's set, scripts/venue-notify.mjs only drafts. `salutation` overrides the greeting (default: first name of people[0], else 'Hiya <name> team,').",
+ "contacts": {
+  "ijams": {
+   "name": "Ijams Nature Center",
+   "match": [
+    "Ijams",
+    "Mead's Quarry",
+    "Meads Quarry",
+    "Nature Playscape",
+    "Island Home Pike"
+   ],
+   "instagram": "@ijamsnaturecenter",
+   "website": "https://www.ijams.org/",
+   "contactPage": "https://www.ijams.org/staff",
+   "email": "publicprograms@ijams.org",
+   "to": "chassil@ijams.org",
+   "cc": [
+    "sbrobst@ijams.org"
+   ],
+   "phone": "865-577-4717",
+   "people": [
+    {
+     "name": "Cindy Hassil",
+     "role": "Development Director; named Media Contact on most Ijams press releases (ext. 1006)",
+     "email": "chassil@ijams.org",
+     "source": "https://www.ijams.org/news-information"
     },
-    "kerns": {
-      "name": "Kern's Food Hall",
-      "match": [
-        "Kern's",
-        "Kerns"
-      ],
-      "instagram": "@kernsknox",
-      "website": "https://kernsbakery.com/",
-      "contactPage": "https://kernsbakery.com/contact/",
-      "email": "events@kernsbakery.com",
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Kern's team,",
-      "introduced": "2026-10-01",
-      "source": "https://kernsbakery.com/event-spaces/",
-      "notes": "kernsfoodhall.com redirects to kernsbakery.com. Contact page is a HubSpot form only; events@kernsbakery.com is the only published address. No events/marketing manager named. Developer/operator Four Stones Group, Atlanta (info@fourstonesgrp.com). Third-party listings show (865) 381-3612 but Kern's doesn't publish it. Also TikTok @kernsbakery."
+    {
+     "name": "Paige Crane",
+     "role": "Education Director; Media Contact on the Jul 2026 Hummingbird Festival release (ext. 1010)",
+     "email": "pcrane@ijams.org",
+     "source": "https://www.ijams.org/news-information"
     },
-    "earls": {
-      "name": "Earl's",
-      "match": [
-        "Earl's"
-      ],
-      "instagram": "@earlsknoxville",
-      "website": "https://earlsknox.com/",
-      "contactPage": "https://earlsknox.com/",
-      "email": "info@earlsknox.com",
-      "to": null,
-      "phone": "(865) 252-4886",
-      "people": [
-        {
-          "name": "Zach",
-          "role": "Manager, Earl's",
-          "email": null,
-          "source": "Andy, 2026-10-28"
-        },
-        {
-          "name": "Jimmy Loup",
-          "role": "Co-founder, Gemini Hospitality (operator)",
-          "email": null,
-          "source": "https://gemini-hac.com/"
-        },
-        {
-          "name": "Jim Saunders",
-          "role": "Co-founder, Gemini Hospitality (operator)",
-          "email": null,
-          "source": "https://gemini-hac.com/"
-        }
-      ],
-      "salutation": "Hi Zach,",
-      "introduced": "2026-10-01",
-      "source": "https://earlsknox.com/",
-      "notes": "Domain is earlsknox.com. Operator Gemini Hospitality (also Raven Steakhouse, Bella, The Armory); its contact page is form-only. Opened Jan 2026. 2026-10-28: Zach is the manager (Andy); surname and email not known yet."
+    {
+     "name": "Melanie Thomas",
+     "role": "Chief of Operations (ext. 1003)",
+     "email": "mthomas@ijams.org",
+     "source": "https://www.ijams.org/staff"
     },
-    "hiwire": {
-      "name": "Hi-Wire Brewing",
-      "match": [
-        "Hi-Wire",
-        "Hiwire"
-      ],
-      "instagram": "@hiwirebrewing_knx",
-      "website": "https://hiwirebrewing.com/knoxville/",
-      "contactPage": "https://hiwirebrewing.com/contact-us/",
-      "email": "lesley.gass@hiwirebrewing.com",
-      "to": "lesley.gass@hiwirebrewing.com",
-      "phone": "(865) 935-9395",
-      "people": [
-        {
-          "name": "Lesley Martin",
-          "role": "General Manager, Hi-Wire Knoxville",
-          "email": "lesley.gass@hiwirebrewing.com",
-          "phone": "(865) 935-9395",
-          "source": "her reply to Andy, 2026-10-28"
-        }
-      ],
-      "salutation": "Hi Lesley,",
-      "introduced": "2026-10-14",
-      "source": "https://hiwirebrewing.com/contact-us/",
-      "notes": "2020 Barber St. Taproom inbox knoxville@; company-wide events@hiwirebrewing.com and info@hiwirebrewing.com (Asheville HQ, 828-738-2448). No named staff or marketing contact published. Space rental form: https://hiwirebrewing.com/rent-our-space-knoxville/. Food by Redbud Kitchen. 2026-10-28: Lesley Martin (GM, Knoxville) replied to the weekly note and thanked us; she is the contact now, weekly notes go to her. knoxville@hiwirebrewing.com was the old taproom address.",
-      "altEmail": "events@hiwirebrewing.com"
+    {
+     "name": "Sarah Brobst",
+     "role": "Visitor Services Director (ext. 1008); shares the Ear's notes to the Ijams stories, copied on every weekly note (Cindy Hassil asked, 2026-11-03)",
+     "email": "sbrobst@ijams.org",
+     "source": "https://www.ijams.org/staff"
     },
-    "pink-cactus": {
-      "name": "The Pink Cactus",
-      "match": [
-        "Pink Cactus"
-      ],
-      "instagram": "@thepinkcactusknox",
-      "website": "https://www.thepinkcactusknox.com/",
-      "contactPage": "https://www.thepinkcactusknox.com/contact",
-      "email": "thepinkcactusknox@gmail.com",
-      "to": null,
-      "phone": "(865) 437-3293",
-      "people": [
-        {
-          "name": "Jenny Salata",
-          "role": "Co-owner; marketing and events (per WBIR, not the venue's site)",
-          "email": null,
-          "source": "https://www.wbir.com/article/money/business/small-business/friendship-fuels-south-knoxville-karaoke-bar/51-fc68bb0a-da68-4bb6-9a87-5b9fd5b468cb"
-        },
-        {
-          "name": "Harold Goldston",
-          "role": "Co-owner / CEO (per WBIR)",
-          "email": null,
-          "source": "https://www.wbir.com/article/money/business/small-business/friendship-fuels-south-knoxville-karaoke-bar/51-fc68bb0a-da68-4bb6-9a87-5b9fd5b468cb"
-        },
-        {
-          "name": "DeShaun Richardson",
-          "role": "General manager (per WBIR)",
-          "email": null,
-          "source": "https://www.wbir.com/article/money/business/small-business/friendship-fuels-south-knoxville-karaoke-bar/51-fc68bb0a-da68-4bb6-9a87-5b9fd5b468cb"
-        }
-      ],
-      "salutation": "Hiya Pink Cactus team,",
-      "introduced": "2026-10-07",
-      "source": "https://www.thepinkcactusknox.com/contact",
-      "notes": "1147 Sevier Ave. Email and phone are on the venue's contact page and Facebook intro. Names are from a WBIR story, not the venue's own site — ask for Jenny (marketing/events) via the general inbox."
-    },
-    "trailhead": {
-      "name": "Trailhead Beer Market",
-      "match": [
-        "Trailhead"
-      ],
-      "instagram": "@trailheadbeer",
-      "website": "https://www.facebook.com/trailheadbeermarket/",
-      "contactPage": "https://www.facebook.com/trailheadbeermarket/",
-      "email": "trailheadbar@gmail.com",
-      "to": "trailheadbar@gmail.com",
-      "phone": "(865) 409-4058",
-      "people": [],
-      "salutation": null,
-      "introduced": "2026-10-07",
-      "source": "https://x.com/trailheadbeer",
-      "notes": "1317 Island Home Ave. No website; Facebook is the official presence (age-gated, contact info unreadable logged out). Phone is from the venue's own X bio.  Route: Facebook Messenger, Instagram DM, or phone. 2026-10-07: trailheadbar@gmail.com is on the venue's Nextdoor business page (https://us.nextdoor.com/pages/trailhead-beer-market/) and search indexes it on the Facebook page (age-gated, not readable logged out). Not on a site the venue runs, so watch for a bounce."
-    },
-    "mimosas": {
-      "name": "Mimosas (closed Aug 2026 — now Puckers)",
-      "match": [],
-      "instagram": null,
-      "website": "https://mimosasknoxville.com/",
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": "(865) 357-7020",
-      "people": [],
-      "salutation": null,
-      "introduced": null,
-      "source": "https://mimosasknoxville.com/",
-      "notes": "Closed; the space reopened as Puckers Sports Grill on Aug 26 2026 and @mimosasknoxville was renamed @puckersknoxville. Old igTags 'mimosas' still resolve here; 'Mimosas' in a Where fact now matches puckers. Operator Kennedy Concepts. Use the puckers record."
-    },
-    "puckers": {
-      "name": "Puckers Sports Grill",
-      "match": [
-        "Puckers",
-        "Mimosas"
-      ],
-      "instagram": "@puckersknoxville",
-      "website": "https://puckersknoxville.com/",
-      "contactPage": "https://puckersknoxville.com/#contact",
-      "email": null,
-      "to": null,
-      "phone": "(865) 357-7020",
-      "people": [],
-      "salutation": null,
-      "introduced": "2026-10-03",
-      "source": "https://puckersknoxville.com/",
-      "notes": "222 E Blount Ave Suite 1030 / 115 Mimosa Ave, bottom of The Davy. No email published anywhere — homepage 'Get in touch' form only. Operator Kennedy Concepts (CEO Hannah Kennedy; founder Chad Kennedy d. Dec 2025); corporate form https://kennedy-concepts.com/book-an-event/. A Hoodline Aug 2026 piece claims Douglas Management took ownership — unverified. Route: Instagram DM or the form. 2026-10-01: Andy introducing the Ear in person over a meal; ask for an email address there. 2026-10-03: Andy made contact with Puckers in person; still no email address on file."
-    },
-    "alliance": {
-      "name": "Alliance Brewing",
-      "match": [
-        "Alliance Brewing",
-        "Alliance,",
-        "Alliance "
-      ],
-      "instagram": "@alliancebrewing",
-      "website": "https://alliancebrewing.com/",
-      "contactPage": "https://alliancebrewing.com/contact/",
-      "email": "info@alliancebrewing.com",
-      "to": "info@alliancebrewing.com",
-      "phone": "(865) 247-5355",
-      "people": [
-        {
-          "name": "Adam Ingle",
-          "role": "Co-founder / head brewer (2015 press; may have changed)",
-          "email": null,
-          "source": "https://insideofknoxville.com/2015/07/alliance-brewing-company-nears-opening-date/"
-        }
-      ],
-      "salutation": null,
-      "introduced": "2026-10-07",
-      "source": "https://alliancebrewing.com/",
-      "notes": "1130 Sevier Ave. No email anywhere on the site — contact form and phone only. Event bookings via https://alliancebrewing.com/book-event-space/. Route: form, Instagram DM, or phone. 2026-10-07: info@alliancebrewing.com is the address the brewery gives on its Pick Tennessee Products producer listing (https://www.picktnproducts.org/picktn-producers/picktn-listing.19407.html); the domain takes Google mail. Linktree also has \"Contact Adam Ingle\" → https://www.facebook.com/adam.ingle.18/."
-    },
-    "disco-chicken": {
-      "name": "Disco Chicken & Donuts",
-      "match": [
-        "Disco Chicken"
-      ],
-      "instagram": "@discochickenanddonuts",
-      "website": "https://www.discochickenanddonuts.com/",
-      "contactPage": "https://www.facebook.com/DiscoChickenandDonuts/about",
-      "email": "richykreme@outlook.com",
-      "to": null,
-      "phone": null,
-      "people": [
-        {
-          "name": "Dustin Cochran",
-          "role": "Owner (per WBIR)",
-          "email": null,
-          "source": "https://www.wbir.com/article/news/local/knoxville/disco-chicken-gluten-free-kerns-food-hall/51-d9b6dc9c-412d-4812-b202-640faf71be25"
-        }
-      ],
-      "salutation": "Hiya Disco Chicken team,",
-      "introduced": null,
-      "source": "https://www.facebook.com/DiscoChickenandDonuts/about",
-      "notes": "Stall inside Kern's. Email is the one on the business's own Facebook contact section (personal-style address). discochickenanddonuts@gmail.com appears on Kern's landlord page — likely valid but third-party. No phone published."
-    },
-    "tennessee-stage": {
-      "name": "Tennessee Stage Company",
-      "match": [
-        "Tennessee Stage",
-        "Knoxville Shakespeare"
-      ],
-      "instagram": "@tennesseestage",
-      "website": "https://tennesseestage.com/",
-      "contactPage": "https://tennesseestage.com/get-in-touch/",
-      "email": "TennesseeStage@comcast.net",
-      "to": null,
-      "phone": "(865) 546-4280",
-      "people": [
-        {
-          "name": "Tom Parkhill",
-          "role": "Founding Artistic Director",
-          "email": null,
-          "source": "http://tennesseestage.com/home/about-us-3/artistic-director/"
-        }
-      ],
-      "salutation": "Hiya Tennessee Stage team,",
-      "introduced": null,
-      "source": "https://tennesseestage.com/get-in-touch/",
-      "notes": "Site returned HTTP 500 on 2026-09-23; email/phone read from the Internet Archive copy of its own Get in Touch page — re-verify when it's back. Office 100 S Gay St by appointment; P.O. Box 1186, Knoxville 37901."
-    },
-    "one-knoxville": {
-      "name": "One Knoxville SC",
-      "match": [
-        "One Knoxville",
-        "One Knox"
-      ],
-      "instagram": "@oneknoxville",
-      "website": "https://www.oneknoxsc.com/",
-      "contactPage": "https://www.oneknoxsc.com/contact-us/",
-      "email": null,
-      "to": "emma@oneknoxsc.com",
-      "phone": "(865) 562-3362",
-      "people": [
-        {
-          "name": "Emma Moore",
-          "role": "Media contact on 2025 press releases (not on the current front-office page — confirm)",
-          "email": "emma@oneknoxsc.com",
-          "source": "https://www.oneknoxsc.com/news/2025/08/06/one-knoxville-sc-bolsters-attack-with-signing-of-forward-lucas-meek/"
-        },
-        {
-          "name": "Trey Mongrue",
-          "role": "Marketing & Communications Manager",
-          "email": null,
-          "source": "https://www.oneknoxsc.com/front-office-staff/"
-        },
-        {
-          "name": "Faith Wood",
-          "role": "Social Media & Content Manager",
-          "email": null,
-          "source": "https://www.oneknoxsc.com/front-office-staff/"
-        },
-        {
-          "name": "Sam Weisbrod",
-          "role": "Executive Director, One Knox Collective (community/youth arm)",
-          "email": "sam@oneknoxsc.com",
-          "source": "https://www.oneknoxsc.com/the-collective-staff/"
-        }
-      ],
-      "salutation": null,
-      "introduced": null,
-      "source": "https://www.oneknoxsc.com/front-office-staff/",
-      "notes": "No general inbox; contact page is phone + form. Emma Moore was the media contact through 2025; Trey Mongrue is the current comms manager (no email published). ticketing@oneknoxsc.com also exists."
-    },
-    "knox-parks": {
-      "name": "Knoxville Parks & Recreation",
-      "match": [
-        "Suttree Landing",
-        "South Waterfront",
-        "Fort Dickerson",
-        "Augusta Quarry"
-      ],
-      "instagram": "@knoxvillerecreation",
-      "website": "https://www.knoxvilletn.gov/government/city_departments_offices/parks_and_recreation",
-      "contactPage": "https://knoxville.recdesk.com/Community/Page?pageId=39647",
-      "email": "kprd@knoxvilletn.gov",
-      "to": null,
-      "phone": "(865) 215-1700",
-      "people": [
-        {
-          "name": "Sheryl Ely",
-          "role": "Parks and Recreation Director",
-          "email": "sely@knoxvilletn.gov",
-          "source": "https://www.knoxvilletn.gov/m/directory"
-        },
-        {
-          "name": "Kristin Farley",
-          "role": "Communications Director, City of Knoxville",
-          "email": "kfarley@knoxvilletn.gov",
-          "source": "https://www.knoxvilletn.gov/government/city_departments_offices/communications"
-        },
-        {
-          "name": "Eric Vreeland",
-          "role": "Deputy Director of Communications, City of Knoxville",
-          "email": "evreeland@knoxvilletn.gov",
-          "source": "https://www.knoxvilletn.gov/m/directory"
-        }
-      ],
-      "salutation": "Hiya Parks & Rec team,",
-      "introduced": null,
-      "source": "https://knoxville.recdesk.com/Community/Page?pageId=39647",
-      "notes": "Covers Suttree Landing, the South Waterfront, Fort Dickerson/Augusta Quarry. No departmental PIO — press goes through citywide Communications (Farley, 865-215-2589)."
-    },
-    "legacy-parks": {
-      "name": "Legacy Parks Foundation",
-      "match": [
-        "Legacy Parks"
-      ],
-      "instagram": "@legacyparks",
-      "website": "https://legacyparks.org/",
-      "contactPage": "https://legacyparks.org/about-us/our-people/",
-      "email": "info@legacyparks.org",
-      "to": null,
-      "phone": "(865) 525-2585",
-      "people": [
-        {
-          "name": "Sarah Rump",
-          "role": "Marketing Director",
-          "email": null,
-          "source": "https://legacyparks.org/about-us/our-people/"
-        },
-        {
-          "name": "Carol Evans",
-          "role": "Executive Director",
-          "email": null,
-          "source": "https://legacyparks.org/about-us/our-people/"
-        }
-      ],
-      "salutation": "Hiya Legacy Parks team,",
-      "introduced": "2026-09-29",
-      "source": "https://legacyparks.org/about-us/our-people/",
-      "notes": "900 Volunteer Landing Lane. No individual emails published; /contact/ 404s. Ask for Sarah Rump (marketing) via info@."
-    },
-    "wdvx": {
-      "name": "WDVX",
-      "match": [
-        "WDVX"
-      ],
-      "instagram": "@wdvx",
-      "website": "https://wdvx.com/",
-      "contactPage": "https://wdvx.com/connect/",
-      "email": "info@wdvx.com",
-      "to": "gm@wdvx.com",
-      "phone": "(865) 544-1029",
-      "people": [
-        {
-          "name": "Tony Lawson",
-          "role": "General Manager & Program Director",
-          "email": "tlawson@wdvx.com",
-          "source": "https://wdvx.com/connect/"
-        }
-      ],
-      "salutation": null,
-      "introduced": "2026-10-07",
-      "source": "https://wdvx.com/about/press/",
-      "notes": "301 S Gay St (Visit Knoxville building). The press page asks writers to email gm@wdvx.com, so the note goes there, addressed to Tony. Also studio@wdvx.com, musicdirector@wdvx.com."
-    },
-    "marble-springs": {
-      "name": "Marble Springs State Historic Site",
-      "match": [
-        "Marble Springs"
-      ],
-      "instagram": null,
-      "website": "https://www.marblesprings.net/",
-      "contactPage": "https://www.marblesprings.net/contact-us",
-      "email": "info@marblesprings.net",
-      "to": "kyled@marblesprings.net",
-      "phone": "(865) 573-5508",
-      "people": [
-        {
-          "name": "Kyle Dickson",
-          "role": "Executive Director",
-          "email": "kyled@marblesprings.net",
-          "source": "https://www.marblesprings.net/contact-us"
-        },
-        {
-          "name": "Lily Arwood",
-          "role": "Education Coordinator",
-          "email": "Lilya@marblesprings.net",
-          "source": "https://www.marblesprings.net/contact-us"
-        }
-      ],
-      "salutation": null,
-      "introduced": null,
-      "source": "https://www.marblesprings.net/contact-us",
-      "notes": "1220 W Governor John Sevier Hwy; mail P.O. Box 20195, Knoxville 37940. Everything from the site's own Contact Us page."
-    },
-    "south-coast-pizza": {
-      "name": "South Coast Pizza",
-      "match": [
-        "South Coast"
-      ],
-      "instagram": "@southcoastpizzaknoxville",
-      "website": "https://southcoastpizza.com/",
-      "contactPage": "https://southcoastpizza.com/",
-      "email": "southcoastpizza1@gmail.com",
-      "to": null,
-      "phone": "(865) 200-5818",
-      "people": [],
-      "salutation": "Hiya South Coast team,",
-      "introduced": null,
-      "source": "https://southcoastpizza.com/",
-      "notes": "1103 Sevier Ave. No owner named."
-    },
-    "southside-garage": {
-      "name": "SouthSide Garage",
-      "match": [
-        "Southside Garage"
-      ],
-      "instagram": "@southsidegarageknox",
-      "website": "https://southsidegarageknox.com/",
-      "contactPage": "https://southsidegarageknox.com/",
-      "email": "southsidegarageknox@gmail.com",
-      "to": null,
-      "phone": "(865) 951-2790",
-      "people": [],
-      "salutation": "Hiya SouthSide Garage team,",
-      "introduced": "2026-12-17",
-      "source": "https://southsidegarageknox.com/",
-      "notes": "1014 Sevier Ave. Site footer phone recorded (third-party listings show 865-230-2188). No owner named."
-    },
-    "sokno-taco": {
-      "name": "SoKno Taco Cantina",
-      "match": [
-        "SoKno Taco"
-      ],
-      "instagram": "@sokno_taco",
-      "website": "https://soknota.co/",
-      "contactPage": "https://soknota.co/contact/",
-      "email": "soknotaco@gmail.com",
-      "to": null,
-      "phone": "(865) 851-8882",
-      "people": [],
-      "salutation": "Hiya SoKno Taco team,",
-      "introduced": null,
-      "source": "https://soknota.co/contact/",
-      "notes": "3701 Sevierville Pike. Catering inbox soknotaco.catering@gmail.com. No owner named."
-    },
-    "angry-dumplings": {
-      "name": "Angry Dumplings",
-      "match": [
-        "Angry Dumpling"
-      ],
-      "instagram": "@dumplingsteaknoxville",
-      "website": "https://www.angrydumplingtn.com/",
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": "(865) 343-8930",
-      "people": [
-        {
-          "name": "Jason Chau",
-          "role": "Owner, with Vanessa Chau",
-          "email": null,
-          "source": "https://www.instagram.com/dumplingsteaknoxville/"
-        }
-      ],
-      "salutation": null,
-      "introduced": null,
-      "source": "https://www.instagram.com/dumplingsteaknoxville/",
-      "notes": "1119 Sevier Ave Suite A. Site refused connections on 2026-09-23. Phone is from the Instagram bio (labelled Jason's number, for job inquiries). Business says it operates mainly on Instagram. Route: Instagram DM."
-    },
-    "fly-by-night": {
-      "name": "Fly By Night",
-      "match": [
-        "Fly by Night"
-      ],
-      "instagram": "@flybynightknox",
-      "website": "https://www.flybynightknox.com/",
-      "contactPage": "https://www.flybynightknox.com/",
-      "email": "flybynightknox@gmail.com",
-      "to": null,
-      "phone": "(865) 247-5022",
-      "people": [],
-      "salutation": "Hiya Fly By Night team,",
-      "introduced": "2026-10-07",
-      "source": "https://www.flybynightknox.com/",
-      "notes": "906 Sevier Ave Suite 126. By the team behind Tern Club; no individuals named. Invites inquiries by email or Instagram DM."
-    },
-    "printshop": {
-      "name": "Printshop Beer Co.",
-      "match": [
-        "Printshop"
-      ],
-      "instagram": "@printshopbeer",
-      "website": "https://printshopbeer.com/",
-      "contactPage": "https://printshopbeer.com/",
-      "email": "info@printshopbeer.com",
-      "to": null,
-      "phone": "(865) 474-9591",
-      "people": [],
-      "salutation": "Hiya Printshop team,",
-      "introduced": "2026-10-07",
-      "source": "https://printshopbeer.com/",
-      "notes": "1532 Island Home Ave. Email and phone are in the site header. Events calendar at /knoxville-south-knoxville-printshop-beer-co-events. Added 2026-10-06 (No. 17: KNOX-ILL, the vegan BBQ pop-up)."
-    },
-    "old-sevier-market": {
-      "name": "Old Sevier Market",
-      "match": [
-        "Old Sevier Market"
-      ],
-      "instagram": "@oldseviermarket",
-      "website": "https://oldseviermarket.com/",
-      "contactPage": "https://oldseviermarket.com/",
-      "email": "oldseviermarket@gmail.com",
-      "to": "oldseviermarket@gmail.com",
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Old Sevier Market team,",
-      "introduced": "2026-10-07",
-      "source": "https://oldseviermarket.com/",
-      "notes": "Grocery on Sevier Ave, opened 2026-10-10. The site lists info@oldseviermarket.com under Contact Us and Oldseviermarket@gmail.com in the header; using info@. Added 2026-10-06 (No. 17 feature). 2026-10-07: info@oldseviermarket.com bounced (550 5.1.1, address not found); switched to Oldseviermarket@gmail.com from the site header."
-    },
-    "the-808": {
-      "name": "The 808",
-      "match": [
-        "The 808",
-        "808 Sevier"
-      ],
-      "instagram": "@808knox",
-      "website": "https://808knox.com/",
-      "contactPage": "https://808knox.com/",
-      "email": "andrea@808knox.com",
-      "to": "andrea@808knox.com",
-      "phone": null,
-      "people": [
-        {
-          "name": "Andrea Kerns",
-          "role": "The 808 (Andy met with her; his contact there)",
-          "email": "andrea@808knox.com",
-          "source": "Andy, 2026-10-22"
-        },
-        {
-          "name": "Brian Coakley",
-          "role": "Co-owner",
-          "email": null,
-          "source": "https://blanknews.com/the-808-built-by-fans-for-people-who-believe-in-the-power-of-the-room/"
-        },
-        {
-          "name": "Scott Campbell",
-          "role": "Co-owner",
-          "email": null,
-          "source": "https://blanknews.com/the-808-built-by-fans-for-people-who-believe-in-the-power-of-the-room/"
-        }
-      ],
-      "salutation": "Hi Andrea,",
-      "introduced": "2026-10-14",
-      "source": "https://808knox.com/",
-      "notes": "808 Sevier Ave, opened 2026-10-02. No email published; the site has a contact form with topics (General Info, Press & Marketing). Reach by Instagram DM or the form. Added 2026-10-06 (No. 16 opening, No. 17 Oakenfold sell-out). 2026-10-07: still no email anywhere — not on 808knox.com or /contact (form only, topics General Info / Press & Marketing), Instagram bio, or press. Talent buyer is Collin Stover (WATE). Route: the form at https://808knox.com/contact/ or Instagram DM. 2026-10-11: Andy is meeting the 808 owners the week of Oct 12 and hopes to get their social media person's email there. Once he has it, set email/to and send the next first note. 2026-10-14: Andy DM'd @808knox the week of Oct 5 with no reply; a shorter follow-up DM for No. 18 is drafted (the email text was too long for Instagram). 2026-10-15: Andy sent the short follow-up DM to @808knox for No. 18 (ticked on the dashboard Oct 14). Still no email; weekly notes stay DM drafts until he gets one. 2026-10-22: Andy met with Andrea Kerns; her email andrea@808knox.com is now the address. Keep the notes to her very short and to the point (the weekly hello + one link). 2026-12-08: The 808 has an issue with the Ear using AI to generate its artwork. No. 26 (Dec 10–13) runs as drafted (TVBOO, the 2000's Rave) because Andy liked the events; from No. 27 (Dec 16) on, slow down the 808 references: fewer stories, not the feature, and no engraving that is about the venue. Whether to stop altogether is Andy's call."
-    },
-    "borderland-tees": {
-      "name": "Borderland Tees and the Borderland Playhouse",
-      "match": [
-        "Borderland"
-      ],
-      "instagram": "@borderlandtees",
-      "website": "https://borderlandtees.com/",
-      "contactPage": "https://borderlandtees.com/playhouse",
-      "email": "borderlandtees@gmail.com",
-      "altEmail": "info@knoxvilletheatreclub.org",
-      "to": null,
-      "phone": "(865) 414-7163",
-      "people": [],
-      "salutation": "Hiya Borderland team,",
-      "introduced": "2026-10-22",
-      "source": "https://borderlandtees.com/",
-      "notes": "802 Sevier Ave: the T-shirt shop and the playhouse inside it. Email and phone are on the shop's home page. Runs at the playhouse are produced by outside companies (Knoxville Theatre Club, Free Spirit Theatre); the playhouse page says to contact Knoxville Theatre Club for inquiries (info@knoxvilletheatreclub.org). Added 2026-10-19 (No. 19: John, Best if Used By; three Borderland stories matched no contact at the publish). 2026-10-22: Andy sent the first note to borderlandtees@gmail.com from his Gmail."
-    },
-    "old-sevier-district": {
-      "name": "Old Sevier District",
-      "match": [
-        "Old Sevier District"
-      ],
-      "instagram": "@oldsevierdistrict",
-      "website": "https://oldsevierdistrict.org/",
-      "contactPage": "https://oldsevierdistrict.org/contact",
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Old Sevier,",
-      "introduced": "2026-10-23",
-      "source": "https://oldsevierdistrict.org/",
-      "notes": "The merchants' association, the hub of the beat. No email on the site; /contact is a form and the newsletter block is unconfigured. Route: Instagram DM (under 900 chars, one link, ask for their social person's email). Added 2026-10-19 (No. 19 feature, Spooky Streets, matched no contact at the publish). 2026-10-23: never flatter them as the hub of the district in a note — the Ear is new competition for their own channels (Andy cut it from the No. 19 DM). 2026-10-23: Andy sent the first note as an Instagram DM to @oldsevierdistrict (No. 19, Spooky Streets). Still no email; weekly notes stay DM drafts until they give one."
-    },
-    "ambc": {
-      "name": "Appalachian Mountain Bike Club",
-      "match": [
-        "AMBC",
-        "Appalachian Mountain Bike Club",
-        "Baker Creek Preserve",
-        "Urban Wilderness Gateway Park",
-        "Taylor Rd"
-      ],
-      "instagram": "@ambcknox",
-      "website": "https://ambcknox.org/",
-      "email": "kellogg@ambcknox.org",
-      "to": "kellogg@ambcknox.org",
-      "people": [
-        {
-          "name": "Matthew Kellogg",
-          "role": "AMBC; wrote to thank Andy for the Fall Fest story",
-          "email": "kellogg@ambcknox.org",
-          "source": "his email to Andy, 2026-11-03"
-        }
-      ],
-      "salutation": "Hi Matthew,",
-      "introduced": "2026-11-03",
-      "source": "his email to Andy, 2026-11-03",
-      "notes": "Fall Fest at Baker Creek (No. 21 feature) had no contact on publish day, so no note went out; Matthew wrote in on his own."
-    },
-    "sokno-sourdough": {
-      "name": "SoKno Sourdough",
-      "excluded": "Andy, 2026-11-27: no more notes, tags or mentions. The Ear does not reference, promote or mention SoKno Sourdough in any future issue.",
-      "match": [
-        "SoKno Sourdough",
-        "Sokno Sourdough"
-      ],
-      "instagram": "@soknosourdough",
-      "website": "https://soknosourdough.com/",
-      "contactPage": null,
-      "email": "stephanie@soknosourdough.com",
-      "to": "stephanie@soknosourdough.com",
-      "phone": null,
-      "people": [
-        {
-          "name": "Stephanie",
-          "role": "contact address on soknosourdough.com",
-          "email": "stephanie@soknosourdough.com",
-          "source": "soknosourdough.com (printed on the site), given by Andy 2026-11-16"
-        }
-      ],
-      "salutation": "Hi Stephanie,",
-      "introduced": "2026-11-10",
-      "source": "the No. 21 First Friday story (sokno-sourdough-first-friday), 2026-11-06",
-      "notes": "Bakery on Sevier Ave. soknosourdough.com rendered empty on 2026-11-02, so no email is on file; the route is an Instagram DM. First Ear post Nov 6 (First Friday with Peter Riesing and Paradise Chocolate) read 170 with three shares and 13 profile visits before anyone had said hello. Added 2026-11-09 by the Instagram review; Andy sent the first DM on 2026-11-10 (move `sourdough-hello`, marked Done); it asked for their social person's email, so an answer goes in `email`/`to`. Until then the weekly note is a DM draft. Email from Andy 2026-11-16 (he typed 'stehpanie@'; the bakery's own site prints stephanie@soknosourdough.com, which is what is on file). Weekly notes go by email from No. 23 on."
-    },
-    "pasta-firenze": {
-      "name": "Firenze",
-      "match": [
-        "Firenze"
-      ],
-      "instagram": "@pasta_firenze",
-      "website": null,
-      "contactPage": "https://www.instagram.com/pasta_firenze/",
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Firenze team,",
-      "introduced": null,
-      "source": "https://www.instagram.com/pasta_firenze/",
-      "notes": "Fresh-pasta counter, Suite 127 inside Kern's Food Hall (2201 Kern's Rising Way); grand opening Wed Dec 2, 2026 (No. 25). It was only in ig-handles.json (as an act), so No. 25 filed the story under Kern's and no first-contact note was made. No email found on 2026-12-04 (Instagram bio, web search; only an ezCater catering listing). Route: Instagram DM until an address turns up. Added 2026-12-04. Hello DM drafted 2026-12-04 in andy@note15.com Gmail (draft r7900440438617705971, at Andy's yes), linking the No. 25 opening story and asking for their social person's email; mark introduced once he sends it."
-    },
-    "sevier-ave-burger": {
-      "name": "Sevier Ave Burger Co.",
-      "match": [
-        "Sevier Ave Burger",
-        "Sevier Avenue Burger"
-      ],
-      "instagram": "@sevieraveburgerco",
-      "website": "https://sevieravenueburgerco.com/",
-      "contactPage": "https://sevieravenueburgerco.com/contact/",
-      "email": null,
-      "to": null,
-      "phone": "(865) 381-2845",
-      "people": [
-        {
-          "name": "Jonathan Smith",
-          "role": "General manager; opened the restaurant with the owners of Alliance Brewing",
-          "email": null,
-          "source": "https://www.yahoo.com/news/smash-burger-restaurant-adds-flavor-090512815.html (Knoxville News Sentinel)"
-        }
-      ],
-      "salutation": "Hi Jonathan,",
-      "introduced": null,
-      "source": "https://sevieravenueburgerco.com/",
-      "notes": "1120 Sevier Ave, next door to Alliance Brewing, opened 2026-02-26 in the old Simpl space; a venture of GM Jonathan Smith and Alliance's owners. Smash burgers, full bar, Singo Wednesdays 7 PM, brunch Sat–Sun 11–2, catering. No email published anywhere (2026-12-08): the site (Wix) has a contact form, the phone and order links; the Instagram bio has the site, DoorDash, Heartland ordering and the catering page; the Facebook page is facebook.com/sevieraveburgercompany. Route for the first note: Instagram DM or the form, asking for their social person's email; Alliance (info@alliancebrewing.com, introduced) is the sister business if that stalls. Added 2026-12-08: tagged in No. 26's specials board (the Naughty List burger) and Andy said it should get a note."
-    },
-    "tvboo": {
-      "name": "TVBOO",
-      "match": [
-        "TVBOO"
-      ],
-      "instagram": "@musicbytvboo",
-      "kind": "act",
-      "website": "https://tvboomusic.com/",
-      "contactPage": "https://tvboomusic.com/",
-      "email": "Loper@optimysticendeavors.com",
-      "to": "Loper@optimysticendeavors.com",
-      "phone": null,
-      "people": [
-        {
-          "name": "Robert Loper",
-          "role": "Management (Optimystic Endeavors); MGMT address in the Instagram bio",
-          "email": "Loper@optimysticendeavors.com",
-          "source": "https://www.instagram.com/musicbytvboo/ bio, 2026-12-08"
-        },
-        {
-          "name": "Mitch Draper",
-          "role": "TVBOO himself; bass producer, DJ, podcaster (TVLKS with TVBOO), comedian; Jackson, Mississippi",
-          "email": null,
-          "source": "The 808 event page"
-        }
-      ],
-      "salutation": "Hi Robert,",
-      "introduced": "2026-12-08",
-      "source": "https://tvboomusic.com/",
-      "notes": "Said \"taboo\" (the V is leetspeak for the A). 100K followers. The site is a merch store with no contact; the bio gives the management address, so the note goes to management. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
-    },
-    "roland-dixon": {
-      "name": "Roland Dixon",
-      "match": [
-        "Roland Dixon"
-      ],
-      "instagram": "@rolandosedixon",
-      "kind": "act",
-      "website": "https://rolanddixonmusic.com/",
-      "contactPage": "https://rolanddixonmusic.com/",
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [
-        {
-          "name": "Roland Dixon",
-          "role": "Singer-songwriter",
-          "email": null,
-          "source": "https://rolanddixonmusic.com/"
-        }
-      ],
-      "salutation": "Hi Roland,",
-      "introduced": null,
-      "source": "https://rolanddixonmusic.com/",
-      "notes": "Site (Songs For Dogs) has lyrics and a mailing-list form, no email. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
-    },
-    "roger-alan-wade": {
-      "name": "Roger Alan Wade",
-      "match": [
-        "Roger Alan Wade"
-      ],
-      "instagram": "@rogeralanwade",
-      "kind": "act",
-      "website": "https://www.merchmountain.com/collections/roger-alan-wade",
-      "contactPage": "https://www.merchmountain.com/collections/roger-alan-wade",
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [
-        {
-          "name": "Roger Alan Wade",
-          "role": "Chattanooga singer-songwriter; co-host of The Big Ass Happy Family Jubilee with Johnny Knoxville",
-          "email": null,
-          "source": "https://www.instagram.com/rogeralanwade/"
-        }
-      ],
-      "salutation": "Hi Roger,",
-      "introduced": null,
-      "source": "https://www.merchmountain.com/collections/roger-alan-wade",
-      "notes": "rogeralanwade.com redirects to his Merch Mountain store (orders@merchmountain.com is the store's, not his). No email published; route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
-    },
-    "saddle": {
-      "name": "Saddle",
-      "match": [
-        "Saddle"
-      ],
-      "instagram": "@saddle_official",
-      "kind": "act",
-      "website": "https://open.spotify.com/album/7aKLd0nyCEJZqP0J7Xat5R",
-      "contactPage": "https://open.spotify.com/album/7aKLd0nyCEJZqP0J7Xat5R",
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Saddle,",
-      "introduced": null,
-      "source": "https://open.spotify.com/album/7aKLd0nyCEJZqP0J7Xat5R",
-      "notes": "Band; bio links @horsebeach_ and the Spotify album, nothing else. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
-    },
-    "20cats": {
-      "name": "20cats",
-      "match": [
-        "20cats"
-      ],
-      "instagram": "@20catss",
-      "kind": "act",
-      "website": "https://20cats.neocities.org/",
-      "contactPage": "https://20cats.neocities.org/",
-      "email": "20catsband@gmail.com",
-      "to": "20catsband@gmail.com",
-      "phone": null,
-      "people": [
-        {
-          "name": "Will Stevens",
-          "role": "20cats is Will Stevens (@will_stevens865) with help from friends",
-          "email": "20catsband@gmail.com",
-          "source": "https://www.instagram.com/20catss/ bio, 2026-12-08"
-        }
-      ],
-      "salutation": "Hi Will,",
-      "introduced": "2026-12-08",
-      "source": "https://20cats.neocities.org/",
-      "notes": "Knoxville band. Bio: \"booking: dm or 20catsband@gmail.com\". Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
-    },
-    "cole-graham": {
-      "name": "Cole Graham",
-      "match": [
-        "Cole Graham"
-      ],
-      "instagram": "@colegrahammusic",
-      "kind": "act",
-      "website": "https://colegrahammusic.com/",
-      "contactPage": "https://colegrahammusic.com/",
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [
-        {
-          "name": "Cole Graham",
-          "role": "Country artist and songwriter, Knoxville and Nashville; Cole Graham & The Whiskey River",
-          "email": null,
-          "source": "https://colegrahammusic.com/"
-        }
-      ],
-      "salutation": "Hi Cole,",
-      "introduced": null,
-      "source": "https://colegrahammusic.com/",
-      "notes": "Bio says \"DM to book or Collab\"; the site (tour schedule, setlist, press kit, store) publishes no email. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
-    },
-    "goos3": {
-      "name": "Goos:3",
-      "match": [
-        "Goos:3"
-      ],
-      "instagram": "@goos.3sgander",
-      "kind": "act",
-      "website": null,
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Goos:3,",
-      "introduced": null,
-      "source": "https://www.instagram.com/goos.3sgander/",
-      "notes": "Knoxville DJ, multi-genre, EDM; small account (110 followers), no links. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
-    },
-    "mighty-mud": {
-      "name": "Mighty Mud",
-      "match": [
-        "Mighty Mud"
-      ],
-      "instagram": "@mightymudstudio",
-      "website": "https://mightymud.com/",
-      "contactPage": "https://mightymud.com/contact/",
-      "email": "mail@mightymud.com",
-      "to": "mail@mightymud.com",
-      "altEmail": "classes@mightymud.com",
-      "phone": "(865) 595-1900",
-      "people": [],
-      "salutation": "Hiya Mighty Mud team,",
-      "introduced": "2026-12-08",
-      "source": "https://mightymud.com/",
-      "notes": "Ceramics studio, classes and gallery at 1528 Island Home Ave, next to Printshop under the James White Parkway. Contact page lists mail@mightymud.com and classes@mightymud.com; classes book at classes.mightymud.com. Tue–Fri 11–6, Sat 9–5. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
-    },
-    "euphoric-cheese": {
-      "name": "Euphoric Cheese Shop",
-      "match": [
-        "Euphoric Cheese"
-      ],
-      "instagram": "@euphoriccheeseshop",
-      "kind": "business",
-      "website": "https://www.euphoriccheese.com/",
-      "contactPage": "https://www.euphoriccheese.com/contact",
-      "email": "info@euphoriccheese.com",
-      "to": "info@euphoriccheese.com",
-      "phone": null,
-      "people": [
-        {
-          "name": "Cheri",
-          "role": "Co-owner",
-          "email": null,
-          "source": "Instagram bio"
-        },
-        {
-          "name": "Amy",
-          "role": "Co-owner",
-          "email": null,
-          "source": "Instagram bio"
-        }
-      ],
-      "salutation": "Hi Cheri and Amy,",
-      "introduced": "2026-12-08",
-      "source": "https://www.euphoriccheese.com/",
-      "notes": "Cheese and charcuterie shop at 139 W End Ave, Farragut, owned by Cheri and Amy. In the Ear for Printshop's beer and cheese pairings. info@euphoriccheese.com is on the site's contact page. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
-    },
-    "comedy-sphere-knox": {
-      "name": "The Comedy Sphere",
-      "match": [
-        "Comedy Sphere"
-      ],
-      "instagram": "@comedysphereknox",
-      "kind": "act",
-      "aliases": [
-        "justin-chavez",
-        "@justinchavezcomedy"
-      ],
-      "website": "https://www.thecomedysphere.com/",
-      "contactPage": "https://www.thecomedysphere.com/",
-      "email": "comedyspheretn@gmail.com",
-      "to": "comedyspheretn@gmail.com",
-      "phone": null,
-      "people": [
-        {
-          "name": "Justin Chavez",
-          "role": "Owner and comic (@justinchavezcomedy)",
-          "email": null,
-          "source": "https://www.instagram.com/justinchavezcomedy/"
-        }
-      ],
-      "salutation": "Hi Justin,",
-      "introduced": "2026-12-08",
-      "source": "https://www.thecomedysphere.com/",
-      "notes": "Pop-up comedy club (After Brunch Special at The Pink Cactus, Box Office Comedy). comedyspheretn@gmail.com is on thecomedysphere.com. Justin Chavez's own tag resolves here through aliases so one note covers both. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
-    },
-    "east-tn-bluegrass": {
-      "name": "East Tennessee Bluegrass Association",
-      "match": [
-        "East Tennessee Bluegrass"
-      ],
-      "instagram": "@easttnbluegrassassociation",
-      "kind": "org",
-      "website": "https://etnba.org/",
-      "contactPage": "https://etnba.org/#contact",
-      "email": "admin@etnba.org",
-      "to": "admin@etnba.org",
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya ETNBA team,",
-      "introduced": "2026-12-18",
-      "source": "https://etnba.org/",
-      "notes": "ETNBA; P.O. Box 401, Powell, TN 37849. The site's Contact Us is a reCAPTCHA form, no email or phone; Facebook facebook.com/easttnbluegrassassociation; Linktree linktr.ee/ETNBA. Co-presents Pickin' on Christmas and the monthly jam at Ijams Nature Center. Route: the form or Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. 2026-12-18: admin@etnba.org is printed on the venue's own membership page (https://etnba.org/membership/); the first note goes there."
-    },
-    "evie-andrus": {
-      "name": "Evie Andrus",
-      "match": [
-        "Evie Andrus",
-        "Evie and the Elves"
-      ],
-      "instagram": "@eviefiddles",
-      "kind": "act",
-      "website": "https://www.facebook.com/evieandrusfiddle",
-      "contactPage": "https://www.facebook.com/evieandrusfiddle",
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [
-        {
-          "name": "Evie Andrus",
-          "role": "Fiddler; Evie and the Elves",
-          "email": null,
-          "source": "https://www.instagram.com/eviefiddles/"
-        }
-      ],
-      "salutation": "Hi Evie,",
-      "introduced": null,
-      "source": "https://www.facebook.com/evieandrusfiddle",
-      "notes": "Linktree (linktr.ee/evieandrus) has Instagram, Venmo, Facebook and a dead Website link; no email. Route: Instagram DM or Facebook. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
-    },
-    "tys-eye": {
-      "name": "DJ Soularia",
-      "match": [
-        "DJ Soularia",
-        "Soularia",
-        "Ty's Eye"
-      ],
-      "instagram": "@tys_eye",
-      "kind": "act",
-      "website": "https://linktr.ee/tyseye",
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Soularia,",
-      "introduced": null,
-      "source": "https://www.instagram.com/tys_eye/",
-      "notes": "Knoxville vinyl DJ and artist (Ty's Eye: film, clay, Sadie Pearl Records); 1,618 followers; bio links a linktree only, no email. Route: Instagram DM. Added 2026-12-16 (everything tagged gets a note). In No. 27 for the Craft Rave at Fly by Night."
-    },
-    "artbykoby": {
-      "name": "Koby Hyde (ArtByKoby)",
-      "match": [
-        "Koby Hyde",
-        "ArtByKoby",
-        "Koby's Paint"
-      ],
-      "instagram": "@artbykoby",
-      "kind": "act",
-      "website": "https://www.eventbrite.com/o/73657688683",
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Koby,",
-      "introduced": null,
-      "source": "https://www.instagram.com/artbykoby/",
-      "notes": "Knoxville muralist; runs Paint n' Chill nights (third annual Christmas one at Printshop Dec 20, $28.52 on Eventbrite); 1,549 followers; bio links Eventbrite and two more, no email shown. Route: Instagram DM, or the Eventbrite organizer contact form. Added 2026-12-16. In No. 27."
-    },
-    "morphine-drip": {
-      "name": "Morphine Drip",
-      "match": [
-        "Morphine Drip"
-      ],
-      "instagram": "@thevisioninred",
-      "kind": "act",
-      "website": null,
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Morphine Drip,",
-      "introduced": null,
-      "source": "https://www.instagram.com/thevisioninred/",
-      "notes": "East Tennessee drag artist, Miss SoKno Pride Forever, host of Drag Survivor; 638 followers; bio links a holdmyticket page, no email. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
-    },
-    "lotza-minnailmi": {
-      "name": "Lotza Minnailmi",
-      "match": [
-        "Lotza Minnailmi",
-        "Twinkie Lotza"
-      ],
-      "instagram": "@lotzaminnailmi",
-      "kind": "act",
-      "website": null,
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Lotza,",
-      "introduced": null,
-      "source": "https://www.instagram.com/lotzaminnailmi/",
-      "notes": "Drag comedian ('working-class authenticity, unapologetic camp'); no website or email in the bio. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
-    },
-    "mercedes-alexander": {
-      "name": "Mercedes Alexander",
-      "match": [
-        "Mercedes Alexander"
-      ],
-      "instagram": "@themercedesalexander",
-      "kind": "act",
-      "website": null,
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hi Mercedes,",
-      "introduced": null,
-      "source": "https://www.instagram.com/themercedesalexander/",
-      "notes": "Knoxville drag performer and show director at Core (@core.knoxbar); bio links a YouTube video, no email. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
-    },
-    "ida-carolina": {
-      "name": "Ida Carolina",
-      "match": [
-        "Ida Carolina"
-      ],
-      "instagram": "@goodqueenida",
-      "kind": "act",
-      "website": "https://idacarolina.creator-spring.com/",
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hi Ida,",
-      "introduced": null,
-      "source": "https://www.instagram.com/goodqueenida/",
-      "notes": "Drag performer (Broadway comedy, kitschy glamour); bio links a merch shop, no email. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
-    },
-    "sweet-t": {
-      "name": "Sweet T",
-      "match": [
-        "Sweet T"
-      ],
-      "instagram": "@officialsweett",
-      "kind": "act",
-      "website": null,
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hi Sweet T,",
-      "introduced": null,
-      "source": "https://www.instagram.com/officialsweett/",
-      "notes": "Knoxville drag queen; 2,500 followers; no links in the bio. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
-    },
-    "mommas-pretzels": {
-      "name": "Momma's Soft Pretzels",
-      "match": [
-        "Momma's Soft Pretzels",
-        "Momma's Pretzels",
-        "Momma's"
-      ],
-      "instagram": "@mommaspretzelsknoxville",
-      "kind": "business",
-      "website": "https://www.facebook.com/1239963202543356",
-      "contactPage": null,
-      "email": null,
-      "to": null,
-      "phone": null,
-      "people": [],
-      "salutation": "Hiya Momma's team,",
-      "introduced": null,
-      "source": "https://www.instagram.com/mommaspretzelsknoxville/",
-      "notes": "Family-owned hand-rolled pretzel stall inside Kern's Food Hall (also a food truck), opened early December 2026, grand opening Dec 18-19. Bio links a Facebook page only; no site or email found. Route: Instagram DM, or Facebook message. Added 2026-12-16. In No. 27 for the grand opening."
-    },
-    "hstv": {
-      "name": "Humane Society of the Tennessee Valley",
-      "match": [
-        "Humane Society of the Tennessee Valley",
-        "Humane Society, Tennessee Valley",
-        "HSTV"
-      ],
-      "instagram": "@hstv1885",
-      "kind": "org",
-      "website": "https://www.humanesocietytennessee.org/",
-      "contactPage": "https://www.humanesocietytennessee.org/contact/",
-      "email": "info@humanesocietytennessee.org",
-      "to": "info@humanesocietytennessee.org",
-      "phone": "(865) 573-9675",
-      "people": [],
-      "salutation": "Hi Humane Society team,",
-      "introduced": "2026-12-17",
-      "source": "https://www.humanesocietytennessee.org/contact/",
-      "notes": "Knoxville's oldest shelter (1885), 6717 Kingston Pike. The contact page lists info@humanesocietytennessee.org for event requests and media, plus a form. Route: email. Added 2026-12-16. In No. 27 for Santa Paws at Hi-Wire (adoptable dogs)."
-    },
-    "visualize-art": {
-      "name": "Visualize Art Studio",
-      "match": [
-        "Visualize Art Studio",
-        "Visualize"
-      ],
-      "instagram": "@visualizeart_studio",
-      "kind": "business",
-      "website": "https://visualizeartstudio.com/",
-      "contactPage": "https://visualizeartstudio.com/events",
-      "email": "info@visualizeartstudio.com",
-      "to": "info@visualizeartstudio.com",
-      "phone": "(865) 422-3892",
-      "people": [],
-      "salutation": "Hi Visualize team,",
-      "introduced": "2026-12-17",
-      "source": "https://visualizeartstudio.com/events",
-      "notes": "Knoxville glass art teaching studio (201 Center Park Dr) that runs mobile stained-glass and flameworking workshops at Old Sevier taprooms. The events page prints info@visualizeartstudio.com and (865) 422-3892. Route: email. Added 2026-12-16. In No. 27 for the Dec 19 workshops at Printshop (also No. 23)."
-    },
-    "alchemy": {
-      "name": "Alchemy Cigar Lounge",
-      "match": [
-        "Alchemy Cigar Lounge",
-        "Alchemy Lounge",
-        "Alchemy"
-      ],
-      "instagram": "@alchemylounge.cigar",
-      "kind": "business",
-      "website": "https://alchemyloungeandcigar.com/",
-      "contactPage": "https://alchemyloungeandcigar.com/contact/",
-      "email": "dan@alchemyloungeandcigar.com",
-      "to": "dan@alchemyloungeandcigar.com",
-      "phone": "865-320-0840",
-      "people": [
-        {
-          "name": "Dan",
-          "role": "the contact address on the site",
-          "email": "dan@alchemyloungeandcigar.com",
-          "source": "https://alchemyloungeandcigar.com/"
-        }
-      ],
-      "salutation": "Hi Dan,",
-      "introduced": "2026-12-17",
-      "source": "https://alchemyloungeandcigar.com/",
-      "notes": "Downtown cigar lounge (119 S Central St) that hosts ticketed nights at Kern's UpTop bar. The site footer gives dan@alchemyloungeandcigar.com and 865-320-0840. Route: email. Added 2026-12-16. In No. 27 for the Ugly Christmas Sweater Party at Kern's (also No. 22)."
+    {
+     "name": "Katie Brittian",
+     "role": "Private Events Manager (ext. 1011)",
+     "email": "kbrittian@ijams.org",
+     "source": "https://www.ijams.org/staff"
     }
+   ],
+   "salutation": null,
+   "introduced": "2026-10-01",
+   "source": "https://www.ijams.org/staff",
+   "notes": "No general info@ inbox; publicprograms@ijams.org is the public-programs/events inbox. No marketing/PR role on staff — press releases name Hassil (most often) or Crane as Media Contact, so the note goes to Cindy. President & CEO Amber Parker left Aug 14 2026; CEO search open (start Jan 2027), no interim named on ijams.org as of 2026-09-23."
+  },
+  "kerns": {
+   "name": "Kern's Food Hall",
+   "match": [
+    "Kern's",
+    "Kerns"
+   ],
+   "instagram": "@kernsknox",
+   "website": "https://kernsbakery.com/",
+   "contactPage": "https://kernsbakery.com/contact/",
+   "email": "events@kernsbakery.com",
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Kern's team,",
+   "introduced": "2026-10-01",
+   "source": "https://kernsbakery.com/event-spaces/",
+   "notes": "kernsfoodhall.com redirects to kernsbakery.com. Contact page is a HubSpot form only; events@kernsbakery.com is the only published address. No events/marketing manager named. Developer/operator Four Stones Group, Atlanta (info@fourstonesgrp.com). Third-party listings show (865) 381-3612 but Kern's doesn't publish it. Also TikTok @kernsbakery."
+  },
+  "earls": {
+   "name": "Earl's",
+   "match": [
+    "Earl's"
+   ],
+   "instagram": "@earlsknoxville",
+   "website": "https://earlsknox.com/",
+   "contactPage": "https://earlsknox.com/",
+   "email": "info@earlsknox.com",
+   "to": null,
+   "phone": "(865) 252-4886",
+   "people": [
+    {
+     "name": "Zach",
+     "role": "Manager, Earl's",
+     "email": null,
+     "source": "Andy, 2026-10-28"
+    },
+    {
+     "name": "Jimmy Loup",
+     "role": "Co-founder, Gemini Hospitality (operator)",
+     "email": null,
+     "source": "https://gemini-hac.com/"
+    },
+    {
+     "name": "Jim Saunders",
+     "role": "Co-founder, Gemini Hospitality (operator)",
+     "email": null,
+     "source": "https://gemini-hac.com/"
+    }
+   ],
+   "salutation": "Hi Zach,",
+   "introduced": "2026-10-01",
+   "source": "https://earlsknox.com/",
+   "notes": "Domain is earlsknox.com. Operator Gemini Hospitality (also Raven Steakhouse, Bella, The Armory); its contact page is form-only. Opened Jan 2026. 2026-10-28: Zach is the manager (Andy); surname and email not known yet."
+  },
+  "hiwire": {
+   "name": "Hi-Wire Brewing",
+   "match": [
+    "Hi-Wire",
+    "Hiwire"
+   ],
+   "instagram": "@hiwirebrewing_knx",
+   "website": "https://hiwirebrewing.com/knoxville/",
+   "contactPage": "https://hiwirebrewing.com/contact-us/",
+   "email": "lesley.gass@hiwirebrewing.com",
+   "to": "lesley.gass@hiwirebrewing.com",
+   "phone": "(865) 935-9395",
+   "people": [
+    {
+     "name": "Lesley Martin",
+     "role": "General Manager, Hi-Wire Knoxville",
+     "email": "lesley.gass@hiwirebrewing.com",
+     "phone": "(865) 935-9395",
+     "source": "her reply to Andy, 2026-10-28"
+    }
+   ],
+   "salutation": "Hi Lesley,",
+   "introduced": "2026-10-14",
+   "source": "https://hiwirebrewing.com/contact-us/",
+   "notes": "2020 Barber St. Taproom inbox knoxville@; company-wide events@hiwirebrewing.com and info@hiwirebrewing.com (Asheville HQ, 828-738-2448). No named staff or marketing contact published. Space rental form: https://hiwirebrewing.com/rent-our-space-knoxville/. Food by Redbud Kitchen. 2026-10-28: Lesley Martin (GM, Knoxville) replied to the weekly note and thanked us; she is the contact now, weekly notes go to her. knoxville@hiwirebrewing.com was the old taproom address.",
+   "altEmail": "events@hiwirebrewing.com"
+  },
+  "pink-cactus": {
+   "name": "The Pink Cactus",
+   "match": [
+    "Pink Cactus"
+   ],
+   "instagram": "@thepinkcactusknox",
+   "website": "https://www.thepinkcactusknox.com/",
+   "contactPage": "https://www.thepinkcactusknox.com/contact",
+   "email": "thepinkcactusknox@gmail.com",
+   "to": null,
+   "phone": "(865) 437-3293",
+   "people": [
+    {
+     "name": "Jenny Salata",
+     "role": "Co-owner; marketing and events (per WBIR, not the venue's site)",
+     "email": null,
+     "source": "https://www.wbir.com/article/money/business/small-business/friendship-fuels-south-knoxville-karaoke-bar/51-fc68bb0a-da68-4bb6-9a87-5b9fd5b468cb"
+    },
+    {
+     "name": "Harold Goldston",
+     "role": "Co-owner / CEO (per WBIR)",
+     "email": null,
+     "source": "https://www.wbir.com/article/money/business/small-business/friendship-fuels-south-knoxville-karaoke-bar/51-fc68bb0a-da68-4bb6-9a87-5b9fd5b468cb"
+    },
+    {
+     "name": "DeShaun Richardson",
+     "role": "General manager (per WBIR)",
+     "email": null,
+     "source": "https://www.wbir.com/article/money/business/small-business/friendship-fuels-south-knoxville-karaoke-bar/51-fc68bb0a-da68-4bb6-9a87-5b9fd5b468cb"
+    }
+   ],
+   "salutation": "Hiya Pink Cactus team,",
+   "introduced": "2026-10-07",
+   "source": "https://www.thepinkcactusknox.com/contact",
+   "notes": "1147 Sevier Ave. Email and phone are on the venue's contact page and Facebook intro. Names are from a WBIR story, not the venue's own site — ask for Jenny (marketing/events) via the general inbox."
+  },
+  "trailhead": {
+   "name": "Trailhead Beer Market",
+   "match": [
+    "Trailhead"
+   ],
+   "instagram": "@trailheadbeer",
+   "website": "https://www.facebook.com/trailheadbeermarket/",
+   "contactPage": "https://www.facebook.com/trailheadbeermarket/",
+   "email": "trailheadbar@gmail.com",
+   "to": "trailheadbar@gmail.com",
+   "phone": "(865) 409-4058",
+   "people": [],
+   "salutation": null,
+   "introduced": "2026-10-07",
+   "source": "https://x.com/trailheadbeer",
+   "notes": "1317 Island Home Ave. No website; Facebook is the official presence (age-gated, contact info unreadable logged out). Phone is from the venue's own X bio.  Route: Facebook Messenger, Instagram DM, or phone. 2026-10-07: trailheadbar@gmail.com is on the venue's Nextdoor business page (https://us.nextdoor.com/pages/trailhead-beer-market/) and search indexes it on the Facebook page (age-gated, not readable logged out). Not on a site the venue runs, so watch for a bounce."
+  },
+  "mimosas": {
+   "name": "Mimosas (closed Aug 2026 — now Puckers)",
+   "match": [],
+   "instagram": null,
+   "website": "https://mimosasknoxville.com/",
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": "(865) 357-7020",
+   "people": [],
+   "salutation": null,
+   "introduced": null,
+   "source": "https://mimosasknoxville.com/",
+   "notes": "Closed; the space reopened as Puckers Sports Grill on Aug 26 2026 and @mimosasknoxville was renamed @puckersknoxville. Old igTags 'mimosas' still resolve here; 'Mimosas' in a Where fact now matches puckers. Operator Kennedy Concepts. Use the puckers record."
+  },
+  "puckers": {
+   "name": "Puckers Sports Grill",
+   "match": [
+    "Puckers",
+    "Mimosas"
+   ],
+   "instagram": "@puckersknoxville",
+   "website": "https://puckersknoxville.com/",
+   "contactPage": "https://puckersknoxville.com/#contact",
+   "email": null,
+   "to": null,
+   "phone": "(865) 357-7020",
+   "people": [],
+   "salutation": null,
+   "introduced": "2026-10-03",
+   "source": "https://puckersknoxville.com/",
+   "notes": "222 E Blount Ave Suite 1030 / 115 Mimosa Ave, bottom of The Davy. No email published anywhere — homepage 'Get in touch' form only. Operator Kennedy Concepts (CEO Hannah Kennedy; founder Chad Kennedy d. Dec 2025); corporate form https://kennedy-concepts.com/book-an-event/. A Hoodline Aug 2026 piece claims Douglas Management took ownership — unverified. Route: Instagram DM or the form. 2026-10-01: Andy introducing the Ear in person over a meal; ask for an email address there. 2026-10-03: Andy made contact with Puckers in person; still no email address on file."
+  },
+  "alliance": {
+   "name": "Alliance Brewing",
+   "match": [
+    "Alliance Brewing",
+    "Alliance,",
+    "Alliance "
+   ],
+   "instagram": "@alliancebrewing",
+   "website": "https://alliancebrewing.com/",
+   "contactPage": "https://alliancebrewing.com/contact/",
+   "email": "info@alliancebrewing.com",
+   "to": "info@alliancebrewing.com",
+   "phone": "(865) 247-5355",
+   "people": [
+    {
+     "name": "Adam Ingle",
+     "role": "Co-founder / head brewer (2015 press; may have changed)",
+     "email": null,
+     "source": "https://insideofknoxville.com/2015/07/alliance-brewing-company-nears-opening-date/"
+    }
+   ],
+   "salutation": null,
+   "introduced": "2026-10-07",
+   "source": "https://alliancebrewing.com/",
+   "notes": "1130 Sevier Ave. No email anywhere on the site — contact form and phone only. Event bookings via https://alliancebrewing.com/book-event-space/. Route: form, Instagram DM, or phone. 2026-10-07: info@alliancebrewing.com is the address the brewery gives on its Pick Tennessee Products producer listing (https://www.picktnproducts.org/picktn-producers/picktn-listing.19407.html); the domain takes Google mail. Linktree also has \"Contact Adam Ingle\" → https://www.facebook.com/adam.ingle.18/."
+  },
+  "disco-chicken": {
+   "name": "Disco Chicken & Donuts",
+   "match": [
+    "Disco Chicken"
+   ],
+   "instagram": "@discochickenanddonuts",
+   "website": "https://www.discochickenanddonuts.com/",
+   "contactPage": "https://www.facebook.com/DiscoChickenandDonuts/about",
+   "email": "richykreme@outlook.com",
+   "to": null,
+   "phone": null,
+   "people": [
+    {
+     "name": "Dustin Cochran",
+     "role": "Owner (per WBIR)",
+     "email": null,
+     "source": "https://www.wbir.com/article/news/local/knoxville/disco-chicken-gluten-free-kerns-food-hall/51-d9b6dc9c-412d-4812-b202-640faf71be25"
+    }
+   ],
+   "salutation": "Hiya Disco Chicken team,",
+   "introduced": null,
+   "source": "https://www.facebook.com/DiscoChickenandDonuts/about",
+   "notes": "Stall inside Kern's. Email is the one on the business's own Facebook contact section (personal-style address). discochickenanddonuts@gmail.com appears on Kern's landlord page — likely valid but third-party. No phone published."
+  },
+  "tennessee-stage": {
+   "name": "Tennessee Stage Company",
+   "match": [
+    "Tennessee Stage",
+    "Knoxville Shakespeare"
+   ],
+   "instagram": "@tennesseestage",
+   "website": "https://tennesseestage.com/",
+   "contactPage": "https://tennesseestage.com/get-in-touch/",
+   "email": "TennesseeStage@comcast.net",
+   "to": null,
+   "phone": "(865) 546-4280",
+   "people": [
+    {
+     "name": "Tom Parkhill",
+     "role": "Founding Artistic Director",
+     "email": null,
+     "source": "http://tennesseestage.com/home/about-us-3/artistic-director/"
+    }
+   ],
+   "salutation": "Hiya Tennessee Stage team,",
+   "introduced": null,
+   "source": "https://tennesseestage.com/get-in-touch/",
+   "notes": "Site returned HTTP 500 on 2026-09-23; email/phone read from the Internet Archive copy of its own Get in Touch page — re-verify when it's back. Office 100 S Gay St by appointment; P.O. Box 1186, Knoxville 37901."
+  },
+  "one-knoxville": {
+   "name": "One Knoxville SC",
+   "match": [
+    "One Knoxville",
+    "One Knox"
+   ],
+   "instagram": "@oneknoxville",
+   "website": "https://www.oneknoxsc.com/",
+   "contactPage": "https://www.oneknoxsc.com/contact-us/",
+   "email": null,
+   "to": "emma@oneknoxsc.com",
+   "phone": "(865) 562-3362",
+   "people": [
+    {
+     "name": "Emma Moore",
+     "role": "Media contact on 2025 press releases (not on the current front-office page — confirm)",
+     "email": "emma@oneknoxsc.com",
+     "source": "https://www.oneknoxsc.com/news/2025/08/06/one-knoxville-sc-bolsters-attack-with-signing-of-forward-lucas-meek/"
+    },
+    {
+     "name": "Trey Mongrue",
+     "role": "Marketing & Communications Manager",
+     "email": null,
+     "source": "https://www.oneknoxsc.com/front-office-staff/"
+    },
+    {
+     "name": "Faith Wood",
+     "role": "Social Media & Content Manager",
+     "email": null,
+     "source": "https://www.oneknoxsc.com/front-office-staff/"
+    },
+    {
+     "name": "Sam Weisbrod",
+     "role": "Executive Director, One Knox Collective (community/youth arm)",
+     "email": "sam@oneknoxsc.com",
+     "source": "https://www.oneknoxsc.com/the-collective-staff/"
+    }
+   ],
+   "salutation": null,
+   "introduced": null,
+   "source": "https://www.oneknoxsc.com/front-office-staff/",
+   "notes": "No general inbox; contact page is phone + form. Emma Moore was the media contact through 2025; Trey Mongrue is the current comms manager (no email published). ticketing@oneknoxsc.com also exists."
+  },
+  "knox-parks": {
+   "name": "Knoxville Parks & Recreation",
+   "match": [
+    "Suttree Landing",
+    "South Waterfront",
+    "Fort Dickerson",
+    "Augusta Quarry"
+   ],
+   "instagram": "@knoxvillerecreation",
+   "website": "https://www.knoxvilletn.gov/government/city_departments_offices/parks_and_recreation",
+   "contactPage": "https://knoxville.recdesk.com/Community/Page?pageId=39647",
+   "email": "kprd@knoxvilletn.gov",
+   "to": null,
+   "phone": "(865) 215-1700",
+   "people": [
+    {
+     "name": "Sheryl Ely",
+     "role": "Parks and Recreation Director",
+     "email": "sely@knoxvilletn.gov",
+     "source": "https://www.knoxvilletn.gov/m/directory"
+    },
+    {
+     "name": "Kristin Farley",
+     "role": "Communications Director, City of Knoxville",
+     "email": "kfarley@knoxvilletn.gov",
+     "source": "https://www.knoxvilletn.gov/government/city_departments_offices/communications"
+    },
+    {
+     "name": "Eric Vreeland",
+     "role": "Deputy Director of Communications, City of Knoxville",
+     "email": "evreeland@knoxvilletn.gov",
+     "source": "https://www.knoxvilletn.gov/m/directory"
+    }
+   ],
+   "salutation": "Hiya Parks & Rec team,",
+   "introduced": null,
+   "source": "https://knoxville.recdesk.com/Community/Page?pageId=39647",
+   "notes": "Covers Suttree Landing, the South Waterfront, Fort Dickerson/Augusta Quarry. No departmental PIO — press goes through citywide Communications (Farley, 865-215-2589)."
+  },
+  "legacy-parks": {
+   "name": "Legacy Parks Foundation",
+   "match": [
+    "Legacy Parks"
+   ],
+   "instagram": "@legacyparks",
+   "website": "https://legacyparks.org/",
+   "contactPage": "https://legacyparks.org/about-us/our-people/",
+   "email": "info@legacyparks.org",
+   "to": null,
+   "phone": "(865) 525-2585",
+   "people": [
+    {
+     "name": "Sarah Rump",
+     "role": "Marketing Director",
+     "email": null,
+     "source": "https://legacyparks.org/about-us/our-people/"
+    },
+    {
+     "name": "Carol Evans",
+     "role": "Executive Director",
+     "email": null,
+     "source": "https://legacyparks.org/about-us/our-people/"
+    }
+   ],
+   "salutation": "Hiya Legacy Parks team,",
+   "introduced": "2026-09-29",
+   "source": "https://legacyparks.org/about-us/our-people/",
+   "notes": "900 Volunteer Landing Lane. No individual emails published; /contact/ 404s. Ask for Sarah Rump (marketing) via info@."
+  },
+  "wdvx": {
+   "name": "WDVX",
+   "match": [
+    "WDVX"
+   ],
+   "instagram": "@wdvx",
+   "website": "https://wdvx.com/",
+   "contactPage": "https://wdvx.com/connect/",
+   "email": "info@wdvx.com",
+   "to": "gm@wdvx.com",
+   "phone": "(865) 544-1029",
+   "people": [
+    {
+     "name": "Tony Lawson",
+     "role": "General Manager & Program Director",
+     "email": "tlawson@wdvx.com",
+     "source": "https://wdvx.com/connect/"
+    }
+   ],
+   "salutation": null,
+   "introduced": "2026-10-07",
+   "source": "https://wdvx.com/about/press/",
+   "notes": "301 S Gay St (Visit Knoxville building). The press page asks writers to email gm@wdvx.com, so the note goes there, addressed to Tony. Also studio@wdvx.com, musicdirector@wdvx.com."
+  },
+  "marble-springs": {
+   "name": "Marble Springs State Historic Site",
+   "match": [
+    "Marble Springs"
+   ],
+   "instagram": null,
+   "website": "https://www.marblesprings.net/",
+   "contactPage": "https://www.marblesprings.net/contact-us",
+   "email": "info@marblesprings.net",
+   "to": "kyled@marblesprings.net",
+   "phone": "(865) 573-5508",
+   "people": [
+    {
+     "name": "Kyle Dickson",
+     "role": "Executive Director",
+     "email": "kyled@marblesprings.net",
+     "source": "https://www.marblesprings.net/contact-us"
+    },
+    {
+     "name": "Lily Arwood",
+     "role": "Education Coordinator",
+     "email": "Lilya@marblesprings.net",
+     "source": "https://www.marblesprings.net/contact-us"
+    }
+   ],
+   "salutation": null,
+   "introduced": null,
+   "source": "https://www.marblesprings.net/contact-us",
+   "notes": "1220 W Governor John Sevier Hwy; mail P.O. Box 20195, Knoxville 37940. Everything from the site's own Contact Us page."
+  },
+  "south-coast-pizza": {
+   "name": "South Coast Pizza",
+   "match": [
+    "South Coast"
+   ],
+   "instagram": "@southcoastpizzaknoxville",
+   "website": "https://southcoastpizza.com/",
+   "contactPage": "https://southcoastpizza.com/",
+   "email": "southcoastpizza1@gmail.com",
+   "to": null,
+   "phone": "(865) 200-5818",
+   "people": [],
+   "salutation": "Hiya South Coast team,",
+   "introduced": null,
+   "source": "https://southcoastpizza.com/",
+   "notes": "1103 Sevier Ave. No owner named."
+  },
+  "southside-garage": {
+   "name": "SouthSide Garage",
+   "match": [
+    "Southside Garage"
+   ],
+   "instagram": "@southsidegarageknox",
+   "website": "https://southsidegarageknox.com/",
+   "contactPage": "https://southsidegarageknox.com/",
+   "email": "southsidegarageknox@gmail.com",
+   "to": null,
+   "phone": "(865) 951-2790",
+   "people": [],
+   "salutation": "Hiya SouthSide Garage team,",
+   "introduced": "2026-12-17",
+   "source": "https://southsidegarageknox.com/",
+   "notes": "1014 Sevier Ave. Site footer phone recorded (third-party listings show 865-230-2188). No owner named."
+  },
+  "sokno-taco": {
+   "name": "SoKno Taco Cantina",
+   "match": [
+    "SoKno Taco"
+   ],
+   "instagram": "@sokno_taco",
+   "website": "https://soknota.co/",
+   "contactPage": "https://soknota.co/contact/",
+   "email": "soknotaco@gmail.com",
+   "to": null,
+   "phone": "(865) 851-8882",
+   "people": [],
+   "salutation": "Hiya SoKno Taco team,",
+   "introduced": null,
+   "source": "https://soknota.co/contact/",
+   "notes": "3701 Sevierville Pike. Catering inbox soknotaco.catering@gmail.com. No owner named."
+  },
+  "angry-dumplings": {
+   "name": "Angry Dumplings",
+   "match": [
+    "Angry Dumpling"
+   ],
+   "instagram": "@dumplingsteaknoxville",
+   "website": "https://www.angrydumplingtn.com/",
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": "(865) 343-8930",
+   "people": [
+    {
+     "name": "Jason Chau",
+     "role": "Owner, with Vanessa Chau",
+     "email": null,
+     "source": "https://www.instagram.com/dumplingsteaknoxville/"
+    }
+   ],
+   "salutation": null,
+   "introduced": null,
+   "source": "https://www.instagram.com/dumplingsteaknoxville/",
+   "notes": "1119 Sevier Ave Suite A. Site refused connections on 2026-09-23. Phone is from the Instagram bio (labelled Jason's number, for job inquiries). Business says it operates mainly on Instagram. Route: Instagram DM."
+  },
+  "fly-by-night": {
+   "name": "Fly By Night",
+   "match": [
+    "Fly by Night"
+   ],
+   "instagram": "@flybynightknox",
+   "website": "https://www.flybynightknox.com/",
+   "contactPage": "https://www.flybynightknox.com/",
+   "email": "flybynightknox@gmail.com",
+   "to": null,
+   "phone": "(865) 247-5022",
+   "people": [],
+   "salutation": "Hiya Fly By Night team,",
+   "introduced": "2026-10-07",
+   "source": "https://www.flybynightknox.com/",
+   "notes": "906 Sevier Ave Suite 126. By the team behind Tern Club; no individuals named. Invites inquiries by email or Instagram DM."
+  },
+  "printshop": {
+   "name": "Printshop Beer Co.",
+   "match": [
+    "Printshop"
+   ],
+   "instagram": "@printshopbeer",
+   "website": "https://printshopbeer.com/",
+   "contactPage": "https://printshopbeer.com/",
+   "email": "info@printshopbeer.com",
+   "to": null,
+   "phone": "(865) 474-9591",
+   "people": [],
+   "salutation": "Hiya Printshop team,",
+   "introduced": "2026-10-07",
+   "source": "https://printshopbeer.com/",
+   "notes": "1532 Island Home Ave. Email and phone are in the site header. Events calendar at /knoxville-south-knoxville-printshop-beer-co-events. Added 2026-10-06 (No. 17: KNOX-ILL, the vegan BBQ pop-up)."
+  },
+  "old-sevier-market": {
+   "name": "Old Sevier Market",
+   "match": [
+    "Old Sevier Market"
+   ],
+   "instagram": "@oldseviermarket",
+   "website": "https://oldseviermarket.com/",
+   "contactPage": "https://oldseviermarket.com/",
+   "email": "oldseviermarket@gmail.com",
+   "to": "oldseviermarket@gmail.com",
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Old Sevier Market team,",
+   "introduced": "2026-10-07",
+   "source": "https://oldseviermarket.com/",
+   "notes": "Grocery on Sevier Ave, opened 2026-10-10. The site lists info@oldseviermarket.com under Contact Us and Oldseviermarket@gmail.com in the header; using info@. Added 2026-10-06 (No. 17 feature). 2026-10-07: info@oldseviermarket.com bounced (550 5.1.1, address not found); switched to Oldseviermarket@gmail.com from the site header."
+  },
+  "the-808": {
+   "name": "The 808",
+   "match": [
+    "The 808",
+    "808 Sevier"
+   ],
+   "instagram": "@808knox",
+   "website": "https://808knox.com/",
+   "contactPage": "https://808knox.com/",
+   "email": "andrea@808knox.com",
+   "to": "andrea@808knox.com",
+   "phone": null,
+   "people": [
+    {
+     "name": "Andrea Kerns",
+     "role": "The 808 (Andy met with her; his contact there)",
+     "email": "andrea@808knox.com",
+     "source": "Andy, 2026-10-22"
+    },
+    {
+     "name": "Brian Coakley",
+     "role": "Co-owner",
+     "email": null,
+     "source": "https://blanknews.com/the-808-built-by-fans-for-people-who-believe-in-the-power-of-the-room/"
+    },
+    {
+     "name": "Scott Campbell",
+     "role": "Co-owner",
+     "email": null,
+     "source": "https://blanknews.com/the-808-built-by-fans-for-people-who-believe-in-the-power-of-the-room/"
+    }
+   ],
+   "salutation": "Hi Andrea,",
+   "introduced": "2026-10-14",
+   "source": "https://808knox.com/",
+   "notes": "808 Sevier Ave, opened 2026-10-02. No email published; the site has a contact form with topics (General Info, Press & Marketing). Reach by Instagram DM or the form. Added 2026-10-06 (No. 16 opening, No. 17 Oakenfold sell-out). 2026-10-07: still no email anywhere — not on 808knox.com or /contact (form only, topics General Info / Press & Marketing), Instagram bio, or press. Talent buyer is Collin Stover (WATE). Route: the form at https://808knox.com/contact/ or Instagram DM. 2026-10-11: Andy is meeting the 808 owners the week of Oct 12 and hopes to get their social media person's email there. Once he has it, set email/to and send the next first note. 2026-10-14: Andy DM'd @808knox the week of Oct 5 with no reply; a shorter follow-up DM for No. 18 is drafted (the email text was too long for Instagram). 2026-10-15: Andy sent the short follow-up DM to @808knox for No. 18 (ticked on the dashboard Oct 14). Still no email; weekly notes stay DM drafts until he gets one. 2026-10-22: Andy met with Andrea Kerns; her email andrea@808knox.com is now the address. Keep the notes to her very short and to the point (the weekly hello + one link). 2026-12-08: The 808 has an issue with the Ear using AI to generate its artwork. No. 26 (Dec 10–13) runs as drafted (TVBOO, the 2000's Rave) because Andy liked the events; from No. 27 (Dec 16) on, slow down the 808 references: fewer stories, not the feature, and no engraving that is about the venue. Whether to stop altogether is Andy's call."
+  },
+  "borderland-tees": {
+   "name": "Borderland Tees and the Borderland Playhouse",
+   "match": [
+    "Borderland"
+   ],
+   "instagram": "@borderlandtees",
+   "website": "https://borderlandtees.com/",
+   "contactPage": "https://borderlandtees.com/playhouse",
+   "email": "borderlandtees@gmail.com",
+   "altEmail": "info@knoxvilletheatreclub.org",
+   "to": null,
+   "phone": "(865) 414-7163",
+   "people": [],
+   "salutation": "Hiya Borderland team,",
+   "introduced": "2026-10-22",
+   "source": "https://borderlandtees.com/",
+   "notes": "802 Sevier Ave: the T-shirt shop and the playhouse inside it. Email and phone are on the shop's home page. Runs at the playhouse are produced by outside companies (Knoxville Theatre Club, Free Spirit Theatre); the playhouse page says to contact Knoxville Theatre Club for inquiries (info@knoxvilletheatreclub.org). Added 2026-10-19 (No. 19: John, Best if Used By; three Borderland stories matched no contact at the publish). 2026-10-22: Andy sent the first note to borderlandtees@gmail.com from his Gmail."
+  },
+  "old-sevier-district": {
+   "name": "Old Sevier District",
+   "match": [
+    "Old Sevier District"
+   ],
+   "instagram": "@oldsevierdistrict",
+   "website": "https://oldsevierdistrict.org/",
+   "contactPage": "https://oldsevierdistrict.org/contact",
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Old Sevier,",
+   "introduced": "2026-10-23",
+   "source": "https://oldsevierdistrict.org/",
+   "notes": "The merchants' association, the hub of the beat. No email on the site; /contact is a form and the newsletter block is unconfigured. Route: Instagram DM (under 900 chars, one link, ask for their social person's email). Added 2026-10-19 (No. 19 feature, Spooky Streets, matched no contact at the publish). 2026-10-23: never flatter them as the hub of the district in a note — the Ear is new competition for their own channels (Andy cut it from the No. 19 DM). 2026-10-23: Andy sent the first note as an Instagram DM to @oldsevierdistrict (No. 19, Spooky Streets). Still no email; weekly notes stay DM drafts until they give one."
+  },
+  "ambc": {
+   "name": "Appalachian Mountain Bike Club",
+   "match": [
+    "AMBC",
+    "Appalachian Mountain Bike Club",
+    "Baker Creek Preserve",
+    "Urban Wilderness Gateway Park",
+    "Taylor Rd"
+   ],
+   "instagram": "@ambcknox",
+   "website": "https://ambcknox.org/",
+   "email": "kellogg@ambcknox.org",
+   "to": "kellogg@ambcknox.org",
+   "people": [
+    {
+     "name": "Matthew Kellogg",
+     "role": "AMBC; wrote to thank Andy for the Fall Fest story",
+     "email": "kellogg@ambcknox.org",
+     "source": "his email to Andy, 2026-11-03"
+    }
+   ],
+   "salutation": "Hi Matthew,",
+   "introduced": "2026-11-03",
+   "source": "his email to Andy, 2026-11-03",
+   "notes": "Fall Fest at Baker Creek (No. 21 feature) had no contact on publish day, so no note went out; Matthew wrote in on his own."
+  },
+  "sokno-sourdough": {
+   "name": "SoKno Sourdough",
+   "excluded": "Andy, 2026-11-27: no more notes, tags or mentions. The Ear does not reference, promote or mention SoKno Sourdough in any future issue.",
+   "match": [
+    "SoKno Sourdough",
+    "Sokno Sourdough"
+   ],
+   "instagram": "@soknosourdough",
+   "website": "https://soknosourdough.com/",
+   "contactPage": null,
+   "email": "stephanie@soknosourdough.com",
+   "to": "stephanie@soknosourdough.com",
+   "phone": null,
+   "people": [
+    {
+     "name": "Stephanie",
+     "role": "contact address on soknosourdough.com",
+     "email": "stephanie@soknosourdough.com",
+     "source": "soknosourdough.com (printed on the site), given by Andy 2026-11-16"
+    }
+   ],
+   "salutation": "Hi Stephanie,",
+   "introduced": "2026-11-10",
+   "source": "the No. 21 First Friday story (sokno-sourdough-first-friday), 2026-11-06",
+   "notes": "Bakery on Sevier Ave. soknosourdough.com rendered empty on 2026-11-02, so no email is on file; the route is an Instagram DM. First Ear post Nov 6 (First Friday with Peter Riesing and Paradise Chocolate) read 170 with three shares and 13 profile visits before anyone had said hello. Added 2026-11-09 by the Instagram review; Andy sent the first DM on 2026-11-10 (move `sourdough-hello`, marked Done); it asked for their social person's email, so an answer goes in `email`/`to`. Until then the weekly note is a DM draft. Email from Andy 2026-11-16 (he typed 'stehpanie@'; the bakery's own site prints stephanie@soknosourdough.com, which is what is on file). Weekly notes go by email from No. 23 on."
+  },
+  "pasta-firenze": {
+   "name": "Firenze",
+   "match": [
+    "Firenze"
+   ],
+   "instagram": "@pasta_firenze",
+   "website": null,
+   "contactPage": "https://www.instagram.com/pasta_firenze/",
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Firenze team,",
+   "introduced": null,
+   "source": "https://www.instagram.com/pasta_firenze/",
+   "notes": "Fresh-pasta counter, Suite 127 inside Kern's Food Hall (2201 Kern's Rising Way); grand opening Wed Dec 2, 2026 (No. 25). It was only in ig-handles.json (as an act), so No. 25 filed the story under Kern's and no first-contact note was made. No email found on 2026-12-04 (Instagram bio, web search; only an ezCater catering listing). Route: Instagram DM until an address turns up. Added 2026-12-04. Hello DM drafted 2026-12-04 in andy@note15.com Gmail (draft r7900440438617705971, at Andy's yes), linking the No. 25 opening story and asking for their social person's email; mark introduced once he sends it."
+  },
+  "sevier-ave-burger": {
+   "name": "Sevier Ave Burger Co.",
+   "match": [
+    "Sevier Ave Burger",
+    "Sevier Avenue Burger"
+   ],
+   "instagram": "@sevieraveburgerco",
+   "website": "https://sevieravenueburgerco.com/",
+   "contactPage": "https://sevieravenueburgerco.com/contact/",
+   "email": null,
+   "to": null,
+   "phone": "(865) 381-2845",
+   "people": [
+    {
+     "name": "Jonathan Smith",
+     "role": "General manager; opened the restaurant with the owners of Alliance Brewing",
+     "email": null,
+     "source": "https://www.yahoo.com/news/smash-burger-restaurant-adds-flavor-090512815.html (Knoxville News Sentinel)"
+    }
+   ],
+   "salutation": "Hi Jonathan,",
+   "introduced": null,
+   "source": "https://sevieravenueburgerco.com/",
+   "notes": "1120 Sevier Ave, next door to Alliance Brewing, opened 2026-02-26 in the old Simpl space; a venture of GM Jonathan Smith and Alliance's owners. Smash burgers, full bar, Singo Wednesdays 7 PM, brunch Sat–Sun 11–2, catering. No email published anywhere (2026-12-08): the site (Wix) has a contact form, the phone and order links; the Instagram bio has the site, DoorDash, Heartland ordering and the catering page; the Facebook page is facebook.com/sevieraveburgercompany. Route for the first note: Instagram DM or the form, asking for their social person's email; Alliance (info@alliancebrewing.com, introduced) is the sister business if that stalls. Added 2026-12-08: tagged in No. 26's specials board (the Naughty List burger) and Andy said it should get a note."
+  },
+  "tvboo": {
+   "name": "TVBOO",
+   "match": [
+    "TVBOO"
+   ],
+   "instagram": "@musicbytvboo",
+   "kind": "act",
+   "website": "https://tvboomusic.com/",
+   "contactPage": "https://tvboomusic.com/",
+   "email": "Loper@optimysticendeavors.com",
+   "to": "Loper@optimysticendeavors.com",
+   "phone": null,
+   "people": [
+    {
+     "name": "Robert Loper",
+     "role": "Management (Optimystic Endeavors); MGMT address in the Instagram bio",
+     "email": "Loper@optimysticendeavors.com",
+     "source": "https://www.instagram.com/musicbytvboo/ bio, 2026-12-08"
+    },
+    {
+     "name": "Mitch Draper",
+     "role": "TVBOO himself; bass producer, DJ, podcaster (TVLKS with TVBOO), comedian; Jackson, Mississippi",
+     "email": null,
+     "source": "The 808 event page"
+    }
+   ],
+   "salutation": "Hi Robert,",
+   "introduced": "2026-12-08",
+   "source": "https://tvboomusic.com/",
+   "notes": "Said \"taboo\" (the V is leetspeak for the A). 100K followers. The site is a merch store with no contact; the bio gives the management address, so the note goes to management. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
+  },
+  "roland-dixon": {
+   "name": "Roland Dixon",
+   "match": [
+    "Roland Dixon"
+   ],
+   "instagram": "@rolandosedixon",
+   "kind": "act",
+   "website": "https://rolanddixonmusic.com/",
+   "contactPage": "https://rolanddixonmusic.com/",
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [
+    {
+     "name": "Roland Dixon",
+     "role": "Singer-songwriter",
+     "email": null,
+     "source": "https://rolanddixonmusic.com/"
+    }
+   ],
+   "salutation": "Hi Roland,",
+   "introduced": null,
+   "source": "https://rolanddixonmusic.com/",
+   "notes": "Site (Songs For Dogs) has lyrics and a mailing-list form, no email. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
+  },
+  "roger-alan-wade": {
+   "name": "Roger Alan Wade",
+   "match": [
+    "Roger Alan Wade"
+   ],
+   "instagram": "@rogeralanwade",
+   "kind": "act",
+   "website": "https://www.merchmountain.com/collections/roger-alan-wade",
+   "contactPage": "https://www.merchmountain.com/collections/roger-alan-wade",
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [
+    {
+     "name": "Roger Alan Wade",
+     "role": "Chattanooga singer-songwriter; co-host of The Big Ass Happy Family Jubilee with Johnny Knoxville",
+     "email": null,
+     "source": "https://www.instagram.com/rogeralanwade/"
+    }
+   ],
+   "salutation": "Hi Roger,",
+   "introduced": null,
+   "source": "https://www.merchmountain.com/collections/roger-alan-wade",
+   "notes": "rogeralanwade.com redirects to his Merch Mountain store (orders@merchmountain.com is the store's, not his). No email published; route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
+  },
+  "saddle": {
+   "name": "Saddle",
+   "match": [
+    "Saddle"
+   ],
+   "instagram": "@saddle_official",
+   "kind": "act",
+   "website": "https://open.spotify.com/album/7aKLd0nyCEJZqP0J7Xat5R",
+   "contactPage": "https://open.spotify.com/album/7aKLd0nyCEJZqP0J7Xat5R",
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Saddle,",
+   "introduced": null,
+   "source": "https://open.spotify.com/album/7aKLd0nyCEJZqP0J7Xat5R",
+   "notes": "Band; bio links @horsebeach_ and the Spotify album, nothing else. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
+  },
+  "20cats": {
+   "name": "20cats",
+   "match": [
+    "20cats"
+   ],
+   "instagram": "@20catss",
+   "kind": "act",
+   "website": "https://20cats.neocities.org/",
+   "contactPage": "https://20cats.neocities.org/",
+   "email": "20catsband@gmail.com",
+   "to": "20catsband@gmail.com",
+   "phone": null,
+   "people": [
+    {
+     "name": "Will Stevens",
+     "role": "20cats is Will Stevens (@will_stevens865) with help from friends",
+     "email": "20catsband@gmail.com",
+     "source": "https://www.instagram.com/20catss/ bio, 2026-12-08"
+    }
+   ],
+   "salutation": "Hi Will,",
+   "introduced": "2026-12-08",
+   "source": "https://20cats.neocities.org/",
+   "notes": "Knoxville band. Bio: \"booking: dm or 20catsband@gmail.com\". Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
+  },
+  "cole-graham": {
+   "name": "Cole Graham",
+   "match": [
+    "Cole Graham"
+   ],
+   "instagram": "@colegrahammusic",
+   "kind": "act",
+   "website": "https://colegrahammusic.com/",
+   "contactPage": "https://colegrahammusic.com/",
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [
+    {
+     "name": "Cole Graham",
+     "role": "Country artist and songwriter, Knoxville and Nashville; Cole Graham & The Whiskey River",
+     "email": null,
+     "source": "https://colegrahammusic.com/"
+    }
+   ],
+   "salutation": "Hi Cole,",
+   "introduced": null,
+   "source": "https://colegrahammusic.com/",
+   "notes": "Bio says \"DM to book or Collab\"; the site (tour schedule, setlist, press kit, store) publishes no email. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
+  },
+  "goos3": {
+   "name": "Goos:3",
+   "match": [
+    "Goos:3"
+   ],
+   "instagram": "@goos.3sgander",
+   "kind": "act",
+   "website": null,
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Goos:3,",
+   "introduced": null,
+   "source": "https://www.instagram.com/goos.3sgander/",
+   "notes": "Knoxville DJ, multi-genre, EDM; small account (110 followers), no links. Route: Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
+  },
+  "mighty-mud": {
+   "name": "Mighty Mud",
+   "match": [
+    "Mighty Mud"
+   ],
+   "instagram": "@mightymudstudio",
+   "website": "https://mightymud.com/",
+   "contactPage": "https://mightymud.com/contact/",
+   "email": "mail@mightymud.com",
+   "to": "mail@mightymud.com",
+   "altEmail": "classes@mightymud.com",
+   "phone": "(865) 595-1900",
+   "people": [],
+   "salutation": "Hiya Mighty Mud team,",
+   "introduced": "2026-12-08",
+   "source": "https://mightymud.com/",
+   "notes": "Ceramics studio, classes and gallery at 1528 Island Home Ave, next to Printshop under the James White Parkway. Contact page lists mail@mightymud.com and classes@mightymud.com; classes book at classes.mightymud.com. Tue–Fri 11–6, Sat 9–5. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
+  },
+  "euphoric-cheese": {
+   "name": "Euphoric Cheese Shop",
+   "match": [
+    "Euphoric Cheese"
+   ],
+   "instagram": "@euphoriccheeseshop",
+   "kind": "business",
+   "website": "https://www.euphoriccheese.com/",
+   "contactPage": "https://www.euphoriccheese.com/contact",
+   "email": "info@euphoriccheese.com",
+   "to": "info@euphoriccheese.com",
+   "phone": null,
+   "people": [
+    {
+     "name": "Cheri",
+     "role": "Co-owner",
+     "email": null,
+     "source": "Instagram bio"
+    },
+    {
+     "name": "Amy",
+     "role": "Co-owner",
+     "email": null,
+     "source": "Instagram bio"
+    }
+   ],
+   "salutation": "Hi Cheri and Amy,",
+   "introduced": "2026-12-08",
+   "source": "https://www.euphoriccheese.com/",
+   "notes": "Cheese and charcuterie shop at 139 W End Ave, Farragut, owned by Cheri and Amy. In the Ear for Printshop's beer and cheese pairings. info@euphoriccheese.com is on the site's contact page. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
+  },
+  "comedy-sphere-knox": {
+   "name": "The Comedy Sphere",
+   "match": [
+    "Comedy Sphere"
+   ],
+   "instagram": "@comedysphereknox",
+   "kind": "act",
+   "aliases": [
+    "justin-chavez",
+    "@justinchavezcomedy"
+   ],
+   "website": "https://www.thecomedysphere.com/",
+   "contactPage": "https://www.thecomedysphere.com/",
+   "email": "comedyspheretn@gmail.com",
+   "to": "comedyspheretn@gmail.com",
+   "phone": null,
+   "people": [
+    {
+     "name": "Justin Chavez",
+     "role": "Owner and comic (@justinchavezcomedy)",
+     "email": null,
+     "source": "https://www.instagram.com/justinchavezcomedy/"
+    }
+   ],
+   "salutation": "Hi Justin,",
+   "introduced": "2026-12-08",
+   "source": "https://www.thecomedysphere.com/",
+   "notes": "Pop-up comedy club (After Brunch Special at The Pink Cactus, Box Office Comedy). comedyspheretn@gmail.com is on thecomedysphere.com. Justin Chavez's own tag resolves here through aliases so one note covers both. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. First note sent 2026-12-08 from andy@note15.com on Andy's yes in chat."
+  },
+  "east-tn-bluegrass": {
+   "name": "East Tennessee Bluegrass Association",
+   "match": [
+    "East Tennessee Bluegrass"
+   ],
+   "instagram": "@easttnbluegrassassociation",
+   "kind": "org",
+   "website": "https://etnba.org/",
+   "contactPage": "https://etnba.org/#contact",
+   "email": "admin@etnba.org",
+   "to": "admin@etnba.org",
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya ETNBA team,",
+   "introduced": "2026-12-18",
+   "source": "https://etnba.org/",
+   "notes": "ETNBA; P.O. Box 401, Powell, TN 37849. The site's Contact Us is a reCAPTCHA form, no email or phone; Facebook facebook.com/easttnbluegrassassociation; Linktree linktr.ee/ETNBA. Co-presents Pickin' on Christmas and the monthly jam at Ijams Nature Center. Route: the form or Instagram DM. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26. 2026-12-18: admin@etnba.org is printed on the venue's own membership page (https://etnba.org/membership/); the first note goes there."
+  },
+  "evie-andrus": {
+   "name": "Evie Andrus",
+   "match": [
+    "Evie Andrus",
+    "Evie and the Elves"
+   ],
+   "instagram": "@eviefiddles",
+   "kind": "act",
+   "website": "https://www.facebook.com/evieandrusfiddle",
+   "contactPage": "https://www.facebook.com/evieandrusfiddle",
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [
+    {
+     "name": "Evie Andrus",
+     "role": "Fiddler; Evie and the Elves",
+     "email": null,
+     "source": "https://www.instagram.com/eviefiddles/"
+    }
+   ],
+   "salutation": "Hi Evie,",
+   "introduced": null,
+   "source": "https://www.facebook.com/evieandrusfiddle",
+   "notes": "Linktree (linktr.ee/evieandrus) has Instagram, Venmo, Facebook and a dead Website link; no email. Route: Instagram DM or Facebook. Added 2026-12-08 (Andy: everything tagged gets a note; research the contact when none is known). Tagged in No. 26."
+  },
+  "tys-eye": {
+   "name": "DJ Soularia",
+   "match": [
+    "DJ Soularia",
+    "Soularia",
+    "Ty's Eye"
+   ],
+   "instagram": "@tys_eye",
+   "kind": "act",
+   "website": "https://linktr.ee/tyseye",
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Soularia,",
+   "introduced": null,
+   "source": "https://www.instagram.com/tys_eye/",
+   "notes": "Knoxville vinyl DJ and artist (Ty's Eye: film, clay, Sadie Pearl Records); 1,618 followers; bio links a linktree only, no email. Route: Instagram DM. Added 2026-12-16 (everything tagged gets a note). In No. 27 for the Craft Rave at Fly by Night."
+  },
+  "artbykoby": {
+   "name": "Koby Hyde (ArtByKoby)",
+   "match": [
+    "Koby Hyde",
+    "ArtByKoby",
+    "Koby's Paint"
+   ],
+   "instagram": "@artbykoby",
+   "kind": "act",
+   "website": "https://www.eventbrite.com/o/73657688683",
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Koby,",
+   "introduced": null,
+   "source": "https://www.instagram.com/artbykoby/",
+   "notes": "Knoxville muralist; runs Paint n' Chill nights (third annual Christmas one at Printshop Dec 20, $28.52 on Eventbrite); 1,549 followers; bio links Eventbrite and two more, no email shown. Route: Instagram DM, or the Eventbrite organizer contact form. Added 2026-12-16. In No. 27."
+  },
+  "morphine-drip": {
+   "name": "Morphine Drip",
+   "match": [
+    "Morphine Drip"
+   ],
+   "instagram": "@thevisioninred",
+   "kind": "act",
+   "website": null,
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Morphine Drip,",
+   "introduced": null,
+   "source": "https://www.instagram.com/thevisioninred/",
+   "notes": "East Tennessee drag artist, Miss SoKno Pride Forever, host of Drag Survivor; 638 followers; bio links a holdmyticket page, no email. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
+  },
+  "lotza-minnailmi": {
+   "name": "Lotza Minnailmi",
+   "match": [
+    "Lotza Minnailmi",
+    "Twinkie Lotza"
+   ],
+   "instagram": "@lotzaminnailmi",
+   "kind": "act",
+   "website": null,
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Lotza,",
+   "introduced": null,
+   "source": "https://www.instagram.com/lotzaminnailmi/",
+   "notes": "Drag comedian ('working-class authenticity, unapologetic camp'); no website or email in the bio. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
+  },
+  "mercedes-alexander": {
+   "name": "Mercedes Alexander",
+   "match": [
+    "Mercedes Alexander"
+   ],
+   "instagram": "@themercedesalexander",
+   "kind": "act",
+   "website": null,
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hi Mercedes,",
+   "introduced": null,
+   "source": "https://www.instagram.com/themercedesalexander/",
+   "notes": "Knoxville drag performer and show director at Core (@core.knoxbar); bio links a YouTube video, no email. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
+  },
+  "ida-carolina": {
+   "name": "Ida Carolina",
+   "match": [
+    "Ida Carolina"
+   ],
+   "instagram": "@goodqueenida",
+   "kind": "act",
+   "website": "https://idacarolina.creator-spring.com/",
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hi Ida,",
+   "introduced": null,
+   "source": "https://www.instagram.com/goodqueenida/",
+   "notes": "Drag performer (Broadway comedy, kitschy glamour); bio links a merch shop, no email. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
+  },
+  "sweet-t": {
+   "name": "Sweet T",
+   "match": [
+    "Sweet T"
+   ],
+   "instagram": "@officialsweett",
+   "kind": "act",
+   "website": null,
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hi Sweet T,",
+   "introduced": null,
+   "source": "https://www.instagram.com/officialsweett/",
+   "notes": "Knoxville drag queen; 2,500 followers; no links in the bio. Route: Instagram DM. Added 2026-12-16. In No. 27 (Holi-Slay at Hi-Wire)."
+  },
+  "mommas-pretzels": {
+   "name": "Momma's Soft Pretzels",
+   "match": [
+    "Momma's Soft Pretzels",
+    "Momma's Pretzels",
+    "Momma's"
+   ],
+   "instagram": "@mommaspretzelsknoxville",
+   "kind": "business",
+   "website": "https://www.facebook.com/1239963202543356",
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Momma's team,",
+   "introduced": null,
+   "source": "https://www.instagram.com/mommaspretzelsknoxville/",
+   "notes": "Family-owned hand-rolled pretzel stall inside Kern's Food Hall (also a food truck), opened early December 2026, grand opening Dec 18-19. Bio links a Facebook page only; no site or email found. Route: Instagram DM, or Facebook message. Added 2026-12-16. In No. 27 for the grand opening."
+  },
+  "hstv": {
+   "name": "Humane Society of the Tennessee Valley",
+   "match": [
+    "Humane Society of the Tennessee Valley",
+    "Humane Society, Tennessee Valley",
+    "HSTV"
+   ],
+   "instagram": "@hstv1885",
+   "kind": "org",
+   "website": "https://www.humanesocietytennessee.org/",
+   "contactPage": "https://www.humanesocietytennessee.org/contact/",
+   "email": "info@humanesocietytennessee.org",
+   "to": "info@humanesocietytennessee.org",
+   "phone": "(865) 573-9675",
+   "people": [],
+   "salutation": "Hi Humane Society team,",
+   "introduced": "2026-12-17",
+   "source": "https://www.humanesocietytennessee.org/contact/",
+   "notes": "Knoxville's oldest shelter (1885), 6717 Kingston Pike. The contact page lists info@humanesocietytennessee.org for event requests and media, plus a form. Route: email. Added 2026-12-16. In No. 27 for Santa Paws at Hi-Wire (adoptable dogs)."
+  },
+  "visualize-art": {
+   "name": "Visualize Art Studio",
+   "match": [
+    "Visualize Art Studio",
+    "Visualize"
+   ],
+   "instagram": "@visualizeart_studio",
+   "kind": "business",
+   "website": "https://visualizeartstudio.com/",
+   "contactPage": "https://visualizeartstudio.com/events",
+   "email": "info@visualizeartstudio.com",
+   "to": "info@visualizeartstudio.com",
+   "phone": "(865) 422-3892",
+   "people": [],
+   "salutation": "Hi Visualize team,",
+   "introduced": "2026-12-17",
+   "source": "https://visualizeartstudio.com/events",
+   "notes": "Knoxville glass art teaching studio (201 Center Park Dr) that runs mobile stained-glass and flameworking workshops at Old Sevier taprooms. The events page prints info@visualizeartstudio.com and (865) 422-3892. Route: email. Added 2026-12-16. In No. 27 for the Dec 19 workshops at Printshop (also No. 23)."
+  },
+  "alchemy": {
+   "name": "Alchemy Cigar Lounge",
+   "match": [
+    "Alchemy Cigar Lounge",
+    "Alchemy Lounge",
+    "Alchemy"
+   ],
+   "instagram": "@alchemylounge.cigar",
+   "kind": "business",
+   "website": "https://alchemyloungeandcigar.com/",
+   "contactPage": "https://alchemyloungeandcigar.com/contact/",
+   "email": "dan@alchemyloungeandcigar.com",
+   "to": "dan@alchemyloungeandcigar.com",
+   "phone": "865-320-0840",
+   "people": [
+    {
+     "name": "Dan",
+     "role": "the contact address on the site",
+     "email": "dan@alchemyloungeandcigar.com",
+     "source": "https://alchemyloungeandcigar.com/"
+    }
+   ],
+   "salutation": "Hi Dan,",
+   "introduced": "2026-12-17",
+   "source": "https://alchemyloungeandcigar.com/",
+   "notes": "Downtown cigar lounge (119 S Central St) that hosts ticketed nights at Kern's UpTop bar. The site footer gives dan@alchemyloungeandcigar.com and 865-320-0840. Route: email. Added 2026-12-16. In No. 27 for the Ugly Christmas Sweater Party at Kern's (also No. 22)."
+  },
+  "knox-dyke-nite": {
+   "name": "Knox Dyke Nite",
+   "match": [
+    "Knox Dyke Nite",
+    "Dyke Nite"
+   ],
+   "instagram": "@knoxdykenite",
+   "kind": "org",
+   "website": null,
+   "contactPage": null,
+   "email": null,
+   "to": null,
+   "phone": null,
+   "people": [],
+   "salutation": "Hiya Knox Dyke Nite crew,",
+   "introduced": null,
+   "source": "https://www.instagram.com/knoxdykenite/",
+   "notes": "A bimonthly social night for Knoxville's lesbian and sapphic community, two posts old (Nov 19 and Dec 16, 2026), no website, no link and no email in the bio; the Nov 19 post says 'shoot me a message', so the route is an Instagram DM. Added 2026-12-21 for No. 28 (Cozy Crafting at Fly by Night, Dec 26)."
+  },
+  "sauna-house": {
+   "name": "Sauna House Knoxville",
+   "match": [
+    "Sauna House",
+    "Sauna House Knoxville"
+   ],
+   "instagram": "@saunahouseknoxville",
+   "kind": "business",
+   "website": "https://www.saunahouse.com/pages/knoxville",
+   "contactPage": "https://www.saunahouse.com/pages/knoxville",
+   "email": null,
+   "to": null,
+   "phone": "(865) 284-2653",
+   "people": [],
+   "salutation": "Hiya Sauna House team,",
+   "introduced": null,
+   "source": "https://www.saunahouse.com/pages/knoxville",
+   "notes": "Nordic bathhouse at 126 Jennings Ave (Old North, off the beat) that runs a wood-fired sauna and cold plunge pop-up at Mead's Quarry inside Ijams Nature Center every winter (third year, Sat-Sun 10-6 through December 2026). The Knoxville page gives the phone; the site's contact page lists per-city addresses in the <city>@saunahouse.com pattern but no Knoxville one was shown, so the route is the phone or an Instagram DM (the profile has a Message button). Added 2026-12-21 for No. 28 (the quarry pop-up and the Dec 27 yoga-and-sauna session with Ijams)."
+  },
+  "redbud": {
+   "name": "Redbud Kitchen",
+   "match": [
+    "Redbud Kitchen",
+    "Redbud"
+   ],
+   "instagram": "@redbudkitchenknox",
+   "website": "https://redbudkitchen.com/",
+   "contactPage": "https://redbudkitchen.com/contact-us",
+   "email": "info@redbudkitchen.com",
+   "to": null,
+   "phone": "(865) 474-9277",
+   "people": [],
+   "salutation": "Hiya Redbud team,",
+   "introduced": null,
+   "source": "https://redbudkitchen.com/",
+   "notes": "906 Sevier Ave, Suite 110, under Hi-Wire. info@redbudkitchen.com is in the site's page source and /contact-us has a form; the phone is in the footer. Route: email. Added 2026-12-21 for No. 28 (the red envelopes) after months on the specials board untagged."
   }
+ }
 }

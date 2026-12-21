@@ -1,0 +1,164 @@
+{
+ "_comment": "Research log for No. 28 (Thu Dec 24 - Sun Dec 27, 2026: Christmas Eve, Christmas Day and the weekend after; no First Friday; no Vols football (Iowa beat Tennessee in the playoff first round Dec 19 per ESPN and the venues' own posts) and no Vols basketball until Tue Dec 29). Read Monday Dec 21 in the built-in browser (Instagram, the Ear's own signed-in session, every one of the 25 profiles rendered; the hub's Dec 10 December rundown read slide by slide, Kern's Dec 1 'Kern's in December' slide and The Pink Cactus's Nov 30 December calendar read as images; Knox Dyke Nite's flyer and Sauna House's pop-up page opened) and with scripts/research-sweep.mjs (websites; Ijams Nature Center event pages read from their JSON-LD; Redbud, Puckers' 404 embed, Legacy Parks and Inside of Knoxville refused curl and were read in the pane). The hub's table for the week is empty: it jumps from Dec 22 (A Charlie Brown Christmas) to Dec 31, so Old Sevier is a quiet week on paper and every Old Sevier story here comes from a venue's own feed or site. Forecast (NWS point 35.95,-83.90): Thu a chance of rain showers then partly sunny, 40 (27 overnight); Christmas Day mostly sunny and 39 (26); Sat mostly sunny and 43 (a slight chance of rain or snow showers overnight, 30); Sun a slight chance of rain and snow showers then partly sunny, 44. Standing rules kept: The Pink Cactus and The 808 are plain venues (no logo, ticket, links or art); SoKno Sourdough is never mentioned; no weather paragraph in the audio.",
+ "slug": "2026-12-23",
+ "checked": {
+  "old-sevier-district": {
+   "how": "both",
+   "found": 0,
+   "note": "The hub's newest post is still the Dec 10 'December in Old Sevier' carousel (10 slides, read again in the pane). Its table lists 12/20 Koby's Paint n' Chill, Stained Glass Class, Santa Paws and the felting workshop, 12/21 Kindling the Light at Trailhead, 12/22 A Charlie Brown Christmas at Fly by Night, then 12/31 New Year's Eve at Fly by Night and the Pink Cactus masquerade. Nothing dated Dec 24-27. Site unchanged; the ics is stale."
+  },
+  "the-808": {
+   "how": "both",
+   "found": 0,
+   "note": "Site schedule (808knox.com): Service Industry Night Mon 12/21 and 12/28 at 8, NYE at The 808 Thu 12/31 at 9, Govinda & Subsqwad 1/2, Gunpoint's Wanted Tour 1/15, Truckstop Dickpill 1/16, Ekoh 1/19. Feed: Infekt set times (Dec 19), Pheel with Cuddlefish, Ion Sound and Zee Other (no date in the caption), Avello's Knoxville debut with Spnce (no date), Caleb Lee Hutchinson Jan 28 (MIC Week), Gray West Feb 5. The room is dark Dec 24-27."
+  },
+  "alliance": {
+   "how": "both",
+   "found": 1,
+   "note": "Dec 15 post: buy any three crowlers through the end of the year and get a $10 digital gift card (no Crowler Club this year). The Dunkel dollar for the Epilepsy Foundation of East Tennessee runs all December. Dec 17 post gave the Festivus schedule (past). Dec 19: Big Orange Seltzer and happy hour pricing for the Iowa game (past). Rueda de Casino Tuesdays 7 (pinned), Singer/Songwriter Wednesday 7. The Breadlosers' fourth-Sunday set: nothing posted by the band or the brewery for Dec 27 (the band's newest post is a Dec 12 brunch gig), so it is not claimed. Site: hours Sun-Mon 12-8, Tue-Sat 12-10; no holiday hours posted anywhere."
+  },
+  "hi-wire": {
+   "how": "both",
+   "found": 0,
+   "note": "Profile rendered (seen 12); the two posts the scan returned without captions were opened: Dec 17 is the Holi-Slay lineup with cast changes (past), Dec 12 is bar-mat merch. Jill Davis's Dec 11 post: no taproom yoga Dec 26-27. Nothing dated Dec 24-27 and no holiday hours posted; the site lists Thu 3-10, Fri 3-11, Sat 12-11, Sun 12-9. The simpletix page's 12/19 drag show was the Wilmington taproom."
+  },
+  "fly-by-night": {
+   "how": "both",
+   "found": 1,
+   "note": "Knox Dyke Nite's Dec 16 post, a collab on the lounge's own grid (@knoxdykenite): Cozy Crafting, Saturday Dec 26 at 7 PM at Fly by Night, 'one more cozy soiree' before the new year to unwind, debrief and set intentions for 2027; coloring, collage and craft materials provided, bring your own if you like. The flyer gives the date, time and room. Benicio's December post lists NYE with Gray J, Minitiger and Benicio Dec 31 (later). A Charlie Brown Christmas is Tue Dec 22 (before the window). Sunday karaoke: nothing posted for Dec 27. Hours Thu-Sat 4 PM-1 AM, Sun 2 PM-midnight; no holiday hours posted."
+  },
+  "printshop": {
+   "how": "both",
+   "found": 1,
+   "note": "printshopbeer.com/upcoming-events lists its weekly recurring items on the holiday dates (Thu 12/24 10% off cases and $1 wings, Fri 12/25 $12 flights) with no holiday hours posted anywhere, so the Christmas Eve and Christmas Day deals are not claimed. Sat 12/26 yoga with Rigazzi Wellness 10:30 (every Saturday; ran Dec 19 and 20 per the brewery's own posts) goes on the board. /specials/: Tue $16 pitchers, Sat $1 off pints at a Vols kickoff (no game this week). Dec 20 post: Koby's workshop and the felting ornaments (past). Later: Dungeons + Drafts Jan 6 and 20, Smoky Mountain Angler fly tying Jan 12, Rooted Mondays yin yoga 7 PM."
+  },
+  "trailhead": {
+   "how": "instagram",
+   "found": 0,
+   "note": "Dec 20 post: 'that loss yesterday was rough', basketball season, the Vols on at Trailhead (tipoff 4, the Marist game, past). Dec 16: Christmas caroling Mon Dec 21 at 6:30 (before the window). No December flyer; nothing dated Dec 24-27. Next Vols basketball is Tue Dec 29."
+  },
+  "pink-cactus": {
+   "how": "both",
+   "found": 1,
+   "note": "The venue's Nov 30 December calendar (read in the pane): Dec 24 and 25 CLOSED, Dec 26 open with nothing billed, Dec 27 Knox Trivia Guys ('Sundays are getting competitive with @knoxtriviaguys, bring your crew every Sunday this month to show off your smarts and win some gift cards'), Dec 31 Temple Bell Tower's NYE Masquerade. Hours in the bio: Thu/Sun 5-11, Fri/Sat 5-1. Plain venue (Andy, 2026-12-16): the trivia runs as a plain story. The Comedy Sphere's next After Brunch Special is Jan 9."
+  },
+  "southside-garage": {
+   "how": "both",
+   "found": 2,
+   "note": "/specials/ (dated): Sat 12/26 open noon to midnight; Sun 12/27 Dia de brunch with mimosa and Bloody Mary specials 11-3; Fri 12/25 'open for lunch at 11' is the weekly template on Christmas Day with no holiday post to back it, so it is not claimed. /events/: free trivia Tuesdays at 7, National Margarita Day Feb 22. Feed: Vols basketball watch posts, Dog of the Month; winter hours Mon-Thu 4-11, Fri 11-12, Sat 12-12, Sun 11-10."
+  },
+  "sevier-ave-burger": {
+   "how": "instagram",
+   "found": 1,
+   "note": "Dec 9 post and the Nov 30 reel: The Naughty List burger of the month (two smash patties, cheddar, bacon jam, hot honey, house pickles and ranch) is 'available for the month of December only', so Dec 26-27 is its last weekend. Dec 12 post: brunch Sat-Sun 11-2 and half off mimosas, Bellinis and Bloody Marys all day Sunday. Bio: open every day, Singo Wednesdays 7. Dec 15: gift cards."
+  },
+  "south-coast-pizza": {
+   "how": "both",
+   "found": 0,
+   "note": "Site banner: 'Will resume normal hours on Saturday, December 26th' (hours Sun-Thu 11-9, Fri-Sat 11-10); events are NYE Dec 31, National Pizza Day Feb 9, Valentine's Day. No posts in the window (seen 12, none dated since Dec 7)."
+  },
+  "redbud": {
+   "how": "both",
+   "found": 1,
+   "note": "Site read in the pane (curl gets 403): Tue-Sat 11-9, Sun 11-4, brunch Sat-Sun 11-4, happy hour Tue-Fri 4-6; no holiday hours posted. Dec 15 and Dec 17 posts: dine in through the holidays and get a sealed red envelope, brought back unopened Jan 7-31 when the remodeled dining room reopens; every envelope holds a gift ($200 local gift-card basket, dinner for two, lunch, an appetizer or dessert). Gift cards 20% off with GCGIFT20. Dec 20: brunch (California Benedict, cheesy potato casserole)."
+  },
+  "mighty-mud": {
+   "how": "both",
+   "found": 0,
+   "note": "Site holiday hours: closing early Thu 12/24 (2-3), closed Fri 12/25 and Sat 12/26, closing early 12/31, closed 1/1, normal hours 1/2. Feed: gallery applications open for 2027 (Dec reel). Nothing to run."
+  },
+  "borderland": {
+   "how": "both",
+   "found": 0,
+   "note": "Site: the Tennessee Stage Company New Play Festival staged readings Jan 8-17 (14 Exceptions Jan 9 and 17, Ghostwritten Jan 10 and 15, Imaginary Species Jan 8 and 16). Feed: the Playhouse's windowsill, shirts at the Ijams gift shop. Nothing this week."
+  },
+  "knoxville-theatre-club": {
+   "how": "both",
+   "found": 0,
+   "note": "Tickets page: 'Alas, Ajax on sale soon', nothing listed. Feed: a sticker, a tribute to Kirk McNeil, the New Play Festival readings in January. Nothing this week."
+  },
+  "old-sevier-market": {
+   "how": "both",
+   "found": 0,
+   "note": "7 AM-7 PM daily per the bio and site; no holiday hours posted. Feed: vendors' posts (Daddy D's cookies, Mama Bear cookies). The Great Outdoor Market's first-Sunday pop-up was Dec 6. Nothing dated."
+  },
+  "angry-dumplings": {
+   "how": "instagram",
+   "found": 0,
+   "note": "Wor wonton soup reel (Dec 17), Farragut-location reposts. No holiday hours posted. Stays the 6 PM party-plan stop."
+  },
+  "honeybee": {
+   "how": "both",
+   "found": 0,
+   "note": "Dec 18 post: last-minute gifts, bagged coffee, sampler boxes, gift cards, new t-shirts. Dec 8: the winter menu (pho latte, rosemary bee, cranberry linzer cold brew shaker, peppermint pattie mocha). No holiday hours posted."
+  },
+  "kerns": {
+   "how": "both",
+   "found": 2,
+   "note": "kernsbakery.com/winter-holidays (linked from the bio): Christmas Eve Thu 12/24 closes at 4 PM, Christmas Day Fri 12/25 closed, NYE 9 PM, winter closing Sun-Thu 9, Fri-Sat 10; the Dec 1 'Kern's in December' slide (read in the pane) says the same and lists 'Every Sunday: pajamas and cartoons, 8 AM' and 'Every Wednesday 6:30 PM' holiday movies (Dec 23 is The Santa Clause, before the window). Dec 21 post: Noon Year's Eve, a kids' countdown to noon on Dec 31 with a DJ, face painting, balloon animals, mini golf and arcade games (later). Momma's Soft Pretzels opened Dec 18-19. Umami Sushi's free-sushi-for-a-year giveaway runs to Jan 31. No week slide for Dec 21 yet."
+  },
+  "puckers": {
+   "how": "instagram",
+   "found": 0,
+   "note": "The site's 404 embed returned nothing to curl; the feed was read in the pane. Dec 21: Santa and the smash burger. Dec 15 reel: a basketball-season announcement 'December 22nd, get ready to shoot your shot' (after this draft; next week's lead). Dec 7: trivia Mondays in December 7 PM. No holiday hours posted; nothing dated Dec 24-27."
+  },
+  "earls": {
+   "how": "both",
+   "found": 1,
+   "note": "/specials/: the rita-a-day week (Thu $10 Patron mango, Fri $9 spicy pineapple, Sat $8 house margaritas and $2 off beer, Sun $7 mimosas and Bloody Marys), 11-10, plus a game-day special with no game this week. Dec 21 post: Earl's hats, and the gift-card deal ($50 card, $10 bonus voucher) through Dec 31. Dec 14: new menu (pimento cheese burger, new bourbons). No holiday hours posted."
+  },
+  "ijams": {
+   "how": "both",
+   "found": 3,
+   "note": "Calendar HTML and event JSON-LD: Full Moon Hike (Cold Moon) Wed 12/23 6-8 (publish day, before the window); Reset, Renew, Rejuvenate Sun 12/27 11:30-2, a slow-flow yoga session with Hope Irwin then a cold plunge and sauna at Mead's Quarry with Sauna House Knoxville, $41 full workshop, $10.25 yoga only (child yoga ticket sold out). Hours page: the grounds are open every day of the year 8 AM to dusk; Visitor Center 10-5 Sun-Fri, 9-5 Sat; parking $5 a car (free for members); The Outpost and the boat rentals are closed for the season. Sauna House's own page (saunahouse.com/pages/knoxville) and Dec 5 post: its third winter at Mead's Quarry, Saturday and Sunday 10-6 all December, book online at the Mobile Sauna location (3518 Island Home Pike), bring the parking pass or use the QR code. Later: First Day Hike Jan 1, Playing 'Possum Jan 2, Family Owl Prowl Jan 2/9/15, Winter Fungi ID Jan 3 and 10, cyanotype Jan 3 and 16, sound bath Jan 10, block printing Jan 10. Feed: the staff party, the solstice reel, the Christmas Bird Count. Searched Instagram for Hope Irwin (hopeirwinyoga: no page; hopeirwin: an empty account), no profile matches."
+  },
+  "ambc": {
+   "how": "web",
+   "found": 0,
+   "note": "Events list: Concord work party Jan 2 (off the beat), Joy Ride at Sharp's Ridge Jan 10, North Boundary gravel Jan 24, the monthly meeting at SouthSide Garage Jan 25, the Urban Wilderness work party Feb 6. Nothing Dec 24-27."
+  },
+  "legacy-parks": {
+   "how": "instagram",
+   "found": 0,
+   "note": "legacyparks.org timed out for curl; the feed was read in the pane. Dec 17: a year-end giving post. Nothing dated."
+  },
+  "sokno-taco": {
+   "how": "web",
+   "found": 0,
+   "note": "Home page: the standing week (trivia Mon, two-taco Tuesday, college night Wed, Singo Thu 7-9, frozen Fridays, brunch Sat-Sun 10-2, all-day happy hour Sunday); hours Mon-Thu 11-10, Fri-Sat 11-11, Sun 11-10. No holiday hours posted."
+  },
+  "blank-news": {
+   "how": "web",
+   "found": 0,
+   "note": "Search results unchanged: nothing new on South Knoxville."
+  },
+  "inside-of-knoxville": {
+   "how": "instagram",
+   "found": 0,
+   "note": "Site returned 403 to curl; the feed was read in the pane. Dec 17: Stone's Throw Coffee at 3615 Chapman Highway, a queer gathering space (a profile, not an event). The Dec 20-29 planner is downtown. Nothing for the beat this week."
+  }
+ },
+ "leads": [
+  { "date": "2026-12-26", "what": "Knox Dyke Nite's Cozy Crafting at Fly by Night, 7 PM", "source": "fly-by-night", "story": "cozy-crafting-fly-by-night" },
+  { "date": "2026-12-26", "what": "Sauna House's wood-fired sauna and cold plunge at Mead's Quarry, Sat and Sun 10-6", "source": "ijams", "story": "sauna-house-meads-quarry" },
+  { "date": "2026-12-27", "what": "Reset, Renew, Rejuvenate: yoga with Hope Irwin and a sauna session at Ijams Nature Center, 11:30-2", "source": "ijams", "story": "reset-renew-rejuvenate-ijams" },
+  { "date": "2026-12-25", "what": "Ijams Nature Center grounds open Christmas Day, 8 AM to dusk", "source": "ijams", "story": "christmas-day-trails-ijams" },
+  { "date": "2026-12-26", "what": "The Naughty List burger's last weekend at Sevier Ave Burger; brunch Sat-Sun 11-2, half-off mimosas Sunday", "source": "sevier-ave-burger", "story": "naughty-list-last-weekend-sevier-ave-burger" },
+  { "date": "2026-12-27", "what": "Dia de brunch at SouthSide Garage 11-3 with mimosa and Bloody Mary specials; open noon to midnight Saturday", "source": "southside-garage", "story": "dia-de-brunch-southside-garage" },
+  { "date": "2026-12-27", "what": "Knox Trivia Guys at The Pink Cactus, Sunday", "source": "pink-cactus", "story": "trivia-sunday-pink-cactus" },
+  { "date": "2026-12-27", "what": "Pajamas and cartoons at Kern's, 8 AM every Sunday in December; Kern's closes at 4 on Christmas Eve and is closed Christmas Day", "source": "kerns", "story": "pajamas-and-cartoons-kerns" },
+  { "date": "2026-12-26", "what": "Three crowlers to go earn a $10 Alliance gift card through Dec 31; $1 a Dunkel to the Epilepsy Foundation all December", "source": "alliance", "story": "crowler-gift-card-alliance" },
+  { "date": "2026-12-26", "what": "Redbud Kitchen's red envelopes with every dine-in until the dining room closes for its remodel; opened Jan 7-31", "source": "redbud", "story": "red-envelopes-redbud" },
+  { "date": "2026-12-24", "what": "Earl's rita-a-day week and the gift-card bonus through Dec 31; Printshop's Saturday yoga; SoKno Taco's Sunday happy hour", "source": "earls", "story": "specials-board" },
+  { "date": "2026-12-24", "what": "Printshop's recurring Thursday wings and cases and Friday flights listed on Christmas Eve and Christmas Day", "source": "printshop", "skipped": "weekly template entries on the holidays with no holiday hours posted; not confirmed" },
+  { "date": "2026-12-25", "what": "SouthSide Garage 'open for lunch at 11' on Christmas Day", "source": "southside-garage", "skipped": "the weekly specials template on Christmas Day, no holiday post; not confirmed" },
+  { "date": "2026-12-27", "what": "The Breadlosers' fourth Sunday at Alliance Brewing", "source": "alliance", "skipped": "nothing posted by the band or the brewery for Dec 27" },
+  { "date": "2026-12-27", "what": "Karaoke at Fly by Night, Sunday", "source": "fly-by-night", "skipped": "nothing posted for Dec 27" },
+  { "date": "2026-12-23", "what": "Full Moon Hike: Celebrating the Cold Moon at Ijams Nature Center, 6-8", "source": "ijams", "skipped": "Wednesday, publish day, before the Thu-Sun window" },
+  { "date": "2026-12-26", "what": "South Coast Pizza resumes normal hours Saturday Dec 26", "source": "south-coast-pizza", "skipped": "a reopening notice, not an event; in the party plan" },
+  { "date": "2026-12-26", "what": "Mighty Mud closed Dec 25-26, closing early Dec 24", "source": "mighty-mud", "skipped": "closures, nothing on" }
+ ],
+ "quiet": {
+  "Old Sevier": "The hub's December table has nothing between Dec 22 and Dec 31 and The 808, Hi-Wire, Printshop, Trailhead, Alliance and Fly by Night posted no dated holiday-weekend event except Knox Dyke Nite's Saturday crafting night; the Old Sevier stories here are that night, two brunch services, the burger of the month's last weekend, a crowler deal and the plain Pink Cactus trivia."
+ }
+}

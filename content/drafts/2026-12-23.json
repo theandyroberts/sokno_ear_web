@@ -1,0 +1,1029 @@
+{
+ "slug": "2026-12-23",
+ "volume": 1,
+ "number": 28,
+ "episode": "Weekend Episode",
+ "date": "2026-12-23",
+ "dateLabel": "Thu–Sun, Dec 24–27, 2026",
+ "shortDate": "Dec 24–27",
+ "place": "South Knoxville, TN",
+ "newsletter": {
+  "subject": "A cozy crafting night at Fly by Night, a wood-fired sauna and a cold plunge at Mead's Quarry, Christmas Day on the Ijams Nature Center trails, and the Naughty List burger's last weekend"
+ },
+ "feature": {
+  "id": "cozy-crafting-fly-by-night",
+  "label": "Old Sevier",
+  "labelColor": "rust",
+  "days": [
+   "Sat"
+  ],
+  "layout": "imageTop",
+  "title": "Knox Dyke Nite throws a Cozy Crafting soirée at Fly by Night on Saturday night: coloring, collage and a martini, the day after Christmas",
+  "deck": "Unwind, debrief, and set your intentions for 2027.",
+  "facts": [
+   {
+    "label": "When",
+    "value": "Sat Dec 26 · 7 PM · the lounge is open 4 PM – 1 AM"
+   },
+   {
+    "label": "Where",
+    "value": "Fly by Night · 906 Sevier Ave, Suite 126 · the seventies cocktail lounge"
+   },
+   {
+    "label": "Cost",
+    "value": "No cover · craft materials provided, bring your own if you like · drinks at the bar"
+   },
+   {
+    "label": "Who",
+    "value": "Knox Dyke Nite · a bimonthly social night for Knoxville's lesbian and sapphic community · friends and loved ones welcome"
+   },
+   {
+    "label": "Parking",
+    "value": "Free street parking on Sevier Ave and the side streets; the Riverwalk Garage at Blount Ave and Kay St; the gravel lot under the James White Parkway bridge",
+    "zoom": "/assets/diagrams/dirty-south-parking-v5.svg"
+   },
+   {
+    "label": "Weather",
+    "value": "Mostly sunny and 43 on Saturday, 30 overnight with a slight chance of a rain or snow shower · indoors"
+   }
+  ],
+  "body": [
+   {
+    "type": "paragraph",
+    "text": "Friends and loved ones, the invitation reads: before we ring in the new year, we are getting together for one more cozy soirée. Knox Dyke Nite, the bimonthly social night for Knoxville's lesbian and sapphic community, takes over Fly by Night on Saturday, December 26, at 7, the evening after Christmas, to unwind, debrief and set intentions for 2027. The night is called Cozy Crafting, and it means it: materials for coloring, collage and other crafts will be on the tables, and you are welcome to bring your own project."
+   },
+   {
+    "type": "subhead",
+    "text": "The room"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fly by Night is the seventies cocktail lounge in the building at 906 Sevier Avenue, from the people behind Tern Club, where a great martini never goes out of style and the dance floor has hosted a Chicago house night, a craft rave and a Survivor watch party this month alone. On Saturday it opens at 4 and pours until 1, so the crafting starts at 7 with the bar already warm. There is no cover."
+   },
+   {
+    "type": "subhead",
+    "text": "The crowd"
+   },
+   {
+    "type": "paragraph",
+    "text": "Knox Dyke Nite is new, two posts old, and run by volunteers who met at Stone's Throw Coffee in November to plan what comes next; the organizers' own words are that this is the place for all future Dyke Nite news, so follow along for the next one. If you can't make Saturday, they write, we'll see you in the new year. Good tidings and happy holidays."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Knox Dyke Nite on Instagram — Cozy Crafting at Fly by Night",
+    "url": "https://www.instagram.com/knoxdykenite/p/DhBX7W7pj-u/"
+   },
+   {
+    "label": "Knox Dyke Nite on Instagram — the planning meetup",
+    "url": "https://www.instagram.com/knoxdykenite/p/Df8bz-kJD0m/"
+   },
+   {
+    "label": "Fly by Night — hours",
+    "url": "https://www.flybynightknox.com/"
+   }
+  ],
+  "event": {
+   "startDate": "2026-12-26T19:00:00-05:00",
+   "locationName": "Fly by Night",
+   "locationAddress": "906 Sevier Ave, Suite 126, Knoxville, TN 37920"
+  },
+  "social": {
+   "igTags": [
+    "fly-by-night",
+    "knox-dyke-nite"
+   ],
+   "igAct": {
+    "key": "knox-dyke-nite"
+   },
+   "igBanner": [
+    "Knox Dyke Nite's Cozy Crafting at Fly by Night",
+    "Saturday, seven o'clock, no cover"
+   ],
+   "igQuip": "Coloring, collage and a martini at Fly by Night Saturday. Knox Dyke Nite is hosting."
+  },
+  "image": "/assets/spots/no28_collage_woman_glue_star.jpg"
+ },
+ "stories": [
+  {
+   "id": "christmas-day-trails-ijams",
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Fri"
+   ],
+   "layout": "imageRight",
+   "title": "The Ijams Nature Center trails are open on Christmas Day, eight in the morning until dusk, like every other day of the year",
+   "deck": "Walk off the dinner. Five dollars to park.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Fri Dec 25 · the grounds open at 8 AM and close at dusk, every day of the year"
+    },
+    {
+     "label": "Where",
+     "value": "Ijams Nature Center · 2915 Island Home Ave · twelve miles of trail, the River Boardwalk and Mead's Quarry"
+    },
+    {
+     "label": "Cost",
+     "value": "$5 a car to park, by the QR code in the lot · free for members"
+    },
+    {
+     "label": "Closed",
+     "value": "The Outpost beer garden and the boat rentals are closed for the season · the Visitor Center keeps 10 – 5 Sun–Fri and 9 – 5 Sat, so plan on the trails themselves on the holiday"
+    },
+    {
+     "label": "Weather",
+     "value": "Mostly sunny and 39 on Christmas Day, 26 overnight · dress for it"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Most of South Knoxville is shut on Christmas Day, and the one place that is not is the biggest: the grounds at Ijams Nature Center are open every day of the year from 8 in the morning until dusk, the park's own hours page says, and that includes Friday. Twelve miles of trail start from the Visitor Center lot on Island Home Avenue, the River Boardwalk hangs over the Tennessee just downhill from it, and Mead's Quarry, a mile on, is the long still loop where the light goes first."
+    },
+    {
+     "type": "paragraph",
+     "text": "The practical part: parking is five dollars a car, paid by the QR code posted in the lot (members park free on their hangtags), the Outpost concession stand and the boat rentals are closed for the winter, and the sun sets a little after 5:30, so a two o'clock start gives you the whole loop and the walk back in daylight. The forecast is mostly sunny and 39, which is sweater-and-gloves weather on the boardwalk and perfect in the woods."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Ijams Nature Center — hours, parking and directions",
+     "url": "https://www.ijams.org/hours-directions"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-25T08:00:00-05:00",
+    "locationName": "Ijams Nature Center",
+    "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "ijams"
+    ],
+    "igAct": {
+     "none": "a walk in a park; no performer or organizer, the park itself is the subject"
+    },
+    "igBanner": [
+     "Christmas Day on the Ijams Nature Center trails",
+     "Friday, eight to dusk, $5 to park"
+    ],
+    "igQuip": "The Ijams Nature Center trails are open Christmas Day, eight to dusk."
+   },
+   "image": "/assets/spots/no28_retriever_red_bandana_trail.jpg"
+  },
+  {
+   "id": "sauna-house-meads-quarry",
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "Sauna House has its wood-fired sauna parked at Mead's Quarry again, and the cold plunge is the quarry itself, Saturday and Sunday ten to six",
+   "deck": "Third winter at the quarry. Book ahead.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sat Dec 26 and Sun Dec 27 · 10 AM – 6 PM · every Saturday and Sunday through December"
+    },
+    {
+     "label": "Where",
+     "value": "The Mobile Sauna at Mead's Quarry, Ijams Nature Center · 3518 Island Home Pike"
+    },
+    {
+     "label": "Cost",
+     "value": "Priced and booked on saunahouse.com (choose the Mobile Sauna location) · space is limited · Sauna House memberships work here"
+    },
+    {
+     "label": "Parking",
+     "value": "$5 a car at Ijams, by the QR code or your annual pass · the proceeds go to the park"
+    },
+    {
+     "label": "Weather",
+     "value": "Mostly sunny and 43 Saturday, 44 Sunday with a slight chance of a snow shower · the whole point"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "It's our third year making Mead's Quarry at Ijams our winter home, Sauna House wrote on December 5, and the arrangement is the same one that has had South Knoxville steaming on the quarry's edge since 2024: the bathhouse from Jennings Avenue tows its wood-burning sauna down to the quarry lot at 3518 Island Home Pike, you sit in the heat until you can't, and then you walk into the quarry. The natural plunge, their words. The pop-up runs every Saturday and Sunday in December from 10 to 6, which puts the Saturday and Sunday after Christmas squarely on the calendar."
+    },
+    {
+     "type": "subhead",
+     "text": "How it works"
+    },
+    {
+     "type": "paragraph",
+     "text": "Book online at the Mobile Sauna location, Sauna House says; space is limited and it sells ahead. Members use their memberships here as they would at the bathhouse. Bring the Ijams annual parking pass or pay the five dollars by the QR code in the lot, all of which goes to the park, and if it is your first time, the Sauna House feed has a tips post: it is a no-phones place, most visits run about two hours, and the shock of the water is the feature, not a bug. On Sunday at 11:30 the same crew joins Hope Irwin's yoga workshop at the Visitor Center for a session that ends in the sauna; that one is its own story below."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Sauna House — Knoxville: the Mead's Quarry pop-up, Saturday and Sunday 10 to 6",
+     "url": "https://www.saunahouse.com/pages/knoxville"
+    },
+    {
+     "label": "Sauna House on Instagram — third winter at Mead's Quarry",
+     "url": "https://www.instagram.com/saunahouseknoxville/p/Dgke7zAkVdU/"
+    },
+    {
+     "label": "Ijams Nature Center — parking",
+     "url": "https://www.ijams.org/hours-directions"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-26T10:00:00-05:00",
+    "endDate": "2026-12-27T18:00:00-05:00",
+    "locationName": "Mead's Quarry, Ijams Nature Center",
+    "locationAddress": "3518 Island Home Pike, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "ijams",
+     "sauna-house"
+    ],
+    "igAct": {
+     "key": "sauna-house"
+    },
+    "igBanner": [
+     "Sauna House's wood-fired sauna at Mead's Quarry",
+     "Saturday and Sunday, ten to six"
+    ],
+    "igQuip": "A wood-fired sauna and a plunge into Mead's Quarry, Saturday and Sunday at Ijams Nature Center."
+   },
+   "image": "/assets/spots/no28_quarry_plunge_man_wool_hat.jpg"
+  },
+  {
+   "id": "naughty-list-last-weekend-sevier-ave-burger",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageRight",
+   "title": "The Naughty List, Sevier Ave Burger's bacon-jam-and-hot-honey burger of the month, is gone after Sunday, and brunch runs both days",
+   "deck": "Last call for December's burger.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sat Dec 26 and Sun Dec 27 · brunch 11 AM – 2 PM both days · The Naughty List through Dec 31"
+    },
+    {
+     "label": "Where",
+     "value": "Sevier Ave Burger Co. · 1120 Sevier Ave · open every day"
+    },
+    {
+     "label": "The burger",
+     "value": "Two smash patties, melted cheddar, bacon jam, a drizzle of hot honey, on house pickles and house ranch"
+    },
+    {
+     "label": "Sunday",
+     "value": "Half off mimosas, Bellinis and Bloody Marys all day"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Have you made it on the Naughty List yet? Sevier Ave Burger's December special is two smash patties stacked with melted cheddar and bacon jam, a drizzle of hot honey over the top, all of it nestled on a bed of house-made pickles and ranch, and it is available for the month of December only. The weekend after Christmas is the last one it will be on the board at 1120 Sevier Avenue; we won't tell Santa, the kitchen says."
+    },
+    {
+     "type": "paragraph",
+     "text": "The rest of the weekend is the standing one, which is a good one: brunch Saturday and Sunday from 11 to 2, pancakes and the rest, and on Sunday half off mimosas, Bellinis and Bloody Marys all day. The restaurant's bio says open every day, and if you are shopping the day after, gift cards come physical at the counter or digital from the site."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Sevier Ave Burger on Instagram — The Naughty List, December only",
+     "url": "https://www.instagram.com/sevieraveburgerco/p/DgvDGmgnAfY/"
+    },
+    {
+     "label": "Sevier Ave Burger on Instagram — brunch and Sunday half-off",
+     "url": "https://www.instagram.com/sevieraveburgerco/p/Dg2oTPLnNld/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-26T11:00:00-05:00",
+    "endDate": "2026-12-27T14:00:00-05:00",
+    "locationName": "Sevier Ave Burger Co.",
+    "locationAddress": "1120 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "sevier-ave-burger"
+    ],
+    "igAct": {
+     "none": "a restaurant's burger of the month and its brunch service; no performer"
+    },
+    "igBanner": [
+     "The Naughty List's last weekend at Sevier Ave Burger",
+     "Saturday and Sunday, brunch eleven to two"
+    ],
+    "igQuip": "The Naughty List burger is gone after Sunday. Sevier Ave Burger, brunch both days."
+   },
+   "image": "/assets/spots/no28_smash_burger_hot_honey_drizzle.jpg"
+  },
+  {
+   "id": "crowler-gift-card-alliance",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "Three crowlers to go earn a ten-dollar gift card at Alliance Brewing through New Year's Eve, and every Dunkel still sends a dollar to the Epilepsy Foundation",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Through Thu Dec 31 · the taproom is open Sat noon – 10 and Sun noon – 8"
+    },
+    {
+     "label": "Where",
+     "value": "Alliance Brewing · 1130 Sevier Ave"
+    },
+    {
+     "label": "The deal",
+     "value": "Buy any three crowlers and get a $10 digital Alliance gift card · good on pints or another crowler"
+    },
+    {
+     "label": "Also",
+     "value": "$1 from every Dunkel to the Epilepsy Foundation of East Tennessee all December"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Hey, Allies, the brewery wrote: it's that time of year again for the crowler special. There is no Crowler Club this year, but the deal is simpler for it. Now through the end of the year, buy any three crowlers to go at 1130 Sevier Avenue and Alliance hands you a ten-dollar digital gift card, which is ten dollars to spend on pints in the taproom or maybe even another crowler. The choice, they say, is yours, and the weekend after Christmas is the one where a house full of guests makes three thirty-two-ounce cans look like a plan."
+    },
+    {
+     "type": "paragraph",
+     "text": "Two more things at the bar: a dollar from every Dunkel sold this month goes to the Epilepsy Foundation of East Tennessee in memory of Erin Chapin, the co-worker the brewery lost in April, and the taproom keeps its usual hours through the weekend, noon to 10 on Saturday and noon to 8 on Sunday. The free Rueda de Casino salsa lesson comes back Tuesday at 7."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alliance Brewing on Instagram — the crowler deal",
+     "url": "https://www.instagram.com/alliancebrewing/p/Dg-gZ9HETYQ/"
+    },
+    {
+     "label": "Alliance Brewing — hours",
+     "url": "https://alliancebrewing.com/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-26T12:00:00-05:00",
+    "locationName": "Alliance Brewing",
+    "locationAddress": "1130 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "alliance"
+    ],
+    "igAct": {
+     "none": "a to-go beer deal; the brewery is the subject, no performer"
+    },
+    "igBanner": [
+     "Three crowlers, a $10 gift card, at Alliance Brewing",
+     "Through New Year's Eve"
+    ],
+    "igQuip": "Three crowlers to go at Alliance, and a ten-dollar gift card back. Through New Year's Eve."
+   },
+   "image": "/assets/spots/no28_three_crowlers_red_bow.jpg"
+  },
+  {
+   "id": "red-envelopes-redbud",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageRight",
+   "title": "Redbud Kitchen is handing a sealed red envelope to every table through the holidays, to be opened when the remodeled dining room reopens January 7",
+   "deck": "Every envelope holds a gift. No peeking.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Dine in Sat Dec 26 11 AM – 9 PM or Sun Dec 27 11 AM – 4 PM · brunch both days 11 – 4 · bring the envelope back unopened Jan 7 – 31"
+    },
+    {
+     "label": "Where",
+     "value": "Redbud Kitchen · 906 Sevier Ave, Suite 110"
+    },
+    {
+     "label": "Inside",
+     "value": "A $200 local gift-card basket, dinner for two, a free lunch, an appetizer or a dessert · every envelope contains a gift"
+    },
+    {
+     "label": "Also",
+     "value": "20% off gift cards with the code GCGIFT20 · happy hour Tue–Fri 4 – 6 with $3 margaritas"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "For the following two weeks, Redbud wrote on December 15, come dine in and get yourself a red envelope with one of these super awesome goodies in it. The rules are a single sentence: do not open it until January 7, in the restaurant, which is the day the brand-new remodeled dining room at 906 Sevier Avenue is finished for the new year. The envelopes come back unopened any time from January 7 to 31 and every one holds something, from an appetizer or a dessert up to dinner for two or a two-hundred-dollar basket of local gift cards. No peeking, they say, and best of luck."
+    },
+    {
+     "type": "paragraph",
+     "text": "The weekend after Christmas is inside the window. Redbud serves Saturday from 11 to 9 and Sunday from 11 to 4, brunch both days until 4, with the California Benedict and the cheesy potato casserole that opened last Sunday's post; the pot roast, the garlic-herb grilled cheese with tomato bisque and a limited-time pimento cheese appetizer are the cold-weather plates. If you are still buying presents, gift cards are twenty percent off with the code GCGIFT20, and Hi-Wire upstairs takes Redbud food through its doors."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Redbud Kitchen on Instagram — red envelopes, two weeks of dine-ins",
+     "url": "https://www.instagram.com/redbudkitchenknox/p/Dg_DXG1kS9C/"
+    },
+    {
+     "label": "Redbud Kitchen on Instagram — the Red Envelope Holiday Giveaway, Jan 7–31",
+     "url": "https://www.instagram.com/redbudkitchenknox/p/DhDfRRApD1Q/"
+    },
+    {
+     "label": "Redbud Kitchen — hours",
+     "url": "https://redbudkitchen.com/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-26T11:00:00-05:00",
+    "locationName": "Redbud Kitchen",
+    "locationAddress": "906 Sevier Ave, Suite 110, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "redbud"
+    ],
+    "igAct": {
+     "none": "a restaurant promotion; no performer"
+    },
+    "igBanner": [
+     "A red envelope with every dine-in at Redbud Kitchen",
+     "Open it January seventh"
+    ],
+    "igQuip": "Eat at Redbud this weekend and take home a sealed red envelope. Open it January seventh."
+   },
+   "image": "/assets/spots/no28_red_envelope_napkin_bisque.jpg"
+  },
+  {
+   "id": "pajamas-and-cartoons-kerns",
+   "label": "Kern's",
+   "labelColor": "green",
+   "days": [
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "Pajamas and cartoons at Kern's on Sunday morning at eight, the last one of December, after the hall closes early on Christmas Eve and sits out Christmas Day",
+   "deck": "Come in your flannel. The cartoons are on.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sun Dec 27 · 8 AM · every Sunday in December"
+    },
+    {
+     "label": "Where",
+     "value": "Kern's · 2201 Kern's Rising Way · the hall opens at 9 on Sundays, the coffee and breakfast counters earlier"
+    },
+    {
+     "label": "Holiday hours",
+     "value": "Christmas Eve, Thu Dec 24: closes at 4 PM · Christmas Day, Fri Dec 25: closed · Sat Dec 26: 8 AM – 10 PM · Sun Dec 27: 9 AM – 9 PM"
+    },
+    {
+     "label": "Cost",
+     "value": "Free to come · breakfast from Eggspectation, Awaken Coffee, Disco Chicken & Donuts, Momma's Soft Pretzels and the rest"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Kern's December card, the slide the food hall posted on the first, has two lines for the holiday week. Every Sunday: pajamas and cartoons, 8 AM. And then: Thursday, December 24, Kern's closes at 4 PM; Friday, December 25, Kern's is closed. So the hall on Kern's Rising Way shuts early on Christmas Eve, goes dark for the day itself, and is back at 8 on Saturday and 9 on Sunday, when the last pajamas-and-cartoons morning of the month runs from 8 for whoever is up."
+    },
+    {
+     "type": "paragraph",
+     "text": "The morning is what it says: the screens go to cartoons, kids come in flannel, and breakfast is whatever counter you pick, Eggspectation at the front, Awaken for the coffee, Disco Chicken & Donuts, or the new Momma's Soft Pretzels, hand-rolled and open since the 18th. It is the easy Sunday after a week of them. Next up on the hall's card is Noon Year's Eve on the 31st, a kids' countdown to noon with a DJ, face painting and a confetti pop at 12 sharp; that one is next week's story."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Kern's — holiday and winter hours",
+     "url": "https://kernsbakery.com/winter-holidays/"
+    },
+    {
+     "label": "Kern's on Instagram — Kern's in December (the month's card)",
+     "url": "https://www.instagram.com/kernsknox/p/DgXmvIGiAr2/"
+    },
+    {
+     "label": "Kern's on Instagram — Noon Year's Eve",
+     "url": "https://www.instagram.com/kernsknox/p/DhLKNgToCtW/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-27T08:00:00-05:00",
+    "locationName": "Kern's",
+    "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "kerns"
+    ],
+    "igAct": {
+     "none": "a Sunday morning at the food hall with cartoons on the screens; no performer"
+    },
+    "igBanner": [
+     "Pajamas and cartoons at Kern's",
+     "Sunday morning at eight"
+    ],
+    "igQuip": "Pajamas and cartoons at Kern's Sunday at eight. Closed Christmas Day, by the way."
+   },
+   "image": "/assets/spots/no28_pajama_boy_cereal_laughing.jpg"
+  },
+  {
+   "id": "reset-renew-rejuvenate-ijams",
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Sun"
+   ],
+   "layout": "imageRight",
+   "title": "Reset, Renew, Rejuvenate: a slow-flow yoga session with Hope Irwin at Ijams Nature Center on Sunday, then a cold plunge and sauna at Mead's Quarry with Sauna House",
+   "deck": "Yoga first, then the quarry.",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sun Dec 27 · 11:30 AM – 2 PM"
+    },
+    {
+     "label": "Where",
+     "value": "Starts at the Ijams Visitor Center · 2915 Island Home Ave · then Mead's Quarry"
+    },
+    {
+     "label": "Cost",
+     "value": "$41 for the full workshop and sauna · $10.25 for the yoga only · register on ijams.org · the child yoga ticket is sold out"
+    },
+    {
+     "label": "Parking",
+     "value": "$5 a car · free for members"
+    },
+    {
+     "label": "Weather",
+     "value": "A slight chance of rain or snow showers in the morning, then partly sunny and 44 · the quarry will be cold, which is the idea"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Start your week off right, the park's listing says: a slow-flow yoga session with Hope Irwin, followed by a cold plunge and sauna session at Mead's Quarry with Sauna House Knoxville. The Sunday after Christmas is the December date for the park's Reset, Renew, Rejuvenate workshop, 11:30 to 2, which begins on the mats at the Visitor Center and ends in Sauna House's wood-fired trailer at the quarry lot, with the quarry itself as the plunge."
+    },
+    {
+     "type": "paragraph",
+     "text": "Two tickets on ijams.org: forty-one dollars for the whole thing, yoga, sauna and plunge, or $10.25 for the yoga alone if the water is not for you. The child yoga ticket is already sold out, which is a fair sign the adult ones will go too. Hope Irwin taught the park's candlelight solstice class on Monday; Sauna House is the bathhouse from Jennings Avenue in its third winter at the quarry (Saturday and Sunday from 10 to 6, the story above). The series repeats January 3 and 10."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Ijams Nature Center — Reset, Renew, Rejuvenate (December 27), tickets",
+     "url": "https://www.ijams.org/event-details/special-event-reset-renew-rejuvenate-yoga-workshop-and-sauna-session-december-27"
+    },
+    {
+     "label": "Ijams Nature Center — calendar of events",
+     "url": "https://www.ijams.org/calendar-of-events"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-27T11:30:00-05:00",
+    "endDate": "2026-12-27T14:00:00-05:00",
+    "locationName": "Ijams Nature Center",
+    "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "ijams",
+     "sauna-house"
+    ],
+    "igAct": {
+     "key": "sauna-house"
+    },
+    "igBanner": [
+     "Yoga, then the sauna, at Ijams Nature Center",
+     "Sunday, eleven-thirty, $41"
+    ],
+    "igQuip": "Slow yoga, then a cold plunge and sauna at Mead's Quarry. Sunday at Ijams Nature Center."
+   },
+   "image": "/assets/spots/no28_yoga_lunge_grey_braid_mug.jpg"
+  },
+  {
+   "id": "dia-de-brunch-southside-garage",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "title": "SouthSide Garage runs noon to midnight on Saturday and brings the Dia de brunch back on Sunday with mimosa and Bloody Mary specials",
+   "facts": [
+    {
+     "label": "When",
+     "value": "Sat Dec 26 · noon – midnight · Sun Dec 27 · brunch 11 AM – 3 PM, open till 10"
+    },
+    {
+     "label": "Where",
+     "value": "SouthSide Garage · 1014 Sevier Ave · Dia de Foods is the kitchen"
+    },
+    {
+     "label": "Sunday",
+     "value": "The Dia de brunch menu with mimosa and Bloody Mary specials, 11 – 3"
+    },
+    {
+     "label": "Weather",
+     "value": "43 and mostly sunny Saturday, 44 Sunday · the garage doors stay down, the heaters on"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "SouthSide Garage's own specials page is dated through the weekend, which is how we know the open-air bar at 1014 Sevier Avenue is open from noon to midnight on Saturday, December 26, and runs its Dia de brunch on Sunday, December 27, from 11 to 3 with mimosa and Bloody Mary specials. Dia de Foods is the kitchen in the bay, the torta and taco people, and the brunch is theirs."
+    },
+    {
+     "type": "paragraph",
+     "text": "The Garage has been the neighborhood's basketball room since the football season ended on the 19th, with the Vols' games on every screen and five-dollar Vol Bombs when they play; the next one is Tuesday the 29th against Norfolk State, so the weekend is plain bar, which suits it. Winter hours are Monday to Thursday 4 to 11, Friday 11 to midnight, Saturday noon to midnight and Sunday 11 to 10, and the free team trivia is Tuesdays at 7."
+    }
+   ],
+   "sources": [
+    {
+     "label": "SouthSide Garage — specials, dated by day",
+     "url": "https://www.southsidegarageknox.com/specials/"
+    },
+    {
+     "label": "SouthSide Garage — events",
+     "url": "https://www.southsidegarageknox.com/events/"
+    },
+    {
+     "label": "SouthSide Garage on Instagram — the Vols at the Garage",
+     "url": "https://www.instagram.com/southsidegarageknox/p/DhLWHKkkca5/"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-27T11:00:00-05:00",
+    "endDate": "2026-12-27T15:00:00-05:00",
+    "locationName": "SouthSide Garage",
+    "locationAddress": "1014 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [
+     "southside-garage"
+    ],
+    "igAct": {
+     "none": "a bar's weekend hours and brunch service; no performer"
+    },
+    "igBanner": [
+     "Dia de brunch at SouthSide Garage",
+     "Sunday, eleven to three"
+    ],
+    "igQuip": "Dia de brunch at SouthSide Garage Sunday, eleven to three. Mimosas on special."
+   },
+   "image": "/assets/spots/no28_torta_mimosa_brunch.jpg"
+  },
+  {
+   "id": "trivia-sunday-pink-cactus",
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sun"
+   ],
+   "layout": "textOnly",
+   "title": "Trivia Sunday with the Knox Trivia Guys at The Pink Cactus on December 27, gift cards to the winners, after the house sits out Christmas Eve and Christmas Day",
+   "facts": [],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Sundays are getting competitive with the Knox Trivia Guys, The Pink Cactus wrote with its December calendar: bring your crew every Sunday this month to show off your smarts and win some gift cards. The last Sunday of the month is December 27, and the calendar marks it. The same card marks Thursday the 24th and Friday the 25th closed, so the karaoke rooms, the bar and the patio at 1147 Sevier Avenue are dark for Christmas Eve and Christmas Day, open Saturday from 5 to 1 with nothing billed, and back for trivia on Sunday, when the house is open 5 to 11. The next thing on its calendar after that is Temple Bell Tower's New Year's Eve Masquerade on the 31st."
+    }
+   ],
+   "sources": [
+    {
+     "label": "The Pink Cactus on Instagram — December calendar"
+    },
+    {
+     "label": "The Pink Cactus — hours"
+    }
+   ],
+   "event": {
+    "startDate": "2026-12-27T17:00:00-05:00",
+    "locationName": "The Pink Cactus",
+    "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
+   },
+   "social": {
+    "igTags": [],
+    "igAct": {
+     "none": "plain venue (Andy, 2026-12-16): its stories never post to Instagram, so nothing is tagged"
+    },
+    "igSkip": true
+   }
+  },
+  {
+   "id": "specials-board",
+   "label": "Suttree Landing",
+   "labelColor": "gold",
+   "days": [
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+   ],
+   "layout": "imageLeft",
+   "venueKey": "earls",
+   "title": "The week's board: Earl's pours Christmas Eve until eight and takes Christmas Day off, then margaritas Saturday and mimosas Sunday, with brunch deals on both sides of the avenue",
+   "facts": [
+    {
+     "label": "Earl's",
+     "value": "Christmas Eve $10 Patrón mango ritas, 11 AM – 8 PM · closed Christmas Day · Sat $8 house margaritas and $2 off all beer · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM · 610 Waterfront Dr · a $50 gift card comes with a $10 bonus through Dec 31"
+    },
+    {
+     "label": "Printshop",
+     "value": "Sat yoga with Rigazzi Wellness at 10:30, all levels · 1532 Island Home Ave"
+    },
+    {
+     "label": "SouthSide Garage",
+     "value": "Sat noon to midnight · Sun Dia de brunch 11 – 3 with mimosa and Bloody Mary specials · 1014 Sevier Ave"
+    },
+    {
+     "label": "Sevier Ave Burger",
+     "value": "Brunch Sat–Sun 11 – 2 · half off mimosas, Bellinis and Bloody Marys all day Sunday · The Naughty List burger through Dec 31"
+    },
+    {
+     "label": "Elsewhere",
+     "value": "Puckers: Christmas Eve 11 – 8, closed Christmas Day, brunch 9 – 2 Sat and Sun · Alliance Brewing: three crowlers earn a $10 gift card through Dec 31, $1 a Dunkel to the Epilepsy Foundation · Redbud Kitchen: a red envelope with every dine-in, 20% off gift cards with GCGIFT20 · Honeybee's winter menu (pho latte, rosemary bee) · SoKno Taco: all-day happy hour Sunday · South Coast Pizza is back on normal hours from Saturday"
+    }
+   ],
+   "body": [
+    {
+     "type": "paragraph",
+     "text": "Earl's, in its enclosed river patio on Waterfront Drive, has its holiday hours on the site: open Christmas Eve from 11 to 8, with the Thursday special still on, ten-dollar Patrón mango margaritas; closed Christmas Day; then the standing week picks back up, eight-dollar house margaritas and two dollars off every beer on Saturday, seven-dollar mimosas and Bloody Marys on Sunday, 11 to 10. The gift-card deal runs through the 31st, a fifty-dollar card with a ten-dollar bonus good from January 1 to February 28, there is a Christmas dinner to-go package on the site, and the kitchen's pimento cheese burger and new bourbons are a month old. Post a photo on a Saturday visit, tag Earl's and show the staff, and the chips and queso are free."
+    },
+    {
+     "type": "subhead",
+     "text": "Saturday and Sunday on the avenue"
+    },
+    {
+     "type": "paragraph",
+     "text": "Puckers, the sports grill on Blount Avenue, keeps Christmas Eve hours of 11 to 8 and closes Christmas Day too, then serves brunch from 9 to 2 both weekend days. Printshop's Saturday yoga with Rigazzi Wellness is at 10:30, an hour for all levels before the taproom fills. SouthSide Garage runs noon to midnight Saturday and the Dia de brunch Sunday from 11 to 3 with mimosa and Bloody Mary specials. Sevier Ave Burger serves brunch 11 to 2 both days, takes half off mimosas, Bellinis and Bloody Marys all day Sunday, and retires The Naughty List at the end of the month. Alliance Brewing's crowler deal, any three to go and a ten-dollar gift card back, runs through New Year's Eve beside the Dunkel dollar for the Epilepsy Foundation; Redbud Kitchen seals a red envelope into every dine-in and takes twenty percent off gift cards; Honeybee's winter menu is a pho latte and a rosemary bee; SoKno Taco's Sunday happy hour runs all day; and South Coast Pizza is back on normal hours from Saturday."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Earl's — weekly specials",
+     "url": "https://earlsknox.com/specials/"
+    },
+    {
+     "label": "Earl's — holiday hours (Christmas Eve 11–8, closed Christmas Day)",
+     "url": "https://earlsknox.com/"
+    },
+    {
+     "label": "Earl's on Instagram — the gift-card bonus through Dec 31",
+     "url": "https://www.instagram.com/earlsknoxville/p/DhNngg9luVM/"
+    },
+    {
+     "label": "Earl's on Instagram — the Saturday chips-and-queso post",
+     "url": "https://www.instagram.com/earlsknoxville/p/Dgu5QtVllyj/"
+    },
+    {
+     "label": "Printshop Beer Co. — taproom events",
+     "url": "https://printshopbeer.com/upcoming-events/"
+    },
+    {
+     "label": "SouthSide Garage — specials",
+     "url": "https://www.southsidegarageknox.com/specials/"
+    },
+    {
+     "label": "Sevier Ave Burger on Instagram — brunch and Sunday half-off",
+     "url": "https://www.instagram.com/sevieraveburgerco/p/Dg2oTPLnNld/"
+    },
+    {
+     "label": "Alliance Brewing on Instagram — the crowler deal",
+     "url": "https://www.instagram.com/alliancebrewing/p/Dg-gZ9HETYQ/"
+    },
+    {
+     "label": "Redbud Kitchen on Instagram — red envelopes",
+     "url": "https://www.instagram.com/redbudkitchenknox/p/Dg_DXG1kS9C/"
+    },
+    {
+     "label": "Honeybee Coffee on Instagram — the winter menu",
+     "url": "https://www.instagram.com/honeybeecoffeeco/p/DgsEFUpKwhN/"
+    },
+    {
+     "label": "SoKno Taco Cantina — specials",
+     "url": "https://soknotaco.com/"
+    },
+    {
+     "label": "South Coast Pizza — normal hours resume Dec 26",
+     "url": "https://southcoastpizza.com/"
+    },
+    {
+     "label": "Puckers Sports Grill — hours, including Christmas Eve and Christmas Day",
+     "url": "https://puckersknoxville.com/"
+    }
+   ],
+   "social": {
+    "igTags": [
+     "earls",
+     "printshop",
+     "southside-garage",
+     "sevier-ave-burger",
+     "alliance",
+     "redbud",
+     "puckers"
+    ],
+    "igAct": {
+     "none": "a roundup of drink and brunch specials across six rooms; no performer"
+    },
+    "igBanner": [
+     "Earl's Christmas Eve ritas, then the weekend's deals",
+     "Christmas Eve till eight, closed Friday"
+    ],
+    "igBannerSkipCheck": true,
+    "igQuip": "Earl's pours ten-dollar Patrón mango ritas on Christmas Eve until eight, then takes Christmas Day off.",
+    "standing": true,
+    "standingKey": "specials-board"
+   },
+   "image": "/assets/spots/no28_mango_margarita_salt_rim.jpg"
+  }
+ ],
+ "scanner": [
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat"
+   ],
+   "hot": true,
+   "image": "/assets/spots/no28_collage_woman_glue_star.jpg",
+   "title": "Cozy Crafting at Fly by Night",
+   "blurb": "Knox Dyke Nite's soirée Saturday at 7: coloring, collage, a martini, no cover.",
+   "href": "#cozy-crafting-fly-by-night"
+  },
+  {
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Fri"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no28_retriever_red_bandana_trail.jpg",
+   "title": "Christmas Day on the Ijams Nature Center trails",
+   "blurb": "The grounds are open 8 to dusk every day of the year. $5 to park.",
+   "href": "#christmas-day-trails-ijams"
+  },
+  {
+   "label": "Ijams Nature Center",
+   "labelColor": "teal",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "hot": true,
+   "image": "/assets/spots/no28_quarry_plunge_man_wool_hat.jpg",
+   "title": "Sauna House at Mead's Quarry",
+   "blurb": "A wood-fired sauna and a plunge into the quarry, Saturday and Sunday 10 to 6. Book ahead.",
+   "href": "#sauna-house-meads-quarry"
+  },
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sat",
+    "Sun"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no28_smash_burger_hot_honey_drizzle.jpg",
+   "title": "The Naughty List's last weekend",
+   "blurb": "Sevier Ave Burger's bacon-jam-and-hot-honey burger is gone after December. Brunch 11 to 2.",
+   "href": "#naughty-list-last-weekend-sevier-ave-burger"
+  },
+  {
+   "label": "Kern's",
+   "labelColor": "green",
+   "days": [
+    "Sun"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no28_pajama_boy_cereal_laughing.jpg",
+   "title": "Pajamas and cartoons at Kern's",
+   "blurb": "Sunday at 8, the last one of December. The hall closes at 4 on Christmas Eve and is closed Christmas Day.",
+   "href": "#pajamas-and-cartoons-kerns"
+  },
+  {
+   "label": "Old Sevier",
+   "labelColor": "rust",
+   "days": [
+    "Sun"
+   ],
+   "hot": false,
+   "image": "/assets/spots/no28_torta_mimosa_brunch.jpg",
+   "title": "Dia de brunch at SouthSide Garage",
+   "blurb": "Sunday 11 to 3 with mimosa and Bloody Mary specials; noon to midnight Saturday.",
+   "href": "#dia-de-brunch-southside-garage"
+  }
+ ],
+ "sidebar": {
+  "audio": {
+   "title": "Weekend Audio Briefing",
+   "intro": "Andy reads the weekend.",
+   "description": "Vol. 1 No. 28 · Dec 24–27",
+   "duration": "4:47",
+   "src": "/audio/2026-12-23.mp3"
+  },
+  "calendar": [
+   {
+    "month": "DEC",
+    "day": "24",
+    "title": "Christmas Eve: Earl's $10 Patrón mango ritas till 8; Kern's closes at 4",
+    "meta": "11 AM – 8 PM at Earl's · closed Christmas Day · the board for the week",
+    "starred": false,
+    "href": "#specials-board"
+   },
+   {
+    "month": "DEC",
+    "day": "25",
+    "title": "Christmas Day on the Ijams Nature Center trails",
+    "meta": "8 AM – dusk · $5 to park · the Visitor Center is the only question",
+    "starred": true,
+    "href": "#christmas-day-trails-ijams"
+   },
+   {
+    "month": "DEC",
+    "day": "26",
+    "title": "Sauna House's wood-fired sauna and cold plunge at Mead's Quarry",
+    "meta": "10 AM – 6 PM, Sat and Sun · book on saunahouse.com",
+    "starred": true,
+    "href": "#sauna-house-meads-quarry"
+   },
+   {
+    "month": "DEC",
+    "day": "26",
+    "title": "The Naughty List's last weekend at Sevier Ave Burger",
+    "meta": "brunch 11 – 2 Sat and Sun · the burger through Dec 31",
+    "starred": false,
+    "href": "#naughty-list-last-weekend-sevier-ave-burger"
+   },
+   {
+    "month": "DEC",
+    "day": "26",
+    "title": "Three crowlers earn a $10 gift card at Alliance Brewing",
+    "meta": "noon – 10 · through Dec 31",
+    "starred": false,
+    "href": "#crowler-gift-card-alliance"
+   },
+   {
+    "month": "DEC",
+    "day": "26",
+    "title": "Red envelopes with every dine-in at Redbud Kitchen",
+    "meta": "11 AM – 9 PM · brunch till 4 · open it Jan 7",
+    "starred": false,
+    "href": "#red-envelopes-redbud"
+   },
+   {
+    "month": "DEC",
+    "day": "26",
+    "title": "Knox Dyke Nite's Cozy Crafting at Fly by Night",
+    "meta": "7 PM · no cover · materials provided",
+    "starred": true,
+    "href": "#cozy-crafting-fly-by-night"
+   },
+   {
+    "month": "DEC",
+    "day": "27",
+    "title": "Pajamas and cartoons at Kern's",
+    "meta": "8 AM · free · breakfast from the counters",
+    "starred": false,
+    "href": "#pajamas-and-cartoons-kerns"
+   },
+   {
+    "month": "DEC",
+    "day": "27",
+    "title": "Dia de brunch at SouthSide Garage",
+    "meta": "11 AM – 3 PM · mimosa and Bloody Mary specials",
+    "starred": false,
+    "href": "#dia-de-brunch-southside-garage"
+   },
+   {
+    "month": "DEC",
+    "day": "27",
+    "title": "Reset, Renew, Rejuvenate: yoga, then the sauna, at Ijams Nature Center",
+    "meta": "11:30 AM – 2 PM · $41, or $10.25 yoga only",
+    "starred": true,
+    "href": "#reset-renew-rejuvenate-ijams"
+   },
+   {
+    "month": "DEC",
+    "day": "27",
+    "title": "Trivia Sunday with the Knox Trivia Guys at The Pink Cactus",
+    "meta": "the house is open 5 – 11 · gift cards to the winners",
+    "starred": false,
+    "href": "#trivia-sunday-pink-cactus"
+   }
+  ]
+ }
+}

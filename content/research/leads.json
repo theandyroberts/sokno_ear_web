@@ -1,51 +1,21 @@
 {
   "_comment": "Dated things found during research that fall AFTER the episode being drafted. The next research pass starts here: confirm each against the venue, then it becomes a story or is dropped with a reason. Delete a lead once its date has passed.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "leads": [
     {
-      "date": "2026-12-21",
-      "what": "Ijams Winter Break Camp Dec 21-22, ages 6-12",
-      "source": "ijams"
-    },
-    {
-      "date": "2026-12-21",
-      "what": "Kindling the Light winter solstice night at Trailhead with Sage Sauna and Well Rooted, 5-8, $50 (free to stop by the chiminea)",
-      "source": "trailhead"
-    },
-    {
-      "date": "2026-12-21",
-      "what": "Winter solstice candlelight yoga with Hope Irwin at Ijams Nature Center",
-      "source": "ijams"
-    },
-    {
-      "date": "2026-12-21",
-      "what": "Winter Solstice Wander 6-9 and candlelight yoga with Hope Irwin 6-7 at Ijams Nature Center; Kindling the Light at Trailhead with Sage Sauna 5-8, $50",
-      "source": "ijams"
-    },
-    {
       "date": "2026-12-22",
-      "what": "A Charlie Brown Christmas at Fly by Night, 7 PM: jazz by Nom de Plume (@nomdeplumejazz), paper snowflakes, egg nog (the venue's Dec 10 post)",
-      "source": "fly-by-night"
-    },
-    {
-      "date": "2026-12-22",
-      "what": "Puckers teases a basketball-season announcement for Dec 22 ('shoot your shot')",
+      "what": "Puckers' basketball-season announcement lands Dec 22 ('shoot your shot'); read it for No. 29",
       "source": "puckers"
     },
     {
-      "date": "2026-12-23",
-      "what": "Free movie at Kern's: The Santa Clause, 6:30; Ijams Full Moon Hike 6 PM",
-      "source": "kerns"
+      "date": "2026-12-28",
+      "what": "Service Industry Night at The 808, 8 PM (also Jan 4)",
+      "source": "the-808"
     },
     {
-      "date": "2026-12-24",
-      "what": "Kern's closes at 4 (closed Dec 25); The Pink Cactus closed Dec 24-25; Mighty Mud closes 2-3 Dec 24, closed Dec 25-26",
-      "source": "kerns"
-    },
-    {
-      "date": "2026-12-27",
-      "what": "Reset, Renew, Rejuvenate yoga and sauna at Ijams Nature Center 11:30-2; The Breadlosers' fourth Sunday at Alliance (unconfirmed for December)",
-      "source": "ijams"
+      "date": "2026-12-29",
+      "what": "Vols men's basketball hosts Norfolk State (ESPN); Trailhead and SouthSide Garage show the games",
+      "source": "trailhead"
     },
     {
       "date": "2026-12-31",
@@ -63,14 +33,44 @@
       "source": "the-808"
     },
     {
+      "date": "2026-12-31",
+      "what": "Noon Year's Eve at Kern's: a kids' countdown to noon with a live DJ, face painting, balloon animals, mini golf and arcade games, confetti at 12 sharp (the venue's Dec 21 post); Kern's closes at 9 PM on NYE",
+      "source": "kerns"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Sauna House bathhouse (off the beat) NYE 12-6, New Year's Day 10-10; the Mead's Quarry pop-up is billed through December only, ask whether it runs into January",
+      "source": "ijams"
+    },
+    {
       "date": "2027-01-01",
       "what": "First Day Hike at Ijams Nature Center, 10-noon",
       "source": "ijams"
     },
     {
+      "date": "2027-01-01",
+      "what": "Mighty Mud closing early Dec 31, closed Jan 1, normal hours Jan 2",
+      "source": "mighty-mud"
+    },
+    {
       "date": "2027-01-02",
       "what": "Govinda & Subsqwad, the Remystify tour, at The 808",
       "source": "the-808"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Playing 'Possum animal ambassador meet and greet 3-4 and Family Owl Prowl 6-8 at Ijams Nature Center",
+      "source": "ijams"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Winter Fungi ID beginner workshop 10-noon, Reset/Renew/Rejuvenate yoga and sauna 11:30-2, cyanotype workshop 1-2:30 at Ijams Nature Center",
+      "source": "ijams"
+    },
+    {
+      "date": "2027-01-06",
+      "what": "Dungeons + Drafts at Printshop, 6-9 (first and third Wednesdays: Jan 6 and 20)",
+      "source": "printshop"
     },
     {
       "date": "2027-01-07",
@@ -83,14 +83,39 @@
       "source": "mighty-mud"
     },
     {
+      "date": "2027-01-08",
+      "what": "Pheel with Cuddlefish, Ion Sound and Zee Other, and Avello's Knoxville debut with Spnce, both at The 808 with tickets on sale and no date in the captions; read the site schedule",
+      "source": "the-808"
+    },
+    {
       "date": "2027-01-09",
       "what": "The After Brunch Special at The Pink Cactus, doors 2, show 2:30, $10 presale (Lance Adams, Ashley Saturday, Joe Feeney, Shellyta Chatman, Worth Osborne, Gabe Grindstaff, Kris Bell, host Trevor Hutto)",
       "source": "pink-cactus"
     },
     {
+      "date": "2027-01-09",
+      "what": "Knox Dyke Nite is bimonthly; watch @knoxdykenite for the next date",
+      "source": "fly-by-night"
+    },
+    {
+      "date": "2027-01-10",
+      "what": "Sound bath meditation 10-11, Winter Fungi ID ecosystem explorers 10-noon, yoga and sauna 11:30-2, block printing 1:30-4 at Ijams Nature Center; Family Owl Prowl Jan 9 and 15",
+      "source": "ijams"
+    },
+    {
       "date": "2027-01-11",
       "what": "A Court of Forgotten Melody Midnight Release Ball at Hi-Wire, 7 PM-12:30 AM (simpletix)",
       "source": "hi-wire"
+    },
+    {
+      "date": "2027-01-12",
+      "what": "Smoky Mountain Angler fly-tying meetup at Printshop, 6-7:30, second Tuesdays",
+      "source": "printshop"
+    },
+    {
+      "date": "2027-01-15",
+      "what": "Gunpoint's Wanted Tour at The 808 with Up Ten, Continuous Vibrations and Spectruum, 8 PM",
+      "source": "the-808"
     },
     {
       "date": "2027-01-16",
@@ -123,6 +148,11 @@
       "source": "the-808"
     },
     {
+      "date": "2027-01-31",
+      "what": "Umami Sushi at Kern's: free sushi for a year giveaway closes Jan 31",
+      "source": "kerns"
+    },
+    {
       "date": "2027-02-03",
       "what": "The Bends at The 808 (Grapevine Entertainment)",
       "source": "the-808"
@@ -131,6 +161,11 @@
       "date": "2027-02-05",
       "what": "Gray West live at The 808, two shows (doors 6:30 and 9), $25 presale / $30 door, by The Comedy Sphere",
       "source": "the-808"
+    },
+    {
+      "date": "2027-02-12",
+      "what": "Michael Borum's 'Second Friday of February' at Printshop (an artist's Dec 20 post; a show or a market, unconfirmed)",
+      "source": "printshop"
     },
     {
       "date": "2027-02-22",
@@ -213,7 +248,7 @@
       "what": "The Breadlosers (bluegrass) at Alliance Brewing",
       "source": "alliance",
       "seen": "2026-11-22",
-      "note": "Played Sunday Nov 22 at 4 (the band's own reel on the brewery's grid). The band is @breadlosersbluegrass; @thebreadlosers is a podcast."
+      "note": "Played Sunday Nov 22 at 4 (the band's own reel on the brewery's grid). Nothing posted for Dec 27 by Dec 21; not claimed in No. 28. The band is @breadlosersbluegrass; @thebreadlosers is a podcast."
     },
     {
       "day": "daily",
@@ -233,8 +268,8 @@
       "day": "Thu",
       "what": "$1 wing night with Friends BBQ at Printshop, 5-9 (Fri $12 flights all day, Sat yoga 10:30)",
       "source": "printshop",
-      "seen": "2026-12-16",
-      "note": "printshopbeer.com/upcoming-events: $1 Wing Night with Friends BBQ every Thursday 5-9; Thirsty Thursday 10% off cases; Friday $12 flights; Saturday yoga with Rigazzi Wellness 10:30."
+      "seen": "2026-12-21",
+      "note": "printshopbeer.com/upcoming-events: $1 Wing Night with Friends BBQ every Thursday 5-9; Thirsty Thursday 10% off cases; Friday $12 flights; Saturday yoga with Rigazzi Wellness 10:30 (ran Dec 19). The page repeats them on Christmas Eve and Christmas Day with no holiday hours; not claimed those days."
     },
     {
       "day": "Thu",
@@ -247,8 +282,8 @@
       "day": "Sun",
       "what": "Trivia Sunday with Knox Trivia Guys at The Pink Cactus, 6:30 PM, gift-card prizes",
       "source": "pink-cactus",
-      "seen": "2026-12-07",
-      "note": "The venue's Nov 30 December calendar marks every Sunday for the Knox Trivia Guys."
+      "seen": "2026-12-21",
+      "note": "The venue's Nov 30 December calendar marks every Sunday for the Knox Trivia Guys, Dec 27 included; Dec 24-25 closed."
     },
     {
       "day": "3rd Sun",
@@ -263,6 +298,20 @@
       "source": "puckers",
       "seen": "2026-12-07",
       "note": "The venue's Dec 7 post."
+    },
+    {
+      "day": "Sun",
+      "what": "Pajamas and cartoons at Kern's, 8 AM, every Sunday in December",
+      "source": "kerns",
+      "seen": "2026-12-21",
+      "note": "The venue's Dec 1 'Kern's in December' slide; December only unless January's slide keeps it."
+    },
+    {
+      "day": "Wed",
+      "what": "Free holiday movie at Kern's, 6:30 PM, Wednesdays in December (Elf, the Grinch, The Polar Express, The Santa Clause)",
+      "source": "kerns",
+      "seen": "2026-12-21",
+      "note": "The Dec 1 slide; the last one is The Santa Clause on Dec 23."
     }
   ]
 }
