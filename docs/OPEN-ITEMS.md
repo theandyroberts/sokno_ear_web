@@ -37,7 +37,7 @@ retired; where an old one appears below, its name is beside it. Things Andy can 
 **action items** on the dashboard (`node scripts/pub-status.mjs actions`; he does not want
 them called "moves", 2026-12-17).
 
-### 1. A late start won't stack the drip — shipped Dec 21, untested live
+### 1. Posts keep their own days when the issue publishes late — shipped Dec 21, untested live
 **Opened:** 2026-12-21 · **Claude's** · **Action item:** `late-start-spread` · **Due: Wed 2026-12-23**
 
 No. 27 was published at 00:45 on Thursday Dec 17 (the Mac mini missed Tuesday, item 3), so every

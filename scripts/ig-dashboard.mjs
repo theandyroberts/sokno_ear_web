@@ -152,6 +152,9 @@ function bars(rows) {
 
 // Andy's words for these (2026-12-17): "action items", never "moves"; the first
 // wording ("Go ahead" / "Don't" under a heading that said "Two moves") did not read.
+// And plain words only (2026-12-22): a title and plan a reader who has never run an
+// Instagram account gets on the first pass; no pipeline vocabulary ("stack the drip",
+// "the old walk-forward" were his examples of what not to write).
 const OWNER = { claude: "Claude does this unless you say no", andy: "Only you can do this" };
 const BUTTONS = {
   claude: [["go", "Yes, do it"], ["no", "No, don&rsquo;t"]],

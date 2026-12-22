@@ -5,7 +5,7 @@
  "episode": 27,
  "kicker": "Week of Dec 14 · episode No. 27 · read Dec 21",
  "railKind": "511 followers · back on Dec 17",
- "headline": "Back on: 19 posts, Hi-Wire's first share, a Thursday stack.",
+ "headline": "Back on: 19 posts, Hi-Wire's first share, nine posts in one morning.",
  "verdicts": [
   {
    "label": "Growth",
@@ -193,7 +193,7 @@
    "vsBase": "10 in September"
   }
  ],
- "tilesNote": "Lines run from July to now. Reach per post counts all 19 posts at two to four days old; a post usually grows another third by its second week. The publish landed the night of Dec 16, so the drip ran Thursday to Saturday instead of Wednesday to Sunday.",
+ "tilesNote": "Lines run from July to now. Reach per post counts all 19 posts at two to four days old; a post usually grows another third by its second week. The publish landed the night of Dec 16, so the posts ran Thursday to Saturday instead of Wednesday to Sunday.",
  "lifetime": {
   "posts": 290,
   "reach": 13326,
@@ -254,7 +254,7 @@
    "day": "Thu",
    "time": "10:45",
    "reach": 105,
-   "title": "Alchemy's ugly sweater party on the Kern's rooftop · for Thursday night · shared once · the stack's best",
+   "title": "Alchemy's ugly sweater party on the Kern's rooftop · for Thursday night · shared once · the best of that morning's nine",
    "img": "/insta/img/soknoear/2026-12-16_alchemy-ugly-sweater-party-kerns.jpg",
    "group": "stack"
   },
@@ -414,7 +414,7 @@
    "title": "The Reel",
    "reach": 16,
    "img": "/insta/img/soknoear/2026-12-16_reel.jpg",
-   "why": "The lowest of nine Reels, watched 5.4 seconds of 27, fifth in the Thursday stack."
+   "why": "The lowest of nine Reels, watched 5.4 seconds of 27, fifth of nine that morning."
   },
   {
    "title": "The weekend roundup",
@@ -425,7 +425,7 @@
  ],
  "learned": {
   "title": "The week ran in three days, twelve posts on Thursday",
-  "note": "The publish landed at 00:45 on Thursday, so every Wednesday slot was already past and the scheduler walked nine posts into Thursday's lead window twenty minutes apart. Across the autumn, days with three or four posts read best; the one day with twelve read lowest. An unshared post this week reads 26 against 41 and 53 the two weeks before (at two to four days old; it grows). From Wednesday a post whose day-before has passed keeps its own day and hour.",
+  "note": "The publish landed at 00:45 on Thursday, so every Wednesday slot was already past and the scheduler pushed nine posts into Thursday morning, twenty minutes apart. Across the autumn, days with three or four posts read best; the one day with twelve read lowest. An unshared post this week reads 26 against 41 and 53 the two weeks before (at two to four days old; it grows). From Wednesday, a post that misses its planned day goes out on the day of its event instead.",
   "rows": [
    {
     "label": "Days with 1–2 posts",
@@ -529,9 +529,9 @@
   {
    "key": "late-start-spread",
    "owner": "claude",
-   "title": "A late start won't stack the drip",
-   "why": "The publish landed after midnight Thursday, so nine posts went out twenty minutes apart that morning. It reads like a flood and buried the roundup at 25.",
-   "plan": "When the week is staged after its publish day, a post whose day-before slot has already passed keeps its own day and hour instead of piling into that morning. Live for Wednesday's drip, with tests. Yes, do it: it stays. No, don't: back to the old walk-forward.",
+   "title": "Posts keep their own days when the issue publishes late",
+   "why": "The issue published a day late, early Thursday. Nine posts planned for Wednesday all went out Thursday morning, twenty minutes apart. The weekend roundup reached only 25 people.",
+   "plan": "Fixed and ready for Wednesday. If the issue publishes late, a post that missed its planned day goes out on the day of its event instead, and posts on the same day go out at least two hours apart. Yes, do it: keep it this way. No, don't: go back to sending every late post the next morning, twenty minutes apart.",
    "due": "2026-12-23"
   },
   {
@@ -569,8 +569,8 @@
    "text": "No post asked a venue to co-author; five of 19 were shared anyway. The question above is the clearer one you asked for."
   },
   {
-   "title": "The late-start fix is in, with four tests.",
-   "text": "Staged after publish day, a post whose day-before has passed keeps its own day and hour. Say no and it comes out."
+   "title": "The late-publish fix is in, with four tests.",
+   "text": "If the issue publishes late, posts no longer bunch up the next morning; each keeps its event's day. Say no to undo it."
   },
   {
    "title": "The account follows 476 accounts, from 442.",
