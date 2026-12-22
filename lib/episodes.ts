@@ -52,6 +52,45 @@ export function promoteStory(episode: Episode, storyId: string): Episode | null 
   return { ...episode, feature: promoted, stories: all.filter((s) => s.id !== storyId) };
 }
 
+const LEAD_DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+/** The calendar days (YYYY-MM-DD) a story runs: its weekday names counted forward from the
+ *  episode date (a Wednesday). No days = the whole week, which never rotates out. */
+function storyDates(episodeDate: string, days: string[] | undefined): string[] | null {
+  const start = new Date(`${episodeDate}T12:00:00Z`);
+  const offs = (days ?? []).map((d) => LEAD_DOW.indexOf(String(d).slice(0, 3))).filter((i) => i > -1)
+    .map((i) => (i - start.getUTCDay() + 7) % 7);
+  if (!offs.length) return null;
+  return offs.sort((a, b) => a - b).map((o) => new Date(start.getTime() + o * 86400000).toISOString().slice(0, 10));
+}
+
+/**
+ * The home page's lead follows the weekend (Andy, 2026-12-22). Once the lead story's last
+ * day has passed, the next story still to come takes the top slot, with its own square
+ * picture as it is: no 3:2 art is made for it. A Thursday lead gives way to a Friday
+ * story, then Saturday's, then Sunday's; a lead that runs all weekend never moves.
+ *
+ * The pick: soonest next day; on a tie the story with the fewest days (a one-night event
+ * beats an all-weekend one); then page order. Never a standing item, a text-only story or
+ * The 808. The finished lead goes to the bottom of the stories. Pure; only the home page
+ * calls it, so the episode's own address, the archive and every shared link keep the
+ * order as published.
+ */
+export function rotateLead(episode: Episode, now: number = Date.now()): Episode {
+  const today = new Date(now).toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const lead = storyDates(episode.date, episode.feature.days);
+  if (!lead || lead[lead.length - 1] >= today) return episode;
+  const picks = episode.stories
+    .map((s, i) => {
+      const next = storyDates(episode.date, s.days)?.find((d) => d >= today);
+      return { s, i, next, span: s.days?.length ?? 9 };
+    })
+    .filter(({ s, next }) => next && s.image && s.layout !== "textOnly" && !s.social?.standing && s.venueKey !== "the-808")
+    .sort((a, b) => (a.next! < b.next! ? -1 : a.next! > b.next! ? 1 : a.span - b.span || a.i - b.i));
+  if (!picks.length) return episode; // the weekend is over: the episode stands as published
+  const feature = picks[0].s;
+  return { ...episode, feature, stories: [...episode.stories.filter((s) => s.id !== feature.id), episode.feature] };
+}
+
 const CAL_MONTHS: Record<string, number> = {
   JAN: 0, FEB: 1, MAR: 2, APR: 3, MAY: 4, JUN: 5,
   JUL: 6, AUG: 7, SEP: 8, OCT: 9, NOV: 10, DEC: 11,

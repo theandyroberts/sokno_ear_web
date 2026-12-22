@@ -4,14 +4,31 @@
     {
       "name": "ear",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["start"],
+      "runtimeArgs": [
+        "start"
+      ],
       "port": 3000,
       "autoPort": true
     },
     {
       "name": "ear-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 3000,
+      "autoPort": true
+    },
+    {
+      "name": "ear-sunday",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "EAR_NOW=2026-12-27T10:00:00-05:00",
+        "npm",
+        "run",
+        "dev"
+      ],
       "port": 3000,
       "autoPort": true
     }
