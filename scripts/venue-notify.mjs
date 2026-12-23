@@ -71,7 +71,15 @@ for (const [k, v] of venues) {
   v.stories = upcomingStories(episode, v.stories);
   if (!v.stories.length) { venues.delete(k); past.push(contacts[k]?.name ?? k); }
 }
-const plan = planNotifications(venues, contacts, sentLog).filter((p) => !onlyArg || p.key === onlyArg);
+// A first note already sent this episode carried the week's stories, so that venue is done
+// for the week: no second email when its `introduced` date flips (Redbud and Sauna House,
+// 2026-12-22, read 9 of 11 on the dashboard).
+const firstSent = (() => {
+  const f = path.join(outDir, episode.slug, "drafts.json");
+  const d = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {};
+  return Object.fromEntries(Object.values(d).filter((x) => x.sentAt).map((x) => [x.key, { firstNote: true, at: x.sentAt }]));
+})();
+const plan = planNotifications(venues, contacts, { ...firstSent, ...sentLog }).filter((p) => !onlyArg || p.key === onlyArg);
 if (onlyArg && !plan.length) { console.error(`--only ${onlyArg}: no such venue in this episode`); process.exit(1); }
 
 console.log(`venue-notify · ${episode.slug} (No. ${episode.number}) · mode=${mode}`);

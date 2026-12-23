@@ -214,7 +214,7 @@ export function deriveWeek(f) {
   // which Andy pastes and ticks (2026-12-21; the Gmail drafts are gone).
   const ran = f.venueDrafts !== null && f.venueDrafts !== undefined;
   const auto = (f.venues ?? []).filter((v) => v.introduced && v.introduced < f.week && v.to);
-  const autoSent = auto.filter((v) => f.venueLog?.[v.key]);
+  const autoSent = auto.filter((v) => f.venueLog?.[v.key] || f.venueDrafts?.[v.key]?.sentAt); // a first note sent this week counts
   add(wed, {
     id: "venue-auto", channel: "venues", title: "Weekly notes sent to venues we know",
     done: auto.length > 0 && autoSent.length === auto.length,
