@@ -1,111 +1,192 @@
 {
   "_flow": "Each day reads as the night's arc: happy hour → dinner → events/concerts/comedy/drink specials → the closing-time hang. Bars, restaurants, music venues only.",
-  "updated": "2026-12-21",
-  "weekend": "Dec 24–27",
+  "updated": "2026-12-28",
+  "weekend": "Dec 31–Jan 3",
   "days": {
     "Thu": [
+      {
+        "id": "thu-kerns",
+        "time": "10:00 AM",
+        "venue": "Kern's · 2201 Kern's Rising Way",
+        "headline": "Noon Years: the kids' countdown to twelve, confetti at noon sharp",
+        "sub": "DJ, face painting, mini golf, arcade · free · the hall closes at 9 PM tonight · 2201 Kern's Rising Way",
+        "cat": "star",
+        "href": "/2026-12-30/noon-years-kerns"
+      },
       {
         "id": "thu-earls",
         "time": "11:00 AM",
         "venue": "Earl's · 610 Waterfront Dr",
-        "headline": "Christmas Eve ritas: ten-dollar Patrón mango margaritas until eight",
-        "sub": "11 to 8 on Christmas Eve · closed Christmas Day · 610 Waterfront Dr",
+        "headline": "Ten-dollar Patrón mango ritas on New Year's Eve, and the last day of the gift-card bonus",
+        "sub": "11 to 10 · $50 card gets a $10 bonus voucher through today · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-12-23/specials-board"
+        "href": "/2026-12-30/specials-board"
       },
       {
-        "id": "thu-kerns",
+        "id": "thu-redbud",
         "time": "11:00 AM",
-        "venue": "Kern's · 2201 Kern's Rising Way",
-        "headline": "Last-minute lunch and The Market before the hall closes at four",
-        "sub": "Closes 4 PM Christmas Eve · closed Christmas Day · Momma's Soft Pretzels is new · 2201 Kern's Rising Way",
+        "venue": "Redbud Kitchen · 906 Sevier Ave",
+        "headline": "The last service before the remodel: pot roast, grilled cheese and bisque until nine",
+        "sub": "11 to 9 · closed Jan 1 and Jan 4–6 · red envelopes open Jan 7 · 906 Sevier Ave, Ste 110",
         "cat": "food",
-        "href": "/2026-12-23/pajamas-and-cartoons-kerns"
+        "href": "/2026-12-30/redbud-last-day-before-remodel"
       },
       {
-        "id": "thu-puckers",
-        "time": "11:00 AM",
-        "venue": "Puckers Sports Grill · 222 E Blount Ave",
-        "headline": "Open eleven to eight on Christmas Eve, Pucker Hour five to six",
-        "sub": "Dollar lagers and $3 wells 5–6 · closed Christmas Day · 222 E Blount Ave, Suite 1030",
+        "id": "thu-hiwire",
+        "time": "3:00 PM",
+        "venue": "Hi-Wire Brewing · 2020 Barber St",
+        "headline": "Open three to ten on New Year's Eve, the Eclipse Black Lager on tap",
+        "sub": "3 to 10 · Redbud's food ordered downstairs till 9 · 2020 Barber St",
         "cat": "drink",
-        "href": "https://puckersknoxville.com/"
+        "href": "/2026-12-30/specials-board"
       },
       {
-        "id": "thu-soknotaco",
+        "id": "thu-southside",
         "time": "4:00 PM",
-        "venue": "SoKno Taco Cantina · 3701 Sevierville Pike",
-        "headline": "Happy hour four to seven, Singo at seven",
-        "sub": "$13 domestic pitchers all day Thursday · 3701 Sevierville Pike",
-        "cat": "mic",
-        "href": "https://soknotaco.com/"
+        "venue": "SouthSide Garage · 1014 Sevier Ave",
+        "headline": "Business as usual on New Year's Eve, four to eleven",
+        "sub": "Open 4 to 11 · closed New Year's Day · 1014 Sevier Ave",
+        "cat": "drink",
+        "href": "/2026-12-30/specials-board"
+      },
+      {
+        "id": "thu-printshop",
+        "time": "4:00 PM",
+        "venue": "Printshop Beer Co. · 1532 Island Home Ave",
+        "headline": "Ten percent off a case to go, and the taproom pours until 2:45 AM",
+        "sub": "4 PM to 2:45 AM, the latest night of the year · 1532 Island Home Ave",
+        "cat": "drink",
+        "href": "/2026-12-30/printshop-new-years-eve-late"
       },
       {
         "id": "thu-dumplings",
         "time": "6:00 PM",
         "venue": "Angry Dumplings · 1119 Sevier Ave",
-        "headline": "Dumplings on Christmas Eve",
+        "headline": "Dumplings before the countdown",
         "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
         "cat": "food",
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
+      },
+      {
+        "id": "thu-soknotaco",
+        "time": "7:00 PM",
+        "venue": "SoKno Taco Cantina · 3701 Sevierville Pike",
+        "headline": "Singo at seven, $13 domestic pitchers all day",
+        "sub": "Free to play, 7–9 · happy hour 4–7 · 3701 Sevierville Pike",
+        "cat": "mic",
+        "href": "https://soknotaco.com/"
+      },
+      {
+        "id": "thu-fbn",
+        "time": "9:00 PM",
+        "venue": "Fly by Night · 906 Sevier Ave",
+        "headline": "New Year's Party: Gray J, Minitiger and Benicio, techno and club",
+        "sub": "From 9 · $10 at the door · open till 1 · 906 Sevier Ave, Suite 126",
+        "cat": "dance",
+        "href": "/2026-12-30/new-years-party-fly-by-night"
+      },
+      {
+        "id": "thu-808",
+        "time": "9:00 PM",
+        "venue": "The 808 · 808 Sevier Ave",
+        "headline": "NYE at The 808: Planet Doom's eight DJs, bass, dubstep and trap",
+        "sub": "Doors 8, show 9 · 18+ · Doomsayer, SPNCE, Lunch Money b2b Andrew Fetch, Cybergrapez, Kul@tural Damage b2b Caniion · 808 Sevier Ave",
+        "cat": "music",
+        "href": "/2026-12-30/nye-at-the-808"
+      },
+      {
+        "id": "thu-pinkcactus",
+        "time": "9:00 PM",
+        "venue": "The Pink Cactus · 1147 Sevier Ave",
+        "headline": "BellTower's New Year's Eve Masquerade: karaoke upstairs, goth dance party downstairs",
+        "sub": "9 to 2 · $15 at the gate · 18+ · Darkness, Akai Desu, Cemetery Sex · 1147 Sevier Ave",
+        "cat": "dance",
+        "href": "/2026-12-30/nye-masquerade-pink-cactus"
       }
     ],
     "Fri": [
       {
-        "id": "fri-ijams",
-        "time": "8:00 AM",
-        "venue": "Ijams Nature Center · 2915 Island Home Ave",
-        "headline": "Christmas Day on the trails: the grounds are open eight to dusk, every day of the year",
-        "sub": "Twelve miles of trail and the River Boardwalk · $5 to park · the bars and kitchens are closed today · 2915 Island Home Ave",
-        "cat": "star",
-        "href": "https://www.ijams.org/hours-directions"
-      },
-      {
-        "id": "fri-bike-park",
+        "id": "fri-hike",
         "time": "10:00 AM",
-        "venue": "Baker Creek Bike Park · 3700 Lancaster Dr",
-        "headline": "Take the new bike to the pump tracks and jump lines, asphalt and open",
-        "sub": "Sunrise to sunset · free · park at the Gateway Park lot, 1515 Tilson St · the dirt reads caution, check ambcknox.org · 3700 Lancaster Dr",
+        "venue": "Ijams Nature Center · 2915 Island Home Ave",
+        "headline": "First Day Hike: two guided hours on the trail to start the year",
+        "sub": "10 to noon · $5.13, register · $5 to park · the grounds are open 8 to dusk either way · 2915 Island Home Ave",
         "cat": "star",
-        "href": "/2026-12-23/new-bike-baker-creek"
+        "href": "/2026-12-30/first-day-hike-ijams"
       },
       {
-        "id": "fri-book-sauna",
+        "id": "fri-earls",
+        "time": "11:00 AM",
+        "venue": "Earl's · 610 Waterfront Dr",
+        "headline": "Spicy pineapple ritas for nine dollars, the Friday special, 11 to 10",
+        "sub": "$9 spicy ritas · 610 Waterfront Dr",
+        "cat": "drink",
+        "href": "/2026-12-30/specials-board"
+      },
+      {
+        "id": "fri-soknotaco",
+        "time": "11:00 AM",
+        "venue": "SoKno Taco Cantina · 3701 Sevierville Pike",
+        "headline": "Frozen Fridays: $10 coronaritas, $5 ten-ounce frozen margs",
+        "sub": "Happy hour 4–7 · open till 11 · 3701 Sevierville Pike",
+        "cat": "drink",
+        "href": "https://soknotaco.com/"
+      },
+      {
+        "id": "fri-hiwire",
+        "time": "3:00 PM",
+        "venue": "Hi-Wire Brewing · 2020 Barber St",
+        "headline": "New Year's Day pints, three to eleven",
+        "sub": "Open 3 to 11 · 2020 Barber St",
+        "cat": "drink",
+        "href": "/2026-12-30/specials-board"
+      },
+      {
+        "id": "fri-printshop",
+        "time": "4:00 PM",
+        "venue": "Printshop Beer Co. · 1532 Island Home Ave",
+        "headline": "Twelve-dollar flights on New Year's Day, four to nine",
+        "sub": "You pick four · open 4 to 9 · 1532 Island Home Ave",
+        "cat": "drink",
+        "href": "/2026-12-30/printshop-new-years-eve-late"
+      },
+      {
+        "id": "fri-dumplings",
         "time": "6:00 PM",
-        "venue": "Sauna House at Mead's Quarry · 3518 Island Home Pike",
-        "headline": "Book tomorrow's sauna and cold plunge at the quarry, Saturday ten to six",
-        "sub": "saunahouse.com, the Mobile Sauna location · space is limited · 3518 Island Home Pike",
-        "cat": "star",
-        "href": "/2026-12-23/sauna-house-meads-quarry"
+        "venue": "Angry Dumplings · 1119 Sevier Ave",
+        "headline": "Dumplings and noodle soup for the first night of the year",
+        "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
+        "cat": "food",
+        "href": "https://www.instagram.com/dumplingsteaknoxville/"
       },
       {
-        "id": "fri-plan-crafting",
-        "time": "8:00 PM",
+        "id": "fri-southcoast",
+        "time": "6:00 PM",
+        "venue": "South Coast Pizza · 1103 Sevier Ave",
+        "headline": "Pizza on the avenue, open until ten on Fridays",
+        "sub": "11 to 10 · SouthSide Garage and Redbud are closed today · 1103 Sevier Ave",
+        "cat": "food",
+        "href": "https://southcoastpizza.com/"
+      },
+      {
+        "id": "fri-fbn",
+        "time": "9:00 PM",
         "venue": "Fly by Night · 906 Sevier Ave",
-        "headline": "Line up Saturday: Knox Dyke Nite's Cozy Crafting soirée at seven, no cover",
-        "sub": "The one real night out this weekend is the day after Christmas · 906 Sevier Ave, Suite 126",
-        "cat": "star",
-        "href": "/2026-12-23/cozy-crafting-fly-by-night"
+        "headline": "A martini to close New Year's Day, open till one",
+        "sub": "Fri 4 PM–1 AM · 906 Sevier Ave, Suite 126",
+        "cat": "drink",
+        "href": "https://www.flybynightknox.com/"
       }
     ],
     "Sat": [
       {
-        "id": "sat-sauna",
-        "time": "10:00 AM",
-        "venue": "Mead's Quarry, Ijams Nature Center · 3518 Island Home Pike",
-        "headline": "Sauna House's wood-fired sauna, and the quarry for the cold plunge",
-        "sub": "10 to 6 · book on saunahouse.com, the Mobile Sauna location · $5 to park · 3518 Island Home Pike",
-        "cat": "star",
-        "href": "/2026-12-23/sauna-house-meads-quarry"
-      },
-      {
-        "id": "sat-bike-park",
-        "time": "10:00 AM",
-        "venue": "Baker Creek Bike Park · 3700 Lancaster Dr",
-        "headline": "Day two on the new bike: the jump lines, and the dirt if the club's status says dry",
-        "sub": "Sunrise to sunset · free · ambcknox.org/trails for Devil's Racetrack and the Preserve · 3700 Lancaster Dr",
-        "cat": "star",
-        "href": "/2026-12-23/new-bike-baker-creek"
+        "id": "sat-puckers-brunch",
+        "time": "9:00 AM",
+        "venue": "Puckers Sports Grill · 222 E Blount Ave",
+        "headline": "Brunch from nine, then stay for the Vols",
+        "sub": "Brunch 9–2 · 222 E Blount Ave, Suite 1030",
+        "cat": "food",
+        "href": "/2026-12-30/puckers-hotline-vanderbilt"
       },
       {
         "id": "sat-printshop-yoga",
@@ -114,189 +195,162 @@
         "headline": "Yoga with Rigazzi Wellness, then a pint",
         "sub": "10:30 class, all levels · 1532 Island Home Ave",
         "cat": "star",
-        "href": "/2026-12-23/specials-board"
+        "href": "/2026-12-30/specials-board"
       },
       {
         "id": "sat-sab-brunch",
         "time": "11:00 AM",
         "venue": "Sevier Ave Burger Co. · 1120 Sevier Ave",
-        "headline": "Brunch eleven to two, and the Naughty List burger's last weekend",
-        "sub": "Bacon jam, hot honey, cheddar · gone after December · 1120 Sevier Ave",
+        "headline": "Brunch eleven to two",
+        "sub": "Weekend brunch · 1120 Sevier Ave",
         "cat": "food",
-        "href": "/2026-12-23/naughty-list-last-weekend-sevier-ave-burger"
+        "href": "/2026-12-30/specials-board"
       },
       {
-        "id": "sat-redbud",
-        "time": "11:00 AM",
-        "venue": "Redbud Kitchen · 906 Sevier Ave",
-        "headline": "Brunch till four, and a sealed red envelope with every dine-in",
-        "sub": "11 to 9 · open the envelope Jan 7–31 · 906 Sevier Ave, Suite 110",
-        "cat": "food",
-        "href": "/2026-12-23/red-envelopes-redbud"
-      },
-      {
-        "id": "sat-earls",
-        "time": "11:00 AM",
-        "venue": "Earl's · 610 Waterfront Dr",
-        "headline": "Eight-dollar house margaritas and two dollars off every beer",
-        "sub": "11 to 10 · post a photo, tag Earl's, free chips and queso · 610 Waterfront Dr",
-        "cat": "drink",
-        "href": "/2026-12-23/specials-board"
-      },
-      {
-        "id": "sat-southcoast",
-        "time": "11:00 AM",
-        "venue": "South Coast Pizza · 1103 Sevier Ave",
-        "headline": "Back on normal hours from today, eleven to ten",
-        "sub": "1103 Sevier Ave",
-        "cat": "food",
-        "href": "https://southcoastpizza.com/"
-      },
-      {
-        "id": "sat-ssg",
+        "id": "sat-southside",
         "time": "12:00 PM",
         "venue": "SouthSide Garage · 1014 Sevier Ave",
-        "headline": "Open noon to midnight",
-        "sub": "1014 Sevier Ave",
+        "headline": "Open noon to midnight, back from the holiday",
+        "sub": "12 to 12 · 1014 Sevier Ave",
         "cat": "drink",
-        "href": "/2026-12-23/dia-de-brunch-southside-garage"
+        "href": "/2026-12-30/specials-board"
       },
       {
-        "id": "sat-alliance",
-        "time": "12:00 PM",
-        "venue": "Alliance Brewing · 1130 Sevier Ave",
-        "headline": "Three crowlers to go earn a ten-dollar gift card",
-        "sub": "Noon to 10 · $1 a Dunkel to the Epilepsy Foundation · 1130 Sevier Ave",
-        "cat": "drink",
-        "href": "/2026-12-23/crowler-gift-card-alliance"
+        "id": "sat-puckers-game",
+        "time": "2:00 PM",
+        "venue": "Puckers Sports Grill · 222 E Blount Ave",
+        "headline": "Vols vs. Vanderbilt at two, and the Puckers Hotline rings at halftime",
+        "sub": "Tip-off 2 PM · an in-person ticket giveaway at the half · 222 E Blount Ave, Suite 1030",
+        "cat": "star",
+        "href": "/2026-12-30/puckers-hotline-vanderbilt"
       },
       {
-        "id": "sat-hiwire",
-        "time": "12:00 PM",
-        "venue": "Hi-Wire Brewing · 2020 Barber St",
-        "headline": "The second-floor taproom, noon to eleven, no yoga this weekend",
-        "sub": "Twenty taps, pinball, Redbud food from downstairs · 2020 Barber St",
+        "id": "sat-trailhead",
+        "time": "2:00 PM",
+        "venue": "Trailhead Beer Market · 1317 Island Home Ave",
+        "headline": "The Vols on at Trailhead, football or basketball",
+        "sub": "Tip-off 2 PM · 1317 Island Home Ave",
         "cat": "drink",
-        "href": "https://hiwirebrewing.com/knoxville/"
+        "href": "https://www.instagram.com/trailheadbeer/"
+      },
+      {
+        "id": "sat-possum",
+        "time": "3:00 PM",
+        "venue": "Ijams Nature Center · 2915 Island Home Ave",
+        "headline": "Playing 'Possum: meet the park's newest animal ambassador",
+        "sub": "3 to 4 · $10.25, register · 2915 Island Home Ave",
+        "cat": "star",
+        "href": "/2026-12-30/playing-possum-ijams"
       },
       {
         "id": "sat-dumplings",
         "time": "6:00 PM",
         "venue": "Angry Dumplings · 1119 Sevier Ave",
-        "headline": "Dumplings before the crafting",
+        "headline": "Dumplings before the owls or the show",
         "sub": "Hand-wrapped dumplings, noodles and boba · 1119 Sevier Ave",
         "cat": "food",
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
       },
       {
-        "id": "sat-crafting",
-        "time": "7:00 PM",
-        "venue": "Fly by Night · 906 Sevier Ave",
-        "headline": "Knox Dyke Nite's Cozy Crafting soirée: coloring, collage and a martini",
-        "sub": "7 PM · no cover · materials provided · the lounge pours till 1 · 906 Sevier Ave, Suite 126",
+        "id": "sat-owls",
+        "time": "6:00 PM",
+        "venue": "Ijams Nature Center · 2915 Island Home Ave",
+        "headline": "Family Owl Prowl: the resident owls, then the dark trails",
+        "sub": "6 to 8 · $15.38, register · 2915 Island Home Ave",
         "cat": "star",
-        "href": "/2026-12-23/cozy-crafting-fly-by-night"
+        "href": "/2026-12-30/family-owl-prowl-ijams"
+      },
+      {
+        "id": "sat-808",
+        "time": "8:00 PM",
+        "venue": "The 808 · 808 Sevier Ave",
+        "headline": "Govinda and SubSqwad, the Remystify Tour",
+        "sub": "Doors 8 · $26.55 · 808 Sevier Ave",
+        "cat": "music",
+        "href": "/2026-12-30/govinda-subsqwad-808"
       },
       {
         "id": "sat-pinkcactus",
-        "time": "8:00 PM",
+        "time": "9:00 PM",
         "venue": "The Pink Cactus · 1147 Sevier Ave",
-        "headline": "The karaoke rooms are open again after two dark days",
-        "sub": "5 PM to 1 AM · book a room on the site · 1147 Sevier Ave",
-        "cat": "mic",
+        "headline": "Karaoke rooms and the bar till one",
+        "sub": "Open 5 PM–1 AM · book a room ahead · 1147 Sevier Ave",
+        "cat": "drink",
         "href": "https://www.thepinkcactusknox.com/"
       }
     ],
     "Sun": [
       {
-        "id": "sun-kerns-pajamas",
-        "time": "8:00 AM",
-        "venue": "Kern's · 2201 Kern's Rising Way",
-        "headline": "Pajamas and cartoons, the last one of December",
-        "sub": "8 AM · breakfast from Eggspectation, Awaken, Disco Chicken & Donuts, Momma's Soft Pretzels · 2201 Kern's Rising Way",
-        "cat": "star",
-        "href": "/2026-12-23/pajamas-and-cartoons-kerns"
-      },
-      {
         "id": "sun-puckers-brunch",
         "time": "9:00 AM",
         "venue": "Puckers Sports Grill · 222 E Blount Ave",
-        "headline": "Brunch nine to two",
-        "sub": "222 E Blount Ave, Suite 1030",
+        "headline": "Sunday brunch from nine",
+        "sub": "Brunch 9–2 · 222 E Blount Ave, Suite 1030",
         "cat": "food",
-        "href": "https://puckersknoxville.com/"
-      },
-      {
-        "id": "sun-sauna",
-        "time": "10:00 AM",
-        "venue": "Mead's Quarry, Ijams Nature Center · 3518 Island Home Pike",
-        "headline": "Sauna House at the quarry, day two: ten to six",
-        "sub": "Book ahead on saunahouse.com · $5 to park · 3518 Island Home Pike",
-        "cat": "star",
-        "href": "/2026-12-23/sauna-house-meads-quarry"
+        "href": "/2026-12-30/specials-board"
       },
       {
         "id": "sun-soknotaco",
         "time": "10:00 AM",
         "venue": "SoKno Taco Cantina · 3701 Sevierville Pike",
-        "headline": "Brunch ten to two, then all-day happy hour",
+        "headline": "Brunch ten to two, all-day happy hour",
         "sub": "$4 wells, $4 champagne, $4 domestics all day · 3701 Sevierville Pike",
         "cat": "food",
         "href": "https://soknotaco.com/"
       },
       {
-        "id": "sun-ssg-brunch",
+        "id": "sun-southside",
         "time": "11:00 AM",
         "venue": "SouthSide Garage · 1014 Sevier Ave",
         "headline": "Dia de brunch with mimosa and Bloody Mary specials",
-        "sub": "11 to 3 · open till 10 · 1014 Sevier Ave",
+        "sub": "11 to 3 · 1014 Sevier Ave",
         "cat": "food",
-        "href": "/2026-12-23/dia-de-brunch-southside-garage"
-      },
-      {
-        "id": "sun-sab",
-        "time": "11:00 AM",
-        "venue": "Sevier Ave Burger Co. · 1120 Sevier Ave",
-        "headline": "Half off mimosas, Bellinis and Bloody Marys all day, brunch till two",
-        "sub": "The Naughty List burger's last day on the weekend board · 1120 Sevier Ave",
-        "cat": "drink",
-        "href": "/2026-12-23/naughty-list-last-weekend-sevier-ave-burger"
+        "href": "/2026-12-30/specials-board"
       },
       {
         "id": "sun-earls",
         "time": "11:00 AM",
         "venue": "Earl's · 610 Waterfront Dr",
-        "headline": "Seven-dollar mimosas and Bloody Marys, all day",
+        "headline": "Seven-dollar mimosas and Bloody Marys on the river",
         "sub": "11 to 10 · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-12-23/specials-board"
+        "href": "/2026-12-30/specials-board"
       },
       {
-        "id": "sun-redbud",
+        "id": "sun-sab",
         "time": "11:00 AM",
-        "venue": "Redbud Kitchen · 906 Sevier Ave",
-        "headline": "Brunch eleven to four, red envelope included",
-        "sub": "Sunday hours 11 to 4 · 906 Sevier Ave, Suite 110",
+        "venue": "Sevier Ave Burger Co. · 1120 Sevier Ave",
+        "headline": "Brunch eleven to two",
+        "sub": "Weekend brunch · 1120 Sevier Ave",
         "cat": "food",
-        "href": "/2026-12-23/red-envelopes-redbud"
+        "href": "/2026-12-30/specials-board"
       },
       {
-        "id": "sun-ijams-yoga",
+        "id": "sun-rrr",
         "time": "11:30 AM",
         "venue": "Ijams Nature Center · 2915 Island Home Ave",
-        "headline": "Reset, Renew, Rejuvenate: yoga with Hope Irwin, then the sauna and the plunge",
-        "sub": "11:30–2 · $41, or $10.25 yoga only · register on ijams.org · 2915 Island Home Ave",
+        "headline": "Reset, Renew, Rejuvenate: slow-flow yoga, then the sauna and the quarry plunge",
+        "sub": "11:30 to 2 · $41, or $10.25 yoga only · 2915 Island Home Ave",
         "cat": "star",
-        "href": "/2026-12-23/reset-renew-rejuvenate-ijams"
+        "href": "https://www.ijams.org/event-details/special-event-reset-renew-rejuvenate-yoga-workshop-and-sauna-session-january-3"
       },
       {
-        "id": "sun-flybynight",
-        "time": "2:00 PM",
-        "venue": "Fly by Night · 906 Sevier Ave",
-        "headline": "The lounge opens at two on Sundays",
-        "sub": "2 PM to midnight · 906 Sevier Ave, Suite 126",
+        "id": "sun-hiwire",
+        "time": "12:00 PM",
+        "venue": "Hi-Wire Brewing · 2020 Barber St",
+        "headline": "Mimosas, Bloodys and pints on the rooftop deck, noon to nine",
+        "sub": "Sun 12–9 · 2020 Barber St",
         "cat": "drink",
-        "href": "https://www.flybynightknox.com/"
+        "href": "https://hiwirebrewing.com/knoxville/"
+      },
+      {
+        "id": "sun-alliance",
+        "time": "12:00 PM",
+        "venue": "Alliance Brewing · 1130 Sevier Ave",
+        "headline": "A pint next to the Urban Wilderness, noon to eight",
+        "sub": "Sun 12–8 · 1130 Sevier Ave",
+        "cat": "drink",
+        "href": "https://alliancebrewing.com/"
       },
       {
         "id": "sun-dumplings",
@@ -308,22 +362,13 @@
         "href": "https://www.instagram.com/dumplingsteaknoxville/"
       },
       {
-        "id": "sun-trivia",
-        "time": "6:30 PM",
-        "venue": "The Pink Cactus · 1147 Sevier Ave",
-        "headline": "Trivia Sunday with the Knox Trivia Guys, gift cards to the winners",
-        "sub": "The house opens at 5 · 1147 Sevier Ave",
-        "cat": "mic",
-        "href": "/2026-12-23/trivia-sunday-pink-cactus"
-      },
-      {
-        "id": "sun-alliance",
-        "time": "7:00 PM",
-        "venue": "Alliance Brewing · 1130 Sevier Ave",
-        "headline": "A Dunkel for the Epilepsy Foundation before the week starts",
-        "sub": "$1 a Dunkel to the cause through December · open till 8 · 1130 Sevier Ave",
+        "id": "sun-fbn",
+        "time": "8:00 PM",
+        "venue": "Fly by Night · 906 Sevier Ave",
+        "headline": "The first Sunday of the year at the lounge, open till midnight",
+        "sub": "Sun 2 PM–12 AM · 906 Sevier Ave, Suite 126",
         "cat": "drink",
-        "href": "/2026-12-23/crowler-gift-card-alliance"
+        "href": "https://www.flybynightknox.com/"
       }
     ]
   },

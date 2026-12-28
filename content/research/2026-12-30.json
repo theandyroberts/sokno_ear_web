@@ -1,0 +1,293 @@
+{
+  "_comment": "Research log for No. 29 (Thu Dec 31, 2026 - Sun Jan 3, 2027: New Year's Eve, New Year's Day and the first weekend of 2027; no First Friday; no Vols football (the season ended with Iowa in the playoff Dec 19); Vols men's basketball hosts Vanderbilt Sat Jan 2 at 2 PM per ESPN). Read Monday Dec 28 in the built-in browser (Instagram, the Ear's own signed-in session, every one of the 25 profiles rendered with 12 posts; the hub's Dec 10 December rundown re-read; Hi-Wire's four caption-less posts, Alliance's and Redbud's holiday-hours cards, Kern's Noon Years card, The 808's NYE reel and Benicio's December DJ Nights flyer opened and read as images) and with scripts/research-sweep.mjs (websites; Ijams Nature Center event pages read from their JSON-LD; the 808 and LoudStub event pages read by curl; Redbud, Puckers, Legacy Parks and Inside of Knoxville refused curl and were read in the pane). The hub has posted nothing since Dec 10; its December table named Dec 31 at Fly by Night and the Pink Cactus masquerade, both confirmed on the venues' own grids. Forecast (NWS point 35.95,-83.90): Thu sunny and 49 (33 overnight, a slight chance of a shower after 1 AM); New Year's Day a chance of rain showers, partly sunny, 50; Sat partly sunny and 49; Sun partly sunny and 53. Standing rules kept: The Pink Cactus and The 808 are plain venues (no logo, ticket, links or art); SoKno Sourdough is never mentioned; no weather paragraph in the audio.",
+  "slug": "2026-12-30",
+  "checked": {
+    "old-sevier-district": {
+      "how": "both",
+      "found": 2,
+      "note": "No post since the Dec 10 'December in Old Sevier' carousel, re-read in the pane; its table's last rows are 12/31 New Year's Eve at Fly by Night and the Pink Cactus masquerade. Site unchanged; the ics still ends in June."
+    },
+    "the-808": {
+      "how": "both",
+      "found": 2,
+      "note": "Site: NYE at The 808 Thu 12/31 doors 8 ($14.83, Planet Doom presents: Doomsayer, SPNCE, Lunch Money b2b Andrew Fetch, Cybergrapez, Kul@tural Damage b2b Caniion; LoudStub: show at 9, 18+), Govinda & Subsqwad Remystify Tour Sat 1/2 doors 8 ($26.55), then Gunpoint 1/15, Truckstop Dickpill 1/16, Ekoh 1/19, Kawaii Rave 1/22, Emo Night Brooklyn 1/23, Caleb Lee Hutchinson 1/28. Feed: the Dec 24 reel ('8 DJs, bass, dubstep, trap, 18+, 8pm-late'), Wonky Willa Feb 6 (Dec 21), Service Industry Night Dec 21 with a Sevier County Animal Shelter drive."
+    },
+    "alliance": {
+      "how": "both",
+      "found": 1,
+      "note": "Dec 22 holiday-hours card covers Christmas Eve and Christmas Day only (11-7); nothing posted for New Year's. The crowler deal (any three, a $10 gift card) runs 'through the end of the year', so Dec 31 is its last day. Site hours Tue-Sat 12-10, Sun-Mon 12-8. Rueda de Casino Tuesdays at 7 (pinned); Singer/Songwriter Wednesdays at 7."
+    },
+    "hi-wire": {
+      "how": "both",
+      "found": 1,
+      "note": "Dec 23 holiday-hours card read in the signed-in pane: New Year's Eve 3-10, New Year's Day 3-11, Christmas Day closed. Dec 22 Eclipse Black Lager release; Dec 17 Holi-Slay drag show was Dec 19 (past). simpletix: A Court of Forgotten Melody ball Jan 11 only."
+    },
+    "fly-by-night": {
+      "how": "both",
+      "found": 2,
+      "note": "Benicio's December DJ Nights flyer on the venue's grid: New Year's Party, Gray J, Minitiger & Benicio, Thu Dec 31, techno & club, $10 (Thursdays 9 to midnight; the lounge is open Thu 4 PM-1 AM). Abby Kate's Dec 25 karaoke post was for Sunday Dec 27 (past). Site hours: Thu-Sat 4-1, Sun 2-12."
+    },
+    "printshop": {
+      "how": "both",
+      "found": 2,
+      "note": "Dec 22 post: New Year's Eve 4:00-2:45, New Year's Day 4:00-9:00. The specials and events pages list Thirsty Thursday 10% off cases Dec 31, $12 flights Fri Jan 1 and Rigazzi yoga Sat Jan 2 at 10:30 as weekly templates; a '$1 off pints from Vols kickoff' row for Sat Jan 2, 7-10 PM, does not match the 2 PM basketball tip and was not claimed. Michael Borum's 'Second Friday of February' post (Dec 20) stays a lead."
+    },
+    "trailhead": {
+      "how": "instagram",
+      "found": 1,
+      "note": "Dec 20: 'football or basketball you can always come watch our Vols here at Trailhead'; open Christmas Eve and Day from 5. Nothing posted for New Year's. Sage Sauna's barrel sauna runs at Trailhead this winter (season 3), undated."
+    },
+    "pink-cactus": {
+      "how": "both",
+      "found": 3,
+      "note": "BellTower's New Year's Eve Masquerade on the venue's grid: Thu Dec 31, 9-2, $15 at the gate (cash, card or Venmo), 18+, karaoke upstairs, goth/darkwave/post-punk DJs downstairs (Darkness, Akai Desu, Cemetery Sex), presented by Temple. Planet Doom's First Bass is Sat Jan 16 (LoudStub, $15 then $20). The Comedy Sphere's After Brunch Special Jan 9 now has a $40 laughs-and-mimosas tier. Bio hours Thu/Sun 5-11, Fri/Sat 5-1; Sunday trivia with the Knox Trivia Guys was on the December card and nothing says it stops."
+    },
+    "southside-garage": {
+      "how": "both",
+      "found": 2,
+      "note": "Dec 23 post: closed Christmas Eve, Christmas Day and New Year's Day, 'otherwise business as usual, including New Year's Eve'. Site: Sat Jan 2 noon-midnight, Sun Jan 3 Dia de brunch 11-3 with mimosa and Bloody Mary specials; the site's 'open for lunch Friday' row is overridden by the venue's own New Year's Day closure. Posts a watch-party card for every Vols basketball game (Marist Dec 20, Morehead State Dec 16); nothing yet for Vanderbilt Jan 2."
+    },
+    "sevier-ave-burger": {
+      "how": "instagram",
+      "found": 1,
+      "note": "Dec 22: closed Christmas Eve, open 5 PM Christmas Day. Nothing posted for New Year's; the Naughty List burger ended Dec 31 per the bio last week and no January burger is announced. Weekend brunch 11-2 in the bio."
+    },
+    "south-coast-pizza": {
+      "how": "both",
+      "found": 1,
+      "note": "Site events: 'New Year's Eve, Thursday December 31st, celebrate the New Year with us' with no time or offer; hours Sun-Thu 11-9, Fri-Sat 11-10. No Instagram post since before Dec 14."
+    },
+    "redbud": {
+      "how": "both",
+      "found": 2,
+      "note": "Dec 23 holiday-hours card: New Year's Eve 11 AM-9 PM, New Year's Day closed; caption adds closed Jan 4-6 and back Jan 7 on normal hours with the refreshed dining room; red envelopes come back unopened Jan 7-31. Site refused curl (403)."
+    },
+    "mighty-mud": {
+      "how": "both",
+      "found": 1,
+      "note": "Site holiday hours: Dec 31 closing early (2-3), Jan 1 closed, Jan 2 normal hours (Sat 9-5). Dec 26 post: closed, back Tuesday. 2027 gallery applications open. No class this weekend."
+    },
+    "borderland": {
+      "how": "both",
+      "found": 0,
+      "note": "Nothing dated this week. Site: Tennessee Stage Company's New Play Festival staged readings Jan 8-17 (Imaginary Species Jan 8 and 16, 14 Exceptions Jan 9 and 17, Ghostwritten Jan 10 and 15)."
+    },
+    "knoxville-theatre-club": {
+      "how": "both",
+      "found": 0,
+      "note": "Dec 23: Who's Afraid of Virginia Woolf announced for September 2027. Nothing this week."
+    },
+    "old-sevier-market": {
+      "how": "both",
+      "found": 0,
+      "note": "Nothing dated; vendor reposts (Daddy D's, Mama Bear Cookies). Open 7-7 daily."
+    },
+    "angry-dumplings": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Reels only; a Dec 25 note that leases are up next year and decisions are coming. Nothing dated."
+    },
+    "honeybee": {
+      "how": "both",
+      "found": 0,
+      "note": "Christmas posts only; nothing dated."
+    },
+    "kerns": {
+      "how": "both",
+      "found": 2,
+      "note": "Noon Years card read in the pane: Dec 31, 10 AM-12 PM, Kern's Bakery, DJ, face painting, balloon animals, mini golf, arcade games, confetti pop at 12 (the post tags Firenze, Momma's Pretzels, Disco Chicken, Roni's and Irvey's). Site holiday hours: New Year's Eve closes 9 PM (subject to change), New Year's Day closes 10 PM; winter closing Sun-Thu 9, Fri-Sat 10. Umami Sushi's free-sushi-for-a-year giveaway closes Jan 31."
+    },
+    "puckers": {
+      "how": "instagram",
+      "found": 1,
+      "note": "Dec 22 reel: the Puckers Hotline, Tennessee basketball ticket giveaways all season, first the Vanderbilt game Jan 2; in-person giveaways at halftime during the basketball watch parties. Pucker Hour 5-6 Mon-Fri (pinned). Christmas hours only (Dec 24 post); nothing for New Year's. Site refused curl (403)."
+    },
+    "earls": {
+      "how": "both",
+      "found": 1,
+      "note": "Site specials: Thu $10 Patrón mango ritas, Fri $9 spicy pineapple ritas, Sat $8 house margaritas and $2 off beer, Sun $7 mimosas and Bloody Marys, 11-10; the $50 gift card with a $10 bonus voucher runs through Dec 31 (vouchers good Jan 1-Feb 28). Christmas Day closure was the only holiday posted; no New Year's hours posted."
+    },
+    "ijams": {
+      "how": "both",
+      "found": 6,
+      "note": "Calendar and event pages: First Day Hike Jan 1 10-noon ($5.13); Playing 'Possum animal ambassador meet and greet Jan 2 3-4 ($10.25); Family Owl Prowl Jan 2 6-8 ($15.38); Winter Fungi ID beginner workshop Jan 3 10-noon ($15.38); Reset, Renew, Rejuvenate yoga and sauna Jan 3 11:30-2 ($41 / $10.25 yoga only); Painting with the Sun cyanotype workshop Jan 3 1-2:30 ($18.45). Feed: Dec 21 'yoga/sauna fun on Sunday before we all ring in the new year', Dec 26 Grayson Subaru swim docks at Mead's Quarry in 2027."
+    },
+    "ambc": {
+      "how": "web",
+      "found": 0,
+      "note": "Events: Big South Fork Mail Run ride Jan 1 and the Concord work party Jan 2, both off the beat. Trail status page lists Baker Creek Bike Park, Baker Creek Preserve, Marie Myers and Gateway Park; statuses are set by the club each morning."
+    },
+    "legacy-parks": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Year-end giving posts only. Site refused curl."
+    },
+    "sokno-taco": {
+      "how": "web",
+      "found": 0,
+      "note": "Standing specials: Thu Singo 7-9 and $13 pitchers, Fri frozen margaritas, brunch Sat-Sun 10-2, Sunday all-day happy hour. No New Year's note."
+    },
+    "blank-news": {
+      "how": "web",
+      "found": 0,
+      "note": "Nothing new for South Knoxville."
+    },
+    "inside-of-knoxville": {
+      "how": "instagram",
+      "found": 0,
+      "note": "Downtown and Old City stories only (Sidecar, Jaguar Room, the Central St closure). Site refused curl."
+    }
+  },
+  "leads": [
+    {
+      "date": "2026-12-31",
+      "what": "The hub's December table: New Year's Eve at Fly by Night and the Pink Cactus masquerade on Dec 31 (confirmed on both venues' own grids)",
+      "source": "old-sevier-district",
+      "story": "new-years-party-fly-by-night"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "New Year's Party at Fly by Night: Gray J, Minitiger and Benicio, techno and club, $10",
+      "source": "fly-by-night",
+      "story": "new-years-party-fly-by-night"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "NYE at The 808 by Planet Doom: Doomsayer, SPNCE, Lunch Money b2b Andrew Fetch, Cybergrapez, Kul@tural Damage b2b Caniion, doors 8, show 9, $14.83, 18+",
+      "source": "the-808",
+      "story": "nye-at-the-808"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "BellTower's New Year's Eve Masquerade at The Pink Cactus, 9-2, $15, 18+",
+      "source": "pink-cactus",
+      "story": "nye-masquerade-pink-cactus"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Noon Years party for kids at Kern's, 10 AM-noon, confetti at 12; the hall closes at 9 PM",
+      "source": "kerns",
+      "story": "noon-years-kerns"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Printshop open until 2:45 AM on New Year's Eve, 4-9 on New Year's Day, 10% off cases Thursday",
+      "source": "printshop",
+      "story": "printshop-new-years-eve-late"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Redbud Kitchen's last day before the remodel closure: NYE 11-9, closed Jan 1 and Jan 4-6, reopens Jan 7",
+      "source": "redbud",
+      "story": "redbud-last-day-before-remodel"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Alliance Brewing's three-crowlers-for-a-$10-gift-card deal ends Dec 31",
+      "source": "alliance",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Hi-Wire New Year's Eve 3-10, New Year's Day 3-11",
+      "source": "hi-wire",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "SouthSide Garage open New Year's Eve as usual, closed New Year's Day, Sat noon-midnight, Sun Dia de brunch 11-3",
+      "source": "southside-garage",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Earl's Thursday $10 Patrón mango ritas, the $50 gift card with a $10 bonus through Dec 31, then the standing weekend board",
+      "source": "earls",
+      "story": "specials-board"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "South Coast Pizza 'celebrate New Year's Eve with us'",
+      "source": "south-coast-pizza",
+      "skipped": "the site's event row names no time, offer or program; hours only"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Mighty Mud closes early Dec 31 (2-3), closed Jan 1, normal hours Jan 2",
+      "source": "mighty-mud",
+      "skipped": "hours only, no class or event this weekend"
+    },
+    {
+      "date": "2027-01-01",
+      "what": "First Day Hike at Ijams Nature Center, 10-noon, $5.13",
+      "source": "ijams",
+      "story": "first-day-hike-ijams"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Playing 'Possum: animal ambassador meet and greet at Ijams Nature Center, 3-4, $10.25",
+      "source": "ijams",
+      "story": "playing-possum-ijams"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Family Owl Prowl at Ijams Nature Center, 6-8, $15.38",
+      "source": "ijams",
+      "story": "family-owl-prowl-ijams"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Govinda & Subsqwad, the Remystify Tour, at The 808, doors 8, $26.55",
+      "source": "the-808",
+      "story": "govinda-subsqwad-808"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Vols men's basketball hosts Vanderbilt at 2 PM; Puckers' basketball watch party with the Puckers Hotline halftime giveaway",
+      "source": "puckers",
+      "story": "puckers-hotline-vanderbilt"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Printshop's Rigazzi Wellness yoga at 10:30",
+      "source": "printshop",
+      "story": "specials-board"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Winter Fungi ID beginner workshop at Ijams Nature Center, 10-noon, $15.38",
+      "source": "ijams",
+      "skipped": "a class; the week already carries the park's three biggest things (the hike, the owl prowl, the new ambassador) and Ijams Nature Center is a third of the episode"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Reset, Renew, Rejuvenate yoga and sauna at Ijams Nature Center, 11:30-2, $41",
+      "source": "ijams",
+      "skipped": "ran as a story in No. 28 (the Dec 27 session); listed in the party plan"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Painting with the Sun cyanotype workshop at Ijams Nature Center, 1-2:30, $18.45",
+      "source": "ijams",
+      "skipped": "a class; Ijams Nature Center is already a third of the episode"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Trivia Sunday with the Knox Trivia Guys at The Pink Cactus, 6:30",
+      "source": "pink-cactus",
+      "skipped": "ran as a story in No. 28; the venue's December calendar covered December only and no January card was posted by Dec 28, so Jan 3 is not claimed anywhere"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Dia de brunch at SouthSide Garage, 11-3",
+      "source": "southside-garage",
+      "story": "specials-board"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Vols at Trailhead and SouthSide Garage on game day (standing)",
+      "source": "trailhead",
+      "skipped": "standing watch-party offers with no post for the Vanderbilt game yet; the Puckers story carries the game, and both rooms are in the party plan"
+    }
+  ]
+}

@@ -1,0 +1,1191 @@
+{
+  "slug": "2026-12-30",
+  "volume": 1,
+  "number": 29,
+  "episode": "Weekend Episode",
+  "date": "2026-12-30",
+  "dateLabel": "Thu–Sun, Dec 31, 2026 – Jan 3, 2027",
+  "shortDate": "Dec 31–Jan 3",
+  "place": "South Knoxville, TN",
+  "newsletter": {
+    "subject": "New Year's Eve at Fly by Night with Gray J, Minitiger and Benicio, a noon countdown for kids at Kern's, the First Day Hike at Ijams Nature Center, and the Puckers Hotline for the Vanderbilt game"
+  },
+  "feature": {
+    "id": "new-years-party-fly-by-night",
+    "label": "Old Sevier",
+    "labelColor": "rust",
+    "days": [
+      "Thu"
+    ],
+    "layout": "imageTop",
+    "title": "Fly by Night rings in 2027 with Gray J, Minitiger and Benicio on the decks: techno and club on New Year's Eve, ten dollars at the door",
+    "deck": "Let all acquaintance be forgot. Then dance.",
+    "facts": [
+      {
+        "label": "When",
+        "value": "Thu Dec 31 · New Year's Eve · the DJs from 9 PM · the lounge is open 4 PM – 1 AM"
+      },
+      {
+        "label": "Where",
+        "value": "Fly by Night · 906 Sevier Ave, Suite 126 · the seventies cocktail lounge"
+      },
+      {
+        "label": "Cost",
+        "value": "$10 · drinks at the bar"
+      },
+      {
+        "label": "Who",
+        "value": "Gray J · Minitiger · Benicio · techno and club"
+      },
+      {
+        "label": "Parking",
+        "value": "Free street parking on Sevier Ave and the side streets; the Riverwalk Garage at Blount Ave and Kay St; the gravel lot under the James White Parkway bridge",
+        "zoom": "/assets/diagrams/dirty-south-parking-v5.svg"
+      },
+      {
+        "label": "Weather",
+        "value": "Sunny and 49 on New Year's Eve, 33 at midnight · indoors, with a dance floor"
+      }
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Let all acquaintance be forgot this New Year's, the invitation reads, with Gray J, Minitiger and Benicio ringing in 2027 on Thursday, December 31. Fly by Night, the seventies cocktail lounge in the building at 906 Sevier Avenue, closes out its December DJ Nights with a New Year's Party: techno and club from nine, ten dollars at the door, and a bar that pours until one. There is no dress code and no ticket to buy ahead. You walk in, you pay the ten, you stay for the countdown."
+      },
+      {
+        "type": "subhead",
+        "text": "The three on the decks"
+      },
+      {
+        "type": "paragraph",
+        "text": "Benicio is the lounge's own music curator and booker, the DJ BA of the Freaks Come Out at Night and Chicago House nights that have filled this floor all fall, and he posted the flyer himself. Minitiger is the Knoxville DJ who played the room in November and does the letterpress posters for half the shows in town. Gray J splits time between Nashville and Knoxville with the Unbranded party crew and is followed by The 808 and Printshop, which is as local a reference as a DJ gets. The December card they share called the first night Deep Dished and the second a craft rave; this one is just the New Year's Party, techno and club, no theme but the clock."
+      },
+      {
+        "type": "subhead",
+        "text": "The room at midnight"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fly by Night is from the people behind Tern Club, where a great martini never goes out of style, and the martinis are the reason to arrive before the floor fills. Thursday is a late night on its calendar already, open until 1 AM, so the party has a full hour on the other side of midnight. It sits in the same 906 Sevier building as Hi-Wire upstairs and Redbud Kitchen next door, which means dinner, a pint and the countdown without moving the car. Across the avenue The 808 and the Pink Cactus have their own New Year's Eve parties, both ticketed, both 18 and up, if the night calls for a crawl."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Benicio on Instagram — December DJ Nights at Fly by Night (New Year's Party, Dec 31)",
+        "url": "https://www.instagram.com/dj._.ba/p/DgdMKmvJUtz/"
+      },
+      {
+        "label": "Fly by Night — hours",
+        "url": "https://www.flybynightknox.com/"
+      },
+      {
+        "label": "Old Sevier District on Instagram — December in Old Sevier",
+        "url": "https://www.instagram.com/oldsevierdistrict/p/DgyWMJ9jfHf/"
+      }
+    ],
+    "event": {
+      "startDate": "2026-12-31T21:00:00-05:00",
+      "endDate": "2027-01-01T01:00:00-05:00",
+      "locationName": "Fly by Night",
+      "locationAddress": "906 Sevier Ave, Suite 126, Knoxville, TN 37920"
+    },
+    "social": {
+      "igTags": [
+        "fly-by-night",
+        "gray-j",
+        "minitiger",
+        "benicio"
+      ],
+      "igAct": {
+        "key": "gray-j"
+      },
+      "igBanner": [
+        "New Year's Eve at Fly by Night: Gray J, Minitiger, Benicio",
+        "Thursday from nine, ten dollars"
+      ],
+      "igQuip": "New Year's Eve at Fly by Night: Gray J, Minitiger and Benicio, techno and club, ten bucks."
+    },
+    "image": "/assets/spots/no29_dj_woman_headphones_confetti.jpg"
+  },
+  "scanner": [
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no29_dj_woman_headphones_confetti.jpg",
+      "title": "New Year's Eve at Fly by Night",
+      "blurb": "Gray J, Minitiger and Benicio, techno and club from nine. Ten dollars at the door, martinis at the bar.",
+      "href": "#new-years-party-fly-by-night"
+    },
+    {
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Thu"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no29_party_horn_girl_confetti.jpg",
+      "title": "Noon Years at Kern's",
+      "blurb": "A kids' countdown to twelve sharp: DJ, face painting, mini golf and a confetti pop. Free, 10 to noon.",
+      "href": "#noon-years-kerns"
+    },
+    {
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Fri"
+      ],
+      "hot": true,
+      "image": "/assets/spots/no29_hiker_beanie_frost_breath.jpg",
+      "title": "First Day Hike at Ijams Nature Center",
+      "blurb": "Two guided hours on the trail on New Year's morning, 10 to noon. Five dollars.",
+      "href": "#first-day-hike-ijams"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sat"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no29_woman_rotary_phone_basketball.jpg",
+      "title": "Vols vs. Vanderbilt at Puckers",
+      "blurb": "Tip-off at two, and the Puckers Hotline rings for a winner at halftime. Brunch from nine.",
+      "href": "#puckers-hotline-vanderbilt"
+    },
+    {
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sat"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no29_barred_owl_branch_night.jpg",
+      "title": "Family Owl Prowl",
+      "blurb": "Meet the resident owls, then walk the dark trails listening for the wild ones. Saturday 6 to 8, $15.38.",
+      "href": "#family-owl-prowl-ijams"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no29_carpenter_woman_tape_measure_table.jpg",
+      "title": "Redbud's last day before the remodel",
+      "blurb": "New Year's Eve 11 to 9, then closed until January 7, when the red envelopes open.",
+      "href": "#redbud-last-day-before-remodel"
+    },
+    {
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu",
+        "Fri"
+      ],
+      "hot": false,
+      "image": "/assets/spots/no29_pint_pour_tap_hand_foam.jpg",
+      "title": "Printshop pours until 2:45",
+      "blurb": "The brewery's latest night of the year on New Year's Eve; flights for twelve dollars on New Year's Day.",
+      "href": "#printshop-new-years-eve-late"
+    }
+  ],
+  "stories": [
+    {
+      "id": "noon-years-kerns",
+      "label": "Kern's",
+      "labelColor": "green",
+      "days": [
+        "Thu"
+      ],
+      "layout": "imageLeft",
+      "title": "Noon Years at Kern's: a New Year's Eve countdown for kids that ends at twelve sharp, with a DJ, face painting, mini golf and a confetti pop",
+      "deck": "Midnight, moved to lunchtime.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Thu Dec 31 · 10 AM – noon · the confetti pops at 12:00 sharp"
+        },
+        {
+          "label": "Where",
+          "value": "Kern's · 2201 Kern's Rising Way · the food hall"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to come · lunch and coffee from the counters"
+        },
+        {
+          "label": "What",
+          "value": "Live DJ · face painting · balloon animals · mini golf · arcade games"
+        },
+        {
+          "label": "Holiday hours",
+          "value": "New Year's Eve: the hall closes at 9 PM · New Year's Day: open until 10 PM · then winter hours, Sun–Thu to 9, Fri–Sat to 10"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Who says New Year's Eve is just for staying up past midnight? Kern's asked, and answered with a party that counts down to noon. On Thursday, December 31, from 10 to 12, the food hall on Kern's Rising Way runs a New Year's Eve for kids of all ages: a live DJ, face painting, balloon animals, mini golf and the arcade games, and at 12:00 sharp a giant confetti pop in place of the ball drop. Celebrate the New Year before naptime, the invitation says, and tag a parent who needs to add this to the calendar."
+        },
+        {
+          "type": "subhead",
+          "text": "Lunch while you're there"
+        },
+        {
+          "type": "paragraph",
+          "text": "The post tags the counters that will be open around the party: Firenze's fresh pasta, Momma's Soft Pretzels, which opened the week before Christmas, Disco Chicken & Donuts, Roni's Mac Bar and Irvey's Ice Cream, whose flavor of the week is a cranberry and cinnamon-orange called Eat, Drink and Be Cranberry. Coffee is Awaken, by the door. There is no cover and nothing to book; come in, find the DJ, and keep an eye on the clock."
+        },
+        {
+          "type": "subhead",
+          "text": "The grown-up hours"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kern's holiday schedule has the whole building closing at 9 PM on New Year's Eve, a time the hall says could change, and open until 10 PM on New Year's Day. After that the winter hours that began December 3 hold: 9 PM Sunday through Thursday, 10 PM Friday and Saturday. The hall lost its Wednesday holiday movies and the Sunday pajamas-and-cartoons mornings with the end of December, and had not posted a January card by Monday."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kern's on Instagram — Noon Years, the party card",
+          "url": "https://www.instagram.com/kernsknox/p/DhLKNgToCtW/"
+        },
+        {
+          "label": "Kern's — holiday and winter hours",
+          "url": "https://kernsbakery.com/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-31T10:00:00-05:00",
+        "endDate": "2026-12-31T12:00:00-05:00",
+        "locationName": "Kern's",
+        "locationAddress": "2201 Kern's Rising Way, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "kerns",
+          "mommas-pretzels",
+          "disco-chicken",
+          "pasta-firenze"
+        ],
+        "igAct": {
+          "none": "a kids' countdown with an unnamed house DJ; the food hall and its counters are the subject"
+        },
+        "igBanner": [
+          "Noon Years at Kern's: a kids' countdown to twelve",
+          "New Year's Eve, ten to noon, free"
+        ],
+        "igQuip": "Noon Years at Kern's: a kids' countdown with a DJ and a confetti pop at twelve sharp."
+      },
+      "image": "/assets/spots/no29_party_horn_girl_confetti.jpg"
+    },
+    {
+      "id": "first-day-hike-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Fri"
+      ],
+      "layout": "imageRight",
+      "title": "First Day Hike at Ijams Nature Center: start 2027 on the trail with the park's naturalists on New Year's Day morning, five dollars",
+      "deck": "The first two hours of the year, outdoors.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Fri Jan 1 · New Year's Day · 10 AM – noon"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · meet at the Visitor Center"
+        },
+        {
+          "label": "Cost",
+          "value": "$5.13 general admission · register on ijams.org · an optional donation at checkout"
+        },
+        {
+          "label": "Parking",
+          "value": "$5 a car · free for members"
+        },
+        {
+          "label": "Weather",
+          "value": "A chance of rain showers, 40 percent, partly sunny and 50 · dress for mud and bring a layer"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ijams.org/event-details/first-day-hike-2",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Register at Ijams Nature Center"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Welcome the new year in the best way possible, the park's listing says: in nature, surrounded by friends, family and community at Ijams Nature Center. The First Day Hike leaves the Visitor Center on Island Home Avenue at 10 on the morning of January 1 and is back by noon, a guided two hours with the park's naturalists on the first day of 2027. The ticket is $5.13, which is the park's five dollars with the booking fee folded in, and the registration page offers a donation on top for anyone starting the year generous."
+        },
+        {
+          "type": "subhead",
+          "text": "The trail"
+        },
+        {
+          "type": "paragraph",
+          "text": "First Day Hikes are a national tradition in state parks; this is the South Knoxville one, on the 336 acres of preserve, quarry and river boardwalk a few minutes from the avenue. Ijams has twelve miles of trail to pick from, and a group that includes kids and grandparents will be kept to the gentler loops. The forecast is partly sunny and 50 with a chance of a shower, after a week of rain and freezes, so the dirt will be soft: boots, not sneakers, and a layer to shed once you are moving."
+        },
+        {
+          "type": "subhead",
+          "text": "The rest of the park's first weekend"
+        },
+        {
+          "type": "paragraph",
+          "text": "The grounds themselves are open from 8 to dusk on New Year's Day whether or not you register, which is the free version of the same idea. Saturday brings the park's newest animal ambassador out for a meet and greet at 3 and the Family Owl Prowl at 6, both in this episode, and Sunday has a beginner's fungi walk at 10, the Reset, Renew, Rejuvenate yoga and sauna session at 11:30 and a cyanotype workshop at 1, all on the park's calendar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — First Day Hike, tickets",
+          "url": "https://www.ijams.org/event-details/first-day-hike-2"
+        },
+        {
+          "label": "Ijams Nature Center — calendar of events",
+          "url": "https://www.ijams.org/calendar-of-events"
+        },
+        {
+          "label": "Ijams Nature Center — hours, parking and directions",
+          "url": "https://www.ijams.org/hours-directions"
+        }
+      ],
+      "event": {
+        "startDate": "2027-01-01T10:00:00-05:00",
+        "endDate": "2027-01-01T12:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams"
+        ],
+        "igAct": {
+          "none": "a guided hike led by the park's naturalists; no named act"
+        },
+        "igBanner": [
+          "First Day Hike at Ijams Nature Center",
+          "New Year's Day, ten to noon, $5"
+        ],
+        "igQuip": "First Day Hike at Ijams Nature Center, New Year's morning at ten. Five bucks."
+      },
+      "image": "/assets/spots/no29_hiker_beanie_frost_breath.jpg"
+    },
+    {
+      "id": "printshop-new-years-eve-late",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu",
+        "Fri"
+      ],
+      "layout": "imageLeft",
+      "title": "Printshop pours until 2:45 on New Year's Eve, its latest night of the year, with ten percent off cases on the way in and twelve-dollar flights on New Year's Day",
+      "deck": "Last call is in 2027.",
+      "facts": [
+        {
+          "label": "New Year's Eve",
+          "value": "Thu Dec 31 · 4 PM – 2:45 AM · 10% off cases to go, single style or mixed"
+        },
+        {
+          "label": "New Year's Day",
+          "value": "Fri Jan 1 · 4 – 9 PM · $12 flights, you pick four"
+        },
+        {
+          "label": "Saturday",
+          "value": "Yoga with Rigazzi Wellness at 10:30, all levels · then the taproom on regular hours"
+        },
+        {
+          "label": "Where",
+          "value": "Printshop Beer Co. · 1532 Island Home Ave · the river end of Old Sevier"
+        },
+        {
+          "label": "Weather",
+          "value": "Sunny and 49 Thursday, 33 at midnight · the patio has heaters, the taproom has walls"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Printshop's holiday hours went up with the Christmas post, and the New Year's Eve line is the one to read twice: 4:00 to 2:45. The Island Home Avenue brewery usually closes at 9 or 10, so a quarter to three in the morning is the latest its taproom runs all year, long enough for the countdown, the toast and a last pint in 2027. New Year's Day it reopens at 4 and pours until 9, a short, gentle session for the morning after."
+        },
+        {
+          "type": "subhead",
+          "text": "The specials around it"
+        },
+        {
+          "type": "paragraph",
+          "text": "New Year's Eve is a Thursday, and Thursday is Thirsty Thursday at Printshop: ten percent off a case to go, one style or mixed, which the brewery pitches as a great way to start celebrating, in this case before the house party. Friday is flights, twelve dollars for four pours you pick, the standing way to find out what you like on twenty taps. The Rigazzi Wellness yoga class that runs Saturday mornings at 10:30 with Kandace Stephenson is on the calendar for January 2, an hour for all levels before the taproom opens."
+        },
+        {
+          "type": "subhead",
+          "text": "Getting home"
+        },
+        {
+          "type": "paragraph",
+          "text": "Printshop sits where Island Home Avenue meets the river, a short walk from the Sevier Avenue end of the district and the gravel lot under the James White Parkway bridge. At a quarter to three the walk is the point; the brewery's Christmas post promised cold beer, wrapping supplies and chill holiday tunes, and the New Year's one promises only the hours, which is enough."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Printshop Beer Co. on Instagram — holiday hours (NYE 4:00–2:45, New Year's Day 4:00–9:00)",
+          "url": "https://www.instagram.com/printshopbeer/p/DhRAZ7rSJfA/"
+        },
+        {
+          "label": "Printshop Beer Co. — specials",
+          "url": "https://printshopbeer.com/specials/"
+        },
+        {
+          "label": "Printshop Beer Co. — taproom events",
+          "url": "https://printshopbeer.com/upcoming-events"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-31T16:00:00-05:00",
+        "endDate": "2027-01-01T02:45:00-05:00",
+        "locationName": "Printshop Beer Co.",
+        "locationAddress": "1532 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "printshop"
+        ],
+        "igAct": {
+          "none": "a brewery's holiday hours and specials; no performer"
+        },
+        "igBanner": [
+          "Printshop pours until 2:45 on New Year's Eve",
+          "Thursday, from four; flights Friday"
+        ],
+        "igQuip": "Printshop stays open till a quarter to three on New Year's Eve. Flights on New Year's Day."
+      },
+      "image": "/assets/spots/no29_pint_pour_tap_hand_foam.jpg"
+    },
+    {
+      "id": "redbud-last-day-before-remodel",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "layout": "imageRight",
+      "title": "Redbud Kitchen serves New Year's Eve until nine, then closes for the dining-room remodel until January 7, when the red envelopes open",
+      "deck": "One more lunch in the old room.",
+      "facts": [
+        {
+          "label": "New Year's Eve",
+          "value": "Thu Dec 31 · 11 AM – 9 PM · the last service before the remodel"
+        },
+        {
+          "label": "Closed",
+          "value": "New Year's Day, Fri Jan 1 · and Mon Jan 4 – Wed Jan 6 · back Thu Jan 7 on normal hours"
+        },
+        {
+          "label": "Where",
+          "value": "Redbud Kitchen · 906 Sevier Ave, Suite 110 · under Hi-Wire"
+        },
+        {
+          "label": "Red envelopes",
+          "value": "Bring yours back unopened Jan 7 – 31 · every one holds something, from a dessert to a $200 basket of local gift cards"
+        },
+        {
+          "label": "Weekend",
+          "value": "Sat Jan 2 and Sun Jan 3 on regular hours · brunch 11 – 4"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Redbud Kitchen's holiday card, posted December 23, gives New Year's Eve as 11 AM to 9 PM and New Year's Day as closed, and the caption adds the part that matters: we also will be closed January 4th to the 6th and back in business January 7th, normal hours. Thursday, then, is the last full day in the dining room as it stands. The restaurant at 906 Sevier Avenue has been promising a brand-new remodeled dining room for the new year since mid-December, and the three-day closure the week after next is when it happens."
+        },
+        {
+          "type": "subhead",
+          "text": "The envelopes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Since December 15 every dine-in has come with a sealed red envelope and an instruction not to open it. The reveal is tied to the reopening: bring the envelope back unopened between January 7 and 31 and it is opened in the store, in the new room. Every envelope contains a gift, the restaurant says, and the list runs from a dessert or an appetizer through a free lunch and dinner for two to a two-hundred-dollar basket of local gift cards. Can't wait to show you our refreshed dining room January 7th, the card signs off."
+        },
+        {
+          "type": "subhead",
+          "text": "What to order on the way out"
+        },
+        {
+          "type": "paragraph",
+          "text": "The cold-week specials have been the French onion pot roast on mashed potatoes with crispy onions, and the eleven-dollar garlic herb grilled cheese with a cup of creamy tomato bisque. Happy hour runs 4 to 6 with three-dollar margaritas. Saturday and Sunday are ordinary days, with brunch from 11 to 4 and the California Benedict and cheesy potato casserole the kitchen recommended the last cold Sunday, and then the doors shut Monday for the carpenters."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Redbud Kitchen on Instagram — holiday hours and the January closure",
+          "url": "https://www.instagram.com/redbudkitchenknox/p/DhTTVxVjuLZ/"
+        },
+        {
+          "label": "Redbud Kitchen on Instagram — the Red Envelope Holiday Giveaway",
+          "url": "https://www.instagram.com/redbudkitchenknox/p/DhDfRRApD1Q/"
+        },
+        {
+          "label": "Redbud Kitchen on Instagram — the envelopes and the remodel",
+          "url": "https://www.instagram.com/redbudkitchenknox/p/Dg_DXG1kS9C/"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-31T11:00:00-05:00",
+        "endDate": "2026-12-31T21:00:00-05:00",
+        "locationName": "Redbud Kitchen",
+        "locationAddress": "906 Sevier Ave, Suite 110, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "redbud"
+        ],
+        "igAct": {
+          "none": "a restaurant's hours and a remodel; no performer"
+        },
+        "igBanner": [
+          "Redbud Kitchen's last day before the remodel",
+          "New Year's Eve, eleven to nine"
+        ],
+        "igQuip": "Redbud serves New Year's Eve till nine, then closes for the remodel. Envelopes open January 7."
+      },
+      "image": "/assets/spots/no29_carpenter_woman_tape_measure_table.jpg"
+    },
+    {
+      "id": "puckers-hotline-vanderbilt",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sat"
+      ],
+      "layout": "imageLeft",
+      "venueKey": "puckers",
+      "title": "Puckers' basketball watch party Saturday: the Vols host Vanderbilt at two, and if the Puckers Hotline rings for you at halftime, you win",
+      "deck": "Shoot your shot.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Jan 2 · tip-off 2 PM · Tennessee vs. Vanderbilt at Food City Center, on every screen here"
+        },
+        {
+          "label": "Where",
+          "value": "Puckers Sports Grill · 222 E Blount Ave, Suite 1030 · at the bottom of The Davy"
+        },
+        {
+          "label": "The Hotline",
+          "value": "Giveaways in person at halftime of the basketball watch parties all season; the first prize, two tickets to this game, was drawn online"
+        },
+        {
+          "label": "Brunch",
+          "value": "Sat and Sun from 9 AM · Pucker Hour 5 – 6 PM Monday to Friday"
+        },
+        {
+          "label": "Weather",
+          "value": "Partly sunny and 49 · indoors"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Incoming call from Puckers, the sports grill on Blount Avenue announced on December 22: the Puckers Hotline is officially live, and we're giving away Tennessee basketball tickets all season long. The first pair, to the Vanderbilt game on January 2, went out through a like-and-tag draw on Instagram. The rest, the post says, happen in person at Puckers Knoxville during our basketball watch parties: keep an eye on the Puckers Hotline during halftime, and if your phone rings, you win. Saturday is the first watch party of the new year, and the first chance to be in the room when it rings."
+        },
+        {
+          "type": "subhead",
+          "text": "The game"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tennessee opens SEC play at home against Vanderbilt on Saturday at 2 PM at Food City Center, the first of the conference games after a December that ended with a win over Marist on the 20th. Puckers calls itself your game day headquarters and has every screen on for it; the kitchen's Puckers Smash Burger and the wings are the standing order, and brunch runs from 9 on both weekend mornings, so the pregame can start at breakfast."
+        },
+        {
+          "type": "subhead",
+          "text": "The rest of the week there"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pucker Hour is 5 to 6 every weekday with drink deals and giveaways, December's Jack Frost cold shots are still on the board, and Monday trivia ran every week in December. The grill had posted Christmas hours but nothing for New Year's by Monday; it is open its standing hours unless it says otherwise. Trailhead and SouthSide Garage both put the Vols on for every game too, if the Hotline is not your style."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Puckers on Instagram — the Puckers Hotline giveaway",
+          "url": "https://www.instagram.com/puckersknoxville/reel/DhQW2lniPzs/"
+        },
+        {
+          "label": "Puckers on Instagram — Pucker Hour, 5–6 weekdays",
+          "url": "https://www.instagram.com/puckersknoxville/reel/DdJXyFzqFlP/"
+        },
+        {
+          "label": "ESPN — Tennessee men's basketball schedule (Vanderbilt, Jan 2, 2 PM)",
+          "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2633"
+        }
+      ],
+      "event": {
+        "startDate": "2027-01-02T14:00:00-05:00",
+        "locationName": "Puckers Sports Grill",
+        "locationAddress": "222 E Blount Ave, Suite 1030, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "puckers"
+        ],
+        "igAct": {
+          "none": "a watch party and a giveaway; the game is the occasion and the grill is the subject, no performer"
+        },
+        "igBanner": [
+          "Vols vs. Vanderbilt at Puckers, and the Hotline rings at halftime",
+          "Saturday, tip-off at two"
+        ],
+        "igQuip": "Vols and Vanderbilt at two on Saturday at Puckers. If the Hotline rings at halftime, you win."
+      },
+      "image": "/assets/spots/no29_woman_rotary_phone_basketball.jpg"
+    },
+    {
+      "id": "playing-possum-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sat"
+      ],
+      "layout": "imageRight",
+      "title": "Playing 'Possum: meet the newest animal ambassador at Ijams Nature Center on Saturday afternoon and learn how an opossum lives",
+      "deck": "The one marsupial in Tennessee, up close.",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Jan 2 · 3 – 4 PM"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · the Visitor Center"
+        },
+        {
+          "label": "Cost",
+          "value": "$10.25 general admission · register on ijams.org"
+        },
+        {
+          "label": "Parking",
+          "value": "$5 a car · free for members"
+        },
+        {
+          "label": "Weather",
+          "value": "Partly sunny and 49 · indoors with the animal"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ijams.org/event-details/playing-possum-animal-ambassador-meet-greet-2027-01-02-15-00",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Register at Ijams Nature Center"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Come meet Ijams' newest animal ambassador, the listing says, and learn all about the lifestyle and adaptations of opossums. Playing 'Possum is an hour at the Visitor Center on Saturday, January 2, from 3 to 4, with the park's animal-care staff and the opossum that joined the ambassador program this winter. The ticket is $10.25, and the room is small enough that the park takes registrations."
+        },
+        {
+          "type": "subhead",
+          "text": "The animal"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Virginia opossum is the only marsupial in North America, carries its young in a pouch, has fifty teeth, the most of any land mammal here, and eats the ticks off a forest floor by the thousand. Playing dead is involuntary, a faint the animal cannot control, which is the kind of thing an hour with a keeper gets across better than a sign. Ijams keeps a roster of animals that cannot be released, owls and snakes and turtles among them, and the ambassador program is how visitors meet them; this is the opossum's introduction."
+        },
+        {
+          "type": "subhead",
+          "text": "Make a day of it"
+        },
+        {
+          "type": "paragraph",
+          "text": "The meet and greet ends at 4, and the Family Owl Prowl starts at 6 from the same building, so a family can do both with a break for the playground or the gift shop in between. The park's second January date for the opossum is Saturday the 16th at 2, if this one fills."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — Playing 'Possum: Animal Ambassador Meet & Greet, tickets",
+          "url": "https://www.ijams.org/event-details/playing-possum-animal-ambassador-meet-greet-2027-01-02-15-00"
+        },
+        {
+          "label": "Ijams Nature Center — animal ambassadors",
+          "url": "https://www.ijams.org/animal-ambassadors"
+        }
+      ],
+      "event": {
+        "startDate": "2027-01-02T15:00:00-05:00",
+        "endDate": "2027-01-02T16:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams"
+        ],
+        "igAct": {
+          "none": "an animal ambassador program run by the park's own staff; no named act"
+        },
+        "igBanner": [
+          "Meet the new opossum at Ijams Nature Center",
+          "Saturday, three o'clock, $10.25"
+        ],
+        "igQuip": "Ijams Nature Center's newest animal ambassador is an opossum. Meet it Saturday at three."
+      },
+      "image": "/assets/spots/no29_opossum_gloved_hands_keeper.jpg"
+    },
+    {
+      "id": "family-owl-prowl-ijams",
+      "label": "Ijams Nature Center",
+      "labelColor": "teal",
+      "days": [
+        "Sat"
+      ],
+      "layout": "imageLeft",
+      "title": "Family Owl Prowl at Ijams Nature Center on Saturday night: meet the resident owls, then walk the trails after dark listening for the wild ones",
+      "deck": "Who cooks for you?",
+      "facts": [
+        {
+          "label": "When",
+          "value": "Sat Jan 2 · 6 – 8 PM · sunset is about 5:35"
+        },
+        {
+          "label": "Where",
+          "value": "Ijams Nature Center · 2915 Island Home Ave · starts at the Visitor Center"
+        },
+        {
+          "label": "Cost",
+          "value": "$15.38 general admission · register on ijams.org · families welcome"
+        },
+        {
+          "label": "Bring",
+          "value": "A flashlight with a red filter if you have one, warm layers, shoes for a dark trail"
+        },
+        {
+          "label": "Weather",
+          "value": "Mostly cloudy and falling toward 33 after dark · the owls do not mind"
+        }
+      ],
+      "ticket": {
+        "href": "https://www.ijams.org/event-details/family-owl-prowl-2027-01-02-18-00",
+        "image": "/assets/spots/ijams-nature-center-tickets.svg",
+        "alt": "Register at Ijams Nature Center"
+      },
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Meet some of Ijams' resident owl ambassadors before heading out on the trails after dark in search of these beautiful birds. That is the whole program, and it is the park's best winter night: two hours on Saturday, January 2, from 6 to 8, starting indoors with the owls the center keeps and cannot release, then out onto the trails with a naturalist, quietly, listening. The ticket is $15.38 and the prowl is built for families, which means the pace is a child's."
+        },
+        {
+          "type": "subhead",
+          "text": "What you are listening for"
+        },
+        {
+          "type": "paragraph",
+          "text": "January is the start of owl courtship in East Tennessee, so the woods are as loud as they get. The barred owl's call is the one everyone learns first, eight hoots that sound like who cooks for you, who cooks for you-all; the great horned owl is a lower, slower five; the eastern screech owl is a whinny and a trill that does not sound like an owl at all. The naturalists call, and on a good night the woods answer. Phones go dark, voices go low, and the flashlight stays off until someone says."
+        },
+        {
+          "type": "subhead",
+          "text": "The series"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Family Owl Prowl runs again on Saturday the 9th and Friday the 15th at the same hours, so a sold-out night has two more behind it. The afternoon before this one has the opossum meet and greet at 3, and Sunday has the fungi walk, the yoga and sauna session and the cyanotype workshop, all on the park's calendar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ijams Nature Center — Family Owl Prowl (January 2), tickets",
+          "url": "https://www.ijams.org/event-details/family-owl-prowl-2027-01-02-18-00"
+        },
+        {
+          "label": "Ijams Nature Center — calendar of events",
+          "url": "https://www.ijams.org/calendar-of-events"
+        }
+      ],
+      "event": {
+        "startDate": "2027-01-02T18:00:00-05:00",
+        "endDate": "2027-01-02T20:00:00-05:00",
+        "locationName": "Ijams Nature Center",
+        "locationAddress": "2915 Island Home Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [
+          "ijams"
+        ],
+        "igAct": {
+          "none": "a naturalist-led night walk; no named act"
+        },
+        "igBanner": [
+          "Family Owl Prowl at Ijams Nature Center",
+          "Saturday night, six to eight, $15.38"
+        ],
+        "igQuip": "Owl Prowl at Ijams Nature Center Saturday night. Meet the resident owls, then listen for the wild ones."
+      },
+      "image": "/assets/spots/no29_barred_owl_branch_night.jpg"
+    },
+    {
+      "id": "nye-at-the-808",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "layout": "textOnly",
+      "title": "NYE at The 808: Planet Doom's New Year's Eve with Doomsayer, SPNCE, Lunch Money b2b Andrew Fetch, Cybergrapez and Kul@tural Damage b2b Caniion, eight DJs from nine",
+      "facts": [],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "If you're in Knoxville, I just found your NYE plans, the venue's reel says over a shot of its dark room: eight DJs, bass, dubstep, trap, at 808, 18 and up, 8 PM till late. The listing fills in the names. Planet Doom presents New Year's Eve at The 808, 808 Sevier Avenue, on Thursday, December 31, with Doomsayer, SPNCE, Lunch Money back to back with Andrew Fetch, Cybergrapez and Kul@tural Damage back to back with Caniion; doors at 8, show at 9, tickets $14.83 through the venue's site, 18 and up. Celebrate New Year's Eve with the Planet Doom and 808 crew, the promoter's page says, and the room is the one that had Infekt in it the week before Christmas."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The 808 — NYE at The 808"
+        },
+        {
+          "label": "LoudStub — NYE at The 808 (Planet Doom)"
+        },
+        {
+          "label": "The 808 on Instagram — the New Year's Eve reel"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-31T21:00:00-05:00",
+        "locationName": "The 808",
+        "locationAddress": "808 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [],
+        "igAct": {
+          "none": "plain venue (Andy, 2026-12-16): its stories never post to Instagram, so nothing is tagged"
+        },
+        "igSkip": true
+      }
+    },
+    {
+      "id": "govinda-subsqwad-808",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Sat"
+      ],
+      "layout": "textOnly",
+      "title": "Govinda and SubSqwad bring the Remystify Tour to The 808 on Saturday, the first show of 2027 on Sevier Avenue",
+      "facts": [],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The first show of the year at The 808 is Saturday, January 2: Govinda, the Austin producer and violinist whose live sets fold strings and dancers into downtempo bass, with SubSqwad, on a tour called Remystify. Doors are at 8 at 808 Sevier Avenue and the ticket is $26.55 through the venue's site. After that the room's January runs Gunpoint's Wanted Tour on the 15th, Truckstop Dickpill on the 16th, Ekoh on the 19th, the Kawaii Rave on the 22nd, Emo Night Brooklyn on the 23rd and Caleb Lee Hutchinson on the 28th."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The 808 — Govinda & Subsqwad, Remystify Tour"
+        },
+        {
+          "label": "The 808 — shows"
+        }
+      ],
+      "event": {
+        "startDate": "2027-01-02T20:00:00-05:00",
+        "locationName": "The 808",
+        "locationAddress": "808 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [],
+        "igAct": {
+          "none": "plain venue (Andy, 2026-12-16): its stories never post to Instagram, so nothing is tagged"
+        },
+        "igSkip": true
+      }
+    },
+    {
+      "id": "nye-masquerade-pink-cactus",
+      "label": "Old Sevier",
+      "labelColor": "rust",
+      "days": [
+        "Thu"
+      ],
+      "layout": "textOnly",
+      "title": "BellTower's New Year's Eve Masquerade at The Pink Cactus: karaoke upstairs, a goth dance party downstairs, nine to two, fifteen dollars at the gate",
+      "facts": [],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The end is near, the clock is ticking, BellTower wrote, and for the occasion the goth night is hosting a New Year's Eve Masquerade at The Pink Cactus, 1147 Sevier Avenue, on Thursday, December 31, from 9 to 2. Put on your favorite mask and count down to 2027 at a goth house party: karaoke upstairs in the private rooms, a dark dance party downstairs with DJs spinning goth, darkwave and post-punk all night, sets by Darkness, Akai Desu and Cemetery Sex, who also hosts. It is $15 at the gate, cash, card or Venmo, 18 and up, baby bats welcome, presented by Temple and powered by Dark Frequencies Production; vendors depend on the weather. The house itself is open Thursday and Sunday 5 to 11, Friday and Saturday 5 to 1, and its next billed night is Planet Doom's First Bass on January 16."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BellTower on Instagram — New Year's Eve Masquerade at The Pink Cactus"
+        },
+        {
+          "label": "The Pink Cactus — hours"
+        }
+      ],
+      "event": {
+        "startDate": "2026-12-31T21:00:00-05:00",
+        "endDate": "2027-01-01T02:00:00-05:00",
+        "locationName": "The Pink Cactus",
+        "locationAddress": "1147 Sevier Ave, Knoxville, TN 37920"
+      },
+      "social": {
+        "igTags": [],
+        "igAct": {
+          "none": "plain venue (Andy, 2026-12-16): its stories never post to Instagram, so nothing is tagged"
+        },
+        "igSkip": true
+      }
+    },
+    {
+      "id": "specials-board",
+      "label": "Suttree Landing",
+      "labelColor": "gold",
+      "days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "layout": "imageLeft",
+      "venueKey": "earls",
+      "title": "The week's board: Earl's ten-dollar Patrón ritas on New Year's Eve and the last day of the gift-card bonus, Hi-Wire open both holidays, SouthSide Garage closed New Year's Day, and brunch on Sunday",
+      "facts": [
+        {
+          "label": "Earl's",
+          "value": "Thu $10 Patrón mango ritas · Fri $9 spicy pineapple ritas · Sat $8 house margaritas and $2 off all beer · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM · 610 Waterfront Dr · the $50 gift card with a $10 bonus ends Dec 31"
+        },
+        {
+          "label": "Hi-Wire",
+          "value": "New Year's Eve 3 – 10 · New Year's Day 3 – 11 · then Sat 12 – 11, Sun 12 – 9 · 2020 Barber St"
+        },
+        {
+          "label": "SouthSide Garage",
+          "value": "New Year's Eve business as usual, 4 – 11 · closed New Year's Day · Sat noon to midnight · Sun Dia de brunch 11 – 3 with mimosa and Bloody Mary specials · 1014 Sevier Ave"
+        },
+        {
+          "label": "Printshop and Redbud",
+          "value": "Printshop: NYE 4 – 2:45 AM, New Year's Day 4 – 9, $12 flights Friday, yoga Sat 10:30 · Redbud Kitchen: NYE 11 – 9, closed New Year's Day"
+        },
+        {
+          "label": "Elsewhere",
+          "value": "Alliance Brewing: three crowlers to go earn a $10 gift card through Dec 31, noon – 10 · Puckers: Pucker Hour 5 – 6 weekdays, brunch from 9 Sat and Sun · Sevier Ave Burger: brunch Sat–Sun 11 – 2 · SoKno Taco: Singo Thursday at 7, all-day happy hour Sunday · Kern's closes at 9 on NYE and 10 on New Year's Day"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Earl's, in its enclosed river patio on Waterfront Drive, keeps its standing board through the holiday: New Year's Eve is a Thursday, so it is Patrón mango margarita night, ten dollars, and the Friday after is spicy pineapple ritas at nine, then eight-dollar house margaritas and two dollars off every beer Saturday and seven-dollar mimosas and Bloody Marys Sunday, 11 to 10 every day. December 31 is also the last day of the gift-card deal: buy a fifty-dollar card and a ten-dollar bonus voucher comes with it, good from January 1 to February 28. The kitchen's pimento cheese burger and the new bourbons are a month old, and the hat, the staff would like you to know, fits Iowa fans too."
+        },
+        {
+          "type": "subhead",
+          "text": "Who is open when"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hi-Wire posted its card: New Year's Eve 3 to 10, New Year's Day 3 to 11, with Redbud's food ordered downstairs and the Eclipse Black Lager that came out before Christmas on tap. SouthSide Garage is closed New Year's Day but otherwise business as usual, including New Year's Eve, which is 4 to 11 on a Thursday; Saturday it runs noon to midnight and Sunday brings the Dia de brunch from 11 to 3 with mimosa and Bloody Mary specials. Printshop is open until 2:45 in the morning on New Year's Eve and 4 to 9 on the day, Redbud serves New Year's Eve from 11 to 9 and closes for the holiday, and Kern's shuts at 9 on the 31st and 10 on the 1st."
+        },
+        {
+          "type": "subhead",
+          "text": "The rest of the avenue"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alliance Brewing's crowler deal, any three to go and a ten-dollar gift card back, has its last day on New Year's Eve, when the taproom is open noon to 10; the brewery had posted hours only for Christmas. Puckers runs Pucker Hour 5 to 6 on weekdays and brunch from 9 both weekend mornings, with the Vanderbilt game on Saturday at 2. Sevier Ave Burger serves brunch 11 to 2 both days. SoKno Taco has Singo at 7 on Thursday and all-day happy hour Sunday. South Coast Pizza's site says only that it is open New Year's Eve and would like you to come."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Earl's — weekly specials",
+          "url": "https://earlsknox.com/specials/"
+        },
+        {
+          "label": "Earl's on Instagram — the gift-card bonus through Dec 31",
+          "url": "https://www.instagram.com/earlsknoxville/p/DhNngg9luVM/"
+        },
+        {
+          "label": "Hi-Wire Brewing Knoxville on Instagram — holiday hours",
+          "url": "https://www.instagram.com/hiwirebrewing_knx/p/DhS8P8mDRnN/"
+        },
+        {
+          "label": "SouthSide Garage on Instagram — holiday closures",
+          "url": "https://www.instagram.com/southsidegarageknox/p/DhTa5pwxxs-/"
+        },
+        {
+          "label": "SouthSide Garage — specials",
+          "url": "https://www.southsidegarageknox.com/specials/"
+        },
+        {
+          "label": "Printshop Beer Co. on Instagram — holiday hours",
+          "url": "https://www.instagram.com/printshopbeer/p/DhRAZ7rSJfA/"
+        },
+        {
+          "label": "Redbud Kitchen on Instagram — holiday hours",
+          "url": "https://www.instagram.com/redbudkitchenknox/p/DhTTVxVjuLZ/"
+        },
+        {
+          "label": "Alliance Brewing on Instagram — the crowler deal",
+          "url": "https://www.instagram.com/alliancebrewing/p/Dg-gZ9HETYQ/"
+        },
+        {
+          "label": "Kern's — holiday and winter hours",
+          "url": "https://kernsbakery.com/"
+        },
+        {
+          "label": "SoKno Taco Cantina — specials",
+          "url": "https://soknotaco.com/"
+        }
+      ],
+      "social": {
+        "igTags": [
+          "earls",
+          "hiwire",
+          "southside-garage",
+          "printshop",
+          "redbud",
+          "alliance",
+          "puckers",
+          "sevier-ave-burger"
+        ],
+        "igAct": {
+          "none": "a roundup of holiday hours and drink specials across the avenue; no performer"
+        },
+        "igBanner": [
+          "New Year's on the avenue: Earl's $10 Patrón ritas, Hi-Wire open both days",
+          "Thursday to Sunday, the board"
+        ],
+        "igBannerSkipCheck": true,
+        "igQuip": "Earl's ten-dollar Patrón ritas on New Year's Eve, Hi-Wire open both holidays, brunch Sunday. The board.",
+        "standing": true,
+        "standingKey": "specials-board"
+      },
+      "image": "/assets/spots/no29_champagne_cork_pop_coupes.jpg"
+    }
+  ],
+  "sidebar": {
+    "audio": {
+      "title": "Weekend Audio Briefing",
+      "intro": "Andy reads the weekend.",
+      "description": "Vol. 1 No. 29 · Dec 31–Jan 3",
+      "duration": "5:24",
+      "src": "/audio/2026-12-30.mp3"
+    },
+    "calendar": [
+      {
+        "month": "DEC",
+        "day": "31",
+        "title": "Noon Years at Kern's: a kids' countdown to twelve",
+        "meta": "10 AM – noon · free · confetti at 12 sharp",
+        "starred": true,
+        "href": "#noon-years-kerns"
+      },
+      {
+        "month": "DEC",
+        "day": "31",
+        "title": "Redbud Kitchen's last day before the remodel",
+        "meta": "11 AM – 9 PM · closed Jan 1 and Jan 4–6 · back Jan 7",
+        "starred": false,
+        "href": "#redbud-last-day-before-remodel"
+      },
+      {
+        "month": "DEC",
+        "day": "31",
+        "title": "Earl's $10 Patrón mango ritas, and the last day of the gift-card bonus",
+        "meta": "11 AM – 10 PM · the board for the week",
+        "starred": false,
+        "href": "#specials-board"
+      },
+      {
+        "month": "DEC",
+        "day": "31",
+        "title": "Printshop pours until 2:45 AM",
+        "meta": "4 PM – 2:45 AM · 10% off cases to go",
+        "starred": false,
+        "href": "#printshop-new-years-eve-late"
+      },
+      {
+        "month": "DEC",
+        "day": "31",
+        "title": "NYE at The 808: Planet Doom's eight DJs",
+        "meta": "doors 8, show 9 · $14.83 · 18+",
+        "starred": false,
+        "href": "#nye-at-the-808"
+      },
+      {
+        "month": "DEC",
+        "day": "31",
+        "title": "New Year's Eve Masquerade at The Pink Cactus",
+        "meta": "9 PM – 2 AM · $15 at the gate · 18+ · karaoke up, goth down",
+        "starred": false,
+        "href": "#nye-masquerade-pink-cactus"
+      },
+      {
+        "month": "DEC",
+        "day": "31",
+        "title": "New Year's Party at Fly by Night: Gray J, Minitiger, Benicio",
+        "meta": "DJs from 9 PM · $10 · open till 1",
+        "starred": true,
+        "href": "#new-years-party-fly-by-night"
+      },
+      {
+        "month": "JAN",
+        "day": "1",
+        "title": "First Day Hike at Ijams Nature Center",
+        "meta": "10 AM – noon · $5.13 · register",
+        "starred": true,
+        "href": "#first-day-hike-ijams"
+      },
+      {
+        "month": "JAN",
+        "day": "1",
+        "title": "New Year's Day: Hi-Wire 3 – 11, Printshop 4 – 9 with $12 flights",
+        "meta": "SouthSide Garage and Redbud closed · Kern's open to 10",
+        "starred": false,
+        "href": "#specials-board"
+      },
+      {
+        "month": "JAN",
+        "day": "2",
+        "title": "Vols vs. Vanderbilt at Puckers, the Hotline at halftime",
+        "meta": "tip-off 2 PM · brunch from 9",
+        "starred": true,
+        "href": "#puckers-hotline-vanderbilt"
+      },
+      {
+        "month": "JAN",
+        "day": "2",
+        "title": "Playing 'Possum: meet the new ambassador at Ijams Nature Center",
+        "meta": "3 – 4 PM · $10.25",
+        "starred": false,
+        "href": "#playing-possum-ijams"
+      },
+      {
+        "month": "JAN",
+        "day": "2",
+        "title": "Family Owl Prowl at Ijams Nature Center",
+        "meta": "6 – 8 PM · $15.38",
+        "starred": false,
+        "href": "#family-owl-prowl-ijams"
+      },
+      {
+        "month": "JAN",
+        "day": "2",
+        "title": "Govinda and SubSqwad at The 808",
+        "meta": "doors 8 · $26.55",
+        "starred": false,
+        "href": "#govinda-subsqwad-808"
+      },
+      {
+        "month": "JAN",
+        "day": "3",
+        "title": "Dia de brunch at SouthSide Garage; Earl's $7 mimosas and Bloody Marys",
+        "meta": "11 AM – 3 PM at the Garage · the board",
+        "starred": false,
+        "href": "#specials-board"
+      }
+    ]
+  }
+}

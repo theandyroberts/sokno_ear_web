@@ -1,71 +1,16 @@
 {
   "_comment": "Dated things found during research that fall AFTER the episode being drafted. The next research pass starts here: confirm each against the venue, then it becomes a story or is dropped with a reason. Delete a lead once its date has passed.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "leads": [
     {
-      "date": "2026-12-22",
-      "what": "Puckers' basketball-season announcement lands Dec 22 ('shoot your shot'); read it for No. 29",
-      "source": "puckers"
+      "date": "2027-01-04",
+      "what": "Redbud Kitchen closed Jan 4-6 for the dining-room remodel; reopens Jan 7 on normal hours, red envelopes open Jan 7-31",
+      "source": "redbud"
     },
     {
-      "date": "2026-12-28",
-      "what": "Service Industry Night at The 808, 8 PM (also Jan 4)",
+      "date": "2027-01-04",
+      "what": "Service Industry Night at The 808, 8 PM (Mondays)",
       "source": "the-808"
-    },
-    {
-      "date": "2026-12-29",
-      "what": "Vols men's basketball hosts Norfolk State (ESPN); Trailhead and SouthSide Garage show the games",
-      "source": "trailhead"
-    },
-    {
-      "date": "2026-12-31",
-      "what": "BellTower New Year's Eve party at The Pink Cactus (details to come)",
-      "source": "pink-cactus"
-    },
-    {
-      "date": "2026-12-31",
-      "what": "BellTower's New Year's Eve Masquerade at The Pink Cactus, 9-2, $15, 18+, karaoke upstairs and a goth dance party downstairs (Darkness, Akai Desu, Cemetery Sex)",
-      "source": "pink-cactus"
-    },
-    {
-      "date": "2026-12-31",
-      "what": "New Year's Eve at The 808 by Planet Doom: Doomsayer, Spnce, Andrew Fetch b2b Lunch Money, Cybergrapez, Kul@ural Damage b2b Caniion, $10 advance; Fly by Night NYE with Gray J, Minitiger and Benicio; South Coast Pizza NYE",
-      "source": "the-808"
-    },
-    {
-      "date": "2026-12-31",
-      "what": "Noon Year's Eve at Kern's: a kids' countdown to noon with a live DJ, face painting, balloon animals, mini golf and arcade games, confetti at 12 sharp (the venue's Dec 21 post); Kern's closes at 9 PM on NYE",
-      "source": "kerns"
-    },
-    {
-      "date": "2026-12-31",
-      "what": "Sauna House bathhouse (off the beat) NYE 12-6, New Year's Day 10-10; the Mead's Quarry pop-up is billed through December only, ask whether it runs into January",
-      "source": "ijams"
-    },
-    {
-      "date": "2027-01-01",
-      "what": "First Day Hike at Ijams Nature Center, 10-noon",
-      "source": "ijams"
-    },
-    {
-      "date": "2027-01-01",
-      "what": "Mighty Mud closing early Dec 31, closed Jan 1, normal hours Jan 2",
-      "source": "mighty-mud"
-    },
-    {
-      "date": "2027-01-02",
-      "what": "Govinda & Subsqwad, the Remystify tour, at The 808",
-      "source": "the-808"
-    },
-    {
-      "date": "2027-01-02",
-      "what": "Playing 'Possum animal ambassador meet and greet 3-4 and Family Owl Prowl 6-8 at Ijams Nature Center",
-      "source": "ijams"
-    },
-    {
-      "date": "2027-01-03",
-      "what": "Winter Fungi ID beginner workshop 10-noon, Reset/Renew/Rejuvenate yoga and sauna 11:30-2, cyanotype workshop 1-2:30 at Ijams Nature Center",
-      "source": "ijams"
     },
     {
       "date": "2027-01-06",
@@ -98,6 +43,11 @@
       "source": "fly-by-night"
     },
     {
+      "date": "2027-01-09",
+      "what": "After Brunch Special at The Pink Cactus adds a $40 tier: two tickets, a bottle of champagne and three juices",
+      "source": "pink-cactus"
+    },
+    {
       "date": "2027-01-10",
       "what": "Sound bath meditation 10-11, Winter Fungi ID ecosystem explorers 10-noon, yoga and sauna 11:30-2, block printing 1:30-4 at Ijams Nature Center; Family Owl Prowl Jan 9 and 15",
       "source": "ijams"
@@ -128,6 +78,11 @@
       "source": "the-808"
     },
     {
+      "date": "2027-01-16",
+      "what": "First Bass x Planet Doom at The Pink Cactus, 8 PM, 18+, first 20 tickets $15 then $20 (LoudStub); phase one Sonox, Jaiven, Goosie, Ortep, Senko",
+      "source": "pink-cactus"
+    },
+    {
       "date": "2027-01-19",
       "what": "Ekoh at The 808 (tickets on sale Nov 6)",
       "source": "the-808"
@@ -135,6 +90,11 @@
     {
       "date": "2027-01-22",
       "what": "The Kawaii Rave at The 808 (K-pop, hyperpop)",
+      "source": "the-808"
+    },
+    {
+      "date": "2027-01-23",
+      "what": "Emo Night Brooklyn at The 808, 8:30",
       "source": "the-808"
     },
     {
@@ -165,6 +125,11 @@
     {
       "date": "2027-02-05",
       "what": "Gray West live at The 808, two shows (doors 6:30 and 9), $25 presale / $30 door, by The Comedy Sphere",
+      "source": "the-808"
+    },
+    {
+      "date": "2027-02-06",
+      "what": "Wonky Willa's Knoxville debut at The 808 (early birds on sale)",
       "source": "the-808"
     },
     {
@@ -208,15 +173,15 @@
       "day": "Tue",
       "what": "Free Casino Rueda salsa at Alliance Brewing, 7 PM",
       "source": "alliance",
-      "seen": "2026-12-16",
-      "note": "Pinned post on the brewery's grid: every Tuesday at 7, free."
+      "seen": "2026-12-28",
+      "note": "Pinned post on the brewery's grid: every Tuesday at 7, free (still pinned Dec 28)."
     },
     {
       "day": "Tue",
       "what": "Free team trivia at SouthSide Garage, 7 PM",
       "source": "southside-garage",
-      "seen": "2026-12-16",
-      "note": "/events/ lists it for Dec 15, every Tuesday at 7."
+      "seen": "2026-12-28",
+      "note": "/events/ lists it for Dec 29, every Tuesday at 7."
     },
     {
       "day": "Wed",
@@ -236,7 +201,7 @@
       "day": "Wed",
       "what": "Singo at Sevier Ave Burger Co., 7 PM",
       "source": "sevier-ave-burger",
-      "seen": "2026-12-16",
+      "seen": "2026-12-28",
       "note": "In the bio: SINGO Wednesdays 7 PM."
     },
     {
@@ -265,21 +230,21 @@
       "what": "Hi-Wire weekly lineup ($5 Mug Monday 20 oz flagship, Tue $5 flagship pints, Wed trivia at 7, Sat yoga at 11, Sunday mimosas and Bloodys)",
       "source": "hi-wire",
       "seen": "2026-11-21",
-      "note": "The venue's Nov 21 week post named all of these; Jill Davis's Dec 11 post says taproom yoga is off Dec 19-20 and 26-27. December lineup not reposted; unconfirmed this month."
+      "note": "The venue's Nov 21 week post named all of these; December lineup not reposted. Dec 23 card: NYE 3-10, New Year's Day 3-11."
     },
     {
       "day": "Wed",
       "what": "Live team trivia with the Knox Trivia Guys at Trailhead Beer Market, 7 PM, on Wednesday this time (Nov 25 post said 'tonight instead of Singo'); Fri/Sat music at 7, Sun at 4 unconfirmed since October",
       "source": "trailhead",
       "seen": "2026-11-25",
-      "note": "The Nov 25 post ran trivia on a Wednesday in place of Singo. No December flyer as of Nov 30."
+      "note": "The Nov 25 post ran trivia on a Wednesday. Dec 20 post: the Vols on screen for football or basketball. No New Year's post by Dec 28."
     },
     {
       "day": "Thu",
       "what": "$1 wing night with Friends BBQ at Printshop, 5-9 (Fri $12 flights all day, Sat yoga 10:30)",
       "source": "printshop",
-      "seen": "2026-12-21",
-      "note": "printshopbeer.com/upcoming-events: $1 Wing Night with Friends BBQ every Thursday 5-9; Thirsty Thursday 10% off cases; Friday $12 flights; Saturday yoga with Rigazzi Wellness 10:30 (ran Dec 19). The page repeats them on Christmas Eve and Christmas Day with no holiday hours; not claimed those days."
+      "seen": "2026-12-28",
+      "note": "printshopbeer.com/upcoming-events: $1 Wing Night with Friends BBQ every Thursday 5-9 (listed for Dec 31 too); Thirsty Thursday 10% off cases; Friday $12 flights; Saturday yoga with Rigazzi Wellness 10:30 (listed Jan 2). The venue's Dec 22 post gives NYE hours 4-2:45 and New Year's Day 4-9."
     },
     {
       "day": "Thu",
@@ -293,7 +258,7 @@
       "what": "Trivia Sunday with Knox Trivia Guys at The Pink Cactus, 6:30 PM, gift-card prizes",
       "source": "pink-cactus",
       "seen": "2026-12-21",
-      "note": "The venue's Nov 30 December calendar marks every Sunday for the Knox Trivia Guys, Dec 27 included; Dec 24-25 closed."
+      "note": "The venue's Nov 30 December calendar marks every Sunday for the Knox Trivia Guys; no January card posted by Dec 28, so Jan 3 is not claimed as a story."
     },
     {
       "day": "3rd Sun",
@@ -307,14 +272,14 @@
       "what": "Trivia at Puckers, 7 PM, 90 minutes, every Monday in December",
       "source": "puckers",
       "seen": "2026-12-07",
-      "note": "The venue's Dec 7 post."
+      "note": "The venue's Dec 7 post: every Monday in December. January not announced by Dec 28."
     },
     {
       "day": "Sun",
       "what": "Pajamas and cartoons at Kern's, 8 AM, every Sunday in December",
       "source": "kerns",
       "seen": "2026-12-21",
-      "note": "The venue's Dec 1 'Kern's in December' slide; December only unless January's slide keeps it."
+      "note": "The Dec 1 slide said December only; no January slide posted by Dec 28, not claimed."
     },
     {
       "day": "Wed",

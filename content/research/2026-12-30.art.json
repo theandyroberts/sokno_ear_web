@@ -1,0 +1,53 @@
+{
+  "_comment": "Art prompts for No. 29, 2026-12-30. Every prompt is the LOCKED wrapper in content/art-style.json word for word: one subject, large, crisp black ink, plain cream paper. Made in ChatGPT Image at chatgpt.com in the built-in browser pane, one chat per picture, with the ear-framed-engravings QA instruction after the brief. Optimized to public/assets/spots/no29_<file> at 900 px, JPEG q84. Every person has a named view, head angle and expression so no two faces in the week match (Andy, 2026-11-09): the DJ three-quarter from her left, head back, eyes shut, laughing; the party-horn girl front on, cheeks puffed, eyes wide; the hiker in profile facing left, calm half smile; the carpenter three-quarter from her right, head down, concentrating; the Hotline woman front on, mouth open in a delighted gasp. The pint, the opossum, the owl and the champagne are animal and object studies. ASPECT: the feature is 3:2 and every other picture is 1:1 (Andy, 2026-11-16). The 808 and The Pink Cactus are plain venues (Andy, 2026-12-16): no art for their three stories.",
+  "suffix": " Predominantly crisp black ink linework with stipple dots and cross-hatch shading, strong contrast, slight engraving texture, restrained accents in muted pine green and rust red. Charming and specific, not generic. Hand-drawn local newspaper engraving, not a photograph, not flat vector. No text or letters anywhere.",
+  "images": {
+    "new-years-party-fly-by-night": {
+      "file": "dj_woman_headphones_confetti.jpg",
+      "aspect": "3:2",
+      "prompt": "A vintage local-newspaper engraving: a young woman DJ with curly hair behind a mixer at a small cocktail lounge, seen three-quarter from her left with her head tilted back, eyes shut and mouth open in a laugh, her left hand pressing one cup of her headphones to her left ear and her right hand down on the mixer's fader, both forearms entering from the bottom edge, paper confetti falling around her, a coupe glass at the corner of the mixer, cropped at the elbows so her face, the headphones and the mixer fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page.",
+      "note": "First render. Both hands counted at double size: her right hand on the fader (thumb and four fingers, index and middle on the button) enters from the left edge rather than the bottom; her left hand on the headphone cup shows four fingers with the thumb behind the cup."
+    },
+    "noon-years-kerns": {
+      "file": "party_horn_girl_confetti.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a girl of about five in a pointed paper party hat blowing a curled paper party horn that unrolls toward the viewer, seen from the front with her cheeks puffed out and her eyes wide, confetti falling around her head, a ribbon of streamer over one shoulder, cropped at the shoulders so her face, the hat and the horn fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+    },
+    "first-day-hike-ijams": {
+      "file": "hiker_beanie_frost_breath.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a man in a knit beanie and a quilted vest over a flannel shirt mid-stride on a frosty woodland trail, seen in profile facing left with a calm half smile, his breath fogging in the cold air in front of his face, his left hand gripping a trekking pole beside him and his right arm hidden behind his body, a frosted fern at the trail's edge, cropped at the waist so the beanie, the breath and the pole fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+    },
+    "printshop-new-years-eve-late": {
+      "file": "pint_pour_tap_hand_foam.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a tall tulip pint glass filling under a brewery tap, a thick head of foam cresting over the rim and running down one side, a bartender's right hand gripping the wooden tap handle and entering from the top right corner, beads of condensation on the glass, cropped tight so the glass, the foam and the tap handle fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+    },
+    "redbud-last-day-before-remodel": {
+      "file": "carpenter_woman_tape_measure_table.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a woman carpenter in a canvas work apron and clear safety glasses stretching a steel tape measure across a wooden restaurant tabletop, seen three-quarter from her right with her head down and her lips pressed together in concentration, a pencil behind her ear, her right hand holding the tape case at the near edge of the table and her left hand pinning the tape's hook at the far corner, a folded cloth napkin and a single fork set on the table, cropped at the elbows so her face, the tape and the tabletop fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+    },
+    "puckers-hotline-vanderbilt": {
+      "file": "woman_rotary_phone_basketball.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a young woman in an orange basketball jersey holding the handset of an old rotary telephone to her left ear with her left hand, seen from the front with her eyebrows up and her mouth open in a delighted gasp, a basketball tucked under her right arm with her right hand spread on its far side, the coiled phone cord looping down out of frame, cropped at the waist so her face, the handset and the ball fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+    },
+    "playing-possum-ijams": {
+      "file": "opossum_gloved_hands_keeper.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a Virginia opossum with a pink nose, a white face, black ears and long whiskers resting in the two leather-gloved hands of an animal keeper, seen from the front at the animal's eye level, the keeper's left glove cupped under its chest on the left and right glove under its haunches on the right, the two forearms entering from the bottom corners, its bright dark eyes looking at the viewer, cropped tight so the opossum's face and the gloves fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+    },
+    "family-owl-prowl-ijams": {
+      "file": "barred_owl_branch_night.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a barred owl perched on a bare oak branch at night, seen from the front with its round head turned a little to its left and its large dark eyes fixed on the viewer, the fine barring of its chest feathers and the pale disc of its face drawn in close hatching, two bare twigs crossing behind it, cropped so the owl's head and chest fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
+    },
+    "specials-board": {
+      "file": "champagne_cork_pop_coupes.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a bottle of sparkling wine standing in a silver ice bucket at the instant the cork flies, foam bursting from the neck and running down the glass, the cork tumbling in the air at the top edge of the frame, two empty coupe glasses waiting beside the bucket, chips of ice and condensation on the metal, cropped tight so the neck of the bottle, the foam, the bucket's rim and the coupes fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page.",
+      "note": "Second render. The first held the bottle in a hand whose index finger sat behind the bottle (thumb and three fingertips visible, the fourth unaccounted for), so the bottle went into an ice bucket and the hand went away; v2 has no hands and reads clean at full size (2026-12-28)."
+    }
+  }
+}
