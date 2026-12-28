@@ -71,9 +71,11 @@ function storyDates(episodeDate: string, days: string[] | undefined): string[] |
  *
  * The pick: soonest next day; on a tie the story with the fewest days (a one-night event
  * beats an all-weekend one); then page order. Never a standing item, a text-only story or
- * The 808. The finished lead goes to the bottom of the stories. Pure; only the home page
- * calls it, so the episode's own address, the archive and every shared link keep the
- * order as published.
+ * The 808. The finished lead goes to the bottom of the stories. Once the whole weekend is
+ * over, the last day's story stays on top until the next episode publishes: a Monday
+ * visitor should not meet Saturday night's headline again (Andy, 2026-12-28). Pure; only
+ * the home page calls it, so the episode's own address, the archive and every shared link
+ * keep the order as published.
  */
 export function rotateLead(episode: Episode, now: number = Date.now()): Episode {
   const today = new Date(now).toLocaleDateString("en-CA", { timeZone: "America/New_York" });
@@ -84,10 +86,17 @@ export function rotateLead(episode: Episode, now: number = Date.now()): Episode 
       const next = storyDates(episode.date, s.days)?.find((d) => d >= today);
       return { s, i, next, span: s.days?.length ?? 9 };
     })
-    .filter(({ s, next }) => next && s.image && s.layout !== "textOnly" && !s.social?.standing && s.venueKey !== "the-808")
+    .filter(({ s }) => s.image && s.layout !== "textOnly" && !s.social?.standing && s.venueKey !== "the-808");
+  const upcoming = picks.filter((p) => p.next)
     .sort((a, b) => (a.next! < b.next! ? -1 : a.next! > b.next! ? 1 : a.span - b.span || a.i - b.i));
-  if (!picks.length) return episode; // the weekend is over: the episode stands as published
-  const feature = picks[0].s;
+  // The weekend is over: the story from its last day holds the top (latest last day, then
+  // the fewest days, then page order), as long as it ran later than the lead did.
+  const latest = picks.map((p) => ({ ...p, last: storyDates(episode.date, p.s.days)?.slice(-1)[0] }))
+    .filter((p) => p.last && p.last > lead[lead.length - 1])
+    .sort((a, b) => (a.last! > b.last! ? -1 : a.last! < b.last! ? 1 : a.span - b.span || a.i - b.i));
+  const pick = upcoming[0] ?? latest[0];
+  if (!pick) return episode; // nothing ran after the lead: the episode stands as published
+  const feature = pick.s;
   return { ...episode, feature, stories: [...episode.stories.filter((s) => s.id !== feature.id), episode.feature] };
 }
 

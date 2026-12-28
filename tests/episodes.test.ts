@@ -95,7 +95,12 @@ describe("rotateLead", () => {
     const out = rotateLead(ep(["Sat"]), at("2026-12-27"));
     expect(out.stories.map((s) => s.id)).toEqual(["bike", "sauna", "trivia", "board", "show", "lead"]);
   });
-  it("stands as published once the weekend is over", () => {
-    expect(lead(ep(["Sat"]), at("2026-12-28"))).toBe("lead");
+  it("keeps the last day's story on top once the weekend is over, until the next episode", () => {
+    expect(lead(ep(["Sat"]), at("2026-12-28"))).toBe("pajamas");
+    expect(lead(ep(["Thu"]), at("2026-12-29", "23"))).toBe("pajamas");
+  });
+  it("stands as published after the weekend when the lead itself was the last day", () => {
+    expect(lead(ep(["Sun"]), at("2026-12-28"))).toBe("lead");
+    expect(lead(ep(["Sat", "Sun"]), at("2026-12-28"))).toBe("lead");
   });
 });
