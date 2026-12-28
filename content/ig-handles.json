@@ -878,6 +878,13 @@
    "verified": "content/sources.json entry; linked from the Instagram icon on redbudkitchen.com; live profile read 2026-12-21: 'Redbud Kitchen | Knoxville, TN Restaurant, 906 Sevier Ave, Ste 110'",
    "confidence": "high",
    "added": "2026-12-21"
+  },
+  "southside-garage": {
+   "handle": "@southsidegarageknox",
+   "name": "SouthSide Garage",
+   "verified": "linked from southsidegarageknox.com (1014 Sevier Ave); the Tuesday research pass reads this feed (content/sources.json)",
+   "confidence": "high",
+   "added": "2026-12-28"
   }
  }
 }

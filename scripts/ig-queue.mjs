@@ -11,7 +11,7 @@ process.env.TZ = "America/New_York"; // all slot math is SoKno-local
 import fs from "node:fs";
 import path from "node:path";
 import { applyVenueDisplay } from "./venue-display.mjs";
-import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTimingArms, timingMode, dripFloorDay, lateStartFloorOn, SAME_DAY_GAP_H, MAX_VENUE_POSTS_PER_DAY , etIso, toIso } from "./ig-schedule.mjs";
+import { spaceOutPosts, MIN_GAP_MIN, nextLeadWindow, placeDaySlots, assignTimingArms, timingMode, dripFloorDay, lateStartFloorOn, dayCapOn, SAME_DAY_GAP_H, MAX_VENUE_POSTS_PER_DAY, MAX_POSTS_PER_DAY, etIso, toIso } from "./ig-schedule.mjs";
 import { priorRunsById, pickRepeatsToDrop, standingKeyOf, isNewDate, newDateRidesOn, MAX_REPEATS_PER_EPISODE, FRESH_AFTER_DAYS } from "./ig-repeats.mjs";
 import { checkBanner } from "./ig-banner-check.mjs";
 import { buildRoundup, buildVenueRoundup, pickSingles, roundupIsOn, roundupSlideTagsOn, venueCarouselsOn, MAX_SINGLES_PER_VENUE } from "./ig-roundup.mjs";
@@ -378,7 +378,12 @@ if (floorDay !== episode.date) {
 // more than two posts a day — No. 15 spaced three and four Ijams banners properly
 // and they still read 2, 2, 7 and 2, 6, 5, 1. Runs after the standing cap so a
 // held-out repeat never takes a slot. See placeDaySlots in scripts/ig-schedule.mjs.
+// And no day gets more than four story posts (MAX_POSTS_PER_DAY, the Dec 28 review:
+// days with three or four posts read a median 46, days with five or six 36.5). Andy's
+// "No, don't" on `four-posts-a-day` turns the day cap off.
 {
+  const maxPerDay = dayCapOn(moves) ? MAX_POSTS_PER_DAY : 0;
+  if (!maxPerDay) warnings.push("day cap off — Andy answered “No, don't” to four posts a day on the dashboard");
   const slots = placeDaySlots(
     posts.map((p) => ({
       key: p.id,
@@ -386,7 +391,7 @@ if (floorDay !== episode.date) {
       hour: Number(p.postAt.slice(11, 13)),
       venue: p.tags[0]?.toLowerCase(),
     })),
-    { floorDay },
+    { floorDay, maxPerDay },
   );
   for (const p of posts) {
     const s = slots.get(p.id);
@@ -394,9 +399,13 @@ if (floorDay !== episode.date) {
     const moved = `(${p.postAt.slice(5, 16)} → ${next.slice(5, 16)})`;
     const why = s.venueCapped
       ? `to keep ${p.tags[0]} to ${MAX_VENUE_POSTS_PER_DAY} posts a day`
-      : `to keep ${SAME_DAY_GAP_H}h between same-day posts`;
+      : s.dayCapped
+        ? `to keep the day to ${maxPerDay} posts`
+        : `to keep ${SAME_DAY_GAP_H}h between same-day posts`;
     if (s.how === "over-venue-cap" || (s.how === "fallback" && s.venueCapped)) {
       warnings.push(`${p.id}: ${p.tags[0]} already has ${MAX_VENUE_POSTS_PER_DAY} posts on every day from publish day on — left on its own day, over the cap${next !== p.postAt ? ` ${moved}` : ""}`);
+    } else if (s.how === "over-day-cap" || (s.how === "fallback" && s.dayCapped)) {
+      warnings.push(`${p.id}: every day from publish day on already has ${maxPerDay} posts — left on its own day, over the day cap${next !== p.postAt ? ` ${moved}` : ""}`);
     } else if (next !== p.postAt) {
       const where = s.how === "days-before" ? "moved earlier in the week"
         : s.how === "evening-before" || s.how === "day-before" ? "moved to the day before"

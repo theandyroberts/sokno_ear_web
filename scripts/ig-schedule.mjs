@@ -145,6 +145,13 @@ function dayBefore(day) {
 
 /** Posts naming the same venue on one day. A third reads like the feed repeating itself. */
 export const MAX_VENUE_POSTS_PER_DAY = 2;
+/** No more than this many story posts on one day, whoever they are about (the Dec 28
+ *  review: since No. 17, days with three or four posts read a median 46 and an unshared
+ *  42; days with five or six read 36.5 and 34, over 80 and 58 posts). The posts closest
+ *  to their events keep the day; the earliest-wanted move to the day before, like a
+ *  venue's third. Lead cards (roundup, teaser, Reel) are placed separately and do not
+ *  count. 0 turns the cap off. */
+export const MAX_POSTS_PER_DAY = 4;
 /** How many days back a post held off its day by the venue cap may look for room. */
 export const VENUE_SPILL_DAYS = 3;
 
@@ -180,12 +187,14 @@ export const VENUE_SPILL_DAYS = 3;
  * @param {Array<{key: string, day: string, hour: number, venue?: string}>} items
  *   `venue` is whatever identifies the place (the first tag). Posts without one are
  *   only ever spaced by the clock.
- * @param {{maxPerVenuePerDay?: number, floorDay?: string}} [opts]
- *   `floorDay` is the earliest day a venue-capped post may move to — publish day.
- * @returns {Map<string, {day: string, hour: number, how: "as-wanted"|"earlier"|"evening-before"|"day-before"|"days-before"|"over-venue-cap"|"fallback", venueCapped?: boolean}>}
+ * @param {{maxPerVenuePerDay?: number, maxPerDay?: number, floorDay?: string}} [opts]
+ *   `floorDay` is the earliest day a capped post may move to — publish day.
+ *   `maxPerDay` is the day cap (MAX_POSTS_PER_DAY); 0 turns it off.
+ * @returns {Map<string, {day: string, hour: number, how: "as-wanted"|"earlier"|"evening-before"|"day-before"|"days-before"|"over-venue-cap"|"over-day-cap"|"fallback", venueCapped?: boolean, dayCapped?: boolean}>}
  */
 export function placeDaySlots(items, opts = {}) {
   const maxVenue = opts.maxPerVenuePerDay ?? MAX_VENUE_POSTS_PER_DAY;
+  const maxDay = opts.maxPerDay ?? MAX_POSTS_PER_DAY;
   const placed = new Map(); // day → hours[]
   const venues = new Map(); // day → venue[]
   const out = new Map();
@@ -193,10 +202,11 @@ export function placeDaySlots(items, opts = {}) {
   const fits = (day, h) => hoursOn(day).every((x) => Math.abs(x - h) >= SAME_DAY_GAP_H);
   const venueRoom = (day, venue) =>
     !venue || (venues.get(day) ?? []).filter((v) => v === venue).length < maxVenue;
-  const put = (it, day, hour, how, venueCapped) => {
+  const dayRoom = (day) => !maxDay || hoursOn(day).length < maxDay;
+  const put = (it, day, hour, how, venueCapped, dayCapped) => {
     placed.set(day, [...hoursOn(day), hour]);
     if (it.venue) venues.set(day, [...(venues.get(day) ?? []), it.venue]);
-    out.set(it.key, { day, hour, how, ...(venueCapped ? { venueCapped: true } : {}) });
+    out.set(it.key, { day, hour, how, ...(venueCapped ? { venueCapped: true } : {}), ...(dayCapped ? { dayCapped: true } : {}) });
   };
   /** Walk down from `from` to the first hour that fits on `day`, or undefined. */
   const walkEarlier = (day, from) => {
@@ -213,9 +223,11 @@ export function placeDaySlots(items, opts = {}) {
       .filter((i) => i.day === day)
       .sort((a, b) => b.hour - a.hour || a.key.localeCompare(b.key));
     for (const it of todays) {
-      // Held off a day by the venue cap, as opposed to by the clock. Only a capped
-      // post looks further back than the day before.
-      let capped = !venueRoom(day, it.venue);
+      // Held off a day by the venue cap or the day cap, as opposed to by the clock.
+      // Only a capped post looks further back than the day before.
+      let venueCapped = !venueRoom(day, it.venue);
+      let dayCapped = !dayRoom(day);
+      let capped = venueCapped || dayCapped;
       if (!capped) {
         const h = walkEarlier(day, it.hour);
         if (h !== undefined) {
@@ -230,13 +242,14 @@ export function placeDaySlots(items, opts = {}) {
         if (back > 1 && !capped) break;
         prev = dayBefore(prev);
         if (capped && opts.floorDay && prev < opts.floorDay) break;
-        if (!venueRoom(prev, it.venue)) { capped = true; continue; }
+        if (!venueRoom(prev, it.venue)) { capped = venueCapped = true; continue; }
+        if (!dayRoom(prev)) { capped = dayCapped = true; continue; }
         const eve = EVENING_SPILL_HOURS.find((eh) => fits(prev, eh));
         // Evening full: any open hour that day, latest first — "this weekend" still
         // lands ahead of the event, which beats a fourth post in a row on the day.
         const h = eve ?? walkEarlier(prev, Math.max(...EVENING_SPILL_HOURS) - 1);
         if (h === undefined) continue;
-        put(it, prev, h, back > 1 ? "days-before" : eve !== undefined ? "evening-before" : "day-before", capped);
+        put(it, prev, h, back > 1 ? "days-before" : eve !== undefined ? "evening-before" : "day-before", venueCapped, dayCapped);
         landed = true;
       }
       if (landed) continue;
@@ -244,11 +257,11 @@ export function placeDaySlots(items, opts = {}) {
       // No day under the cap. Keep its own day rather than drop it, and say so.
       if (capped) {
         const h = walkEarlier(day, it.hour);
-        if (h !== undefined) { put(it, day, h, "over-venue-cap", true); continue; }
+        if (h !== undefined) { put(it, day, h, venueCapped ? "over-venue-cap" : "over-day-cap", venueCapped, dayCapped); continue; }
       }
       let f = it.hour;
       while (hoursOn(day).includes(f)) f += 1;
-      put(it, day, f, "fallback", capped);
+      put(it, day, f, "fallback", venueCapped, dayCapped);
     }
   }
   return out;
@@ -311,6 +324,13 @@ export function timingMode(moves) {
 export const LATE_START_MOVE = "late-start-spread";
 export function lateStartFloorOn(moves) {
   return !(moves ?? []).some((m) => m.key === LATE_START_MOVE && m.answer === "no");
+}
+
+/** The dashboard action item for the day cap (2026-12-28): no more than four story
+ *  posts a day. Andy's "No, don't" lets a day hold as many as the venue cap allows. */
+export const DAY_CAP_MOVE = "four-posts-a-day";
+export function dayCapOn(moves) {
+  return !(moves ?? []).some((m) => m.key === DAY_CAP_MOVE && m.answer === "no");
 }
 
 /**

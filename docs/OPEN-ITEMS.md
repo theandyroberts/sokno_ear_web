@@ -37,46 +37,47 @@ retired; where an old one appears below, its name is beside it. Things Andy can 
 **action items** on the dashboard (`node scripts/pub-status.mjs actions`; he does not want
 them called "moves", 2026-12-17).
 
-### 1. Posts keep their own days when the issue publishes late — shipped Dec 21, untested live
-**Opened:** 2026-12-21 · **Claude's** · **Action item:** `late-start-spread` · **Due: Wed 2026-12-23**
+### 1. No more than four posts a day — shipped Dec 28, first live week is No. 29
+**Opened:** 2026-12-28 · **Claude's** · **Action item:** `four-posts-a-day` · **Due: Wed 2026-12-30**
 
-No. 27 was published at 00:45 on Thursday Dec 17 (the Mac mini missed Tuesday, item 3), so every
-Wednesday slot was past when the week was approved and `spaceOutPosts` walked nine posts into
-Thursday's lead window twenty minutes apart (09:01–11:45): roundup 25, teaser 31, Reel 16, trivia 15.
-`dripFloorDay` in `scripts/ig-schedule.mjs` makes the floor the staging day when it is after
-publish day; `ig-queue.mjs` passes it to `assignTimingArms` (a post whose day-before has passed is
-`no-room` and keeps its own day and hour) and `placeDaySlots`; four tests in `tests/ig-timing.test.ts`.
-Andy's "No, don't" keeps the old floor (`lateStartFloorOn`). *Measures:* the "late start" warning
-the next time a week is staged after its date; no run of more than three posts inside an hour;
-the roundup back above 45. *Close:* after the first live late start, or after four clean weeks.
-`docs/ig-reviews/2026-12-21.md`, finding 4.
+Two readings a week apart (Dec 21, Dec 28) of posts per day since No. 17 have the same shape: days
+with three or four posts read a median 43–46 (unshared 38.5–42), days with five or six 34.5–36.5
+(unshared 32–34), the share rate flat across the rows. `MAX_POSTS_PER_DAY = 4` in
+`scripts/ig-schedule.mjs`; `placeDaySlots` moves a day's fifth story post to the evening before like a
+venue's third, never before the floor day, and keeps it on its own day over the cap when every day is
+full; lead cards do not count; `ig-queue.mjs` passes `maxPerDay` from Andy's answer (`dayCapOn`) and
+warns on every move. Five tests. Caveat on the record: the five-and-six-post days are the big weeks,
+which also carry more of a venue's third and fourth stories. *Measures:* no day with more than four
+story posts from No. 29; the unshared first-reading median holds above 40. *Close:* after two live
+weeks under the cap, or on Andy's "No, don't". `docs/ig-reviews/2026-12-28.md`, finding 5.
 
-### 2. Collaborator invites off — first week measured, Andy's answer still open
-**Opened:** 2026-12-16 · **Age: 5 days** (as of 2026-12-21) · **Claude's** · **Action item:** `collab-invites-off` · **Due: Wed 2026-12-23**
+### 2. Posts keep their own days when the issue publishes late — approved Dec 22, untested live
+**Opened:** 2026-12-21 · **Age: 7 days** (as of 2026-12-28) · **Claude's** · action item `late-start-spread` closed (Andy: go, 2026-12-22 17:12Z)
 
-Three weeks, 26 invites, none accepted; `COLLAB_INVITES_HELD = true` in `scripts/ig-container.mjs`.
-First live week (No. 27): no `collaborators` on any of 19 posts; 5 of 19 shared (26%), inside the
-20–30% band. Andy's note on Dec 16: the question was confusing. Re-registered Dec 21 as "Keep
-collaborator invites off?" with Yes (stay off) and No (one invite per venue per week back from
-Wednesday) spelled out; `handled`. *Close:* on his answer, or at the Dec 28 review if none.
+`dripFloorDay` in `scripts/ig-schedule.mjs` makes the floor the staging day when it is after publish
+day (No. 27 was staged at 01:05 the day after and nine posts went out twenty minutes apart). No. 28
+was published early (Mon Dec 21, 16:35), so the floor never moved and the fix has not run live.
+*Measures:* the "late start" warning the next time a week is staged after its date; no run of more
+than three posts inside an hour; the roundup above 45 (it read 70 this week on an ordinary start).
+*Close:* after the first live late start, or after four clean weeks (one so far).
 
 ### 3. The Mac mini missed its Monday and Tuesday tasks (Dec 14–15)
-**Opened:** 2026-12-16 · **Age: 5 days** (as of 2026-12-21) · **Claude's** · alerting — push sent 2026-12-16
+**Opened:** 2026-12-16 · **Age: 12 days** (as of 2026-12-28) · **Claude's** · alerting — push sent 2026-12-16
 
-The Dec 14 Instagram review fired on Dec 16 at 12:04; the Dec 15 research, draft, audio and party
-plan had not run by noon Wednesday, so No. 27 was published at 00:45 Thursday and the drip ran
-Thursday to Saturday (item 1 is the consequence). **Dec 21:** the Monday review fired at 09:00 on
-time. *To close:* the Tuesday Dec 22 tasks fire on time (the Dec 23 publish check will say).
+The Dec 14 review fired on Dec 16; the Dec 15 draft tasks did not run and No. 27 published at 00:45
+Thursday. Since: the Dec 21 review fired at 09:00; the Dec 22 research, draft, audio and party plan
+ran on time (No. 28 published Mon Dec 21 16:35, two days ahead for Christmas week); the Dec 28 review
+fired at 09:00. *To close:* the Dec 29 Tuesday tasks fire on time — two clean Tuesdays in a row.
 
 ### 4. Text alerts are off
-**Opened:** 2026-11-14 · **Age: 37 days** (as of 2026-12-21) · **Andy's hands** · **Action item:** `text-alerts-on` (new Dec 21) · alerting — email sent 2026-11-14 and 2026-11-15, push re-sent 2026-11-30 (age 16), named in the SEO alert email 2026-12-01; on the Instagram dashboard from 2026-12-21
+**Opened:** 2026-11-14 · **Age: 44 days** (as of 2026-12-28) · **Andy's hands** · **Action item:** `text-alerts-on` (on the Instagram dashboard since 2026-12-21, no answer) · alerting — email sent 2026-11-14 and 2026-11-15, push re-sent 2026-11-30 (age 16), named in the SEO alert email 2026-12-01
 
-`scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env`
-has `AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO`, so no alert has ever gone out as a
-text. Email works, and `PushNotification` reaches the phone only while Remote Control is on.
-Nothing in the pipeline is blocked by it; it means a permanent post failure reaches Andy by
-email and push only. *To close:* the key and his mobile number in that `.env` (the dashboard
-item says exactly that); then a test with `node --env-file=.env scripts/notify.mjs`.
+`scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env` still has
+`AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO` (checked 2026-12-28), so no alert has ever gone out
+as a text. Email works, and `PushNotification` reaches the phone only while Remote Control is on.
+Nothing in the pipeline is blocked by it; it means a permanent post failure reaches Andy by email and
+push only. *To close:* the key and his mobile number in that `.env` (the dashboard item says exactly
+that); then a test with `node --env-file=.env scripts/notify.mjs`.
 
 ---
 
@@ -84,6 +85,8 @@ item says exactly that); then a test with `node --env-file=.env scripts/notify.m
 
 | Item | Opened | Closed | What fixed it |
 | --- | --- | --- | --- |
+| Collaborator invites off (the first week measured Dec 21; Andy's answer asked for) | 2026-12-16 | 2026-12-28 | Second week without invites: 3 of 12 posts shared (25%), against 26% the week before and 17–25% in the invite weeks. `COLLAB_INVITES_HELD` stays; `collab-invites-off` closed with no answer needed; `docs/ig-reviews/2026-12-28.md` |
+| SouthSide Garage's posts went out untagged (its Dec 24 brunch post was shared anyway and read 82) | 2026-12-28 | 2026-12-28 | `southside-garage` → `@southsidegarageknox` added to `content/ig-handles.json`, verified from the link on southsidegarageknox.com; the next build tags it |
 | Instagram frozen (Andy's decision, Dec 11; the way back was the `instagram-restart` button) | 2026-12-11 | 2026-12-21 | Andy answered Go on Dec 16 17:32Z; thawed 01:05 Dec 17 (`ig-freeze.sh thaw`, `ig-approve.mjs --force`, `INSTAGRAM_FROZEN` off). First thawed week: 19 of 19 posted on their slots, nothing failed; `docs/ig-reviews/2026-12-21.md` |
 | A class on a new date is a new post, not a repeat (`isNewDate`, untested for three weeks) | 2026-11-30 | 2026-12-21 | First live case: Santa Paws at Hi-Wire ran Dec 4 (52, unshared), was postponed, and rode the No. 27 drip on Dec 19 as a new post — 355 reach, two shares, the second-best post ever. `new-date-rides` closed |
 | A word with Hi-Wire (Andy's, the venue had never shared one of ten tagged posts) | 2026-12-07 | 2026-12-21 | Andy marked Done on Dec 16; Hi-Wire's Santa Paws post was shared twice on Dec 19 and the Holi-Slay feature once. Both carried a second organisation's handle; `hiwire-hello` closed |

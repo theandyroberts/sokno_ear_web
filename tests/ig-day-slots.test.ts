@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { placeDaySlots, SAME_DAY_GAP_H, EARLIEST_STORY_HOUR, MAX_VENUE_POSTS_PER_DAY } from "../scripts/ig-schedule.mjs";
+import { placeDaySlots, dayCapOn, SAME_DAY_GAP_H, EARLIEST_STORY_HOUR, MAX_VENUE_POSTS_PER_DAY, MAX_POSTS_PER_DAY } from "../scripts/ig-schedule.mjs";
 
 const slot = (key: string, day: string, hour: number) => ({ key, day, hour });
 
@@ -22,7 +22,8 @@ describe("placeDaySlots", () => {
       slot("fungi-workshop", "2026-09-20", 9), // 12:30 start
       slot("bluegrass-jam", "2026-09-20", 11), // 14:00 start
     ];
-    const out = placeDaySlots(wanted);
+    // The clock and the venue cap on their own (the day cap came Dec 28 and has its own tests).
+    const out = placeDaySlots(wanted, { maxPerDay: 0 });
 
     for (const day of ["2026-09-19", "2026-09-20"]) {
       const hours = [...out.values()].filter((s) => s.day === day).map((s) => s.hour).sort((a, b) => a - b);
@@ -64,7 +65,7 @@ describe("placeDaySlots", () => {
 
   it("falls back to the first free hour when the whole day before is full", () => {
     const friday = [8, 10, 12, 14, 16, 18, 20].map((h) => slot(`fri${h}`, "2026-09-18", h));
-    const out = placeDaySlots([...friday, slot("sat1", "2026-09-19", 9), slot("sat2", "2026-09-19", 8)]);
+    const out = placeDaySlots([...friday, slot("sat1", "2026-09-19", 9), slot("sat2", "2026-09-19", 8)], { maxPerDay: 0 });
     expect(out.get("sat2")).toMatchObject({ day: "2026-09-19", hour: 8, how: "fallback" });
   });
 
@@ -104,7 +105,7 @@ describe("placeDaySlots — venue cap (A16)", () => {
       at("d", "2026-09-26", 16, "@kernsknox"),
       at("e", "2026-09-26", 18),
       at("f", "2026-09-26", 20),
-    ]);
+    ], { maxPerDay: 0 });
     expect([...out.values()].every((s) => s.day === "2026-09-26" && s.how === "as-wanted")).toBe(true);
   });
 
@@ -136,7 +137,7 @@ describe("placeDaySlots — venue cap (A16)", () => {
 
   it("a clock overflow still only looks one day back", () => {
     const friday = [8, 10, 12, 14, 16, 18, 20].map((h) => at(`fri${h}`, "2026-09-18", h));
-    const out = placeDaySlots([...friday, at("sat1", "2026-09-19", 9, IJAMS), at("sat2", "2026-09-19", 8, "@kernsknox")]);
+    const out = placeDaySlots([...friday, at("sat1", "2026-09-19", 9, IJAMS), at("sat2", "2026-09-19", 8, "@kernsknox")], { maxPerDay: 0 });
     expect(out.get("sat2")).toMatchObject({ day: "2026-09-19", hour: 8, how: "fallback" });
     expect(out.get("sat2")!.venueCapped).toBeUndefined();
   });
@@ -158,7 +159,8 @@ describe("placeDaySlots — venue cap (A16)", () => {
       at("harvest-moon-paddle", "2026-09-26", 16, IJAMS),
       at("renew-in-nature", "2026-09-26", 19, IJAMS),
     ];
-    const out = placeDaySlots(wanted, { floorDay: "2026-09-23" });
+    // The venue cap on its own, as it was judged in September (the day cap came Dec 28).
+    const out = placeDaySlots(wanted, { floorDay: "2026-09-23", maxPerDay: 0 });
     expect(out.size).toBe(wanted.length);
 
     // As it went out: Thursday carried 3 Ijams banners and Saturday 4.
@@ -181,5 +183,52 @@ describe("placeDaySlots — venue cap (A16)", () => {
     }
     expect(out.get("wildflower-walk")).toMatchObject({ day: "2026-09-23", hour: 21 });
     expect(out.get("playing-possum")).toMatchObject({ day: "2026-09-25", hour: 21 });
+  });
+});
+
+describe("placeDaySlots — four posts a day (the Dec 28 review)", () => {
+  const v = (key: string, day: string, hour: number, venue: string) => ({ key, day, hour, venue });
+
+  it("has a cap of four, and leaves a four-post day alone", () => {
+    expect(MAX_POSTS_PER_DAY).toBe(4);
+    const out = placeDaySlots([v("a", "2026-12-31", 9, "x"), v("b", "2026-12-31", 13, "y"), v("c", "2026-12-31", 17, "z"), v("d", "2026-12-31", 21, "w")]);
+    expect([...out.values()].every((s) => s.day === "2026-12-31" && s.how === "as-wanted")).toBe(true);
+  });
+
+  it("moves a day's fifth post to the evening before and keeps the four closest to their events", () => {
+    // Five venues, one post each, so the venue cap never bites: only the day cap does.
+    const out = placeDaySlots([
+      v("one", "2026-12-31", 9, "a"), v("two", "2026-12-31", 11, "b"), v("three", "2026-12-31", 15, "c"),
+      v("four", "2026-12-31", 19, "d"), v("five", "2026-12-31", 21, "e"),
+    ]);
+    expect([...out.values()].filter((s) => s.day === "2026-12-31")).toHaveLength(4);
+    expect(out.get("one")).toMatchObject({ day: "2026-12-30", hour: 21, how: "evening-before", dayCapped: true });
+    for (const k of ["two", "three", "four", "five"]) expect(out.get(k)).toMatchObject({ day: "2026-12-31", how: "as-wanted" });
+  });
+
+  it("never moves a capped post before the floor day; it stays on its own day, over the cap, and says so", () => {
+    const out = placeDaySlots([
+      v("one", "2026-12-31", 9, "a"), v("two", "2026-12-31", 11, "b"), v("three", "2026-12-31", 15, "c"),
+      v("four", "2026-12-31", 19, "d"), v("five", "2026-12-31", 21, "e"),
+    ], { floorDay: "2026-12-31" });
+    expect(out.get("one")).toMatchObject({ day: "2026-12-31", how: "over-day-cap", dayCapped: true });
+    expect([...out.values()].filter((s) => s.day === "2026-12-31")).toHaveLength(5);
+  });
+
+  it("looks a day further back when the day before is full too", () => {
+    const full = (day: string, p: string) => [v(`${p}1`, day, 9, `${p}a`), v(`${p}2`, day, 13, `${p}b`), v(`${p}3`, day, 17, `${p}c`), v(`${p}4`, day, 21, `${p}d`)];
+    const out = placeDaySlots([...full("2026-12-30", "w"), ...full("2026-12-31", "t"), v("extra", "2026-12-31", 8, "zz")]);
+    expect(out.get("extra")).toMatchObject({ day: "2026-12-29", how: "days-before", dayCapped: true });
+  });
+
+  it("is off at maxPerDay 0 (Andy's No, don't)", () => {
+    const out = placeDaySlots([
+      v("one", "2026-12-31", 9, "a"), v("two", "2026-12-31", 11, "b"), v("three", "2026-12-31", 15, "c"),
+      v("four", "2026-12-31", 19, "d"), v("five", "2026-12-31", 21, "e"),
+    ], { maxPerDay: 0 });
+    expect([...out.values()].filter((s) => s.day === "2026-12-31")).toHaveLength(5);
+    expect(dayCapOn([{ key: "four-posts-a-day", answer: "no" }])).toBe(false);
+    expect(dayCapOn([{ key: "four-posts-a-day", answer: "go" }])).toBe(true);
+    expect(dayCapOn([])).toBe(true);
   });
 });
