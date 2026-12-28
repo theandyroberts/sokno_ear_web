@@ -5,11 +5,11 @@
  "episode": 28,
  "kicker": "Week of Dec 21 · episode No. 28 · read Dec 28",
  "railKind": "567 followers · the pink roundabout",
- "headline": "A phone clip reached 1,728; followers up 56; every post on time.",
+ "headline": "A drone clip reached 1,728; followers up 56; every post on time.",
  "verdicts": [
   { "label": "Growth", "tone": "ok", "text": "+56 followers; 63 joined, 6 left" },
   { "label": "Reach", "tone": "ok", "text": "1,985 people, the most in any week" },
-  { "label": "The phone clip", "tone": "ok", "text": "1,728 from one ten-second video" },
+  { "label": "The drone clip", "tone": "ok", "text": "1,728 from one ten-second video" },
   { "label": "The drip", "tone": "ok", "text": "12 of 12 on time; median 56" }
  ],
  "tiles": [
@@ -28,7 +28,7 @@
   {
    "label": "Reach, the week's posts", "value": "757", "good": "up",
    "series": [113, 84, 63, 128, 104, 106, 89, 41, 101, 69, 47, 926, 675, 966, 1081, 874, 1763, 505, 593, 899, 443, 1215, 757],
-   "vsLast": { "dir": "down", "tone": "ok", "text": "1,215 last week on 19 posts; 12 posts this week over five days, none under 26. Your phone clip (1,728) is not in this number; it is in the next one" },
+   "vsLast": { "dir": "down", "tone": "ok", "text": "1,215 last week on 19 posts; 12 posts this week over five days, none under 26. Your drone clip (1,728) is not in this number; it is in the next one" },
    "vsBase": "best before October was 128"
   },
   {
@@ -44,12 +44,12 @@
    "vsBase": "10 in September"
   }
  ],
- "tilesNote": "Lines run from July to now. Reach per post counts the twelve posts of the drip at two to six days old; a post usually grows another quarter by its second week. The pink roundabout clip, posted from Andy's phone on Tuesday night, is in the account's totals but not in the drip's per-post numbers.",
+ "tilesNote": "Lines run from July to now. Reach per post counts the twelve posts of the drip at two to six days old; a post usually grows another quarter by its second week. The pink roundabout clip, Andy's drone footage posted Tuesday night, is in the account's totals but not in the drip's per-post numbers.",
  "lifetime": { "posts": 303, "reach": 16327, "views": 24649, "likes": 350, "shares": 74, "comments": 19, "saves": 9 },
  "week": [
   { "id": "weekend-roundup", "day": "Tue", "time": "09:16", "reach": 70, "title": "Weekend roundup · 9 stories · the morning after the publish · five likes, a save · back above 45", "img": "/insta/img/soknoear/2026-12-23_episode-drop.jpg" },
   { "id": "specials-board", "day": "Tue", "time": "21:00", "reach": 39, "title": "The week's board · Earl's Christmas Eve hours and the weekend's deals · five venues tagged · unshared", "img": "/insta/img/soknoear/2026-12-23_specials-board.jpg" },
-  { "id": "pink-roundabout", "day": "Tue", "time": "22:33", "reach": 1728, "title": "Is that roundabout pink? · a ten-second clip from Andy's phone · seven shares, 28 likes, watched 10 s · the best post the account has ever had, by four times", "img": "/insta/img/soknoear/2026-12-22_pink-roundabout.jpg", "group": "phone" },
+  { "id": "pink-roundabout", "day": "Tue", "time": "22:33", "reach": 1728, "title": "Is that roundabout pink? · ten seconds of Andy's drone footage · seven shares, 28 likes, watched 10 s · the best post the account has ever had, by four times", "img": "/insta/img/soknoear/2026-12-22_pink-roundabout.jpg", "group": "drone" },
   { "id": "cozy-crafting-fly-by-night", "day": "Wed", "time": "09:00", "reach": 54, "title": "Knox Dyke Nite's Cozy Crafting at Fly by Night · the feature · a save, a profile visit · unshared", "img": "/insta/img/soknoear/2026-12-23_cozy-crafting-fly-by-night.jpg" },
   { "id": "reel", "day": "Wed", "time": "13:01", "reach": 54, "title": "The Reel · 30 s · the best of ten Reels and its first share ever · watched 6.8 s", "img": "/insta/img/soknoear/2026-12-23_reel.jpg", "group": "shared" },
   { "id": "new-bike-baker-creek", "day": "Wed", "time": "19:00", "reach": 74, "title": "The new bike at Baker Creek Bike Park · a day early · a comment, a follow · unshared", "img": "/insta/img/soknoear/2026-12-23_new-bike-baker-creek.jpg" },
@@ -62,12 +62,12 @@
   { "id": "reset-renew-rejuvenate-ijams", "day": "Sat", "time": "08:00", "reach": 158, "title": "Yoga at Ijams, then the quarry plunge with Sauna House · a day early · shared twice, five likes, a follow · the week's best post from the drip", "img": "/insta/img/soknoear/2026-12-23_reset-renew-rejuvenate-ijams.jpg", "group": "shared" }
  ],
  "weekLegend": [
-  { "group": "phone", "label": "Posted from Andy's phone, outside the drip" },
+  { "group": "drone", "label": "Andy's own footage, posted outside the drip" },
   { "group": "shared", "label": "The venue or the act shared it" },
   { "group": "plain", "label": "Single posts on their own slot" }
  ],
  "worked": [
-  { "title": "The pink roundabout, from Andy's phone", "reach": 1728, "img": "/insta/img/soknoear/2026-12-22_pink-roundabout.jpg", "why": "Your phone, Tuesday night: seven shares, 28 likes, ten seconds watched. Four times our best ever." },
+  { "title": "The pink roundabout, Andy's drone", "reach": 1728, "img": "/insta/img/soknoear/2026-12-22_pink-roundabout.jpg", "why": "Your drone, Tuesday night: seven shares, 28 likes, ten seconds watched. Four times our best ever." },
   { "title": "Yoga at Ijams, then the quarry plunge", "reach": 158, "img": "/insta/img/soknoear/2026-12-23_reset-renew-rejuvenate-ijams.jpg", "why": "Shared twice, five likes, a follow. Ijams and Sauna House tagged; the best drip post." },
   { "title": "Dia de brunch at SouthSide Garage", "reach": 82, "img": "/insta/img/soknoear/2026-12-23_dia-de-brunch-southside-garage.jpg", "why": "Shared once, a comment, and untagged: the handle was not verified. It is now." }
  ],
@@ -77,10 +77,10 @@
   { "title": "The week's board", "reach": 39, "img": "/insta/img/soknoear/2026-12-23_specials-board.jpg", "why": "Tuesday night, the evening before the issue. Five venues tagged in the picture; none shared it." }
  ],
  "learned": {
-  "title": "One clip from a phone beat every post the pipeline has ever made",
-  "note": "The pink roundabout clip went up from Andy's phone at 10:33 on Tuesday night: ten seconds of one odd local thing, a question in the caption, no venue, no event. By Monday it had reached 1,728 people with seven shares, and 54 of the week's 56 new followers arrived in the five days after it. The pipeline's best post ever, Santa Paws at Hi-Wire, has 415. The weekly Reel, cut from the week's artwork, has never passed 54. Real footage of the neighbourhood is the thing this account has not had, and only a person with a phone can shoot it.",
+  "title": "One drone clip beat every post the pipeline has ever made",
+  "note": "The pink roundabout clip, Andy's drone footage, went up at 10:33 on Tuesday night: ten seconds of one odd local thing, a question in the caption, no venue, no event. By Monday it had reached 1,728 people with seven shares, and 54 of the week's 56 new followers arrived in the five days after it. The pipeline's best post ever, Santa Paws at Hi-Wire, has 415. The weekly Reel, cut from the week's artwork, has never passed 54. Real footage of the neighbourhood is the thing this account has not had, and only a person with a camera in the neighbourhood can shoot it.",
   "rows": [
-   { "label": "The pink roundabout clip, from Andy's phone", "value": 1728, "note": "Dec 22 · seven shares · 10 s watched", "tone": "ok" },
+   { "label": "The pink roundabout clip, Andy's drone", "value": 1728, "note": "Dec 22 · seven shares · 10 s watched", "tone": "ok" },
    { "label": "Santa Paws at Hi-Wire, the drip's best ever", "value": 415, "note": "Dec 19 · two shares", "tone": "ink" },
    { "label": "Yoga and the quarry plunge, this week's best drip post", "value": 158, "note": "Dec 26 · two shares", "tone": "ink" },
    { "label": "The weekly Reel, its best of ten", "value": 54, "note": "Dec 23 · one share · 6.8 s watched", "tone": "ink" }
@@ -93,7 +93,7 @@
   { "label": "Posts the venue or act shared", "value": 3, "max": 12, "display": "3/12", "note": "four shares; five of 19 last week", "tone": "warn" }
  ],
  "bestEver": [
-  { "title": "The pink roundabout", "reach": 1728, "img": "/insta/img/soknoear/2026-12-22_pink-roundabout.jpg", "why": "A ten-second phone clip of the new roundabout on Sevier Ave, Dec 22. New this week, and the best by four times." },
+  { "title": "The pink roundabout", "reach": 1728, "img": "/insta/img/soknoear/2026-12-22_pink-roundabout.jpg", "why": "Ten seconds of drone footage of the new roundabout on Sevier Ave, Dec 22. New this week, and the best by four times." },
   { "title": "Santa Paws at Hi-Wire", "reach": 415, "img": "/insta/img/soknoear/2026-12-16_santa-paws-hiwire.jpg", "why": "Dog photos with Santa and adoptable dogs from the Humane Society. Dec 19, a day early." },
   { "title": "Opt Outside at Ijams", "reach": 391, "img": "/insta/img/soknoear/2026-11-25_opt-outside-ijams.jpg", "why": "A naturalist's family hike on Black Friday morning. Nov 25, a day early." },
   { "title": "The Enchanted Forest at Ijams", "reach": 354, "img": "/insta/img/soknoear/2026-10-21_enchanted-forest.jpg", "why": "Puppets and animal ambassadors at the quarry. Oct 24." },
@@ -103,9 +103,9 @@
  "moves": [
   {
    "key": "phone-clip-this-week", "owner": "andy",
-   "title": "Shoot another short phone clip this week",
+   "title": "Shoot another short clip this week",
    "why": "Your pink roundabout clip reached 1,728 people, four times our best ever, with seven shares. Most of this week's 56 new followers arrived the two days after it.",
-   "plan": "Ten seconds of real footage of one odd, local thing, posted from your phone any evening this week, with a question in the caption like the last one. Only you can shoot it. Mark Done when it is up; Not this week if the week gets away from you.",
+   "plan": "Ten seconds of real footage of one odd, local thing, drone or phone, posted any evening this week, with a question in the caption like the last one. Only you can shoot it. Mark Done when it is up; Not this week if the week gets away from you.",
    "due": "2027-01-03"
   },
   {
