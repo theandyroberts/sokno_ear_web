@@ -20,7 +20,7 @@
         "headline": "Ten-dollar Patrón mango ritas on New Year's Eve, and the last day of the gift-card bonus",
         "sub": "11 to 10 · $50 card gets a $10 bonus voucher through today · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "thu-redbud",
@@ -38,7 +38,7 @@
         "headline": "Open three to ten on New Year's Eve, the Eclipse Black Lager on tap",
         "sub": "3 to 10 · Redbud's food ordered downstairs till 9 · 2020 Barber St",
         "cat": "drink",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "thu-southside",
@@ -47,7 +47,7 @@
         "headline": "Business as usual on New Year's Eve, four to eleven",
         "sub": "Open 4 to 11 · closed New Year's Day · 1014 Sevier Ave",
         "cat": "drink",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "thu-printshop",
@@ -121,7 +121,7 @@
         "headline": "Spicy pineapple ritas for nine dollars, the Friday special, 11 to 10",
         "sub": "$9 spicy ritas · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "fri-soknotaco",
@@ -139,7 +139,7 @@
         "headline": "New Year's Day pints, three to eleven",
         "sub": "Open 3 to 11 · 2020 Barber St",
         "cat": "drink",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "fri-printshop",
@@ -180,6 +180,15 @@
     ],
     "Sat": [
       {
+        "id": "sat-slowkno",
+        "time": "8:00 AM",
+        "venue": "SlowKno Running Club · Mead's Quarry, 3518 Island Home Pike",
+        "headline": "Free trail run from the quarry, four or eight miles, all paces",
+        "sub": "8 AM · free · meet at Mead's Quarry · 3518 Island Home Pike",
+        "cat": "star",
+        "href": "/2026-12-30/resolution-planner"
+      },
+      {
         "id": "sat-puckers-brunch",
         "time": "9:00 AM",
         "venue": "Puckers Sports Grill · 222 E Blount Ave",
@@ -195,7 +204,7 @@
         "headline": "Yoga with Rigazzi Wellness, then a pint",
         "sub": "10:30 class, all levels · 1532 Island Home Ave",
         "cat": "star",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/resolution-planner"
       },
       {
         "id": "sat-sab-brunch",
@@ -204,7 +213,7 @@
         "headline": "Brunch eleven to two",
         "sub": "Weekend brunch · 1120 Sevier Ave",
         "cat": "food",
-        "href": "/2026-12-30/specials-board"
+        "href": "https://sevieravenueburgerco.com/"
       },
       {
         "id": "sat-southside",
@@ -213,7 +222,7 @@
         "headline": "Open noon to midnight, back from the holiday",
         "sub": "12 to 12 · 1014 Sevier Ave",
         "cat": "drink",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "sat-puckers-game",
@@ -281,13 +290,31 @@
     ],
     "Sun": [
       {
+        "id": "sun-kmc",
+        "time": "8:30 AM",
+        "venue": "Knoxville Movement Collective · Mia Piccola, 1014 Sevier Ave",
+        "headline": "Sunday morning run from the coffee bar, about two and a half miles",
+        "sub": "8:30 · free · latte after · 1014 Sevier Ave",
+        "cat": "star",
+        "href": "/2026-12-30/resolution-planner"
+      },
+      {
+        "id": "sun-slowkno",
+        "time": "10:00 AM",
+        "venue": "SlowKno Running Club · Baker Creek Preserve, 3700 Lancaster Dr",
+        "headline": "Free trail run around Baker Creek, three and a half miles",
+        "sub": "10 AM · free · 3700 Lancaster Dr SE",
+        "cat": "star",
+        "href": "/2026-12-30/resolution-planner"
+      },
+      {
         "id": "sun-puckers-brunch",
         "time": "9:00 AM",
         "venue": "Puckers Sports Grill · 222 E Blount Ave",
         "headline": "Sunday brunch from nine",
         "sub": "Brunch 9–2 · 222 E Blount Ave, Suite 1030",
         "cat": "food",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/puckers-hotline-vanderbilt"
       },
       {
         "id": "sun-soknotaco",
@@ -305,7 +332,7 @@
         "headline": "Dia de brunch with mimosa and Bloody Mary specials",
         "sub": "11 to 3 · 1014 Sevier Ave",
         "cat": "food",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "sun-earls",
@@ -314,7 +341,7 @@
         "headline": "Seven-dollar mimosas and Bloody Marys on the river",
         "sub": "11 to 10 · 610 Waterfront Dr",
         "cat": "drink",
-        "href": "/2026-12-30/specials-board"
+        "href": "/2026-12-30/new-years-eve-specials"
       },
       {
         "id": "sun-sab",
@@ -323,7 +350,7 @@
         "headline": "Brunch eleven to two",
         "sub": "Weekend brunch · 1120 Sevier Ave",
         "cat": "food",
-        "href": "/2026-12-30/specials-board"
+        "href": "https://sevieravenueburgerco.com/"
       },
       {
         "id": "sun-rrr",

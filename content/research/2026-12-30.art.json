@@ -43,11 +43,17 @@
       "aspect": "1:1",
       "prompt": "A vintage local-newspaper engraving: a barred owl perched on a bare oak branch at night, seen from the front with its round head turned a little to its left and its large dark eyes fixed on the viewer, the fine barring of its chest feathers and the pale disc of its face drawn in close hatching, two bare twigs crossing behind it, cropped so the owl's head and chest fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page."
     },
-    "specials-board": {
+    "new-years-eve-specials": {
       "file": "champagne_cork_pop_coupes.jpg",
       "aspect": "1:1",
       "prompt": "A vintage local-newspaper engraving: a bottle of sparkling wine standing in a silver ice bucket at the instant the cork flies, foam bursting from the neck and running down the glass, the cork tumbling in the air at the top edge of the frame, two empty coupe glasses waiting beside the bucket, chips of ice and condensation on the metal, cropped tight so the neck of the bottle, the foam, the bucket's rim and the coupes fill the frame, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page.",
-      "note": "Second render. The first held the bottle in a hand whose index finger sat behind the bottle (thumb and three fingertips visible, the fourth unaccounted for), so the bottle went into an ice bucket and the hand went away; v2 has no hands and reads clean at full size (2026-12-28)."
+      "note": "Second render. The first held the bottle in a hand whose index finger sat behind the bottle (thumb and three fingertips visible, the fourth unaccounted for), so the bottle went into an ice bucket and the hand went away; v2 has no hands and reads clean at full size (2026-12-28). Story split 2026-12-28 at Andy's ask: the champagne stays on the New Year's Eve specials article."
+    },
+    "resolution-planner": {
+      "file": "runner_finish_line_checkered_flag.jpg",
+      "aspect": "1:1",
+      "prompt": "A vintage local-newspaper engraving: a laughing woman runner in a knit beanie, long-sleeve top and full-length leggings breaking through a finish-line ribbon chest first with both fists raised, a big checkered finish flag planted on a pole just behind her with its cloth waving across the top corner, cropped from the hips up, her face three-quarter to the viewer with her eyes below the top eighth of the picture, large in the frame. It is so big it runs off at least two edges of the square, with almost no empty paper; what little shows is plain, clean warm cream #F3E8D2, so the subject pops off the page.",
+      "note": "Andy asked for a finish-line checkered flag for the resolution planner (2026-12-28). First render shipped: two raised fists, four fingers and a thumb each, counted at full size; the flag runs across the whole top edge rather than one corner, which reads fine; eyes at 30% from the top; at 120 px it reads 'finish line'."
     }
   }
 }

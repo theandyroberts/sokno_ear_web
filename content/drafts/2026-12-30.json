@@ -941,72 +941,42 @@
       }
     },
     {
-      "id": "specials-board",
+      "id": "new-years-eve-specials",
       "label": "Suttree Landing",
       "labelColor": "gold",
       "days": [
         "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
+        "Fri"
       ],
       "layout": "imageLeft",
       "venueKey": "earls",
-      "title": "The week's board: Earl's ten-dollar Patrón ritas on New Year's Eve and the last day of the gift-card bonus, Hi-Wire open both holidays, SouthSide Garage closed New Year's Day, brunch on Sunday, and where the run clubs meet for the resolution crowd",
+      "title": "New Year's Eve specials: ten-dollar Patrón ritas at Earl's, the last day of its gift-card bonus, and who is open on the holiday",
       "facts": [
         {
           "label": "Earl's",
-          "value": "Thu $10 Patrón mango ritas · Fri $9 spicy pineapple ritas · Sat $8 house margaritas and $2 off all beer · Sun $7 mimosas and Bloody Marys · 11 AM – 10 PM · 610 Waterfront Dr · the $50 gift card with a $10 bonus ends Dec 31"
+          "value": "New Year's Eve: $10 Patrón mango ritas, 11 AM – 10 PM · the $50 gift card with a $10 bonus voucher ends Dec 31 · a drink special every day after ($9 spicy pineapple ritas Fri, $8 house ritas Sat, $7 mimosas and Bloody Marys Sun) · 610 Waterfront Dr"
         },
         {
-          "label": "Hi-Wire",
-          "value": "New Year's Eve 3 – 10 · New Year's Day 3 – 11 · then Sat 12 – 11, Sun 12 – 9 · 2020 Barber St"
+          "label": "Open New Year's Eve",
+          "value": "Hi-Wire 3 – 10 · Printshop 4 PM – 2:45 AM · SouthSide Garage 4 – 11 · Redbud Kitchen 11 – 9 · Alliance Brewing noon – 10, last day of the three-crowler gift-card deal · Kern's till 9"
         },
         {
-          "label": "SouthSide Garage",
-          "value": "New Year's Eve business as usual, 4 – 11 · closed New Year's Day · Sat noon to midnight · Sun Dia de brunch 11 – 3 with mimosa and Bloody Mary specials · 1014 Sevier Ave"
-        },
-        {
-          "label": "Printshop and Redbud",
-          "value": "Printshop: NYE 4 – 2:45 AM, New Year's Day 4 – 9, $12 flights Friday, yoga Sat 10:30 · Redbud Kitchen: NYE 11 – 9, closed New Year's Day"
-        },
-        {
-          "label": "New year's routines",
-          "value": "SlowKno Running Club: free trail runs Sat 8 AM from Mead's Quarry (4 or 8 miles) and Sun 10 AM around Baker Creek Preserve (3.5 miles), Tuesdays 6:30 at the Suttree Landing pavilion · Knoxville Track Club's Flying Pints run from Alliance Brewing, Mondays 6:30, 3 or 6 miles, next Jan 4 · Knoxville Movement Collective's Sunday run, 8:30 from Mia Piccola, 1014 Sevier Ave · Printshop yoga Sat 10:30 · yoga and sauna at Ijams Nature Center Sun 11:30, $41 · LB Endurance swim clinic Sun 1:15 at the Pilot Family YMCA pool, $53"
-        },
-        {
-          "label": "Elsewhere",
-          "value": "Alliance Brewing: three crowlers to go earn a $10 gift card through Dec 31, noon – 10 · Puckers: Pucker Hour 5 – 6 weekdays, brunch from 9 Sat and Sun · Sevier Ave Burger: brunch Sat–Sun 11 – 2 · SoKno Taco: Singo Thursday at 7, all-day happy hour Sunday · Kern's closes at 9 on NYE and 10 on New Year's Day"
+          "label": "New Year's Day",
+          "value": "Hi-Wire 3 – 11 · Printshop 4 – 9 with $12 flights · Kern's till 10 · SouthSide Garage and Redbud Kitchen closed; the Garage is back Saturday at noon and for Sunday's Dia de brunch, 11 – 3"
         }
       ],
       "body": [
         {
           "type": "paragraph",
-          "text": "Earl's, in its enclosed river patio on Waterfront Drive, keeps its standing board through the holiday: New Year's Eve is a Thursday, so it is Patrón mango margarita night, ten dollars, and the Friday after is spicy pineapple ritas at nine, then eight-dollar house margaritas and two dollars off every beer Saturday and seven-dollar mimosas and Bloody Marys Sunday, 11 to 10 every day. December 31 is also the last day of the gift-card deal: buy a fifty-dollar card and a ten-dollar bonus voucher comes with it, good from January 1 to February 28. The kitchen's pimento cheese burger and the new bourbons are a month old, and the hat, the staff would like you to know, fits Iowa fans too."
+          "text": "Earl's, in its enclosed river patio on Waterfront Drive, has the New Year's Eve drink special on the avenue: Thursday is Patrón mango margarita night, ten dollars, 11 to 10. December 31 is also the last day of its gift-card deal, a fifty-dollar card with a ten-dollar bonus voucher good from January 1 to February 28. The specials keep going after the holiday, a different drink each day, and the hat, the staff would like you to know, fits Iowa fans too."
         },
         {
           "type": "subhead",
-          "text": "Who is open when"
+          "text": "Who is open"
         },
         {
           "type": "paragraph",
-          "text": "Hi-Wire posted its card: New Year's Eve 3 to 10, New Year's Day 3 to 11, with Redbud's food ordered downstairs and the Eclipse Black Lager that came out before Christmas on tap. SouthSide Garage is closed New Year's Day but otherwise business as usual, including New Year's Eve, which is 4 to 11 on a Thursday; Saturday it runs noon to midnight and Sunday brings the Dia de brunch from 11 to 3 with mimosa and Bloody Mary specials. Printshop is open until 2:45 in the morning on New Year's Eve and 4 to 9 on the day, Redbud serves New Year's Eve from 11 to 9 and closes for the holiday, and Kern's shuts at 9 on the 31st and 10 on the 1st."
-        },
-        {
-          "type": "subhead",
-          "text": "The rest of the avenue"
-        },
-        {
-          "type": "paragraph",
-          "text": "Alliance Brewing's crowler deal, any three to go and a ten-dollar gift card back, has its last day on New Year's Eve, when the taproom is open noon to 10; the brewery had posted hours only for Christmas. Puckers runs Pucker Hour 5 to 6 on weekdays and brunch from 9 both weekend mornings, with the Vanderbilt game on Saturday at 2. Sevier Ave Burger serves brunch 11 to 2 both days. SoKno Taco has Singo at 7 on Thursday and all-day happy hour Sunday. South Coast Pizza's site says only that it is open New Year's Eve and would like you to come."
-        },
-        {
-          "type": "subhead",
-          "text": "If the resolution is to move"
-        },
-        {
-          "type": "paragraph",
-          "text": "The free way to start the year is a run with people who will not drop you. SlowKno Running Club, the all-paces group that meets Tuesdays at 6:30 at the Suttree Landing pavilion for about three miles out and back (bring a headlamp), has weekend trail runs on its calendar: Saturday at 8 from Mead's Quarry, four or eight miles, and Sunday at 10 around Baker Creek Preserve, three and a half. The Knoxville Track Club's Flying Pints run leaves Alliance Brewing every Monday at 6:30 with a three-mile and a six-mile route, the first of the year on January 4, and Knoxville Movement Collective's Sunday morning run, about two and a half miles at any pace, meets at 8:30 at Mia Piccola, the coffee bar at 1014 Sevier Ave, with a latte after. For the stretch rather than the miles there is Printshop's yoga Saturday at 10:30 and the yoga-and-sauna session at Ijams Nature Center Sunday at 11:30. LB Endurance Lab, the triathlon coaches, start their 2027 swim clinic series Sunday afternoon at the Pilot Family YMCA pool on Winston Road, fifty-three dollars a clinic, and finish it in June in the river off Suttree Landing. The Track Club's New Year's Day 5K is across the river at Calhoun's on the River, 9 Friday morning."
+          "text": "Hi-Wire is open 3 to 10 on New Year's Eve and 3 to 11 on New Year's Day, with Redbud's food ordered downstairs and the Eclipse Black Lager on tap. Printshop pours until 2:45 in the morning on the Eve and 4 to 9 on the day, with twelve-dollar flights. SouthSide Garage is business as usual on the Eve, 4 to 11, closed New Year's Day, and back Saturday at noon and for Sunday's Dia de brunch. Redbud Kitchen serves 11 to 9 on the Eve and closes for the holiday. Alliance Brewing's crowler deal, any three to go and a ten-dollar gift card back, has its last day on the 31st, noon to 10. Kern's shuts at 9 on the Eve and 10 on the day."
         }
       ],
       "sources": [
@@ -1027,10 +997,6 @@
           "url": "https://www.instagram.com/southsidegarageknox/p/DhTa5pwxxs-/"
         },
         {
-          "label": "SouthSide Garage — specials",
-          "url": "https://www.southsidegarageknox.com/specials/"
-        },
-        {
           "label": "Printshop Beer Co. on Instagram — holiday hours",
           "url": "https://www.instagram.com/printshopbeer/p/DhRAZ7rSJfA/"
         },
@@ -1041,15 +1007,82 @@
         {
           "label": "Alliance Brewing on Instagram — the crowler deal",
           "url": "https://www.instagram.com/alliancebrewing/p/Dg-gZ9HETYQ/"
+        }
+      ],
+      "social": {
+        "igTags": [
+          "earls",
+          "hiwire",
+          "southside-garage",
+          "printshop",
+          "redbud",
+          "alliance"
+        ],
+        "igAct": {
+          "none": "holiday hours and a drink special across the avenue; no performer"
+        },
+        "igBanner": [
+          "New Year's Eve specials: Earl's $10 Patrón ritas, Hi-Wire open both days",
+          "Who is open on the holiday"
+        ],
+        "igBannerSkipCheck": true,
+        "igQuip": "Earl's ten-dollar Patrón ritas on New Year's Eve, and who is open on the holiday."
+      },
+      "image": "/assets/spots/no29_champagne_cork_pop_coupes.jpg"
+    },
+    {
+      "id": "resolution-planner",
+      "label": "Suttree Landing",
+      "labelColor": "gold",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "layout": "imageRight",
+      "venueKey": "suttree-landing",
+      "title": "Resolution planner: free run clubs Saturday, Sunday and Tuesday, yoga twice, and a swim clinic for the triathlon-curious",
+      "deck": "Nobody gets dropped, and most of it is free.",
+      "facts": [
+        {
+          "label": "SlowKno Running Club",
+          "value": "Sat 8 AM trail run from Mead's Quarry, 4 or 8 miles · Sun 10 AM around Baker Creek Preserve, 3.5 miles · Tuesdays 6:30 PM at the Suttree Landing pavilion, about 3 miles, bring a headlamp · all paces, free"
         },
         {
-          "label": "Kern's — holiday and winter hours",
-          "url": "https://kernsbakery.com/"
+          "label": "Knoxville Track Club",
+          "value": "Flying Pints run from Alliance Brewing, Mondays 6:30 PM, 3- or 6-mile routes, next Jan 4 · New Year's Day 5K across the river at Calhoun's on the River, Fri 9 AM, $44"
         },
         {
-          "label": "SoKno Taco Cantina — specials",
-          "url": "https://soknotaco.com/"
+          "label": "Knoxville Movement Collective",
+          "value": "Sunday run 8:30 AM from Mia Piccola, 1014 Sevier Ave, about 2.6 miles, any pace, free"
         },
+        {
+          "label": "Yoga",
+          "value": "Printshop with Rigazzi Wellness, Sat 10:30, all levels · yoga and sauna at Ijams Nature Center, Sun 11:30 – 2, $41"
+        },
+        {
+          "label": "LB Endurance Lab",
+          "value": "2027 swim clinic series for triathletes starts Sun 1:15 – 2:45 at the Pilot Family YMCA pool, $53 a clinic; the June 19 open-water clinic is in the river off Suttree Landing"
+        }
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "The free way to start the year is a run with people who will not drop you. SlowKno Running Club, the all-paces group that meets Tuesdays at 6:30 at the Suttree Landing pavilion for about three miles out and back, has weekend trail runs on its calendar: Saturday at 8 from Mead's Quarry, four or eight miles, and Sunday at 10 around Baker Creek Preserve, three and a half. Walkers are welcome, and so are dogs on a leash."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Knoxville Track Club's Flying Pints run leaves Alliance Brewing every Monday at 6:30 with a three-mile and a six-mile route, the first of the year on January 4. Knoxville Movement Collective's Sunday morning run, about two and a half miles at any pace, meets at 8:30 at Mia Piccola, the coffee bar at 1014 Sevier Ave, with a latte after. The Track Club's New Year's Day 5K is across the river at Calhoun's on the River, 9 Friday morning."
+        },
+        {
+          "type": "subhead",
+          "text": "The stretch and the pool"
+        },
+        {
+          "type": "paragraph",
+          "text": "For the stretch rather than the miles there is Printshop's yoga Saturday at 10:30, all levels, and the yoga-and-sauna session at Ijams Nature Center Sunday at 11:30. LB Endurance Lab, the triathlon coaches, start their 2027 swim clinic series Sunday afternoon at the Pilot Family YMCA pool on Winston Road, fifty-three dollars a clinic, for anyone who can swim 25 yards without stopping; the series finishes in June in the river off Suttree Landing."
+        }
+      ],
+      "sources": [
         {
           "label": "Legacy Parks calendar — SlowKno Running Club",
           "url": "https://legacyparks.org/organizer/slowkno-running-club/"
@@ -1067,37 +1100,32 @@
           "url": "https://www.knoxvillemovement.com/run"
         },
         {
+          "label": "Printshop Beer Co. — events",
+          "url": "https://printshopbeer.com/upcoming-events/"
+        },
+        {
           "label": "LB Endurance Swim Clinic Series 2027 — RunSignup",
           "url": "https://runsignup.com/Race/TN/Knoxville/LBEnduranceSwimClinics"
         }
       ],
       "social": {
         "igTags": [
-          "earls",
-          "hiwire",
-          "southside-garage",
-          "printshop",
-          "redbud",
-          "alliance",
-          "puckers",
-          "sevier-ave-burger",
           "slowkno",
           "kmc",
-          "lb-endurance"
+          "lb-endurance",
+          "alliance",
+          "printshop"
         ],
         "igAct": {
-          "none": "a roundup of holiday hours and drink specials across the avenue; no performer"
+          "none": "run clubs, yoga and a swim clinic; no performer"
         },
         "igBanner": [
-          "New Year's on the avenue: Earl's $10 Patrón ritas, Hi-Wire open both days",
-          "Thursday to Sunday, the board"
+          "Resolution planner: free run clubs Saturday, Sunday and Tuesday",
+          "Mead's Quarry, Baker Creek, Suttree Landing"
         ],
-        "igBannerSkipCheck": true,
-        "igQuip": "Earl's ten-dollar Patrón ritas on New Year's Eve, Hi-Wire open both holidays, brunch Sunday. The board.",
-        "standing": true,
-        "standingKey": "specials-board"
+        "igQuip": "Free trail runs Saturday and Sunday with SlowKno, the Track Club's Monday run from Alliance, yoga twice. The resolution planner."
       },
-      "image": "/assets/spots/no29_champagne_cork_pop_coupes.jpg"
+      "image": "/assets/spots/no29_runner_finish_line_checkered_flag.jpg"
     }
   ],
   "sidebar": {
@@ -1105,7 +1133,7 @@
       "title": "Weekend Audio Briefing",
       "intro": "Andy reads the weekend.",
       "description": "Vol. 1 No. 29 · Dec 31–Jan 3",
-      "duration": "5:24",
+      "duration": "5:42",
       "src": "/audio/2026-12-30.mp3"
     },
     "calendar": [
@@ -1129,9 +1157,9 @@
         "month": "DEC",
         "day": "31",
         "title": "Earl's $10 Patrón mango ritas, and the last day of the gift-card bonus",
-        "meta": "11 AM – 10 PM · the board for the week",
+        "meta": "11 AM – 10 PM · New Year's Eve specials",
         "starred": false,
-        "href": "#specials-board"
+        "href": "#new-years-eve-specials"
       },
       {
         "month": "DEC",
@@ -1179,7 +1207,7 @@
         "title": "New Year's Day: Hi-Wire 3 – 11, Printshop 4 – 9 with $12 flights",
         "meta": "SouthSide Garage and Redbud closed · Kern's open to 10",
         "starred": false,
-        "href": "#specials-board"
+        "href": "#new-years-eve-specials"
       },
       {
         "month": "JAN",
@@ -1215,11 +1243,19 @@
       },
       {
         "month": "JAN",
-        "day": "3",
-        "title": "Dia de brunch at SouthSide Garage; Earl's $7 mimosas and Bloody Marys",
-        "meta": "11 AM – 3 PM at the Garage · the board",
+        "day": "2",
+        "title": "SlowKno trail run from Mead's Quarry, free",
+        "meta": "8 AM · 4 or 8 miles · Printshop yoga at 10:30",
         "starred": false,
-        "href": "#specials-board"
+        "href": "#resolution-planner"
+      },
+      {
+        "month": "JAN",
+        "day": "3",
+        "title": "SlowKno trail run around Baker Creek Preserve, free",
+        "meta": "10 AM · 3.5 miles · KMC's run from Mia Piccola at 8:30",
+        "starred": false,
+        "href": "#resolution-planner"
       }
     ]
   }
