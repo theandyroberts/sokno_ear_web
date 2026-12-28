@@ -11,7 +11,7 @@
 // (every post on the grid), `insights` per media id (reach, views, likes, comments, saved,
 // shares, total_interactions, profile_visits, follows; Reels get watch time instead of the
 // last two), `account` per window (total_value metrics, follow_type breakdown of reach and
-// views, follows/unfollows), `follower_count` and `reach_daily` for the last four weeks, and
+// views, follows/unfollows, `product_type` split and `paid_reach` = the AD row), `follower_count` and `reach_daily` for the last four weeks, and
 // every `content/ig-queue/<slug>.json` on the box (match posts by `igMediaId`; `postAt` is
 // the slot, `postedAt` the moment it went up, `rescheduledFrom` the slot it wanted).
 //
@@ -101,6 +101,16 @@ for (const [k, [a, b]] of Object.entries(windows)) {
   const fu = await get(`/${UID}/insights`, { metric: 'follows_and_unfollows', metric_type: 'total_value', period: 'day', breakdown: 'follow_type', since: ts(a), until: ts(b, true) });
   if (!fu.__error) acc.follows_unfollows_breakdown = (fu.data || []).map(d => d.total_value?.breakdowns?.[0]?.results);
   else out.errors.push({ win: k, fu: fu.__error });
+  // Paid reach. Account-level reach "includes ads" (Meta docs) and splits by product type;
+  // an AD row means a post was boosted in the window (Andy boosted the pink roundabout
+  // reel for $20 on 2026-12-22 and the row read 5). Per-post reach/views/likes from the
+  // media endpoint are organic only, so a boost never inflates a post's own number.
+  const pt = await get(`/${UID}/insights`, { metric: 'reach,total_interactions', metric_type: 'total_value', period: 'day', breakdown: 'media_product_type', since: ts(a), until: ts(b, true) });
+  if (pt.__error) out.errors.push({ win: k, product_type: pt.__error });
+  else {
+    acc.product_type = (pt.data || []).map(d => ({ name: d.name, results: d.total_value?.breakdowns?.[0]?.results }));
+    acc.paid_reach = acc.product_type.find(d => d.name === 'reach')?.results?.find(r => r.dimension_values?.[0] === 'AD')?.value ?? 0;
+  }
   out.account[k] = acc;
 }
 // daily series: follower_count and reach per day (last 30 days)
