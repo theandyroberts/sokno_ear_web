@@ -893,6 +893,30 @@
       "verified": "tagged @grayjmusic in Benicio's December DJ Nights post on Fly by Night's own grid (New Year's Party, Dec 31); live profile read 2026-12-28: 'gray j', category DJ, 'nashville / knoxville', followed by @808knox and @printshopbeer",
       "confidence": "high",
       "added": "2026-12-28"
+    },
+    "slowkno": {
+      "handle": "@slowknorunningclub",
+      "name": "SlowKno Running Club",
+      "kind": "org",
+      "verified": "live profile read 2026-12-28: 'SlowknoRunningClub', 'Tuesday's - 6:30p at the Pavilion at Suttree Landing Park', followed by @oldsevierdistrict and @printshopbeer; Legacy Parks lists the club as organizer of the Tuesday, Saturday and Sunday runs",
+      "confidence": "high",
+      "added": "2026-12-28"
+    },
+    "kmc": {
+      "handle": "@knoxvillemovement",
+      "name": "Knoxville Movement Collective (KMC)",
+      "kind": "org",
+      "verified": "live profile read 2026-12-28: 'KMC | KNOXVILLE MOVEMENT CO.', nonprofit, 'Weekly run club + bikes, hikes, paddles', links knoxvillemovement.com; followed by @printshopbeer and @puckersknoxville",
+      "confidence": "high",
+      "added": "2026-12-28"
+    },
+    "lb-endurance": {
+      "handle": "@lbendurance",
+      "name": "LB Endurance Lab",
+      "kind": "org",
+      "verified": "live profile read 2026-12-28: 'LB Endurance Lab', triathlon/endurance coach, link lbendurance.com/ig; the Dec 23 post announces the 2027 Swim Clinic Series from Jan 3; followed by @oldsevierdistrict and @oldseviermarket",
+      "confidence": "high",
+      "added": "2026-12-28"
     }
   }
 }

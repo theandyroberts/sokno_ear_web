@@ -952,7 +952,7 @@
       ],
       "layout": "imageLeft",
       "venueKey": "earls",
-      "title": "The week's board: Earl's ten-dollar Patrón ritas on New Year's Eve and the last day of the gift-card bonus, Hi-Wire open both holidays, SouthSide Garage closed New Year's Day, and brunch on Sunday",
+      "title": "The week's board: Earl's ten-dollar Patrón ritas on New Year's Eve and the last day of the gift-card bonus, Hi-Wire open both holidays, SouthSide Garage closed New Year's Day, brunch on Sunday, and where the run clubs meet for the resolution crowd",
       "facts": [
         {
           "label": "Earl's",
@@ -969,6 +969,10 @@
         {
           "label": "Printshop and Redbud",
           "value": "Printshop: NYE 4 – 2:45 AM, New Year's Day 4 – 9, $12 flights Friday, yoga Sat 10:30 · Redbud Kitchen: NYE 11 – 9, closed New Year's Day"
+        },
+        {
+          "label": "New year's routines",
+          "value": "SlowKno Running Club: free trail runs Sat 8 AM from Mead's Quarry (4 or 8 miles) and Sun 10 AM around Baker Creek Preserve (3.5 miles), Tuesdays 6:30 at the Suttree Landing pavilion · Knoxville Track Club's Flying Pints run from Alliance Brewing, Mondays 6:30, 3 or 6 miles, next Jan 4 · Knoxville Movement Collective's Sunday run, 8:30 from Mia Piccola, 1014 Sevier Ave · Printshop yoga Sat 10:30 · yoga and sauna at Ijams Nature Center Sun 11:30, $41 · LB Endurance swim clinic Sun 1:15 at the Pilot Family YMCA pool, $53"
         },
         {
           "label": "Elsewhere",
@@ -995,6 +999,14 @@
         {
           "type": "paragraph",
           "text": "Alliance Brewing's crowler deal, any three to go and a ten-dollar gift card back, has its last day on New Year's Eve, when the taproom is open noon to 10; the brewery had posted hours only for Christmas. Puckers runs Pucker Hour 5 to 6 on weekdays and brunch from 9 both weekend mornings, with the Vanderbilt game on Saturday at 2. Sevier Ave Burger serves brunch 11 to 2 both days. SoKno Taco has Singo at 7 on Thursday and all-day happy hour Sunday. South Coast Pizza's site says only that it is open New Year's Eve and would like you to come."
+        },
+        {
+          "type": "subhead",
+          "text": "If the resolution is to move"
+        },
+        {
+          "type": "paragraph",
+          "text": "The free way to start the year is a run with people who will not drop you. SlowKno Running Club, the all-paces group that meets Tuesdays at 6:30 at the Suttree Landing pavilion for about three miles out and back (bring a headlamp), has weekend trail runs on its calendar: Saturday at 8 from Mead's Quarry, four or eight miles, and Sunday at 10 around Baker Creek Preserve, three and a half. The Knoxville Track Club's Flying Pints run leaves Alliance Brewing every Monday at 6:30 with a three-mile and a six-mile route, the first of the year on January 4, and Knoxville Movement Collective's Sunday morning run, about two and a half miles at any pace, meets at 8:30 at Mia Piccola, the coffee bar at 1014 Sevier Ave, with a latte after. For the stretch rather than the miles there is Printshop's yoga Saturday at 10:30 and the yoga-and-sauna session at Ijams Nature Center Sunday at 11:30. LB Endurance Lab, the triathlon coaches, start their 2027 swim clinic series Sunday afternoon at the Pilot Family YMCA pool on Winston Road, fifty-three dollars a clinic, and finish it in June in the river off Suttree Landing. The Track Club's New Year's Day 5K is across the river at Calhoun's on the River, 9 Friday morning."
         }
       ],
       "sources": [
@@ -1037,6 +1049,26 @@
         {
           "label": "SoKno Taco Cantina — specials",
           "url": "https://soknotaco.com/"
+        },
+        {
+          "label": "Legacy Parks calendar — SlowKno Running Club",
+          "url": "https://legacyparks.org/organizer/slowkno-running-club/"
+        },
+        {
+          "label": "SlowKno Running Club on Instagram",
+          "url": "https://www.instagram.com/slowknorunningclub/"
+        },
+        {
+          "label": "Legacy Parks calendar — Knoxville Track Club (Flying Pints, New Year's Day 5K)",
+          "url": "https://legacyparks.org/organizer/knoxville-track-club/"
+        },
+        {
+          "label": "Knoxville Movement Collective — KMC Running",
+          "url": "https://www.knoxvillemovement.com/run"
+        },
+        {
+          "label": "LB Endurance Swim Clinic Series 2027 — RunSignup",
+          "url": "https://runsignup.com/Race/TN/Knoxville/LBEnduranceSwimClinics"
         }
       ],
       "social": {
@@ -1048,7 +1080,10 @@
           "redbud",
           "alliance",
           "puckers",
-          "sevier-ave-burger"
+          "sevier-ave-burger",
+          "slowkno",
+          "kmc",
+          "lb-endurance"
         ],
         "igAct": {
           "none": "a roundup of holiday hours and drink specials across the avenue; no performer"

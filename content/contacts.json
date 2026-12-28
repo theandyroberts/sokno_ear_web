@@ -1370,6 +1370,70 @@
       "salutation": "Hiya Benicio,",
       "source": "https://www.instagram.com/dj._.ba/",
       "notes": "DJ (DJ BA) and the music curator and booker for Fly by Night. Bio read 2026-12-28 gives the booking email music.flybynight@gmail.com, which the lounge's own site also lists for music inquiries; route is email. Added 2026-12-28 for No. 29 (New Year's Party at Fly by Night, Dec 31)."
+    },
+    "slowkno": {
+      "name": "SlowKno Running Club",
+      "match": [
+        "SlowKno Running Club",
+        "SlowKno"
+      ],
+      "instagram": "@slowknorunningclub",
+      "kind": "org",
+      "website": "https://www.facebook.com/groups/449370895809323",
+      "contactPage": null,
+      "email": null,
+      "to": null,
+      "phone": null,
+      "people": [],
+      "salutation": "Hiya SlowKno crew,",
+      "source": "https://www.instagram.com/slowknorunningclub/",
+      "notes": "All-paces run club, Tuesdays 6:30 at the Suttree Landing pavilion, weekend trail runs at Mead's Quarry (Sat 8) and Baker Creek Preserve (Sun 10) per the Legacy Parks calendar. Bio read 2026-12-28: no email, no link; updates on a Facebook group. Route: Instagram DM (the profile has a Message button). Added 2026-12-28 for No. 29 (the Suttree Landing board's new year's routines)."
+    },
+    "kmc": {
+      "name": "Knoxville Movement Collective",
+      "match": [
+        "Knoxville Movement Collective",
+        "KMC"
+      ],
+      "instagram": "@knoxvillemovement",
+      "kind": "org",
+      "website": "https://www.knoxvillemovement.com/",
+      "contactPage": "https://www.knoxvillemovement.com/partner-with-us",
+      "email": null,
+      "to": null,
+      "phone": null,
+      "people": [
+        {
+          "name": "Ashley Johnston",
+          "role": "founder"
+        }
+      ],
+      "salutation": "Hiya KMC,",
+      "source": "https://www.instagram.com/knoxvillemovement/",
+      "notes": "Free outdoor social club, nonprofit; Sunday morning run 8:30 from Mia Piccola on Sevier Ave (knoxvillemovement.com/run). Bio read 2026-12-28: website, no email shown; the site has a partner-with-us form. Route: Instagram DM or the site form. Added 2026-12-28 for No. 29 (the Suttree Landing board's new year's routines)."
+    },
+    "lb-endurance": {
+      "name": "LB Endurance Lab",
+      "match": [
+        "LB Endurance Lab",
+        "LB Endurance"
+      ],
+      "instagram": "@lbendurance",
+      "kind": "org",
+      "website": "https://lbendurance.com/",
+      "contactPage": "https://lbendurance.com/contact-us/",
+      "email": null,
+      "to": null,
+      "phone": "865 935 4161",
+      "people": [
+        {
+          "name": "Lana Burl",
+          "role": "owner, coach"
+        }
+      ],
+      "salutation": "Hiya Lana,",
+      "source": "https://www.instagram.com/lbendurance/",
+      "notes": "Triathlon and endurance coaching, performance testing. Directories list 1119-B Sevier Ave (next to Angry Dumplings); the site's contact page now gives 828 N Broadway, Suite 228 (read 2026-12-28), so the Sevier Ave presence is unconfirmed. 2027 Swim Clinic Series starts Sun Jan 3 at the Pilot Family YMCA pool, $52.94 a clinic; the June 19 open-water clinic is at Suttree Landing Park. Route: the contact-us form, phone, or Instagram DM. Added 2026-12-28 for No. 29."
     }
   }
 }

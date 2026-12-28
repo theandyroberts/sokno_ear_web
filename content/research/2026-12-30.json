@@ -288,6 +288,45 @@
       "what": "Vols at Trailhead and SouthSide Garage on game day (standing)",
       "source": "trailhead",
       "skipped": "standing watch-party offers with no post for the Vanderbilt game yet; the Puckers story carries the game, and both rooms are in the party plan"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "SlowKno Running Club Saturday trail run from Mead's Quarry, 8 AM, 4 or 8 miles, free (Legacy Parks calendar)",
+      "source": "legacy-parks",
+      "story": "specials-board"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "SlowKno Running Club Sunday trail run around Baker Creek Preserve, 10 AM, 3.5 miles, free (Legacy Parks calendar)",
+      "source": "legacy-parks",
+      "story": "specials-board"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Knoxville Movement Collective Sunday morning run, 8:30 from Mia Piccola, 1014 Sevier Ave, ~2.6 miles (knoxvillemovement.com/run standing schedule)",
+      "source": "kmc",
+      "story": "specials-board"
+    },
+    {
+      "date": "2027-01-03",
+      "what": "LB Endurance 2027 Swim Clinic Series, clinic 1 at the Pilot Family YMCA pool 1:15-2:45, $52.94 (Dec 23 post; lab's site lists 828 N Broadway, directories 1119-B Sevier Ave)",
+      "source": "lb-endurance",
+      "story": "specials-board"
+    },
+    {
+      "date": "2027-01-04",
+      "what": "Knoxville Track Club Flying Pints run from Alliance Brewing, Mondays 6:30, 3 or 6 miles (Legacy Parks calendar)",
+      "source": "legacy-parks",
+      "story": "specials-board"
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Knoxville Track Club New Year's Day 5K at Calhoun's on the River, 9 AM, kids mile 8:30, $43.90",
+      "source": "legacy-parks",
+      "skipped": "across the river on Neyland Drive; one sentence in the Suttree Landing board"
     }
+  ],
+  "notes": [
+    "Dec 28, Andy asked for run clubs, bike classes and resolution notices: SlowKno, KTC Flying Pints, KMC Sunday run and LB Endurance swim clinics added to the Suttree Landing board. No bike class or group ride on the beat Dec 31-Jan 3: AMBC's Jan 1 ride is Big South Fork and Jan 2 is the Concord work party; KMC Biking's road club is 'coming summer 2026' with no January ride posted. Hi-Wire's Saturday yoga at 11 was on its Nov 21 card only, left out."
   ]
 }
