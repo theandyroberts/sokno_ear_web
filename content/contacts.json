@@ -1399,8 +1399,8 @@
       "kind": "org",
       "website": "https://www.knoxvillemovement.com/",
       "contactPage": "https://www.knoxvillemovement.com/partner-with-us",
-      "email": null,
-      "to": null,
+      "email": "hello@knoxvillemovement.com",
+      "to": "hello@knoxvillemovement.com",
       "phone": null,
       "people": [
         {
@@ -1410,7 +1410,7 @@
       ],
       "salutation": "Hiya KMC,",
       "source": "https://www.instagram.com/knoxvillemovement/",
-      "notes": "Free outdoor social club, nonprofit; Sunday morning run 8:30 from Mia Piccola on Sevier Ave (knoxvillemovement.com/run). Bio read 2026-12-28: website, no email shown; the site has a partner-with-us form. Route: Instagram DM or the site form. Added 2026-12-28 for No. 29 (the Suttree Landing board's new year's routines)."
+      "notes": "Free outdoor social club, nonprofit; Sunday morning run 8:30 from Mia Piccola on Sevier Ave (knoxvillemovement.com/run). Bio read 2026-12-28: website, no email shown; the site has a partner-with-us form. Route: Instagram DM or the site form. Added 2026-12-28 for No. 29 (the Suttree Landing board's new year's routines). 2026-12-29: knoxvillemovement.com publishes hello@knoxvillemovement.com (site contact, store terms, privacy policy, schema email); ashley@knoxvillemovement.com also appears on the site, beside a site-design credit, so not used as an alternate. Route is now email."
     },
     "lb-endurance": {
       "name": "LB Endurance Lab",
