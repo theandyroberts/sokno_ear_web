@@ -32,7 +32,11 @@ const nightlife = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content",
   const latest = fs.readdirSync(epDir).filter((f) => f.endsWith(".json")).sort().at(-1);
   const episode = JSON.parse(fs.readFileSync(path.join(epDir, latest), "utf8"));
   const label = episode.dateLabel ?? "";
-  if (!label.includes(nightlife.weekend) && process.env.STALE_WEEKEND_OK !== "1") {
+  // A week that crosses New Year reads "Thu–Sun, Dec 31, 2026 – Jan 3, 2027" while the
+  // party plan says "Dec 31–Jan 3" (No. 29, 2026-12-29): the short date is the same test
+  // the dashboard uses, so an exact match there is fresh too.
+  const fresh = label.includes(nightlife.weekend) || episode.shortDate === nightlife.weekend;
+  if (!fresh && process.env.STALE_WEEKEND_OK !== "1") {
     console.error(`REFUSING TO SEND: nightlife.json says "${nightlife.weekend}" but the live episode is "${label}".`);
     console.error(`Refresh content/nightlife.json for the new week (weekend label + game-day items), deploy, then re-run.`);
     process.exit(1);
