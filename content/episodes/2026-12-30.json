@@ -176,8 +176,8 @@
       ],
       "hot": false,
       "image": "/assets/spots/no29_carpenter_woman_tape_measure_table.jpg",
-      "title": "Redbud's last day before the remodel",
-      "blurb": "New Year's Eve 11 to 9, then closed until January 7, when the red envelopes open.",
+      "title": "Redbud is open all New Year's weekend",
+      "blurb": "New Year's Eve 11 to 9, Saturday 11 to 9, Sunday 11 to 4. Closed January 1 and January 4 to 6 for the remodel; the red envelopes open January 7.",
       "href": "#redbud-last-day-before-remodel"
     },
     {
@@ -472,19 +472,25 @@
       "label": "Old Sevier",
       "labelColor": "rust",
       "days": [
-        "Thu"
+        "Thu",
+        "Sat",
+        "Sun"
       ],
       "layout": "imageRight",
-      "title": "Redbud Kitchen serves New Year's Eve until nine, then closes for the dining-room remodel until January 7, when the red envelopes open",
-      "deck": "One more lunch in the old room.",
+      "title": "Redbud Kitchen serves New Year's Eve until nine and stays open all weekend, then closes January 4 to 6 for the dining-room remodel; the red envelopes open January 7",
+      "deck": "Open all weekend. The remodel is the week after.",
       "facts": [
         {
           "label": "New Year's Eve",
-          "value": "Thu Dec 31 · 11 AM – 9 PM · the last service before the remodel"
+          "value": "Thu Dec 31 · 11 AM – 9 PM"
+        },
+        {
+          "label": "Weekend",
+          "value": "Sat Jan 2 · 11 AM – 9 PM · Sun Jan 3 · 11 AM – 4 PM · regular hours"
         },
         {
           "label": "Closed",
-          "value": "New Year's Day, Fri Jan 1 · and Mon Jan 4 – Wed Jan 6 · back Thu Jan 7 on normal hours"
+          "value": "New Year's Day, Fri Jan 1 · and Mon Jan 4 – Wed Jan 6 for the remodel · back Thu Jan 7 on normal hours"
         },
         {
           "label": "Where",
@@ -493,16 +499,12 @@
         {
           "label": "Red envelopes",
           "value": "Bring yours back unopened Jan 7 – 31 · every one holds something, from a dessert to a $200 basket of local gift cards"
-        },
-        {
-          "label": "Weekend",
-          "value": "Sat Jan 2 and Sun Jan 3 on regular hours · brunch 11 – 4"
         }
       ],
       "body": [
         {
           "type": "paragraph",
-          "text": "Redbud Kitchen's holiday card, posted December 23, gives New Year's Eve as 11 AM to 9 PM and New Year's Day as closed, and the caption adds the part that matters: we also will be closed January 4th to the 6th and back in business January 7th, normal hours. Thursday, then, is the last full day in the dining room as it stands. The restaurant at 906 Sevier Avenue has been promising a brand-new remodeled dining room for the new year since mid-December, and the three-day closure the week after next is when it happens."
+          "text": "Redbud Kitchen's holiday card, posted December 23, gives New Year's Eve as 11 AM to 9 PM and New Year's Day as closed, and the caption adds the part that matters: we also will be closed January 4th to the 6th and back in business January 7th, normal hours. The weekend in between is open as usual, the restaurant told the Ear on Tuesday: Saturday 11 to 9 and Sunday 11 to 4. The restaurant at 906 Sevier Avenue has been promising a brand-new remodeled dining room for the new year since mid-December, and the three-day closure that starts Monday, January 4, is when it happens."
         },
         {
           "type": "subhead",
@@ -514,11 +516,11 @@
         },
         {
           "type": "subhead",
-          "text": "What to order on the way out"
+          "text": "What to order before the carpenters come"
         },
         {
           "type": "paragraph",
-          "text": "The cold-week specials have been the French onion pot roast on mashed potatoes with crispy onions, and the eleven-dollar garlic herb grilled cheese with a cup of creamy tomato bisque. Happy hour runs 4 to 6 with three-dollar margaritas. Saturday and Sunday are ordinary days, with brunch from 11 to 4 and the California Benedict and cheesy potato casserole the kitchen recommended the last cold Sunday, and then the doors shut Monday for the carpenters."
+          "text": "The cold-week specials have been the French onion pot roast on mashed potatoes with crispy onions, and the eleven-dollar garlic herb grilled cheese with a cup of creamy tomato bisque. Happy hour runs 4 to 6 with three-dollar margaritas. Saturday runs 11 to 9 and Sunday 11 to 4, with the weekend brunch, the California Benedict and the cheesy potato casserole the kitchen recommended the last cold Sunday, and then the doors shut Monday for the carpenters."
         }
       ],
       "sources": [
@@ -549,10 +551,10 @@
           "none": "a restaurant's hours and a remodel; no performer"
         },
         "igBanner": [
-          "Redbud Kitchen's last day before the remodel",
-          "New Year's Eve, eleven to nine"
+          "Redbud Kitchen, open all New Year's weekend",
+          "Closed New Year's Day and Jan 4–6"
         ],
-        "igQuip": "Redbud serves New Year's Eve till nine, then closes for the remodel. Envelopes open January 7."
+        "igQuip": "Redbud is open through the New Year's weekend, closed New Year's Day and January 4 to 6 for the remodel. Envelopes open January 7."
       },
       "image": "/assets/spots/no29_carpenter_woman_tape_measure_table.jpg"
     },
@@ -976,7 +978,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Hi-Wire is open 3 to 10 on New Year's Eve and 3 to 11 on New Year's Day, with Redbud's food ordered downstairs and the Eclipse Black Lager on tap. Printshop pours until 2:45 in the morning on the Eve and 4 to 9 on the day, with twelve-dollar flights. SouthSide Garage is business as usual on the Eve, 4 to 11, closed New Year's Day, and back Saturday at noon and for Sunday's Dia de brunch. Redbud Kitchen serves 11 to 9 on the Eve and closes for the holiday. Alliance Brewing's crowler deal, any three to go and a ten-dollar gift card back, has its last day on the 31st, noon to 10. Kern's shuts at 9 on the Eve and 10 on the day."
+          "text": "Hi-Wire is open 3 to 10 on New Year's Eve and 3 to 11 on New Year's Day, with Redbud's food ordered downstairs and the Eclipse Black Lager on tap. Printshop pours until 2:45 in the morning on the Eve and 4 to 9 on the day, with twelve-dollar flights. SouthSide Garage is business as usual on the Eve, 4 to 11, closed New Year's Day, and back Saturday at noon and for Sunday's Dia de brunch. Redbud Kitchen serves 11 to 9 on the Eve, closes New Year's Day and is back Saturday at 11. Alliance Brewing's crowler deal, any three to go and a ten-dollar gift card back, has its last day on the 31st, noon to 10. Kern's shuts at 9 on the Eve and 10 on the day."
         }
       ],
       "sources": [
@@ -1148,8 +1150,8 @@
       {
         "month": "DEC",
         "day": "31",
-        "title": "Redbud Kitchen's last day before the remodel",
-        "meta": "11 AM – 9 PM · closed Jan 1 and Jan 4–6 · back Jan 7",
+        "title": "Redbud Kitchen, New Year's Eve 11 AM – 9 PM",
+        "meta": "open Sat 11 – 9 and Sun 11 – 4 · closed Jan 1 and Jan 4–6 for the remodel · back Jan 7",
         "starred": false,
         "href": "#redbud-last-day-before-remodel"
       },
