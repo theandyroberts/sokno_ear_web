@@ -269,7 +269,7 @@
         }
       ],
       "salutation": "Hiya Disco Chicken team,",
-      "introduced": null,
+      "introduced": "2026-12-31",
       "source": "https://www.facebook.com/DiscoChickenandDonuts/about",
       "notes": "Stall inside Kern's. Email is the one on the business's own Facebook contact section (personal-style address). discochickenanddonuts@gmail.com appears on Kern's landlord page — likely valid but third-party. No phone published."
     },
@@ -727,7 +727,7 @@
       "phone": null,
       "people": [],
       "salutation": "Hiya Firenze team,",
-      "introduced": null,
+      "introduced": "2026-12-31",
       "source": "https://www.instagram.com/pasta_firenze/",
       "notes": "Fresh-pasta counter, Suite 127 inside Kern's Food Hall (2201 Kern's Rising Way); grand opening Wed Dec 2, 2026 (No. 25). It was only in ig-handles.json (as an act), so No. 25 filed the story under Kern's and no first-contact note was made. No email found on 2026-12-04 (Instagram bio, web search; only an ezCater catering listing). Route: Instagram DM until an address turns up. Added 2026-12-04. Hello DM drafted 2026-12-04 in andy@note15.com Gmail (draft r7900440438617705971, at Andy's yes), linking the No. 25 opening story and asking for their social person's email; mark introduced once he sends it."
     },
@@ -1333,7 +1333,8 @@
       "people": [],
       "salutation": "Hiya Gray J,",
       "source": "https://www.instagram.com/grayjmusic/",
-      "notes": "DJ, Nashville and Knoxville, part of @unbranded.party. Bio read 2026-12-28: no email, no contact page, a Linktree. Route: Instagram DM (the profile has a Message button); bookings at Fly by Night go through Benicio, music.flybynight@gmail.com. Added 2026-12-28 for No. 29 (New Year's Party at Fly by Night, Dec 31)."
+      "notes": "DJ, Nashville and Knoxville, part of @unbranded.party. Bio read 2026-12-28: no email, no contact page, a Linktree. Route: Instagram DM (the profile has a Message button); bookings at Fly by Night go through Benicio, music.flybynight@gmail.com. Added 2026-12-28 for No. 29 (New Year's Party at Fly by Night, Dec 31).",
+      "introduced": "2026-12-31"
     },
     "minitiger": {
       "name": "MiniTiger",
@@ -1369,7 +1370,8 @@
       "people": [],
       "salutation": "Hiya Benicio,",
       "source": "https://www.instagram.com/dj._.ba/",
-      "notes": "DJ (DJ BA) and the music curator and booker for Fly by Night. Bio read 2026-12-28 gives the booking email music.flybynight@gmail.com, which the lounge's own site also lists for music inquiries; route is email. Added 2026-12-28 for No. 29 (New Year's Party at Fly by Night, Dec 31)."
+      "notes": "DJ (DJ BA) and the music curator and booker for Fly by Night. Bio read 2026-12-28 gives the booking email music.flybynight@gmail.com, which the lounge's own site also lists for music inquiries; route is email. Added 2026-12-28 for No. 29 (New Year's Party at Fly by Night, Dec 31).",
+      "introduced": "2026-12-31"
     },
     "slowkno": {
       "name": "SlowKno Running Club",
@@ -1410,7 +1412,8 @@
       ],
       "salutation": "Hiya KMC,",
       "source": "https://www.instagram.com/knoxvillemovement/",
-      "notes": "Free outdoor social club, nonprofit; Sunday morning run 8:30 from Mia Piccola on Sevier Ave (knoxvillemovement.com/run). Bio read 2026-12-28: website, no email shown; the site has a partner-with-us form. Route: Instagram DM or the site form. Added 2026-12-28 for No. 29 (the Suttree Landing board's new year's routines). 2026-12-29: knoxvillemovement.com publishes hello@knoxvillemovement.com (site contact, store terms, privacy policy, schema email); ashley@knoxvillemovement.com also appears on the site, beside a site-design credit, so not used as an alternate. Route is now email."
+      "notes": "Free outdoor social club, nonprofit; Sunday morning run 8:30 from Mia Piccola on Sevier Ave (knoxvillemovement.com/run). Bio read 2026-12-28: website, no email shown; the site has a partner-with-us form. Route: Instagram DM or the site form. Added 2026-12-28 for No. 29 (the Suttree Landing board's new year's routines). 2026-12-29: knoxvillemovement.com publishes hello@knoxvillemovement.com (site contact, store terms, privacy policy, schema email); ashley@knoxvillemovement.com also appears on the site, beside a site-design credit, so not used as an alternate. Route is now email.",
+      "introduced": "2026-12-31"
     },
     "lb-endurance": {
       "name": "LB Endurance Lab",
