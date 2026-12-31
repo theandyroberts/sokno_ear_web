@@ -106,19 +106,19 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cream)}
 const BEAT=60/80.7, B0=0.604, cut=k=>k===0?0:B0+BEAT*k;
 const S=[
  {id:'s1',a:0,b:7,cap:"New Year's Eve in SoKno? Fly by Night, three DJs, ten bucks.",vo:4.00},
- {id:'s2',a:7,b:15,cap:"Noon Years at Kern's: the kids count down to twelve.",vo:5.28,m:[50,20,50,30,1.0,1.08]},
- {id:'s3',a:15,b:22,cap:"First Day Hike at Ijams Nature Center, New Year's morning.",vo:2.80,m:[50,20,50,30,1.0,1.08]},
- {id:'s4',a:22,b:28,cap:"Vols host Vanderbilt Saturday. Watch at Puckers; the Hotline rings.",vo:4.26,m:[50,10,50,20,1.05,1.12]},
- {id:'s5',a:28,b:35,cap:"Saturday night Owl Prowl at Ijams: meet them, then listen.",vo:4.56,m:[50,20,50,30,1.04,1.11]},
- {id:'s6',a:35,b:40,cap:'Four nights, one page: the Dirty South party plan.',vo:3.20},
- {id:'s7',a:40,b:45,cap:'SoKnoEar.com. A new episode, every week.',vo:3.26},
+ {id:'s2',a:7,b:12,cap:"Noon Years at Kern's: the kids count down to twelve.",vo:2.80,m:[50,20,50,30,1.0,1.08]},
+ {id:'s3',a:12,b:19,cap:"First Day Hike at Ijams Nature Center, New Year's morning.",vo:2.80,m:[50,20,50,30,1.0,1.08]},
+ {id:'s4',a:19,b:25,cap:"Vols host Vanderbilt Saturday. Watch at Puckers; the Hotline rings.",vo:4.26,m:[50,10,50,20,1.05,1.12]},
+ {id:'s5',a:25,b:32,cap:"Saturday night Owl Prowl at Ijams: meet them, then listen.",vo:4.56,m:[50,20,50,30,1.04,1.11]},
+ {id:'s6',a:32,b:37,cap:'Four nights, one page: the Dirty South party plan.',vo:3.20},
+ {id:'s7',a:37,b:42,cap:'SoKnoEar.com. A new episode, every week.',vo:3.26},
 ];
 const VO_LEAD=0.15;
 for(const s of S){s.t0=cut(s.a);s.t1=cut(s.b);s.el=document.getElementById(s.id);
   const c=s.el.querySelector('.cap');const w=s.cap.split(' ');
   c.innerHTML='<span class="line">'+w.map(x=>'<b>'+x+'</b>').join(' ')+'</span>';s.words=[...c.querySelectorAll('b')];
   const L=w.map(x=>x.length+2),tot=L.reduce((p,q)=>p+q,0);let acc=0;s.wt=L.map(l=>{const v=acc/tot;acc+=l;return v});}
-window.DURATION=cut(45);
+window.DURATION=cut(42);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ease=x=>1-Math.pow(1-cl(x),3);
 function enter(el,t,d,dy=40){const p=ease((t-d)/0.35);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dy}px)`}
 window.render=function(t){
