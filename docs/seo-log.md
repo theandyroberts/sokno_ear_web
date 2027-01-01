@@ -1,6 +1,7 @@
 # SEO log — soknoear.com
 
-Biweekly health check (1st and 15th). Newest entry first.
+Weekly health check, Fridays 9 AM (was the 1st and 15th until 2027-01-01; Andy made it weekly
+that day). Newest entry first.
 
 Each entry records the site-side audit numbers and, when Search Console is
 reachable, the Page indexing + Performance figures. Deltas are vs. the previous
