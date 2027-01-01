@@ -655,12 +655,16 @@
         "Sat"
       ],
       "layout": "imageRight",
-      "title": "Playing 'Possum: meet the newest animal ambassador at Ijams Nature Center on Saturday afternoon and learn how an opossum lives",
-      "deck": "The one marsupial in Tennessee, up close.",
+      "title": "Playing 'Possum at Ijams Nature Center: January 2 sold out; the next meet and greet is January 16",
+      "deck": "Saturday's session is sold out. Meet the one marsupial in Tennessee on the next date.",
       "facts": [
         {
           "label": "When",
-          "value": "Sat Jan 2 · 3 – 4 PM"
+          "value": "Sat Jan 2 · 3 – 4 PM · SOLD OUT"
+        },
+        {
+          "label": "Next date",
+          "value": "Sat Jan 16 · 2 – 3 PM · check tickets at Ijams"
         },
         {
           "label": "Where",
@@ -668,7 +672,7 @@
         },
         {
           "label": "Cost",
-          "value": "$10.25 general admission · register on ijams.org"
+          "value": "$10.25 general admission · Jan 2 sold out"
         },
         {
           "label": "Parking",
@@ -680,14 +684,14 @@
         }
       ],
       "ticket": {
-        "href": "https://www.ijams.org/event-details/playing-possum-animal-ambassador-meet-greet-2027-01-02-15-00",
+        "href": "https://www.ijams.org/event-details/playing-possum-animal-ambassador-meet-greet-2027-01-16-14-00",
         "image": "/assets/spots/ijams-nature-center-tickets.svg",
-        "alt": "Register at Ijams Nature Center"
+        "alt": "Check tickets for the January 16 meet and greet at Ijams Nature Center"
       },
       "body": [
         {
           "type": "paragraph",
-          "text": "Come meet Ijams' newest animal ambassador, the listing says, and learn all about the lifestyle and adaptations of opossums. Playing 'Possum is an hour at the Visitor Center on Saturday, January 2, from 3 to 4, with the park's animal-care staff and the opossum that joined the ambassador program this winter. The ticket is $10.25, and the room is small enough that the park takes registrations."
+          "text": "Update, January 1: Ijams marks general admission for Saturday, January 2, from 3 to 4 PM as sold out. Donations on the event page are not admission tickets. Playing 'Possum introduces the park's newest animal ambassador and the next meet and greet is scheduled for Saturday, January 16, from 2 to 3 PM at the Visitor Center. General admission is $10.25; check Ijams for ticket availability."
         },
         {
           "type": "subhead",
@@ -699,17 +703,21 @@
         },
         {
           "type": "subhead",
-          "text": "Make a day of it"
+          "text": "The next date"
         },
         {
           "type": "paragraph",
-          "text": "The meet and greet ends at 4, and the Family Owl Prowl starts at 6 from the same building, so a family can do both with a break for the playground or the gift shop in between. The park's second January date for the opossum is Saturday the 16th at 2, if this one fills."
+          "text": "If you missed tickets for January 2, check the park's January 16 session. The Family Owl Prowl on January 2 is a separate event at 6 PM; check its own ticket listing before heading out."
         }
       ],
       "sources": [
         {
-          "label": "Ijams Nature Center — Playing 'Possum: Animal Ambassador Meet & Greet, tickets",
+          "label": "Ijams Nature Center — January 2 event (sold out)",
           "url": "https://www.ijams.org/event-details/playing-possum-animal-ambassador-meet-greet-2027-01-02-15-00"
+        },
+        {
+          "label": "Ijams Nature Center — January 16 meet and greet, tickets",
+          "url": "https://www.ijams.org/event-details/playing-possum-animal-ambassador-meet-greet-2027-01-16-14-00"
         },
         {
           "label": "Ijams Nature Center — animal ambassadors",
@@ -730,10 +738,10 @@
           "none": "an animal ambassador program run by the park's own staff; no named act"
         },
         "igBanner": [
-          "Meet the new opossum at Ijams Nature Center",
-          "Saturday, three o'clock, $10.25"
+          "January 2 Playing 'Possum: SOLD OUT",
+          "Next meet and greet: January 16, 2 PM"
         ],
-        "igQuip": "Ijams Nature Center's newest animal ambassador is an opossum. Meet it Saturday at three."
+        "igQuip": "January 2's Playing 'Possum is sold out. The next meet and greet at Ijams Nature Center is Saturday, January 16, from 2 to 3 PM; check Ijams for tickets."
       },
       "image": "/assets/spots/no29_opossum_gloved_hands_keeper.jpg"
     },
@@ -793,7 +801,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The Family Owl Prowl runs again on Saturday the 9th and Friday the 15th at the same hours, so a sold-out night has two more behind it. The afternoon before this one has the opossum meet and greet at 3, and Sunday has the fungi walk, the yoga and sauna session and the cyanotype workshop, all on the park's calendar."
+          "text": "The Family Owl Prowl runs again on Saturday the 9th and Friday the 15th at the same hours, so a sold-out night has two more behind it. The January 2 opossum meet and greet is sold out; its next session is January 16 at 2 PM. Sunday has the fungi walk, the yoga and sauna session and the cyanotype workshop, all on the park's calendar."
         }
       ],
       "sources": [
@@ -1222,8 +1230,8 @@
       {
         "month": "JAN",
         "day": "2",
-        "title": "Playing 'Possum: meet the new ambassador at Ijams Nature Center",
-        "meta": "3 – 4 PM · $10.25",
+        "title": "Playing 'Possum at Ijams Nature Center — SOLD OUT",
+        "meta": "3 – 4 PM · sold out · next date Jan 16, 2 PM",
         "starred": false,
         "href": "#playing-possum-ijams"
       },
