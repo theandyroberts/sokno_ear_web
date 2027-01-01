@@ -221,7 +221,12 @@ export function deriveWeek(f) {
     state: published && auto.length === 0 ? "na" : undefined,
     detail: auto.length ? `${autoSent.length} of ${auto.length} sent · ${auto.map((v) => v.name).join(", ")}` : published ? "no introduced venues in this episode yet" : "",
   });
-  const drafts = Object.values(f.venueDrafts ?? {}).filter((d) => !d.superseded);
+  // "no-email" entries are venues we already know (introduced) with no address: their
+  // weekly DM, not a first note. Puckers had been DM'd since Oct 29 and met in person,
+  // and the dashboard still said "Send the first note" (Andy, 2027-01-01).
+  const entries = Object.values(f.venueDrafts ?? {}).filter((d) => !d.superseded);
+  const drafts = entries.filter((d) => d.action !== "no-email");
+  const weeklyDms = entries.filter((d) => d.action === "no-email");
   const byEmail = drafts.filter((d) => d.to), byDm = drafts.filter((d) => !d.to);
   // Written = the text exists (an email, a DM, or, before 2026-12-21, a Gmail draft).
   const written = drafts.filter((d) => Boolean(d.text) || Boolean(d.dm) || Boolean(d.gmailDraftId));
@@ -249,17 +254,19 @@ export function deriveWeek(f) {
       ...(mailable.length ? { ask: `Send the first note to ${mailable.map((d) => d.name).join(", ")} by email? Tick to say yes; it goes within fifteen minutes.` } : {}),
     });
   }
-  for (const d of drafts.sort((a, b) => String(a.lastDay).localeCompare(String(b.lastDay)) || a.name.localeCompare(b.name))) {
+  const weekly = new Set(weeklyDms.map((d) => d.key));
+  for (const d of [...drafts, ...weeklyDms].sort((a, b) => String(a.lastDay).localeCompare(String(b.lastDay)) || a.name.localeCompare(b.name))) {
+    const isWeekly = weekly.has(d.key);
     const introduced = byKey[d.key]?.introduced ?? null;
-    const sent = isSent(d);
+    const sent = isWeekly ? Boolean(d.sentAt) : isSent(d);
     const missed = !sent && d.lastDay && d.lastDay < today;
     add(wed, {
       id: `venue-sent:${d.key}`, channel: "venues", who: "Claude", kind: "mark",
-      title: `Send the first note to ${d.name}`,
+      title: isWeekly ? `This week's DM to ${d.name}` : `Send the first note to ${d.name}`,
       done: sent, due: d.lastDay ?? null,
       state: missed ? "missed" : undefined,
       detail: [
-        sent ? `sent ${dayLabel(d.sentAt ? d.sentAt.slice(0, 10) : introduced)}` : d.lastDay ? `${missed ? "event passed" : "send by"} ${dayLabel(d.lastDay)}` : "",
+        sent ? `sent ${dayLabel(d.sentAt ? d.sentAt.slice(0, 10) : introduced)}` : isWeekly && !d.lastDay ? "" : d.lastDay ? `${missed ? "event passed" : "send by"} ${dayLabel(d.lastDay)}` : "",
         d.to ? `to ${d.to}` : d.dm ? `Instagram DM to ${d.instagram ?? "?"} — copy the text, paste it, tick this box when it's sent` : `no email yet — Claude is finding one (${d.instagram ?? "no Instagram"})`,
       ].filter(Boolean).join(" · "),
       // The DM itself, with a copy button, while it is still worth sending.

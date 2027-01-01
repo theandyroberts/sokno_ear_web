@@ -121,6 +121,17 @@ describe("deriveWeek — venue notes as they move", () => {
   });
 });
 
+describe("deriveWeek — a venue we already know, with no email", () => {
+  it("shows its DM as this week's DM, not a first note, and leaves it out of the first-note count", () => {
+    const base = facts({});
+    const venueDrafts = { ...base.venueDrafts, puckers: { ...base.venueDrafts.puckers, action: "no-email", dm: "Hiya! Andy here." } };
+    const venues = [...(base.venues ?? []).filter((v: any) => v.key !== "puckers"), { key: "puckers", name: "Puckers Sports Grill", introduced: "2026-10-03", to: null }];
+    const w = deriveWeek({ ...base, venues, venueDrafts });
+    expect(find(w, "venue-sent:puckers")).toMatchObject({ title: "This week's DM to Puckers Sports Grill", done: false });
+    expect(find(w, "venue-drafts").detail).toBe("1 by email, sent on your tick below");
+  });
+});
+
 describe("deriveWeek — before the publish", () => {
   it("a week with nothing yet shows the whole plan, unticked", () => {
     const w = deriveWeek({ week: "2026-09-30", now: at("2026-09-28T08:00:00-04:00"), episode: null, draft: null, expectedNumber: 16, hasAudio: false, igAssets: 0, queue: null, nightlife: { updated: "2026-09-22", weekend: "Sep 24–27" }, reviews: ["2026-09-21"], venues: [], venueLog: {}, venueDrafts: null });
