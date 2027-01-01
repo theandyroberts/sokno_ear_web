@@ -79,21 +79,13 @@ Nothing in the pipeline is blocked by it; it means a permanent post failure reac
 push only. *To close:* the key and his mobile number in that `.env` (the dashboard item says exactly
 that); then a test with `node --env-file=.env scripts/notify.mjs`.
 
-### 5. Search Console signed out again: the Jan 1 SEO check could not read it
-**Opened:** 2027-01-01 · **Age: 0 days** · **Andy's login** · alerting — email sent and push requested 2027-01-01
-
-The Claude browser pane opened the note15 URL and landed on Google's "Verify it's you" for
-andy@sparkpoint.studio; Claude in Chrome was not connected (two tries). Third time in a month
-(Dec 1, Dec 16, Jan 1): the pane's Google session lasts about two weeks. The site side was read in
-full and is healthy (294/294). *To close:* Andy signs in as andy@note15.com in the Claude browser
-pane, and the check reads Page indexing and Performance.
-
 ---
 
 ## Closed
 
 | Item | Opened | Closed | What fixed it |
 | --- | --- | --- | --- |
+| Search Console signed out again: the Jan 1 SEO check could not read it (the pane asked Google to re-verify; Claude in Chrome not connected) | 2027-01-01 | 2027-01-01 | Andy got the alert and signed in as andy@note15.com, the account that controls Search Console, in the Claude browser pane the same morning; the check then read it in full (299 indexed, 29 clicks in 28 days) |
 | Collaborator invites off (the first week measured Dec 21; Andy's answer asked for) | 2026-12-16 | 2026-12-28 | Second week without invites: 3 of 12 posts shared (25%), against 26% the week before and 17–25% in the invite weeks. `COLLAB_INVITES_HELD` stays; `collab-invites-off` closed with no answer needed; `docs/ig-reviews/2026-12-28.md` |
 | SouthSide Garage's posts went out untagged (its Dec 24 brunch post was shared anyway and read 82) | 2026-12-28 | 2026-12-28 | `southside-garage` → `@southsidegarageknox` added to `content/ig-handles.json`, verified from the link on southsidegarageknox.com; the next build tags it |
 | Instagram frozen (Andy's decision, Dec 11; the way back was the `instagram-restart` button) | 2026-12-11 | 2026-12-21 | Andy answered Go on Dec 16 17:32Z; thawed 01:05 Dec 17 (`ig-freeze.sh thaw`, `ig-approve.mjs --force`, `INSTAGRAM_FROZEN` off). First thawed week: 19 of 19 posted on their slots, nothing failed; `docs/ig-reviews/2026-12-21.md` |

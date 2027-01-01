@@ -125,9 +125,9 @@ It fixes what it can, logs the numbers, and <em>alerts you the moment anything i
 
 <div class="stats">
   <div class="stat"><div class="h label">Site</div><div class="n">294<small> / 294</small></div><div class="t">pages in the sitemap, all live, all indexable, all pointing at the right canonical. Up 19: three episodes since Dec 16</div></div>
-  <div class="stat"><div class="h label">In Google</div><div class="n">235</div><div class="t">pages indexed as of Dec 16. Not read today: Search Console was signed out</div></div>
-  <div class="stat"><div class="h label">Clicks, 28 days</div><div class="n">28</div><div class="t">as of Dec 16, from 1,020 appearances. Not read today</div></div>
-  <div class="stat warn"><div class="h label">Waiting on Google</div><div class="n">61</div><div class="t">as of Dec 16: pages found but not crawled yet. Not read today</div></div>
+  <div class="stat"><div class="h label">In Google</div><div class="n">299</div><div class="t">pages indexed, up 64. 150 not, and 89 of those are left out or forwarded on purpose</div></div>
+  <div class="stat"><div class="h label">Clicks, 28 days</div><div class="n">29</div><div class="t">from 1,260 appearances, avg. position 8.9. 10 on Dec 30 alone, most to Noon Years at Kern's</div></div>
+  <div class="stat warn"><div class="h label">Waiting on Google</div><div class="n">31</div><div class="t">pages found but not crawled yet, down 30. Was 64 of 80 on Sep 1</div></div>
 </div>
 
 <div class="cols">
@@ -146,20 +146,21 @@ It fixes what it can, logs the numbers, and <em>alerts you the moment anything i
     <section>
       <h2><span class="num">2</span>Reads Google Search Console</h2>
       <ul>
-        <li>Opens the property as the <b>note15</b> Google account. The sparkpoint account has no access</li>
+        <li>Opens the property as <b>andy@note15.com</b>, the account that controls it</li>
         <li>Page indexing: how many pages are in, why the rest aren't, any new reason</li>
         <li>Performance: clicks, appearances, top searches and pages</li>
       </ul>
       <table>
-        <tr><td>Alternate page with proper canonical <span class="muted">(feature stories)</span></td><td class="c"><span class="ok">56</span></td></tr>
-        <tr><td>Discovered, not yet crawled <span class="muted">(Google's queue)</span></td><td class="c"><span class="watch">61</span></td></tr>
-        <tr><td>Crawled, not indexed <span class="muted">(font files, plus a few old stories)</span></td><td class="c"><span class="ok">15</span></td></tr>
-        <tr><td>Page with redirect <span class="muted">(www / http)</span></td><td class="c"><span class="ok">4</span></td></tr>
-        <tr><td>Excluded by noindex <span class="muted">(crawled Dec 12 while the site was paused; clearing)</span></td><td class="c"><span class="ok">5</span></td></tr>
-        <tr><td>Blocked by robots <span class="muted">(old /stats, from Sep 19, clearing)</span></td><td class="c"><span class="ok">1</span></td></tr>
+        <tr><td>Alternate page with proper canonical <span class="muted">(feature stories)</span></td><td class="c"><span class="ok">68</span></td></tr>
+        <tr><td>Discovered, not yet crawled <span class="muted">(Google's queue)</span></td><td class="c"><span class="watch">31</span></td></tr>
+        <tr><td>Page with redirect <span class="muted">(www / http, plain venues' old story links)</span></td><td class="c"><span class="ok">21</span></td></tr>
+        <tr><td>Crawled, not indexed <span class="muted">(font files, plus a few old stories)</span></td><td class="c"><span class="ok">18</span></td></tr>
+        <tr><td>Not found <span class="muted">(plain and empty venue and day pages; by design)</span></td><td class="c"><span class="ok">6</span></td></tr>
+        <tr><td>Excluded by noindex <span class="muted">(from the Dec 11 pause; clearing)</span></td><td class="c"><span class="ok">4</span></td></tr>
+        <tr><td>Blocked by robots / Google picked another canonical</td><td class="c"><span class="ok">1 / 1</span></td></tr>
       </table>
-      <p class="muted" style="margin-top:4px">Top searches: the ear knoxville tn, meteor shower knoxville, marcel sletten, kerns bar, krampus parade knoxville.
-      Top pages: the homepage (11 clicks), The 808 parking map (4), Kern's bars guide (3).</p>
+      <p class="muted" style="margin-top:4px">Top searches: the ear knoxville tn, borderland playhouse knoxville, kerns market bar, meteor shower knoxville, the 808.
+      Top pages: the homepage (9 clicks), Noon Years at Kern's (6), the Dirty South party planner (3).</p>
     </section>
 
     <section>
@@ -186,8 +187,8 @@ It fixes what it can, logs the numbers, and <em>alerts you the moment anything i
     <div class="broke">
       <h2>What went wrong today</h2>
       <ul>
-        <li>Search Console was <b>signed out again</b>: Google asked the pane to verify andy@sparkpoint.studio, and the Chrome extension was not connected. Claude can't type your password</li>
-        <li>Alert sent by email and phone push. Sign in as andy@note15.com in the Claude browser pane and the next run reads it</li>
+        <li>Search Console was <b>signed out again</b> in the Claude browser pane, and the Chrome extension was not connected. Claude can't type your password</li>
+        <li class="fixed">The alert reached you; you signed in as andy@note15.com the same morning and the check read Search Console in full</li>
         <li class="fixed">The site itself is healthy: 294 of 294 pages live and indexable, www and http still forward</li>
       </ul>
     </div>
@@ -208,12 +209,12 @@ It fixes what it can, logs the numbers, and <em>alerts you the moment anything i
 <div class="page p3">
 <header>
   <div><div class="kicker label">The South Knoxville Ear · AI and agents, Dec 16 – Jan 1</div><h1>The Robots Are Reading</h1></div>
-  <div class="when label">The Ear's own server log, 16 days<br>Search Console not readable this run<br>Read <b>Jan 1, 2027</b><br>Before: Dec 1 – 16</div>
+  <div class="when label">The Ear's own server log, 16 days<br>and Google Search Console<br>Read <b>Jan 1, 2027</b><br>Before: Dec 1 – 16</div>
 </header>
-<p class="lede"><em>A quiet holiday fortnight.</em> <b>12 different people</b> clicked through from a ChatGPT answer in 16 days (20 visits), against 21 in the 15 days before. Most landed on the homepage; the rest on Kern's playoff watch party. OpenAI's search crawler slowed to 300 Ear page requests (1,111 before). Search Console was signed out, so there is no Google comparison this time.</p>
+<p class="lede"><em>A quiet holiday fortnight, then Google woke up.</em> <b>12 different people</b> clicked through from a ChatGPT answer in 16 days (20 visits), against 21 in the 15 days before. Most landed on the homepage; the rest on Kern's playoff watch party. OpenAI's search crawler slowed to 300 Ear page requests (1,111 before). Google sent 16 clicks over Dec 16 – 30 against 10 from ChatGPT, so Google is back in front, almost all of it on Dec 30 (Noon Years at Kern's).</p>
 <div class="chart wide">
   <h3>Readers from ChatGPT answers</h3>
-  <p class="sub">Daily, Dec 16 (from 5 PM) – Jan 1. Google's daily clicks could not be read this run.</p>
+  <p class="sub">Daily, Dec 16 (from 5 PM) – Jan 1. Google's clicks: 16 over Dec 16 – 30, 10 of them on Dec 30.</p>
   <svg viewBox="0 0 720 214" width="100%" role="img" aria-label="Daily people from ChatGPT answers, Dec 16 to Jan 1"><line x1="30" x2="708" y1="190.0" y2="190.0" stroke="#DDD5C2" stroke-width="1.2"/><text x="24" y="193.0" font-size="9" text-anchor="end" fill="#5B574B" font-family="Special Elite, monospace">0</text><line x1="30" x2="708" y1="149.0" y2="149.0" stroke="#DDD5C2" stroke-width="0.7" stroke-dasharray="2 3"/><text x="24" y="152.0" font-size="9" text-anchor="end" fill="#5B574B" font-family="Special Elite, monospace">1</text><line x1="30" x2="708" y1="108.0" y2="108.0" stroke="#DDD5C2" stroke-width="0.7" stroke-dasharray="2 3"/><text x="24" y="111.0" font-size="9" text-anchor="end" fill="#5B574B" font-family="Special Elite, monospace">2</text><line x1="30" x2="708" y1="67.0" y2="67.0" stroke="#DDD5C2" stroke-width="0.7" stroke-dasharray="2 3"/><text x="24" y="70.0" font-size="9" text-anchor="end" fill="#5B574B" font-family="Special Elite, monospace">3</text><line x1="30" x2="708" y1="26.0" y2="26.0" stroke="#DDD5C2" stroke-width="0.7" stroke-dasharray="2 3"/><text x="24" y="29.0" font-size="9" text-anchor="end" fill="#5B574B" font-family="Special Elite, monospace">4</text><rect x="37.6" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><text x="49.9" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 16</text><rect x="77.5" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><path d="M117.3,190 V111.0 Q117.3,108.0 120.3,108.0 H139.1 Q142.1,108.0 142.1,111.0 V190 Z" fill="#C0612B"/><text x="129.7" y="104.0" font-size="8.5" text-anchor="middle" fill="#1B1A14" font-family="Special Elite, monospace">2</text><text x="129.7" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 18</text><path d="M157.2,190 V70.0 Q157.2,67.0 160.2,67.0 H179.0 Q182.0,67.0 182.0,70.0 V190 Z" fill="#C0612B"/><text x="169.6" y="63.0" font-size="8.5" text-anchor="middle" fill="#1B1A14" font-family="Special Elite, monospace">3</text><rect x="197.1" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><text x="209.5" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 20</text><path d="M237.0,190 V152.0 Q237.0,149.0 240.0,149.0 H258.7 Q261.7,149.0 261.7,152.0 V190 Z" fill="#C0612B"/><text x="249.4" y="145.0" font-size="8.5" text-anchor="middle" fill="#1B1A14" font-family="Special Elite, monospace">1</text><rect x="276.9" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><text x="289.2" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 22</text><rect x="316.8" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><rect x="356.6" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><text x="369.0" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 24</text><path d="M396.5,190 V152.0 Q396.5,149.0 399.5,149.0 H418.2 Q421.2,149.0 421.2,152.0 V190 Z" fill="#C0612B"/><text x="408.9" y="145.0" font-size="8.5" text-anchor="middle" fill="#1B1A14" font-family="Special Elite, monospace">1</text><rect x="436.4" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><text x="448.8" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 26</text><rect x="476.3" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><rect x="516.2" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><text x="528.5" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 28</text><rect x="556.0" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><path d="M595.9,190 V70.0 Q595.9,67.0 598.9,67.0 H617.7 Q620.7,67.0 620.7,70.0 V190 Z" fill="#C0612B"/><text x="608.3" y="63.0" font-size="8.5" text-anchor="middle" fill="#1B1A14" font-family="Special Elite, monospace">3</text><text x="608.3" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Dec 30</text><path d="M635.8,190 V70.0 Q635.8,67.0 638.8,67.0 H657.5 Q660.5,67.0 660.5,70.0 V190 Z" fill="#C0612B"/><text x="648.2" y="63.0" font-size="8.5" text-anchor="middle" fill="#1B1A14" font-family="Special Elite, monospace">3</text><rect x="675.7" y="189" width="24.7" height="1" fill="#C0612B" opacity=".5"/><text x="688.1" y="204" font-size="8.5" text-anchor="middle" fill="#5B574B" font-family="Special Elite, monospace">Jan 1</text><rect x="420" y="4" width="10" height="10" rx="2" fill="#C0612B"/><text x="435" y="13" font-size="9.5" fill="#1B1A14" font-family="PT Serif, Georgia, serif">People from a ChatGPT answer — <tspan font-weight="700">12</tspan> (13 person-days)</text></svg>
 </div>
 <div class="pair">

@@ -10,10 +10,12 @@ entry.
 
 ## 2027-01-01
 
-Tenth regular check, on time (Fri Jan 1, 9 AM). Deltas vs. 2026-12-16. **Search Console could
-not be read: signed out again.** The pane landed on Google's "Verify it's you" for
-andy@sparkpoint.studio with the note15 `authuser` in the URL; Claude in Chrome was not connected
-(two tries). Alert sent (below). The site itself is healthy; nothing needed fixing.
+Tenth regular check, on time (Fri Jan 1, 9 AM). Deltas vs. 2026-12-16. **The morning run could not
+read Search Console: signed out again** (the Claude browser pane landed on Google's "Verify it's
+you"; Claude in Chrome was not connected, two tries). Alert sent; Andy signed in as andy@note15.com
+in the pane the same morning and Search Console was read in full (below). Search Console is
+controlled by andy@note15.com (Andy, 2027-01-01); the task, memory and status page now say so and
+no longer mention the other account. The site itself is healthy; nothing needed fixing.
 
 ### Site-side audit
 
@@ -28,11 +30,25 @@ andy@sparkpoint.studio with the note15 `authuser` in the URL; Claude in Chrome w
 | `www` / `http` → apex | 301 on all four probes (incl. `www/archive` → `/archive`) | ✓ still fixed (since 2026-09-15) |
 | `/stats/script.js` | 200 | ✓ |
 
-### Search Console
+### Search Console (as andy@note15.com, read after Andy re-signed in)
 
-**Not read.** Signed out in the pane (Google asks to re-verify andy@sparkpoint.studio before it
-will switch to note15); Claude in Chrome not connected. Last read figures stand from Dec 16:
-235 indexed, 28 clicks in 28 days. No Google comparison for the ChatGPT numbers this period.
+| Measure | Value | Delta |
+| --- | --- | --- |
+| Indexed / not indexed | **299 / 150** (page indexing last updated 2026-12-27) | +64 / +8 |
+| Not-indexed reasons | alternate canonical 68, discovered not crawled **31**, crawled not indexed 18, redirect **21**, **not found (404) 6**, noindex 4, robots 1, **Google chose a different canonical 1** | +12, −30, +3, +17, +6 (back), −1, 0, +1 (back) |
+| Redirect, examples | `http`/`www` variants, `/party`, and the plain venues' old story links (`/2026-12-09/2000s-rave-808`, `/2026-12-09/goos3-try-not-to-dance-pink-cactus`, `/2026-09-30/the-808-opens`, `/2026-11-11/ahee-808` …), which 308 to their episode since Dec 16 | by design |
+| 404, all six | `/venue/the-808`, `/venue/the-pink-cactus` (plain), `/venue/sokno-sourdough` (excluded), `/venue/ambc`, `/day/wed` (no stories that week), `/2026-12-30` (crawled before it was published; 200 now) | by design; ages out |
+| Google chose a different canonical | `/2026-07-23/ijams-weekend`, first detected Aug 5 | old; no action |
+| Performance, 28 days (Dec 3 – Dec 30) | **29 clicks**, 1,260 impressions, CTR 2.3%, avg position 8.9 | +1 click, +240 impressions, position −0.2 |
+| Top queries | the ear knoxville tn 0/19, borderland playhouse knoxville 0/14, kerns market bar 0/10, meteor shower tonight knoxville tn 0/10, the 808 0/9 | — |
+| Top pages | `/` 9/206, `/2026-12-30/noon-years-kerns` 6/28, `/dirtysouthparty` 3/33, `/2026-10-14/the-808-parking-map` 2/89 | homepage was 11 |
+| Daily clicks Dec 16–30 | 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 1, **10** = **16** | — |
+
+Nothing new needs fixing: the 404 and redirect rows are the Dec 12–16 plain-venue changes and
+empty day/venue pages doing what they were built to do (the Sep 28 lesson: a harmless 404 is not
+silenced). Discovered-not-crawled halved (61 → 31) and indexed pages rose 64. Google sent 16
+clicks over Dec 16–30 against 10 people from ChatGPT over the same days, so Google is back in
+front, nearly all of it on Dec 30 (Noon Years at Kern's).
 
 ### AI and agents (the Ear's own log, Dec 16 17:05 – Jan 1 14:12 UTC, 16 days)
 
@@ -52,14 +68,14 @@ will switch to note15); Claude in Chrome not connected. Last read figures stand 
 Same method as Dec 16: probes (`.env`, `.git`, config, `../`, `.php`, `wp-`) dropped; page
 requests exclude `/_next`, `/assets`, `/stats`, `/api` and file extensions. ChatGPT readers and
 OpenAI's search crawler both fell over the holiday fortnight; ChatGPT-User (live fetches for a
-person) held level. Page 3 of `docs/SEO-health-check.pdf` redrawn for Dec 16 – Jan 1 without the
-Google line; the status page updated.
+person) held level. Page 3 of `docs/SEO-health-check.pdf` redrawn for Dec 16 – Jan 1 (Google's daily
+clicks in the lede, not charted); the status page updated with the Search Console read.
 
 ### Alerting
 
 Alert for Search Console signed out (0 days) and text alerts off (48 days): **email sent**;
 **SMS skipped** (`AGENTPHONE_API_KEY` unset, `ALERT_SMS_TO` empty); **PushNotification
-requested** (mobile push).
+requested** (mobile push). Andy signed in the same morning; Search Console item closed.
 
 ---
 
