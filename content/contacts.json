@@ -1346,13 +1346,14 @@
       "kind": "act",
       "website": null,
       "contactPage": null,
-      "email": null,
-      "to": null,
+      "email": "sshebaro@gmail.com",
+      "to": "sshebaro@gmail.com",
       "phone": null,
       "people": [],
       "salutation": "Hiya MiniTiger,",
       "source": "https://www.instagram.com/minitigertime/",
-      "notes": "Knoxville DJ ('MiniTiger (is a DJ)'; letterpress and design as @shapeswithno). Bio read 2026-12-28: no email, no link. Route: Instagram DM; Fly by Night bookings go through Benicio, music.flybynight@gmail.com. Added 2026-12-28 for No. 29 (New Year's Party at Fly by Night, Dec 31)."
+      "notes": "Knoxville DJ ('MiniTiger (is a DJ)'; letterpress and design as @shapeswithno). Bio read 2026-12-28: no email, no link. Route: Instagram DM; Fly by Night bookings go through Benicio, music.flybynight@gmail.com. Added 2026-12-28 for No. 29 (New Year's Party at Fly by Night, Dec 31). 2027-01-01 (Andy): MiniTiger replied to the DM and asked for her info by email at sshebaro@gmail.com. Route is now email; introduced 2027-01-01.",
+      "introduced": "2027-01-01"
     },
     "benicio": {
       "name": "Benicio",
