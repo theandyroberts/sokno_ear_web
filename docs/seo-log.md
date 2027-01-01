@@ -8,6 +8,61 @@ entry.
 
 ---
 
+## 2027-01-01
+
+Tenth regular check, on time (Fri Jan 1, 9 AM). Deltas vs. 2026-12-16. **Search Console could
+not be read: signed out again.** The pane landed on Google's "Verify it's you" for
+andy@sparkpoint.studio with the note15 `authuser` in the URL; Claude in Chrome was not connected
+(two tries). Alert sent (below). The site itself is healthy; nothing needed fixing.
+
+### Site-side audit
+
+| Check | Result | Delta |
+| --- | --- | --- |
+| `sitemap.xml` | 200, 47,037 bytes, **294 URLs** (6 static + 29 episodes + 259 stories), lastmod to 2026-12-30 | +19 (0 static, +3 episodes, +16 stories) |
+| Full sweep | **294/294 200**, 0 noindexed, NewsArticle on 259/259 stories; the only canonical that is not self is the latest episode `/2026-12-30` → `/` (deliberate) | — |
+| Spot-check 5 (random) | `/2026-11-11/alchemy-uptop-kerns`, `/2026-12-16/etba-bluegrass-jam-ijams`, `/2026-10-14/catalyst-adaptive-ride`, `/2026-11-18/sourdough-saturdays`, `/2026-06-20/fireflies` → all 200 | — |
+| Canonicals | `/` and latest `/2026-12-30` → `/`; older `/2026-12-23` → self; story `/2026-12-30/noon-years-kerns` → self; feature `/2026-12-30/new-years-party-fly-by-night` → `/2026-12-30`, absent from sitemap | ✓ |
+| `robots.txt` | `Allow: /`, `Disallow: /next`, `/draft/`, `/desk/`, `Host:`, `Sitemap:` | unchanged |
+| Noindex | `/next`, `/draft/*` 404 + `noindex`; `/dashboard` `noindex, nofollow` | ✓ |
+| `www` / `http` → apex | 301 on all four probes (incl. `www/archive` → `/archive`) | ✓ still fixed (since 2026-09-15) |
+| `/stats/script.js` | 200 | ✓ |
+
+### Search Console
+
+**Not read.** Signed out in the pane (Google asks to re-verify andy@sparkpoint.studio before it
+will switch to note15); Claude in Chrome not connected. Last read figures stand from Dec 16:
+235 indexed, 28 clicks in 28 days. No Google comparison for the ChatGPT numbers this period.
+
+### AI and agents (the Ear's own log, Dec 16 17:05 – Jan 1 14:12 UTC, 16 days)
+
+| Measure | This period | Previous (Dec 1 – 16, 15 days) |
+| --- | --- | --- |
+| People from ChatGPT answers | **12 IPs (13 IP-days), 20 visits**; 17 on iPhone | 21 IPs (25 IP-days), 34 visits — **−9 people** |
+| ChatGPT by day (people) | Dec 18 2, Dec 19 3, Dec 21 1, Dec 25 1, Dec 30 3, Dec 31 3 | — |
+| Landing pages | `/` 14, `/2026-12-16/kerns-playoff-watch-party` 3, `/2026-09-09/playscape-fall` 2, `/2026-12-16/mommas-pretzels-grand-opening-kerns` 1 | `/` 18, Dark Market 10 |
+| OAI-SearchBot | 728 requests, 300 Ear page requests, 56 pages | 3,988 / 1,111 / 43 |
+| ChatGPT-User | 296 page requests, 60 pages | 278 / 59 |
+| GPTBot | 123 requests, 27 page requests | 52 / 2 |
+| ClaudeBot / Claude-User | 236 page requests, 136 pages / 11 | 225 / 8 |
+| Amazonbot / Applebot / meta-externalagent | 721 (326 pages) / 108 (57) / 132 (65) | 677 / 80 / 94 |
+| PerplexityBot / CCBot / Bytespider | 42 / 0 / 0 | 2 / 0 / 0 |
+| Googlebot / bingbot | 365 (162 pages) / 504 (223 pages) | 387 / 380 |
+
+Same method as Dec 16: probes (`.env`, `.git`, config, `../`, `.php`, `wp-`) dropped; page
+requests exclude `/_next`, `/assets`, `/stats`, `/api` and file extensions. ChatGPT readers and
+OpenAI's search crawler both fell over the holiday fortnight; ChatGPT-User (live fetches for a
+person) held level. Page 3 of `docs/SEO-health-check.pdf` redrawn for Dec 16 – Jan 1 without the
+Google line; the status page updated.
+
+### Alerting
+
+Alert for Search Console signed out (0 days) and text alerts off (48 days): **email sent**;
+**SMS skipped** (`AGENTPHONE_API_KEY` unset, `ALERT_SMS_TO` empty); **PushNotification
+requested** (mobile push).
+
+---
+
 ## 2026-12-16
 
 Ninth regular check, run a day late (scheduled Dec 15 9 AM; ran Dec 16 noon). Deltas vs.

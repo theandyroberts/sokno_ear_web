@@ -70,14 +70,23 @@ ran on time (No. 28 published Mon Dec 21 16:35, two days ahead for Christmas wee
 fired at 09:00. *To close:* the Dec 29 Tuesday tasks fire on time — two clean Tuesdays in a row.
 
 ### 4. Text alerts are off
-**Opened:** 2026-11-14 · **Age: 44 days** (as of 2026-12-28) · **Andy's hands** · **Action item:** `text-alerts-on` (on the Instagram dashboard since 2026-12-21, no answer) · alerting — email sent 2026-11-14 and 2026-11-15, push re-sent 2026-11-30 (age 16), named in the SEO alert email 2026-12-01
+**Opened:** 2026-11-14 · **Age: 48 days** (as of 2027-01-01) · **Andy's hands** · **Action item:** `text-alerts-on` (on the Instagram dashboard since 2026-12-21, no answer) · alerting — email sent 2026-11-14 and 2026-11-15, push re-sent 2026-11-30 (age 16), named in the SEO alert email 2026-12-01, and again in the SEO alert email and push 2027-01-01
 
 `scripts/notify.mjs` can text from the Ear's AgentPhone line, but `/var/www/soknoear/.env` still has
-`AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO` (checked 2026-12-28), so no alert has ever gone out
+`AGENTPHONE_API_KEY` empty and no `ALERT_SMS_TO` (checked 2027-01-01), so no alert has ever gone out
 as a text. Email works, and `PushNotification` reaches the phone only while Remote Control is on.
 Nothing in the pipeline is blocked by it; it means a permanent post failure reaches Andy by email and
 push only. *To close:* the key and his mobile number in that `.env` (the dashboard item says exactly
 that); then a test with `node --env-file=.env scripts/notify.mjs`.
+
+### 5. Search Console signed out again: the Jan 1 SEO check could not read it
+**Opened:** 2027-01-01 · **Age: 0 days** · **Andy's login** · alerting — email sent and push requested 2027-01-01
+
+The Claude browser pane opened the note15 URL and landed on Google's "Verify it's you" for
+andy@sparkpoint.studio; Claude in Chrome was not connected (two tries). Third time in a month
+(Dec 1, Dec 16, Jan 1): the pane's Google session lasts about two weeks. The site side was read in
+full and is healthy (294/294). *To close:* Andy signs in as andy@note15.com in the Claude browser
+pane, and the check reads Page indexing and Performance.
 
 ---
 
