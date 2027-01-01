@@ -336,18 +336,25 @@ export function renderDm({ episode, name, contact = {}, stories, first = false, 
   const info = ig?.[lead.id];
   const more = n > 1 ? ` (${n} stories this week; here's the first)` : "";
 
+  // A venue we already know: Andy has introduced himself, so the weekly DM is three lines,
+  // no name, no share ask, no tag line (Andy's own edit of the Puckers DM, 2027-01-01).
+  if (!first) {
+    const when = info?.permalink ? "It's up on Insta @soknoear now"
+      : over ? "I posted it on Insta @soknoear"
+      : `I'll post on Insta @soknoear ${info?.postAt ? whenLine(info.postAt) : "this week"}`;
+    const text = [`${person ? `Hiya again ${person}!` : "Hiya again!"} ${name} is in this week's SoKnoEar.com${more}:`, url, "", when].join("\n");
+    return { text, chars: text.length };
+  }
+
   // Andy's wording, 2026-12-21.
-  const opener = first
-    ? `${hiya} Andy here${again ? " again" : ""}. I write the SoKnoEar.com, South Knoxville Events and Rumors, and ${name} is in this week's issue${more}:`
-    : `${hiya} Andy here. ${name} is in this week's SoKnoEar.com${more}:`;
+  const opener = `${hiya} Andy here${again ? " again" : ""}. I write the SoKnoEar.com, South Knoxville Events and Rumors, and ${name} is in this week's issue${more}:`;
   const shout = info?.permalink
     ? "the event's up now with you tagged"
     : over
       ? "gave the event a shout with you tagged"
       : `I'll give the event a shout ${info?.postAt ? whenLine(info.postAt) : "this week"} with you tagged`;
   const post = `I also post on Insta @soknoear and ${shout}. If you can give it a share, that'd be cool.`;
-  const lines = [opener, url, "", post];
-  if (first) lines.push("", "If email is a better way to connect, shoot me the address.");
+  const lines = [opener, url, "", post, "", "If email is a better way to connect, shoot me the address."];
   const text = lines.join("\n");
   return { text, chars: text.length };
 }

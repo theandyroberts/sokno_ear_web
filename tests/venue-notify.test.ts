@@ -276,12 +276,19 @@ describe("renderDm — the Instagram DM Andy pastes from the dashboard (2026-12-
   it("points at the live post once it is up, and the weekly DM to a venue we know skips the introduction", () => {
     const ig = { [rave.id]: { postAt: "2026-12-17T11:00:00-05:00", permalink: "https://www.instagram.com/p/DhDjqb-G0Nc/" } };
     const { text } = renderDm({ episode: ep, name: "DJ Soularia", contact: act, stories: [rave, second], first: false, now, ig });
-    expect(text).toMatch(/^Hiya! Andy here\. DJ Soularia is in this week's SoKnoEar\.com \(2 stories this week; here's the first\):/);
-    expect(text).toContain("the event's up now with you tagged");
+    expect(text).toMatch(/^Hiya again! DJ Soularia is in this week's SoKnoEar\.com \(2 stories this week; here's the first\):/);
+    expect(text).toMatch(/It's up on Insta @soknoear now$/);
+    expect(text).not.toMatch(/share|Andy here|tagged/);
     expect(text).not.toContain("I write the");
     expect(text).not.toMatch(/shoot me the address/);
     // Still one link: the story page, never the post link in the DM.
     expect(text.match(/https?:\/\//g)).toHaveLength(1);
+  });
+
+  it("the weekly DM reads like Andy's own Puckers edit (2027-01-01)", () => {
+    const ig = { [rave.id]: { postAt: "2026-12-18T10:00:00-05:00", permalink: null } };
+    const { text } = renderDm({ episode: ep, name: "Puckers Sports Grill", contact: act, stories: [rave], first: false, now, ig });
+    expect(text).toBe("Hiya again! Puckers Sports Grill is in this week's SoKnoEar.com:\nhttps://soknoear.com/2026-12-16/dj-soularia-craft-rave-fly-by-night\n\nI'll post on Insta @soknoear Friday around 10 AM");
   });
 
   it("says the post went out when the week is over", () => {
