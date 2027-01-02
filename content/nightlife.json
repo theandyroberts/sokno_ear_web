@@ -225,24 +225,6 @@
         "href": "/2026-12-30/new-years-eve-specials"
       },
       {
-        "id": "sat-puckers-game",
-        "time": "2:00 PM",
-        "venue": "Puckers Sports Grill · 222 E Blount Ave",
-        "headline": "Vols vs. Vanderbilt at two, and the Puckers Hotline rings at halftime",
-        "sub": "Tip-off 2 PM · an in-person ticket giveaway at the half · 222 E Blount Ave, Suite 1030",
-        "cat": "star",
-        "href": "/2026-12-30/puckers-hotline-vanderbilt"
-      },
-      {
-        "id": "sat-trailhead",
-        "time": "2:00 PM",
-        "venue": "Trailhead Beer Market · 1317 Island Home Ave",
-        "headline": "The Vols on at Trailhead, football or basketball",
-        "sub": "Tip-off 2 PM · 1317 Island Home Ave",
-        "cat": "drink",
-        "href": "https://www.instagram.com/trailheadbeer/"
-      },
-      {
         "id": "sat-possum",
         "time": "3:00 PM",
         "venue": "Ijams Nature Center · 2915 Island Home Ave",
@@ -268,6 +250,24 @@
         "sub": "6 to 8 · $15.38, register · 2915 Island Home Ave",
         "cat": "star",
         "href": "/2026-12-30/family-owl-prowl-ijams"
+      },
+      {
+        "id": "sat-puckers-game",
+        "time": "8:00 PM",
+        "venue": "Puckers Sports Grill · 222 E Blount Ave",
+        "headline": "Vols vs. Vanderbilt at eight, and the Puckers Hotline rings at halftime",
+        "sub": "Tip-off 8 PM · an in-person ticket giveaway at the half · 222 E Blount Ave, Suite 1030",
+        "cat": "star",
+        "href": "/2026-12-30/puckers-hotline-vanderbilt"
+      },
+      {
+        "id": "sat-trailhead",
+        "time": "8:00 PM",
+        "venue": "Trailhead Beer Market · 1317 Island Home Ave",
+        "headline": "The Vols on at Trailhead, football or basketball",
+        "sub": "Tip-off 8 PM · 1317 Island Home Ave",
+        "cat": "drink",
+        "href": "https://www.instagram.com/trailheadbeer/"
       },
       {
         "id": "sat-808",
