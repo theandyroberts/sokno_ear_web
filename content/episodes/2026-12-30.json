@@ -153,7 +153,7 @@
       "hot": false,
       "image": "/assets/spots/no29_woman_rotary_phone_basketball.jpg",
       "title": "Vols vs. Vanderbilt at Puckers",
-      "blurb": "Tip-off at two, and the Puckers Hotline rings for a winner at halftime. Brunch from nine.",
+      "blurb": "Tip-off at 8 PM Eastern, and the Puckers Hotline rings for a winner at halftime. Brunch from nine.",
       "href": "#puckers-hotline-vanderbilt"
     },
     {
@@ -567,12 +567,12 @@
       ],
       "layout": "imageLeft",
       "venueKey": "puckers",
-      "title": "Puckers' basketball watch party Saturday: the Vols host Vanderbilt at two, and if the Puckers Hotline rings for you at halftime, you win",
+      "title": "Puckers' basketball watch party Saturday: the Vols host Vanderbilt at 8 PM Eastern, and if the Puckers Hotline rings for you at halftime, you win",
       "deck": "Shoot your shot.",
       "facts": [
         {
           "label": "When",
-          "value": "Sat Jan 2 · tip-off 2 PM · Tennessee vs. Vanderbilt at Food City Center, on every screen here"
+          "value": "Sat Jan 2 · tip-off 8 PM Eastern · Tennessee vs. Vanderbilt at Food City Center, on every screen here"
         },
         {
           "label": "Where",
@@ -602,7 +602,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tennessee opens SEC play at home against Vanderbilt on Saturday at 2 PM at Food City Center, the first of the conference games after a December that ended with a win over Marist on the 20th. Puckers calls itself your game day headquarters and has every screen on for it; the kitchen's Puckers Smash Burger and the wings are the standing order, and brunch runs from 9 on both weekend mornings, so the pregame can start at breakfast."
+          "text": "UPDATE: Tennessee opens SEC play at home against Vanderbilt on Saturday at 8 PM Eastern at Food City Center. UT's schedule now lists the later tip-off instead of the originally announced 2 PM. Puckers calls itself your game day headquarters and has every screen on for it; the kitchen's Puckers Smash Burger and the wings are the standing order, and brunch runs from 9 on both weekend mornings, so the pregame can start at breakfast."
         },
         {
           "type": "subhead",
@@ -623,12 +623,12 @@
           "url": "https://www.instagram.com/puckersknoxville/reel/DdJXyFzqFlP/"
         },
         {
-          "label": "ESPN — Tennessee men's basketball schedule (Vanderbilt, Jan 2, 2 PM)",
-          "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2633"
+          "label": "UT Athletics — Tennessee men's basketball schedule (Vanderbilt, Jan 2, 8 PM Eastern)",
+          "url": "https://utsports.com/sports/mbball/schedule"
         }
       ],
       "event": {
-        "startDate": "2027-01-02T14:00:00-05:00",
+        "startDate": "2027-01-02T20:00:00-05:00",
         "locationName": "Puckers Sports Grill",
         "locationAddress": "222 E Blount Ave, Suite 1030, Knoxville, TN 37920"
       },
@@ -641,9 +641,9 @@
         },
         "igBanner": [
           "Vols vs. Vanderbilt at Puckers, and the Hotline rings at halftime",
-          "Saturday, tip-off at two"
+          "Saturday, tip-off at 8 PM Eastern"
         ],
-        "igQuip": "Vols and Vanderbilt at two on Saturday at Puckers. If the Hotline rings at halftime, you win."
+        "igQuip": "Vols and Vanderbilt at 8 PM Eastern on Saturday at Puckers. If the Hotline rings at halftime, you win."
       },
       "image": "/assets/spots/no29_woman_rotary_phone_basketball.jpg"
     },
@@ -1223,7 +1223,7 @@
         "month": "JAN",
         "day": "2",
         "title": "Vols vs. Vanderbilt at Puckers, the Hotline at halftime",
-        "meta": "tip-off 2 PM · brunch from 9",
+        "meta": "tip-off 8 PM Eastern · brunch from 9",
         "starred": true,
         "href": "#puckers-hotline-vanderbilt"
       },
